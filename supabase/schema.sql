@@ -1,63 +1,111 @@
--- ReadySet database plan (Supabase / Postgres, Sydney region).
--- Matches the developer brief, section 8. Not applied yet.
+-- ReadySet database setup (Supabase, Sydney region).
+-- Paste this whole file into Supabase > SQL Editor > New query, then click Run.
+-- Safe to run again: it only creates what is missing.
 
-create table parent (
+-- Parents: one row per login. Records which privacy notice they agreed to.
+create table if not exists public.parent (
   id uuid primary key references auth.users on delete cascade,
+  notice_version text,
+  agreed_at timestamptz,
   created_at timestamptz not null default now()
 );
 
-create table child (
-  id uuid primary key default gen_random_uuid(),
-  parent_id uuid not null references parent on delete cascade,
-  nickname text not null check (char_length(nickname) <= 20),
+-- Children: nickname and year only. No surname, birthday, school or photo.
+create table if not exists public.child (
+  id text primary key,
+  parent_id uuid not null references public.parent on delete cascade default auth.uid(),
+  nickname text not null check (char_length(nickname) between 1 and 20),
   year smallint not null check (year in (3, 5, 7, 9)),
-  avatar text,
-  theme smallint default 0,
-  pin_hash text,
+  theme smallint not null default 0,
   created_at timestamptz not null default now()
 );
 
-create table consent (
-  id uuid primary key default gen_random_uuid(),
-  parent_id uuid not null references parent on delete cascade,
-  child_id uuid not null references child on delete cascade,
+-- Parental consent for each child: who agreed, when, which notice version.
+create table if not exists public.consent (
+  id bigint generated always as identity primary key,
+  parent_id uuid not null references public.parent on delete cascade default auth.uid(),
+  child_id text not null references public.child on delete cascade,
   notice_version text not null,
   method text not null default 'checkbox',
   agreed_at timestamptz not null default now()
 );
 
--- One row per test or practice session. Detailed answers stay in jsonb for now.
-create table attempt (
-  id uuid primary key default gen_random_uuid(),
-  child_id uuid not null references child on delete cascade,
+-- Tests and practice sessions. Answers are kept in "data".
+create table if not exists public.attempt (
+  id text primary key,
+  child_id text not null references public.child on delete cascade,
   domain text not null default 'numeracy',
   type text not null check (type in ('full', 'check', 'practice', 'focus')),
+  done boolean not null default false,
   pathway text,
-  started_at timestamptz not null default now(),
+  started_at timestamptz,
   ended_at timestamptz,
   ability real,
   std_error real,
   score smallint,
   total smallint,
-  data jsonb not null default '{}'
+  data jsonb not null default '{}',
+  updated_at timestamptz not null default now()
 );
+create index if not exists attempt_child_idx on public.attempt (child_id);
 
-create table settings (
+-- Site settings (branching rules, level cut-points, prices). Everyone reads, only admins change.
+create table if not exists public.settings (
   key text primary key,
   value jsonb not null,
   updated_at timestamptz not null default now()
 );
 
-alter table parent enable row level security;
-alter table child enable row level security;
-alter table consent enable row level security;
-alter table attempt enable row level security;
-alter table settings enable row level security;
+-- Site owners. Add yourself after signing up (see supabase/README.md).
+create table if not exists public.admin (
+  user_id uuid primary key references auth.users on delete cascade
+);
 
-create policy "own parent row" on parent for all using (id = auth.uid()) with check (id = auth.uid());
-create policy "own children" on child for all using (parent_id = auth.uid()) with check (parent_id = auth.uid());
-create policy "own consent" on consent for all using (parent_id = auth.uid()) with check (parent_id = auth.uid());
-create policy "own attempts" on attempt for all
-  using (exists (select 1 from child c where c.id = child_id and c.parent_id = auth.uid()))
-  with check (exists (select 1 from child c where c.id = child_id and c.parent_id = auth.uid()));
-create policy "settings readable" on settings for select using (true);
+alter table public.parent enable row level security;
+alter table public.child enable row level security;
+alter table public.consent enable row level security;
+alter table public.attempt enable row level security;
+alter table public.settings enable row level security;
+alter table public.admin enable row level security;
+
+-- Each parent sees and changes only their own rows.
+drop policy if exists "own parent row" on public.parent;
+create policy "own parent row" on public.parent for all to authenticated
+  using (id = auth.uid()) with check (id = auth.uid());
+
+drop policy if exists "own children" on public.child;
+create policy "own children" on public.child for all to authenticated
+  using (parent_id = auth.uid()) with check (parent_id = auth.uid());
+
+drop policy if exists "own consent" on public.consent;
+create policy "own consent" on public.consent for all to authenticated
+  using (parent_id = auth.uid()) with check (parent_id = auth.uid());
+
+drop policy if exists "own attempts" on public.attempt;
+create policy "own attempts" on public.attempt for all to authenticated
+  using (exists (select 1 from public.child c where c.id = child_id and c.parent_id = auth.uid()))
+  with check (exists (select 1 from public.child c where c.id = child_id and c.parent_id = auth.uid()));
+
+drop policy if exists "read settings" on public.settings;
+create policy "read settings" on public.settings for select using (true);
+
+drop policy if exists "admins change settings" on public.settings;
+create policy "admins change settings" on public.settings for all to authenticated
+  using (exists (select 1 from public.admin a where a.user_id = auth.uid()))
+  with check (exists (select 1 from public.admin a where a.user_id = auth.uid()));
+
+drop policy if exists "see own admin row" on public.admin;
+create policy "see own admin row" on public.admin for select to authenticated
+  using (user_id = auth.uid());
+
+-- Lets a parent delete their whole account (login, children, consent, results) from the Account page.
+create or replace function public.delete_my_account()
+returns void
+language sql
+security definer
+set search_path = ''
+as $$
+  delete from auth.users where id = auth.uid();
+$$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;

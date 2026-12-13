@@ -15,9 +15,12 @@ weakest skills.
 - Full practice test and quick check-up, 7 adaptive pathways, Rasch scoring.
 - Results dashboard, skill map, every-question review, targeted practice and focus checks.
 - Owner settings page: branching rules, level cut-points, skill thresholds, prices.
-- **Data is stored in the browser only** (localStorage). Parent logins, consent
-  records and saved results move to Supabase (Sydney region) next; see
-  [supabase/README.md](supabase/README.md).
+- Parent accounts (email sign-up with confirmation, password reset), consent
+  for each child, results saved in Supabase (Sydney region), and an Account
+  page to download data, delete a child or delete the whole account.
+  Setup steps: [supabase/README.md](supabase/README.md).
+- Without the Supabase settings the site runs in **demo mode**: no login, data
+  stays in the browser, with a sample child.
 
 ## Run it on your computer
 
@@ -46,7 +49,7 @@ Next.js, so no settings are needed.
 | `src/lib/config.ts` | Test areas (domains), default settings, colour themes |
 | `public/data/numeracy.json` | The Numeracy question bank the site loads |
 | `content/numeracy/` | Source spreadsheets and the Python scripts that build the bank and draw pictures |
-| `supabase/` | Database plan for parent accounts, consent and results |
+| `supabase/` | Database setup for parent accounts, consent and results |
 | `tests/` | Automated checks |
 
 ## Adding another test area (e.g. Language conventions)

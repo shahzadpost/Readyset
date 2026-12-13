@@ -4,7 +4,8 @@ import { useRouter, usePathname } from 'next/navigation';
 import { useApp } from './AppProvider';
 
 export function Shell({ children }: { children: React.ReactNode }) {
-  const { state, child, update } = useApp();
+  const { state, child, update, remote, saveError } = useApp();
+  const canSettings = !remote || state.isAdmin;
   const router = useRouter();
   const path = usePathname();
   return (
@@ -34,9 +35,16 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <Link className="kid add" href="/add-child">
               + Add child
             </Link>
-            <Link className="kid" href="/settings" aria-pressed={path === '/settings'}>
-              Settings
-            </Link>
+            {remote && (
+              <Link className="kid" href="/account" aria-pressed={path === '/account'}>
+                Account
+              </Link>
+            )}
+            {canSettings && (
+              <Link className="kid" href="/settings" aria-pressed={path === '/settings'}>
+                Settings
+              </Link>
+            )}
           </nav>
         </div>
       </header>
@@ -47,12 +55,18 @@ export function Shell({ children }: { children: React.ReactNode }) {
           </div>
         </div>
       )}
+      {saveError && (
+        <div className="banner" role="alert">
+          <div className="wrap">{saveError}</div>
+        </div>
+      )}
       <main>{children}</main>
       <footer>
         <div className="wrap">
           ReadySet is NAPLAN-style practice made by an independent team. Our questions are our own. NAPLAN is run by
-          ACARA and state and territory test authorities, who have not endorsed this site. Beta: data stays in this
-          browser only.
+          ACARA and state and territory test authorities, who have not endorsed this site.{' '}
+          {remote ? 'Your children and results are saved securely in Australia.' : 'Demo mode: data stays in this browser only.'}{' '}
+          <Link href="/privacy">Privacy notice</Link>
         </div>
       </footer>
     </>

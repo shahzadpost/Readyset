@@ -143,3 +143,4 @@ td input{width:80px}
 .loading{padding:40px 20px;text-align:center}
 .player .dlg-wrap{display:contents}
 a.kid,a.logo{text-decoration:none;display:inline-flex;align-items:center}
+a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}

@@ -140,4 +140,6 @@ export interface AppState {
   attempts: Attempt[];
   settings: Settings;
   seeded: boolean;
+  /** Signed-in user may change site settings (online accounts only) */
+  isAdmin?: boolean;
 }

@@ -4,7 +4,7 @@ import type { DataStore } from './index';
 
 const KEY = 'readyset.v1';
 
-const empty = (): AppState => ({
+export const emptyState = (): AppState => ({
   version: 1,
   children: [],
   current: null,
@@ -14,14 +14,15 @@ const empty = (): AppState => ({
 });
 
 export const localStore: DataStore = {
-  load() {
+  remote: false,
+  async load() {
     let s: AppState | null = null;
     try {
       s = JSON.parse(localStorage.getItem(KEY) || 'null');
     } catch {
       s = null;
     }
-    if (!s) return empty();
+    if (!s) return emptyState();
     s.settings = { ...structuredClone(DEFAULT_SETTINGS), ...(s.settings || {}) };
     s.version = 1;
     return s;
@@ -33,9 +34,11 @@ export const localStore: DataStore = {
       /* storage full or blocked: keep going in memory */
     }
   },
-  clear() {
-    try {
-      localStorage.removeItem(KEY);
-    } catch {}
-  },
+  async flush() {},
 };
+
+export function clearLocal() {
+  try {
+    localStorage.removeItem(KEY);
+  } catch {}
+}

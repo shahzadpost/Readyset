@@ -6,7 +6,7 @@ import type { Settings } from '@/lib/types';
 
 // Owner settings. In the full site this moves to an admin area behind two-factor sign-in.
 export default function SettingsPage() {
-  const { state, bank, update, reset } = useApp();
+  const { state, bank, update, reset, remote } = useApp();
   const [s, setS] = useState<Settings>(() => structuredClone(state.settings));
   const [saved, setSaved] = useState('');
   const [confirm, setConfirm] = useState(false);
@@ -22,9 +22,15 @@ export default function SettingsPage() {
 
   return (
     <Shell>
+      {remote && !state.isAdmin ? (
+        <section className="wrap" style={{ paddingTop: 28 }}>
+          <h1>Site settings</h1>
+          <p>Only the site owner can change these.</p>
+        </section>
+      ) : (
       <section className="wrap" style={{ paddingTop: 28 }}>
         <h1>Site settings</h1>
-        <p className="note">For the site owner. In the full site this sits in the admin area behind two-factor sign-in.</p>
+        <p className="note">For the site owner. {remote ? 'Changes apply to every family on the site.' : 'Demo mode: changes stay in this browser.'}</p>
 
         <h2 style={{ marginTop: 24 }}>Plans and prices</h2>
         <p>Prices are a setting, not code, so they can be decided later.</p>
@@ -193,14 +199,17 @@ export default function SettingsPage() {
           >
             Save settings
           </button>
-          <button className="btn alt" onClick={() => setConfirm(true)}>
-            Reset all data
-          </button>
+          {!remote && (
+            <button className="btn alt" onClick={() => setConfirm(true)}>
+              Reset all data
+            </button>
+          )}
         </div>
         <p className="note" role="status">
           {saved}
         </p>
       </section>
+      )}
       {confirm && (
         <Overlay>
           <h2>Reset everything?</h2>

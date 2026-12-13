@@ -1,0 +1,206 @@
+'use client';
+import Link from 'next/link';
+import type { User } from '@supabase/supabase-js';
+import { useEffect, useState } from 'react';
+import { PRIVACY_NOTICE_VERSION } from '@/lib/config';
+import { supabase } from '@/lib/store/supabase';
+
+type Mode = 'signin' | 'signup' | 'forgot' | 'recovery';
+
+/** Shows the parent sign-in screens until someone is signed in, then renders the app for that parent. */
+export function AuthGate({ children }: { children: (user: User) => React.ReactNode }) {
+  const [user, setUser] = useState<User | null | undefined>(undefined);
+  const [mode, setMode] = useState<Mode>('signin');
+
+  useEffect(() => {
+    const sb = supabase();
+    sb.auth.getSession().then(({ data }) => setUser(data.session?.user ?? null));
+    const { data } = sb.auth.onAuthStateChange((event, session) => {
+      if (event === 'PASSWORD_RECOVERY') setMode('recovery');
+      setUser(session?.user ?? null);
+    });
+    return () => data.subscription.unsubscribe();
+  }, []);
+
+  if (user === undefined) return <p className="loading">Loading ReadySet…</p>;
+  if (user && mode !== 'recovery') return <>{children(user)}</>;
+  return <AuthScreen mode={mode} setMode={setMode} />;
+}
+
+function AuthScreen({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void }) {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [agree, setAgree] = useState(false);
+  const [msg, setMsg] = useState('');
+  const [err, setErr] = useState('');
+  const [busy, setBusy] = useState(false);
+
+  const run = async (fn: () => Promise<void>) => {
+    setBusy(true);
+    setErr('');
+    setMsg('');
+    try {
+      await fn();
+    } catch (e) {
+      setErr(e instanceof Error ? friendly(e.message) : 'Something went wrong. Please try again.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const sb = supabase();
+    const origin = window.location.origin;
+    if (mode === 'signin')
+      run(async () => {
+        const { error } = await sb.auth.signInWithPassword({ email, password });
+        if (error) throw error;
+      });
+    if (mode === 'signup')
+      run(async () => {
+        if (!agree) throw new Error('Please tick the box to agree to the privacy notice.');
+        const { data, error } = await sb.auth.signUp({
+          email,
+          password,
+          options: {
+            emailRedirectTo: origin,
+            data: { notice_version: PRIVACY_NOTICE_VERSION, agreed_at: new Date().toISOString() },
+          },
+        });
+        if (error) throw error;
+        if (!data.session)
+          setMsg(`We've sent an email to ${email}. Click the link in it to confirm your address, then sign in.`);
+      });
+    if (mode === 'forgot')
+      run(async () => {
+        const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: origin });
+        if (error) throw error;
+        setMsg(`If ${email} has an account, we've sent a link to set a new password.`);
+      });
+    if (mode === 'recovery')
+      run(async () => {
+        const { error } = await sb.auth.updateUser({ password });
+        if (error) throw error;
+        setMode('signin');
+      });
+  };
+
+  const titles: Record<Mode, string> = {
+    signin: 'Sign in',
+    signup: 'Create a parent account',
+    forgot: 'Forgot your password?',
+    recovery: 'Choose a new password',
+  };
+
+  return (
+    <>
+      <header className="top">
+        <div className="wrap">
+          <span className="logo">
+            <i />
+            ReadySet
+          </span>
+        </div>
+      </header>
+      <main>
+        <section className="band">
+          <div className="wrap" style={{ maxWidth: 560 }}>
+            <h1>{titles[mode]}</h1>
+            {mode === 'signin' && <p>NAPLAN-style numeracy practice for Years 3 and 5. Parents sign in here.</p>}
+            {mode === 'signup' && (
+              <p>
+                Accounts are for parents and carers. Children don&apos;t need an email: you add them inside your account
+                with just a nickname and school year.
+              </p>
+            )}
+            <form className="form card" onSubmit={submit}>
+              {mode !== 'recovery' && (
+                <label>
+                  Email
+                  <br />
+                  <input type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} style={{ width: '100%' }} />
+                </label>
+              )}
+              {mode !== 'forgot' && (
+                <label>
+                  {mode === 'recovery' ? 'New password' : 'Password'}
+                  <br />
+                  <input
+                    type="password"
+                    required
+                    minLength={8}
+                    autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    style={{ width: '100%' }}
+                  />
+                  {mode !== 'signin' && <span className="note">At least 8 characters.</span>}
+                </label>
+              )}
+              {mode === 'signup' && (
+                <label className="check">
+                  <input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} />
+                  <span>
+                    I am a parent or carer, aged 18 or over, and I have read and agree to the{' '}
+                    <Link href="/privacy" target="_blank">
+                      privacy notice
+                    </Link>
+                    .
+                  </span>
+                </label>
+              )}
+              {err && (
+                <p className="fbk no" role="alert" style={{ margin: 0 }}>
+                  {err}
+                </p>
+              )}
+              {msg && (
+                <p className="fbk ok" role="status" style={{ margin: 0 }}>
+                  {msg}
+                </p>
+              )}
+              <div className="actions" style={{ marginTop: 0 }}>
+                <button className="btn yl" type="submit" disabled={busy}>
+                  {busy ? 'Please wait…' : mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Send reset link' : mode === 'recovery' ? 'Save new password' : 'Sign in'}
+                </button>
+              </div>
+            </form>
+            <p style={{ marginTop: 16 }}>
+              {mode === 'signin' ? (
+                <>
+                  New here?{' '}
+                  <button className="link" onClick={() => setMode('signup')}>
+                    Create a parent account
+                  </button>
+                  <br />
+                  <button className="link" onClick={() => setMode('forgot')}>
+                    Forgot your password?
+                  </button>
+                </>
+              ) : mode !== 'recovery' ? (
+                <button className="link" onClick={() => setMode('signin')}>
+                  ← Back to sign in
+                </button>
+              ) : null}
+            </p>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div className="wrap">
+          ReadySet is NAPLAN-style practice made by an independent team. NAPLAN is run by ACARA and state and territory test
+          authorities, who have not endorsed this site. <Link href="/privacy">Privacy notice</Link>
+        </div>
+      </footer>
+    </>
+  );
+}
+
+function friendly(m: string) {
+  if (/invalid login credentials/i.test(m)) return 'That email and password don’t match. Please try again.';
+  if (/email not confirmed/i.test(m)) return 'Please confirm your email first. Check your inbox for our link.';
+  if (/already registered/i.test(m)) return 'There is already an account with this email. Try signing in.';
+  if (/rate limit/i.test(m)) return 'Too many tries. Please wait a few minutes and try again.';
+  return m;
+}

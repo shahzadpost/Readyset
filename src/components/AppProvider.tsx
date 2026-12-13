@@ -1,10 +1,14 @@
 'use client';
+import { usePathname } from 'next/navigation';
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { DOMAINS } from '@/lib/config';
 import { indexBank } from '@/lib/engine/adaptive';
 import { addSampleChild } from '@/lib/engine/sample';
-import { store } from '@/lib/store';
+import type { DataStore } from '@/lib/store';
+import { clearLocal, localStore } from '@/lib/store/local';
+import { createSupabaseStore, supabase, supabaseConfigured } from '@/lib/store/supabase';
 import type { AppState, Child, Question, QuestionBank } from '@/lib/types';
+import { AuthGate } from './AuthGate';
 
 interface Ctx {
   state: AppState;
@@ -13,7 +17,14 @@ interface Ctx {
   child: Child | undefined;
   /** Change the saved data. The function may mutate the state it is given. */
   update: (fn: (s: AppState) => void) => void;
+  /** true when signed in and saving to the parent's online account */
+  remote: boolean;
+  email?: string;
+  saveError: string;
+  /** Browser-only mode: wipe and re-add the sample child */
   reset: () => void;
+  signOut: () => Promise<void>;
+  flush: () => Promise<void>;
 }
 
 const AppCtx = createContext<Ctx | null>(null);
@@ -24,52 +35,104 @@ export function useApp(): Ctx {
   return c;
 }
 
-async function loadBank(url: string): Promise<QuestionBank> {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Could not load ${url}`);
-  return res.json();
-}
+// Pages that work without signing in or loading questions.
+const PUBLIC_PATHS = ['/privacy'];
 
 export function AppProvider({ children }: { children: React.ReactNode }) {
+  const path = usePathname();
+  if (PUBLIC_PATHS.includes(path)) return <>{children}</>;
+  if (!supabaseConfigured()) return <DataProvider makeStore={() => localStore}>{children}</DataProvider>;
+  return (
+    <AuthGate>
+      {(user) => (
+        <DataProvider key={user.id} email={user.email} makeStore={(onErr) => createSupabaseStore(user.id, onErr)}>
+          {children}
+        </DataProvider>
+      )}
+    </AuthGate>
+  );
+}
+
+let bankPromise: Promise<QuestionBank> | null = null;
+function loadBank(): Promise<QuestionBank> {
+  // Only Numeracy is ready today; other domains plug in through DOMAINS.
+  const dom = DOMAINS.find((d) => d.ready && d.dataUrl)!;
+  bankPromise ??= fetch(dom.dataUrl!).then((r) => {
+    if (!r.ok) throw new Error(`Could not load ${dom.dataUrl}`);
+    return r.json();
+  });
+  return bankPromise;
+}
+
+function DataProvider({
+  children,
+  makeStore,
+  email,
+}: {
+  children: React.ReactNode;
+  makeStore: (onError: (m: string) => void) => DataStore;
+  email?: string;
+}) {
   const stateRef = useRef<AppState | null>(null);
+  const storeRef = useRef<DataStore | null>(null);
   const [bank, setBank] = useState<QuestionBank | null>(null);
   const [, setTick] = useState(0);
   const [error, setError] = useState('');
+  const [saveError, setSaveError] = useState('');
 
   useEffect(() => {
-    // Only Numeracy is ready today; other domains plug in through DOMAINS.
-    const dom = DOMAINS.find((d) => d.ready && d.dataUrl)!;
-    loadBank(dom.dataUrl!)
-      .then((b) => {
-        const s = store.load();
-        if (!s.seeded && !s.children.length) addSampleChild(s, b);
+    const store = makeStore(setSaveError);
+    storeRef.current = store;
+    Promise.all([loadBank(), store.load()])
+      .then(([b, s]) => {
+        if (!store.remote && !s.seeded && !s.children.length) addSampleChild(s, b);
         if (!s.current && s.children.length) s.current = s.children[0].id;
-        store.save(s);
+        if (!store.remote) store.save(s);
         stateRef.current = s;
         setBank(b);
       })
       .catch((e) => {
         console.error(e);
-        setError('Could not load questions. Please reload the page.');
+        setError('Something went wrong while loading. Please reload the page.');
       });
+    // Send any unsaved answers when the tab is hidden or closed.
+    const onHide = () => void store.flush();
+    window.addEventListener('pagehide', onHide);
+    document.addEventListener('visibilitychange', onHide);
+    return () => {
+      window.removeEventListener('pagehide', onHide);
+      document.removeEventListener('visibilitychange', onHide);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const update = useCallback((fn: (s: AppState) => void) => {
-    if (!stateRef.current) return;
+    if (!stateRef.current || !storeRef.current) return;
     fn(stateRef.current);
-    store.save(stateRef.current);
+    storeRef.current.save(stateRef.current);
+    setSaveError('');
     setTick((t) => t + 1);
   }, []);
 
   const reset = useCallback(() => {
-    if (!bank) return;
-    store.clear();
-    const s = store.load();
-    addSampleChild(s, bank);
-    store.save(s);
-    stateRef.current = s;
-    setTick((t) => t + 1);
+    if (!bank || storeRef.current?.remote) return;
+    clearLocal();
+    localStore.load().then((s) => {
+      addSampleChild(s, bank);
+      localStore.save(s);
+      stateRef.current = s;
+      setTick((t) => t + 1);
+    });
   }, [bank]);
+
+  const signOut = useCallback(async () => {
+    await storeRef.current?.flush();
+    await supabase().auth.signOut();
+  }, []);
+
+  const flush = useCallback(async () => {
+    await storeRef.current?.flush();
+  }, []);
 
   if (error) return <p className="loading">{error}</p>;
   if (!bank || !stateRef.current) return <p className="loading">Loading ReadySet…</p>;
@@ -82,7 +145,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     q: (id) => byId[id],
     child: state.children.find((c) => c.id === state.current),
     update,
+    remote: !!storeRef.current?.remote,
+    email,
+    saveError,
     reset,
+    signOut,
+    flush,
   };
   return <AppCtx.Provider value={value}>{children}</AppCtx.Provider>;
 }

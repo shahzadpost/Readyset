@@ -57,7 +57,11 @@ export default function AddChild() {
               <input type="checkbox" required checked={consent} onChange={(e) => setConsent(e.target.checked)} />
               <span>
                 I am this child&apos;s parent or carer and I agree to ReadySet storing their nickname, year and answers to
-                show results and choose practice. I can download or delete this at any time.
+                show results and choose practice, as set out in the{' '}
+                <Link href="/privacy" target="_blank">
+                  privacy notice
+                </Link>
+                . I can download or delete this at any time.
               </span>
             </label>
             <div className="actions">
