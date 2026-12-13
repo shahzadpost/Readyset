@@ -1,0 +1,64 @@
+# ReadySet
+
+NAPLAN-style practice website for Year 3 and Year 5 Numeracy. A child takes an
+adaptive three-section practice test (like NAPLAN Online), then the parent sees
+the score, an estimated level range, strong skills, skills to work on, and a
+worked explanation for every question. Targeted practice sets are built from the
+weakest skills.
+
+> ReadySet is independent. NAPLAN is run by ACARA and state and territory test
+> authorities, who have not endorsed this site. All questions are our own.
+
+## Status (first version)
+
+- Year 3 and Year 5 Numeracy: 785 questions (317 practice, 468 in 36 test sets).
+- Full practice test and quick check-up, 7 adaptive pathways, Rasch scoring.
+- Results dashboard, skill map, every-question review, targeted practice and focus checks.
+- Owner settings page: branching rules, level cut-points, skill thresholds, prices.
+- **Data is stored in the browser only** (localStorage). Parent logins, consent
+  records and saved results move to Supabase (Sydney region) next; see
+  [supabase/README.md](supabase/README.md).
+
+## Run it on your computer
+
+Needs Node.js 20 or later.
+
+```bash
+npm install
+npm run dev      # open http://localhost:3000
+npm test         # scoring, branching and question-bank checks
+npm run build    # production build (what Vercel runs)
+```
+
+## Deploy
+
+Hosted on Vercel. Every push to `main` deploys automatically; Vercel detects
+Next.js, so no settings are needed.
+
+## Where things live
+
+| Path | What it is |
+| --- | --- |
+| `src/app/` | Pages: dashboard, test player, practice, review, add child, settings |
+| `src/components/` | Shared UI and the app data provider |
+| `src/lib/engine/` | Test logic: adaptive branching, Rasch scoring, skill estimates, practice choice |
+| `src/lib/store/` | Where data is saved (browser now, Supabase later) |
+| `src/lib/config.ts` | Test areas (domains), default settings, colour themes |
+| `public/data/numeracy.json` | The Numeracy question bank the site loads |
+| `content/numeracy/` | Source spreadsheets and the Python scripts that build the bank and draw pictures |
+| `supabase/` | Database plan for parent accounts, consent and results |
+| `tests/` | Automated checks |
+
+## Adding another test area (e.g. Language conventions)
+
+1. Build its question bank as `public/data/<area>.json`, in the same shape as
+   `numeracy.json` (`skills`, `questions`, `sets`).
+2. In `src/lib/config.ts`, set that area to `ready: true` and give it a `dataUrl`.
+3. Every attempt already records its `domain`, so results stay separate.
+
+## Updating the Numeracy questions
+
+The bank is built from the spreadsheets in `content/numeracy/`. After a change,
+rebuild `numeracy.json`, then run `content/numeracy/generator/diagrams.py` on it
+so every "diagram needed" question gets its drawn picture, and copy the result to
+`public/data/numeracy.json`. Run `npm test` to check set sizes and answers.

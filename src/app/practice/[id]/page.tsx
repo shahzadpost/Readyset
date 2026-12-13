@@ -1,0 +1,170 @@
+'use client';
+import Link from 'next/link';
+import { useParams, useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { useApp } from '@/components/AppProvider';
+import { QuestionFigure, speak } from '@/components/QuestionFigure';
+import { Shell } from '@/components/Shell';
+import { usePractice } from '@/components/usePractice';
+import { THEMES } from '@/lib/config';
+import { answerPractice, nextPracticeQ } from '@/lib/engine/practice';
+import type { PracticeAttempt } from '@/lib/types';
+
+// Targeted practice: right/wrong straight away, a hint on the first miss, then the worked explanation.
+export default function Practice() {
+  const { id } = useParams<{ id: string }>();
+  const { state, bank, q, child: c, update } = useApp();
+  const router = useRouter();
+  const startPractice = usePractice();
+  const [typed, setTyped] = useState('');
+  const p = state.attempts.find((x) => x.id === id && 'items' in x) as PracticeAttempt | undefined;
+
+  useEffect(() => {
+    if (!p || !c) router.replace('/');
+  }, [p, c, router]);
+  if (!p || !c) return null;
+
+  if (p.done) {
+    const right = p.items.filter((i) => i.first).length;
+    return (
+      <Shell>
+        <section className="band">
+          <div className="wrap empty">
+            <h1>{right >= p.n * 0.7 ? 'Great work!' : 'Good effort!'}</h1>
+            <p>
+              {right} out of {p.n} right first time, on {p.skills.map((s) => bank.skills[s]?.name ?? s).join(', ')}.
+            </p>
+            <p className="note">The skill map has been updated.</p>
+            <div className="actions" style={{ justifyContent: 'center' }}>
+              {p.type !== 'focus' && (
+                <button className="btn" onClick={() => startPractice(p.skills[0], true)}>
+                  5-question focus check
+                </button>
+              )}
+              <Link className="btn yl" href="/">
+                Back to results
+              </Link>
+            </div>
+          </div>
+        </section>
+      </Shell>
+    );
+  }
+
+  const cur = p.items[p.items.length - 1];
+  const qq = q(cur.id);
+  const lock = cur.state === 'right' || cur.state === 'wrong';
+  const answer = (v: string) => update(() => answerPractice(bank, p, v));
+  const next = () => {
+    setTyped('');
+    update((s) => {
+      if (p.items.length >= p.n) {
+        p.done = true;
+        p.end = Date.now();
+      } else p.items.push({ id: nextPracticeQ(s, bank, p) });
+    });
+  };
+  const quit = () => {
+    update((s) => {
+      s.attempts = s.attempts.filter((x) => x.id !== p.id);
+    });
+    router.push('/');
+  };
+
+  return (
+    <div className="player" style={{ ['--tbg' as string]: THEMES[c.theme || 0][1] }}>
+      <div className="bar">
+        <div className="l">
+          <button className="pb" onClick={quit}>
+            Stop
+          </button>
+        </div>
+        <div className="qno">
+          {p.type === 'focus' ? 'Focus check' : 'Practice'} · {p.items.length} of {p.n}
+        </div>
+        <div className="r" />
+      </div>
+      <div className="pmain" id="qmain" tabIndex={-1}>
+        <div className="qwrap">
+          <p className="note" style={{ color: '#3d5654' }}>
+            {bank.skills[qq.sk]?.name}
+          </p>
+          {c.year == 3 && (
+            <button className="say" onClick={() => speak(qq.t)}>
+              ▶ Read to me
+            </button>
+          )}
+          <p className="qt">{qq.t}</p>
+          <QuestionFigure q={qq} />
+          {qq.o.length ? (
+            <div className="opts">
+              {qq.o.map((o) => (
+                <button
+                  key={o[0]}
+                  className={`opt ${lock && o[0] === qq.a ? 'right' : ''} ${lock && o[0] === cur.v && o[0] !== qq.a ? 'wrong' : ''}`}
+                  role="radio"
+                  aria-checked={cur.v === o[0]}
+                  disabled={lock}
+                  onClick={() => answer(o[0])}
+                >
+                  {o[0]}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <form
+              className="typed"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (!lock && typed.trim()) answer(typed.trim());
+              }}
+            >
+              <label htmlFor="typed" className="note">
+                Type your answer
+              </label>
+              <input
+                id="typed"
+                type="text"
+                inputMode="decimal"
+                autoComplete="off"
+                disabled={lock}
+                value={lock ? (cur.v ?? '') : typed}
+                onChange={(e) => setTyped(e.target.value)}
+              />
+              {!lock && (
+                <button className="fb go" type="submit">
+                  Check
+                </button>
+              )}
+            </form>
+          )}
+          {cur.state === 'right' && (
+            <div className="fbk ok">
+              <b>That&apos;s right!</b> {qq.ex}
+            </div>
+          )}
+          {cur.state === 'hint' && (
+            <div className="fbk hint">
+              <b>Not quite. Have another go.</b> {qq.h || 'Read the question again slowly.'}
+            </div>
+          )}
+          {cur.state === 'wrong' && (
+            <div className="fbk no">
+              <b>The answer is {qq.a}.</b> {qq.ex}
+            </div>
+          )}
+        </div>
+      </div>
+      <div className="foot">
+        <span />
+        <div className="r">
+          {lock && (
+            <button className="fb go" onClick={next}>
+              {p.items.length >= p.n ? 'See how I went' : 'Next'}
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,143 @@
+// Shared types for ReadySet. Field names in Question match the question bank JSON
+// (built from the spreadsheets in content/numeracy), so keep them short.
+
+export type DomainId = 'numeracy' | 'conventions' | 'reading' | 'writing';
+export type YearLevel = 3 | 5;
+
+/** [option text, "mistake if chosen" label] */
+export type Option = [string, string];
+
+export interface Question {
+  id: string; // e.g. Y3-T-0001 (test) or Y3-Q-0001 (practice)
+  y: YearLevel;
+  sk: string; // skill id, e.g. Y3-N-04
+  d: number; // difficulty 1-5
+  fmt: 'mc' | 'typed' | string;
+  t: string; // question text
+  dg: string; // picture description
+  svg?: string; // drawn picture (built by content/numeracy/generator/diagrams.py)
+  o: Option[]; // options (empty for typed answers)
+  a: string; // correct answer
+  tw: [string, string][]; // common wrong typed answers + mistake label
+  ex: string; // worked explanation
+  h: string; // hint
+  pool: 'practice' | 'test';
+  st: string; // review status
+  th?: string; // thinking type
+}
+
+export interface Skill {
+  name: string;
+  strand: string;
+}
+
+export interface QuestionBank {
+  domain: DomainId;
+  skills: Record<string, Skill>;
+  questions: Question[];
+  /** sets[year][setId] = ordered question ids, setId like "A1".."F3" */
+  sets: Record<string, Record<string, string[]>>;
+}
+
+export interface Child {
+  id: string;
+  name: string;
+  year: YearLevel;
+  theme?: number;
+  sample?: boolean;
+  consent?: { at: number; notice: string };
+}
+
+export interface Answer {
+  v?: string; // answer given
+  f?: boolean; // flagged
+  seen?: 1;
+}
+
+export interface Stage {
+  node: string; // A-F
+  set: string; // e.g. B2
+  qids: string[];
+  branchScore?: number; // number right in the previous stage when this one was chosen
+}
+
+export interface TestAttempt {
+  id: string;
+  childId: string;
+  domain: DomainId;
+  type: 'full' | 'check';
+  year: string;
+  half: boolean;
+  start: number;
+  end?: number;
+  stages: Stage[];
+  queue: string[];
+  answers: Record<string, Answer>;
+  i: number; // current question index
+  max: number; // furthest question reached
+  done: boolean;
+  remaining: number; // seconds left
+  perStage: number;
+  total: number;
+  z?: number; // zoom
+  hideTime?: boolean;
+  score?: number;
+  th?: number; // ability (logits)
+  se?: number; // standard error
+  pathway?: string;
+  answered?: number;
+}
+
+export interface PracticeItem {
+  id: string;
+  v?: string; // latest answer
+  v1?: string; // first answer
+  first?: boolean; // right first time
+  state?: 'right' | 'hint' | 'wrong';
+}
+
+export interface PracticeAttempt {
+  id: string;
+  childId: string;
+  domain: DomainId;
+  type: 'practice' | 'focus';
+  year: string;
+  skills: string[];
+  n: number;
+  lvl: number;
+  run: number;
+  items: PracticeItem[];
+  start: number;
+  end?: number;
+  done: boolean;
+  th?: undefined;
+}
+
+export type Attempt = TestAttempt | PracticeAttempt;
+
+export const isTest = (a: Attempt): a is TestAttempt => a.type === 'full' || a.type === 'check';
+
+export interface PricingPlan {
+  name: string;
+  price: string;
+  period: string;
+}
+
+export interface Settings {
+  /** number correct: [top of low band, top of middle band] */
+  branching: Record<string, Record<'A' | 'B' | 'D', [number, number]>>;
+  minutes: { full: Record<string, number>; check: Record<string, number> };
+  levelCuts: [number, number, number];
+  skill: { strong: number; weak: number; min: number };
+  showScoreToChild: boolean;
+  pricing: { show: boolean; currency: string; plans: PricingPlan[]; freeCheckup: boolean };
+}
+
+export interface AppState {
+  version: 1;
+  children: Child[];
+  current: string | null;
+  attempts: Attempt[];
+  settings: Settings;
+  seeded: boolean;
+}

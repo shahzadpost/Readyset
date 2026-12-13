@@ -1,0 +1,8934 @@
+[
+ {
+  "skill": "Y3-N-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "What number is 100 more than 230?",
+  "expl": "100 more than 230 changes the hundreds digit: 230 + 100 = 330.",
+  "hint": "Which place value changes when you add 100?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "330",
+  "options": [
+   [
+    "130",
+    "took away instead of adding"
+   ],
+   [
+    "231",
+    "added 1 instead of 100"
+   ],
+   [
+    "240",
+    "changed the wrong place value"
+   ],
+   [
+    "330",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0001",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "What number is 10 more than 201?",
+  "expl": "10 more than 201 changes the tens digit: 201 + 10 = 211.",
+  "hint": "Which place value changes when you add 10?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "211",
+  "options": [
+   [
+    "191",
+    "took away instead of adding"
+   ],
+   [
+    "202",
+    "added 1 instead of 10"
+   ],
+   [
+    "211",
+    ""
+   ],
+   [
+    "301",
+    "changed the wrong place value"
+   ]
+  ],
+  "id": "Y3-Q-0002",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "What number is 100 more than 790?",
+  "expl": "100 more than 790 changes the hundreds digit: 790 + 100 = 890.",
+  "hint": "Which place value changes when you add 100?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "890",
+  "options": [
+   [
+    "690",
+    "took away instead of adding"
+   ],
+   [
+    "791",
+    "added 1 instead of 100"
+   ],
+   [
+    "800",
+    "changed the wrong place value"
+   ],
+   [
+    "890",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0003",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "What number is 10 more than 535?",
+  "expl": "10 more than 535 changes the tens digit: 535 + 10 = 545.",
+  "hint": "Which place value changes when you add 10?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "545",
+  "options": [
+   [
+    "525",
+    "took away instead of adding"
+   ],
+   [
+    "536",
+    "added 1 instead of 10"
+   ],
+   [
+    "545",
+    ""
+   ],
+   [
+    "635",
+    "changed the wrong place value"
+   ]
+  ],
+  "id": "Y3-Q-0004",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "In the number 365, what is the value of the 6?",
+  "expl": "The 6 is in the tens place, so it is worth 6 tens = 60.",
+  "hint": "Which column is the digit in?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "60",
+  "options": [
+   [
+    "6",
+    "gave the digit, not its value"
+   ],
+   [
+    "36",
+    "read the first two digits"
+   ],
+   [
+    "60",
+    ""
+   ],
+   [
+    "600",
+    "used the hundreds place"
+   ]
+  ],
+  "id": "Y3-Q-0005",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which number is six hundred and five?",
+  "expl": "Six hundred and five has 6 hundreds, 0 tens and 5 ones: 605.",
+  "hint": "How many tens are there?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "605",
+  "options": [
+   [
+    "65",
+    "left out the zero placeholder"
+   ],
+   [
+    "605",
+    ""
+   ],
+   [
+    "650",
+    "put the ones in the tens place"
+   ],
+   [
+    "6005",
+    "wrote 'hundred' as two zeros then added the ones"
+   ]
+  ],
+  "id": "Y3-Q-0006",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "2 hundreds + 6 tens + 5 ones = ?",
+  "expl": "2 hundreds = 200, 6 tens = 60, 5 ones = 5. Together: 265.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "265",
+  "options": [
+   [
+    "13",
+    "added the digits"
+   ],
+   [
+    "256",
+    "swapped tens and ones"
+   ],
+   [
+    "265",
+    ""
+   ],
+   [
+    "562",
+    "wrote the digits in reverse order"
+   ]
+  ],
+  "id": "Y3-Q-0007",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "In the number 942, what is the value of the 4?",
+  "expl": "The 4 is in the tens place, so it is worth 4 tens = 40.",
+  "hint": "Which column is the digit in?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "40",
+  "options": [
+   [
+    "4",
+    "gave the digit, not its value"
+   ],
+   [
+    "40",
+    ""
+   ],
+   [
+    "94",
+    "read the first two digits"
+   ],
+   [
+    "400",
+    "used the hundreds place"
+   ]
+  ],
+  "id": "Y3-Q-0008",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "6 hundreds + 6 tens + 4 ones = ?",
+  "expl": "6 hundreds = 600, 6 tens = 60, 4 ones = 4. Together: 664.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "664",
+  "options": [
+   [
+    "16",
+    "added the digits"
+   ],
+   [
+    "466",
+    "wrote the digits in reverse order"
+   ],
+   [
+    "646",
+    "swapped tens and ones"
+   ],
+   [
+    "664",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0009",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which number is eight thousand and eighty?",
+  "expl": "8 thousands, 0 hundreds, 8 tens, 0 ones: 8080.",
+  "hint": "How many hundreds are there?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "8080",
+  "options": [
+   [
+    "880",
+    "left out the zero for the hundreds"
+   ],
+   [
+    "8080",
+    ""
+   ],
+   [
+    "8800",
+    "put the tens in the hundreds place"
+   ],
+   [
+    "80080",
+    "wrote 'thousand' as four zeros"
+   ]
+  ],
+  "id": "Y3-Q-0010",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which number is eight thousand and thirty?",
+  "expl": "8 thousands, 0 hundreds, 3 tens, 0 ones: 8030.",
+  "hint": "How many hundreds are there?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "8030",
+  "options": [
+   [
+    "830",
+    "left out the zero for the hundreds"
+   ],
+   [
+    "8030",
+    ""
+   ],
+   [
+    "8300",
+    "put the tens in the hundreds place"
+   ],
+   [
+    "80030",
+    "wrote 'thousand' as four zeros"
+   ]
+  ],
+  "id": "Y3-Q-0011",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Sam has 65 stickers. Sam gets 26 more stickers. How many stickers does Sam have now?",
+  "expl": "65 + 26: ones 5 + 6 = 11, carry the ten. Tens: 6 + 2 + 1 = 9. Answer 91.",
+  "hint": "Add the ones first.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "91",
+  "options": [
+   [
+    "39",
+    "subtracted instead of adding"
+   ],
+   [
+    "81",
+    "forgot to carry the ten"
+   ],
+   [
+    "91",
+    ""
+   ],
+   [
+    "811",
+    "wrote the tens total and ones total side by side"
+   ]
+  ],
+  "id": "Y3-Q-0012",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Noah has 64 stickers. Noah gets 18 more stickers. How many stickers does Noah have now?",
+  "expl": "64 + 18: ones 4 + 8 = 12, carry the ten. Tens: 6 + 1 + 1 = 8. Answer 82.",
+  "hint": "Add the ones first.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "82",
+  "options": [
+   [
+    "46",
+    "subtracted instead of adding"
+   ],
+   [
+    "72",
+    "forgot to carry the ten"
+   ],
+   [
+    "82",
+    ""
+   ],
+   [
+    "712",
+    "wrote the tens total and ones total side by side"
+   ]
+  ],
+  "id": "Y3-Q-0013",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Ethan has 48 marbles. Ethan gets 15 more marbles. How many marbles does Ethan have now?",
+  "expl": "48 + 15: ones 8 + 5 = 13, carry the ten. Tens: 4 + 1 + 1 = 6. Answer 63.",
+  "hint": "Add the ones first.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "63",
+  "options": [
+   [
+    "33",
+    "subtracted instead of adding"
+   ],
+   [
+    "53",
+    "forgot to carry the ten"
+   ],
+   [
+    "63",
+    ""
+   ],
+   [
+    "513",
+    "wrote the tens total and ones total side by side"
+   ]
+  ],
+  "id": "Y3-Q-0014",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Oliver has 39 stickers. Oliver gets 14 more stickers. How many stickers does Oliver have now?",
+  "expl": "39 + 14: ones 9 + 4 = 13, carry the ten. Tens: 3 + 1 + 1 = 5. Answer 53.",
+  "hint": "Add the ones first.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "53",
+  "options": [
+   [
+    "25",
+    "subtracted instead of adding"
+   ],
+   [
+    "43",
+    "forgot to carry the ten"
+   ],
+   [
+    "53",
+    ""
+   ],
+   [
+    "413",
+    "wrote the tens total and ones total side by side"
+   ]
+  ],
+  "id": "Y3-Q-0015",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Jai has 62 books on a shelf. Jai gets 28 more books. How many books does Jai have now?",
+  "expl": "62 + 28: ones 2 + 8 = 10, carry the ten. Tens: 6 + 2 + 1 = 9. Answer 90.",
+  "hint": "Add the ones first.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "90",
+  "options": [
+   [
+    "34",
+    "subtracted instead of adding"
+   ],
+   [
+    "80",
+    "forgot to carry the ten"
+   ],
+   [
+    "90",
+    ""
+   ],
+   [
+    "810",
+    "wrote the tens total and ones total side by side"
+   ]
+  ],
+  "id": "Y3-Q-0016",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A book has 72 pages. Mia has read 23 pages. How many pages are left to read?",
+  "expl": "72 \u2212 23: can't take 3 from 2, so swap a ten for ten ones: 12 \u2212 3 = 9. Tens: 6 \u2212 2 = 4. Answer 49.",
+  "hint": "Can you take the ones away without regrouping?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "49",
+  "options": [
+   [
+    "39",
+    "took away an extra ten when regrouping"
+   ],
+   [
+    "49",
+    ""
+   ],
+   [
+    "51",
+    "took the smaller digit from the larger instead of regrouping"
+   ],
+   [
+    "95",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y3-Q-0017",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 83 apples on a tree. Liam picked 18. How many are left?",
+  "expl": "83 \u2212 18: can't take 8 from 3, so swap a ten for ten ones: 13 \u2212 8 = 5. Tens: 7 \u2212 1 = 6. Answer 65.",
+  "hint": "Can you take the ones away without regrouping?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "65",
+  "options": [
+   [
+    "55",
+    "took away an extra ten when regrouping"
+   ],
+   [
+    "65",
+    ""
+   ],
+   [
+    "75",
+    "took the smaller digit from the larger instead of regrouping"
+   ],
+   [
+    "101",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y3-Q-0018",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 62 seats in the hall. Ravi filled 36. How many are left?",
+  "expl": "62 \u2212 36: can't take 6 from 2, so swap a ten for ten ones: 12 \u2212 6 = 6. Tens: 5 \u2212 3 = 2. Answer 26.",
+  "hint": "Can you take the ones away without regrouping?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "26",
+  "options": [
+   [
+    "16",
+    "took away an extra ten when regrouping"
+   ],
+   [
+    "26",
+    ""
+   ],
+   [
+    "34",
+    "took the smaller digit from the larger instead of regrouping"
+   ],
+   [
+    "98",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y3-Q-0019",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 70 pencils in a box. Hana gave out 22. How many are left?",
+  "expl": "70 \u2212 22: can't take 2 from 0, so swap a ten for ten ones: 10 \u2212 2 = 8. Tens: 6 \u2212 2 = 4. Answer 48.",
+  "hint": "Can you take the ones away without regrouping?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "48",
+  "options": [
+   [
+    "38",
+    "took away an extra ten when regrouping"
+   ],
+   [
+    "48",
+    ""
+   ],
+   [
+    "52",
+    "took the smaller digit from the larger instead of regrouping"
+   ],
+   [
+    "92",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y3-Q-0020",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 71 seats in the hall. Kiara filled 38. How many are left?",
+  "expl": "71 \u2212 38: can't take 8 from 1, so swap a ten for ten ones: 11 \u2212 8 = 3. Tens: 6 \u2212 3 = 3. Answer 33.",
+  "hint": "Can you take the ones away without regrouping?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "33",
+  "options": [
+   [
+    "23",
+    "took away an extra ten when regrouping"
+   ],
+   [
+    "33",
+    ""
+   ],
+   [
+    "47",
+    "took the smaller digit from the larger instead of regrouping"
+   ],
+   [
+    "109",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y3-Q-0021",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-06",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "636 \u2212 169 = ?",
+  "expl": "Regroup a ten into ones when the ones can't be subtracted. 636 \u2212 169 = 467.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "467",
+  "options": [
+   [
+    "457",
+    "took away an extra ten"
+   ],
+   [
+    "467",
+    ""
+   ],
+   [
+    "533",
+    "took the smaller digit from the larger"
+   ],
+   [
+    "805",
+    "added"
+   ]
+  ],
+  "id": "Y3-Q-0022",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-06",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "661 \u2212 347 = ?",
+  "expl": "Regroup a ten into ones when the ones can't be subtracted. 661 \u2212 347 = 314.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "314",
+  "options": [
+   [
+    "304",
+    "took away an extra ten"
+   ],
+   [
+    "314",
+    ""
+   ],
+   [
+    "326",
+    "took the smaller digit from the larger"
+   ],
+   [
+    "1008",
+    "added"
+   ]
+  ],
+  "id": "Y3-Q-0023",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-07",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "3 packets each have 4 stickers. Which of these shows how to find the total number of stickers?",
+  "expl": "There are 3 groups with 4 in each, so add 4 3 times.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "4 + 4 + 4",
+  "options": [
+   [
+    "3 \u00d7 3",
+    "multiplied the wrong numbers"
+   ],
+   [
+    "4 + 4 + 4",
+    ""
+   ],
+   [
+    "3 + 4",
+    "added the number of groups and the group size"
+   ],
+   [
+    "3 + 3 + 3 + 3",
+    "swapped groups and group size"
+   ]
+  ],
+  "id": "Y3-Q-0024",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-07",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "6 teams each have 10 players. Which of these shows how to find the total number of players?",
+  "expl": "There are 6 groups with 10 in each, so add 10 6 times.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "10 + 10 + 10 + 10 + 10 + 10",
+  "options": [
+   [
+    "6 + 10",
+    "added the number of groups and the group size"
+   ],
+   [
+    "6 \u00d7 6",
+    "multiplied the wrong numbers"
+   ],
+   [
+    "6 + 6 + 6 + 6 + 6 + 6 + 6 + 6 + 6 + 6",
+    "swapped groups and group size"
+   ],
+   [
+    "10 + 10 + 10 + 10 + 10 + 10",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0025",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-07",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "5 packets each have 3 stickers. Which of these shows how to find the total number of stickers?",
+  "expl": "There are 5 groups with 3 in each, so add 3 5 times.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3 + 3 + 3 + 3 + 3",
+  "options": [
+   [
+    "5 + 3",
+    "added the number of groups and the group size"
+   ],
+   [
+    "5 \u00d7 5",
+    "multiplied the wrong numbers"
+   ],
+   [
+    "3 + 3 + 3 + 3 + 3",
+    ""
+   ],
+   [
+    "5 + 5 + 5",
+    "swapped groups and group size"
+   ]
+  ],
+  "id": "Y3-Q-0026",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-07",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 5 plates. Each has 10 biscuits. How many biscuits are there altogether?",
+  "expl": "5 groups of 10: 10 + 10 + 10 + 10 + 10 = 50, or 5 \u00d7 10 = 50.",
+  "hint": "Count in groups.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "50",
+  "options": [
+   [
+    "15",
+    "added the numbers instead of multiplying"
+   ],
+   [
+    "40",
+    "counted one group short"
+   ],
+   [
+    "50",
+    ""
+   ],
+   [
+    "60",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y3-Q-0027",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Ivy shares 20 players equally between 4 teams. How many players go in each?",
+  "expl": "4 groups of 5 make 20, so each gets 5.",
+  "hint": "What times 4 makes 20?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "4",
+    "gave the number of groups"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "16",
+    "subtracted instead of sharing"
+   ],
+   [
+    "24",
+    "added instead of sharing"
+   ]
+  ],
+  "id": "Y3-Q-0028",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Ethan shares 24 pencils equally between 4 boxes. How many pencils go in each?",
+  "expl": "4 groups of 6 make 24, so each gets 6.",
+  "hint": "What times 4 makes 24?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "4",
+    "gave the number of groups"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "20",
+    "subtracted instead of sharing"
+   ],
+   [
+    "28",
+    "added instead of sharing"
+   ]
+  ],
+  "id": "Y3-Q-0029",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Chloe shares 6 biscuits equally between 2 plates. How many biscuits go in each?",
+  "expl": "2 groups of 3 make 6, so each gets 3.",
+  "hint": "What times 2 makes 6?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3",
+  "options": [
+   [
+    "2",
+    "gave the number of groups"
+   ],
+   [
+    "3",
+    ""
+   ],
+   [
+    "4",
+    "subtracted instead of sharing"
+   ],
+   [
+    "8",
+    "added instead of sharing"
+   ]
+  ],
+  "id": "Y3-Q-0030",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Ava shares 15 players equally between 5 teams. How many players go in each?",
+  "expl": "5 groups of 3 make 15, so each gets 3.",
+  "hint": "What times 5 makes 15?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3",
+  "options": [
+   [
+    "3",
+    ""
+   ],
+   [
+    "5",
+    "gave the number of groups"
+   ],
+   [
+    "10",
+    "subtracted instead of sharing"
+   ],
+   [
+    "20",
+    "added instead of sharing"
+   ]
+  ],
+  "id": "Y3-Q-0031",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-09",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "What is half of 28?",
+  "expl": "Half means 2 equal groups. 28 shared into 2 is 14.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "14",
+  "options": [
+   [
+    "14",
+    ""
+   ],
+   [
+    "15",
+    "miscounted when sharing"
+   ],
+   [
+    "26",
+    "took away 2"
+   ],
+   [
+    "56",
+    "doubled instead of halving"
+   ]
+  ],
+  "id": "Y3-Q-0032",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-09",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "What is half of 18?",
+  "expl": "Half means 2 equal groups. 18 shared into 2 is 9.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "9",
+  "options": [
+   [
+    "9",
+    ""
+   ],
+   [
+    "10",
+    "miscounted when sharing"
+   ],
+   [
+    "16",
+    "took away 2"
+   ],
+   [
+    "36",
+    "doubled instead of halving"
+   ]
+  ],
+  "id": "Y3-Q-0033",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-09",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Hamish has 20 grapes. Hamish eats one-quarter of them. How many grapes does Hamish eat?",
+  "expl": "One-quarter means 4 equal groups. 20 \u00f7 4 = 5.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "4",
+    "gave the number of parts"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "10",
+    "found half instead of a quarter"
+   ],
+   [
+    "16",
+    "took away 4"
+   ]
+  ],
+  "id": "Y3-Q-0034",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-10",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A chocolate bar is cut into 3 equal pieces. Finn eats 2 pieces. What fraction of the chocolate bar does Finn eat?",
+  "expl": "There are 3 equal pieces and 2 were eaten, so 2/3.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "2/3",
+  "options": [
+   [
+    "1/3",
+    "gave the fraction left over"
+   ],
+   [
+    "1/2",
+    "thinks the number eaten goes on the bottom"
+   ],
+   [
+    "2/3",
+    ""
+   ],
+   [
+    "3/2",
+    "wrote the fraction upside down"
+   ]
+  ],
+  "id": "Y3-Q-0035",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-10",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A cake is cut into 6 equal pieces. Sofia eats 4 pieces. What fraction of the cake does Sofia eat?",
+  "expl": "There are 6 equal pieces and 4 were eaten, so 4/6.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "4/6",
+  "options": [
+   [
+    "2/6",
+    "gave the fraction left over"
+   ],
+   [
+    "1/4",
+    "thinks the number eaten goes on the bottom"
+   ],
+   [
+    "6/4",
+    "wrote the fraction upside down"
+   ],
+   [
+    "4/6",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0036",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "Zara buys a book for $6.05 and pays with a $10 note. How much change does Zara get?",
+  "expl": "Change = $10.00 \u2212 $6.05 = $3.95. Counting on from $6.05 also works.",
+  "hint": "Count on from the price to the note.",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$3.95",
+  "options": [
+   [
+    "$2.95",
+    "took away an extra dollar"
+   ],
+   [
+    "$3.95",
+    ""
+   ],
+   [
+    "$4.95",
+    "did not take away the borrowed dollar"
+   ],
+   [
+    "$6.05",
+    "gave the price, not the change"
+   ]
+  ],
+  "id": "Y3-Q-0037",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Grace buys a juice for $2.90 and a banana for 80 cents. How much does Grace spend altogether?",
+  "expl": "$2.90 + 80 cents = $3.70. Add the cents, carrying 100 cents as $1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$3.70",
+  "options": [
+   [
+    "$2.10",
+    "subtracted instead of adding"
+   ],
+   [
+    "$2.70",
+    "forgot to carry the extra dollar"
+   ],
+   [
+    "$3.70",
+    ""
+   ],
+   [
+    "$4.70",
+    "carried an extra dollar"
+   ]
+  ],
+  "id": "Y3-Q-0038",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Sofia buys a pencil for 70 cents and a apple for 70 cents. How much does Sofia spend altogether?",
+  "expl": "70 cents + 70 cents = $1.40. Add the cents, carrying 100 cents as $1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$1.40",
+  "options": [
+   [
+    "0 cents",
+    "subtracted instead of adding"
+   ],
+   [
+    "$1.40",
+    ""
+   ],
+   [
+    "$2.40",
+    "carried an extra dollar"
+   ],
+   [
+    "40 cents",
+    "forgot to carry the extra dollar"
+   ]
+  ],
+  "id": "Y3-Q-0039",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Lola buys a apple for 90 cents and a muffin for $2.40. How much does Lola spend altogether?",
+  "expl": "90 cents + $2.40 = $3.30. Add the cents, carrying 100 cents as $1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$3.30",
+  "options": [
+   [
+    "$1.50",
+    "subtracted instead of adding"
+   ],
+   [
+    "$2.30",
+    "forgot to carry the extra dollar"
+   ],
+   [
+    "$3.30",
+    ""
+   ],
+   [
+    "$4.30",
+    "carried an extra dollar"
+   ]
+  ],
+  "id": "Y3-Q-0040",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Ravi buys a muffin for $3.20 and a juice for $2.70. How much does Ravi spend altogether?",
+  "expl": "$3.20 + $2.70 = $5.90. Add the cents, carrying 100 cents as $1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$5.90",
+  "options": [
+   [
+    "$4.90",
+    "forgot to carry the extra dollar"
+   ],
+   [
+    "$5.90",
+    ""
+   ],
+   [
+    "$6.90",
+    "carried an extra dollar"
+   ],
+   [
+    "50 cents",
+    "subtracted instead of adding"
+   ]
+  ],
+  "id": "Y3-Q-0041",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Hana buys a icy pole for $1.00 and a muffin for $2.50. How much does Hana spend altogether?",
+  "expl": "$1.00 + $2.50 = $3.50. Add the cents, carrying 100 cents as $1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$3.50",
+  "options": [
+   [
+    "$1.50",
+    "subtracted instead of adding"
+   ],
+   [
+    "$2.50",
+    "forgot to carry the extra dollar"
+   ],
+   [
+    "$3.50",
+    ""
+   ],
+   [
+    "$4.50",
+    "carried an extra dollar"
+   ]
+  ],
+  "id": "Y3-Q-0042",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-13",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Jack has 50 stamps. That is 8 more than Arjun. How many stamps does Arjun have?",
+  "expl": "Jack has more, so Arjun has fewer: 50 \u2212 8 = 42.",
+  "hint": "Who has more?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "42",
+  "options": [
+   [
+    "8",
+    "gave the difference"
+   ],
+   [
+    "42",
+    ""
+   ],
+   [
+    "50",
+    "gave how many Jack has"
+   ],
+   [
+    "58",
+    "added because of the word 'more'"
+   ]
+  ],
+  "id": "Y3-Q-0043",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-13",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Hana has 33 shells. That is 14 more than Liam. How many shells does Liam have?",
+  "expl": "Hana has more, so Liam has fewer: 33 \u2212 14 = 19.",
+  "hint": "Who has more?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "19",
+  "options": [
+   [
+    "14",
+    "gave the difference"
+   ],
+   [
+    "19",
+    ""
+   ],
+   [
+    "33",
+    "gave how many Hana has"
+   ],
+   [
+    "47",
+    "added because of the word 'more'"
+   ]
+  ],
+  "id": "Y3-Q-0044",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-13",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Kiara has 44 cards. That is 16 more than Henry. How many cards does Henry have?",
+  "expl": "Kiara has more, so Henry has fewer: 44 \u2212 16 = 28.",
+  "hint": "Who has more?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "28",
+  "options": [
+   [
+    "16",
+    "gave the difference"
+   ],
+   [
+    "28",
+    ""
+   ],
+   [
+    "44",
+    "gave how many Kiara has"
+   ],
+   [
+    "60",
+    "added because of the word 'more'"
+   ]
+  ],
+  "id": "Y3-Q-0045",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "Anh and Mei caught 20 fish altogether. Mei caught 4 more fish than Anh. How many fish did Mei catch?",
+  "expl": "Take away the extra 4: 20 \u2212 4 = 16. Share equally: 8 each. Mei has 4 more: 8 + 4 = 12.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "12",
+  "options": [],
+  "typed_wrong": "10 (split the total in half); 16 (took away the difference only); 8 (gave Anh's amount)",
+  "id": "Y3-Q-0046",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Isla picked 9 strawberries and Kai picked 13. They shared all of them equally between 2 people. How many did each person get?",
+  "expl": "Total: 9 + 13 = 22. Shared by 2: 22 \u00f7 2 = 11.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "11",
+  "options": [],
+  "typed_wrong": "22 (stopped after adding);  (shared only one amount)",
+  "id": "Y3-Q-0047",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A bus has 43 people on it. At the first stop 25 people get off and 14 people get on. How many people are on the bus now?",
+  "expl": "43 \u2212 25 = 18. Then 18 + 14 = 32.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "32",
+  "options": [
+   [
+    "4",
+    "took away the people who got on"
+   ],
+   [
+    "18",
+    "forgot the people who got on"
+   ],
+   [
+    "32",
+    ""
+   ],
+   [
+    "82",
+    "added everything"
+   ]
+  ],
+  "id": "Y3-Q-0048",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Liam picked 10 strawberries and Noah picked 18. They shared all of them equally between 4 people. How many did each person get?",
+  "expl": "Total: 10 + 18 = 28. Shared by 4: 28 \u00f7 4 = 7.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "7",
+  "options": [],
+  "typed_wrong": "28 (stopped after adding);  (shared only one amount)",
+  "id": "Y3-Q-0049",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Mei has 2 packs of footy cards. Each pack has 10 cards. Mei gives 9 cards to a friend. How many cards does Mei have now?",
+  "expl": "All the cards: 2 \u00d7 10 = 20. Then 20 \u2212 9 = 11.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "11",
+  "options": [],
+  "typed_wrong": "20 (stopped after the first step); 3 (added instead of multiplying); 29 (added the 9)",
+  "id": "Y3-Q-0050",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Billy picked 15 strawberries and Sam picked 13. They shared all of them equally between 4 people. How many did each person get?",
+  "expl": "Total: 15 + 13 = 28. Shared by 4: 28 \u00f7 4 = 7.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "7",
+  "options": [],
+  "typed_wrong": "28 (stopped after adding);  (shared only one amount)",
+  "id": "Y3-Q-0051",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Hamish picked 18 strawberries and Omar picked 20. They shared all of them equally between 2 people. How many did each person get?",
+  "expl": "Total: 18 + 20 = 38. Shared by 2: 38 \u00f7 2 = 19.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "19",
+  "options": [],
+  "typed_wrong": "38 (stopped after adding); 9 (shared only one amount)",
+  "id": "Y3-Q-0052",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-14",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "Grace and Mei caught 15 fish altogether. Mei caught 3 more fish than Grace. How many fish did Mei catch?",
+  "expl": "Take away the extra 3: 15 \u2212 3 = 12. Share equally: 6 each. Mei has 3 more: 6 + 3 = 9.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "9",
+  "options": [],
+  "typed_wrong": "7 (split the total in half); 12 (took away the difference only); 6 (gave Grace's amount)",
+  "id": "Y3-Q-0053",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-N-15",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which of these numbers is odd?",
+  "expl": "A number is odd if its ones digit is 1, 3, 5, 7 or 9. 519 ends in 9.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "519",
+  "options": [
+   [
+    "308",
+    "guessed"
+   ],
+   [
+    "519",
+    ""
+   ],
+   [
+    "612",
+    "looked at the first digit, not the last"
+   ],
+   [
+    "898",
+    "looked at the first digit, not the last"
+   ]
+  ],
+  "id": "Y3-Q-0054",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Counting up: 30, 40, 50, 60, ?  What number comes next?",
+  "expl": "The pattern goes up by 10 each time. 60 + 10 = 70.",
+  "hint": "How much does it change each time?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "70",
+  "options": [
+   [
+    "50",
+    "went the wrong way"
+   ],
+   [
+    "70",
+    ""
+   ],
+   [
+    "71",
+    "counted by ones instead of by 10"
+   ],
+   [
+    "80",
+    "skipped a number in the pattern"
+   ]
+  ],
+  "id": "Y3-Q-0055",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Counting up: 32, 36, 40, 44, ?  What number comes next?",
+  "expl": "The pattern goes up by 4 each time. 44 + 4 = 48.",
+  "hint": "How much does it change each time?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "48",
+  "options": [
+   [
+    "40",
+    "went the wrong way"
+   ],
+   [
+    "48",
+    ""
+   ],
+   [
+    "49",
+    "counted by ones instead of by 4"
+   ],
+   [
+    "52",
+    "skipped a number in the pattern"
+   ]
+  ],
+  "id": "Y3-Q-0056",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Counting down: 149, 124, 99, 74, ?  What number comes next?",
+  "expl": "The pattern goes down by 25 each time. 74 \u2212 25 = 49.",
+  "hint": "How much does it change each time?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "49",
+  "options": [
+   [
+    "24",
+    "skipped a number in the pattern"
+   ],
+   [
+    "48",
+    "counted by ones instead of by 25"
+   ],
+   [
+    "49",
+    ""
+   ],
+   [
+    "99",
+    "went the wrong way"
+   ]
+  ],
+  "id": "Y3-Q-0057",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Counting down: 16, 14, 12, 10, ?  What number comes next?",
+  "expl": "The pattern goes down by 2 each time. 10 \u2212 2 = 8.",
+  "hint": "How much does it change each time?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "8",
+  "options": [
+   [
+    "6",
+    "skipped a number in the pattern"
+   ],
+   [
+    "7",
+    "counted by ones instead of by 2"
+   ],
+   [
+    "8",
+    ""
+   ],
+   [
+    "12",
+    "went the wrong way"
+   ]
+  ],
+  "id": "Y3-Q-0058",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Counting up: 29, 31, 33, 35, ?  What number comes next?",
+  "expl": "The pattern goes up by 2 each time. 35 + 2 = 37.",
+  "hint": "How much does it change each time?",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "37",
+  "options": [
+   [
+    "33",
+    "went the wrong way"
+   ],
+   [
+    "37",
+    ""
+   ],
+   [
+    "38",
+    "counted by ones instead of by 2"
+   ],
+   [
+    "39",
+    "skipped a number in the pattern"
+   ]
+  ],
+  "id": "Y3-Q-0059",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "6 + 9 = ?",
+  "expl": "Make ten: 6 + 4 = 10, then 5 more makes 15.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "15",
+  "options": [
+   [
+    "13",
+    "subtracted"
+   ],
+   [
+    "14",
+    "counted on and included the starting number"
+   ],
+   [
+    "15",
+    ""
+   ],
+   [
+    "16",
+    "counted one too many"
+   ]
+  ],
+  "id": "Y3-Q-0060",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "7 + 8 = ?",
+  "expl": "Make ten: 7 + 3 = 10, then 5 more makes 15.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "15",
+  "options": [
+   [
+    "11",
+    "subtracted"
+   ],
+   [
+    "14",
+    "counted on and included the starting number"
+   ],
+   [
+    "15",
+    ""
+   ],
+   [
+    "16",
+    "counted one too many"
+   ]
+  ],
+  "id": "Y3-Q-0061",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-03",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "\u25a1 + 26 = 35. What number goes in the box?",
+  "expl": "What adds to 26 to make 35? 35 \u2212 26 = 9.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "9",
+  "options": [
+   [
+    "9",
+    ""
+   ],
+   [
+    "10",
+    "counted on and included the start"
+   ],
+   [
+    "35",
+    "copied the answer"
+   ],
+   [
+    "61",
+    "added the numbers shown"
+   ]
+  ],
+  "id": "Y3-Q-0062",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-03",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "\u25a1 + 21 = 46. What number goes in the box?",
+  "expl": "What adds to 21 to make 46? 46 \u2212 21 = 25.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "25",
+  "options": [
+   [
+    "25",
+    ""
+   ],
+   [
+    "26",
+    "counted on and included the start"
+   ],
+   [
+    "46",
+    "copied the answer"
+   ],
+   [
+    "67",
+    "added the numbers shown"
+   ]
+  ],
+  "id": "Y3-Q-0063",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Matilda had some stickers. Matilda lost 15 of them. Now Matilda has 20. How many stickers did Matilda have at the start?",
+  "expl": "Work backwards: put back the 15 lost. 20 + 15 = 35.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "35",
+  "options": [],
+  "typed_wrong": "5 (subtracted because of the word 'lost'); 20 (gave the number now)",
+  "id": "Y3-Q-0064",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Sam had some beads. Sam lost 11 of them. Now Sam has 14. How many beads did Sam have at the start?",
+  "expl": "Work backwards: put back the 11 lost. 14 + 11 = 25.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "25",
+  "options": [],
+  "typed_wrong": "3 (subtracted because of the word 'lost'); 14 (gave the number now)",
+  "id": "Y3-Q-0065",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Mia had some cards. Mia lost 11 of them. Now Mia has 20. How many cards did Mia have at the start?",
+  "expl": "Work backwards: put back the 11 lost. 20 + 11 = 31.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "31",
+  "options": [],
+  "typed_wrong": "9 (subtracted because of the word 'lost'); 20 (gave the number now)",
+  "id": "Y3-Q-0066",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-04",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "8 \u00d7 5 = ?",
+  "expl": "Count in 5s 8 times: 40.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "40",
+  "options": [
+   [
+    "13",
+    "added instead of multiplying"
+   ],
+   [
+    "35",
+    "counted one group short"
+   ],
+   [
+    "40",
+    ""
+   ],
+   [
+    "45",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y3-Q-0067",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-04",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "4 \u00d7 10 = ?",
+  "expl": "Count in 10s 4 times: 40.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "40",
+  "options": [
+   [
+    "14",
+    "added instead of multiplying"
+   ],
+   [
+    "30",
+    "counted one group short"
+   ],
+   [
+    "40",
+    ""
+   ],
+   [
+    "50",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y3-Q-0068",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-A-05",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "There are 8 tables. Each table has 4 chairs. How many chairs are there?",
+  "expl": "8 \u00d7 4 = 32.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "32",
+  "options": [
+   [
+    "12",
+    "added instead of multiplying"
+   ],
+   [
+    "24",
+    "used the wrong times table"
+   ],
+   [
+    "28",
+    "counted one table short"
+   ],
+   [
+    "32",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0069",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A worm is 12 cm long. A stick is 11 cm long. How much longer is the worm than the stick?",
+  "expl": "Difference: 12 \u2212 11 = 1 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "1 cm",
+  "options": [
+   [
+    "1 cm",
+    ""
+   ],
+   [
+    "2 cm",
+    "counted the starting mark"
+   ],
+   [
+    "12 cm",
+    "gave the length of the worm"
+   ],
+   [
+    "23 cm",
+    "added the lengths"
+   ]
+  ],
+  "id": "Y3-Q-0070",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A pencil is 16 cm long. A leaf is 11 cm long. How much longer is the pencil than the leaf?",
+  "expl": "Difference: 16 \u2212 11 = 5 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5 cm",
+  "options": [
+   [
+    "5 cm",
+    ""
+   ],
+   [
+    "6 cm",
+    "counted the starting mark"
+   ],
+   [
+    "16 cm",
+    "gave the length of the pencil"
+   ],
+   [
+    "27 cm",
+    "added the lengths"
+   ]
+  ],
+  "id": "Y3-Q-0071",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A worm is 15 cm long. A crayon is 9 cm long. How much longer is the worm than the crayon?",
+  "expl": "Difference: 15 \u2212 9 = 6 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "6 cm",
+  "options": [
+   [
+    "6 cm",
+    ""
+   ],
+   [
+    "7 cm",
+    "counted the starting mark"
+   ],
+   [
+    "15 cm",
+    "gave the length of the worm"
+   ],
+   [
+    "24 cm",
+    "added the lengths"
+   ]
+  ],
+  "id": "Y3-Q-0072",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which unit is best for measuring the length of a pencil?",
+  "expl": "Centimetres are the best fit for the length of a pencil.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "centimetres",
+  "options": [
+   [
+    "kilograms",
+    "used a unit for mass"
+   ],
+   [
+    "centimetres",
+    ""
+   ],
+   [
+    "litres",
+    "used a unit for capacity"
+   ],
+   [
+    "kilometres",
+    "chose a unit far too big"
+   ]
+  ],
+  "id": "Y3-Q-0073",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which unit is best for measuring the mass of a watermelon?",
+  "expl": "Kilograms are the best fit for the mass of a watermelon.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "kilograms",
+  "options": [
+   [
+    "litres",
+    "used a unit for how much something holds"
+   ],
+   [
+    "kilograms",
+    ""
+   ],
+   [
+    "hours",
+    "used a unit for time"
+   ],
+   [
+    "centimetres",
+    "used a unit for length"
+   ]
+  ],
+  "id": "Y3-Q-0074",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which unit is best for measuring the height of a door?",
+  "expl": "Metres are the best fit for the height of a door.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "metres",
+  "options": [
+   [
+    "kilometres",
+    "chose a unit far too big"
+   ],
+   [
+    "kilograms",
+    "used a unit for mass"
+   ],
+   [
+    "millilitres",
+    "used a unit for capacity"
+   ],
+   [
+    "metres",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0075",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which unit is best for measuring how much water a bucket holds?",
+  "expl": "Litres are the best fit for how much water a bucket holds.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "litres",
+  "options": [
+   [
+    "grams",
+    "used a unit for mass"
+   ],
+   [
+    "litres",
+    ""
+   ],
+   [
+    "metres",
+    "used a unit for length"
+   ],
+   [
+    "minutes",
+    "used a unit for time"
+   ]
+  ],
+  "id": "Y3-Q-0076",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Oliver's swimming lesson is on 11 October. The next lesson is 1 week later. What is the date of the next lesson?",
+  "expl": "1 week = 7 days. 11 + 7 = 18.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "18 October",
+  "options": [
+   [
+    "12 October",
+    "added weeks as days"
+   ],
+   [
+    "18 October",
+    ""
+   ],
+   [
+    "17 October",
+    "counted the first day"
+   ],
+   [
+    "19 October",
+    "counted one day too many"
+   ]
+  ],
+  "id": "Y3-Q-0077",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Henry's swimming lesson is on 9 May. The next lesson is 2 weeks later. What is the date of the next lesson?",
+  "expl": "2 weeks = 14 days. 9 + 14 = 23.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "23 May",
+  "options": [
+   [
+    "23 May",
+    ""
+   ],
+   [
+    "22 May",
+    "counted the first day"
+   ],
+   [
+    "11 May",
+    "added weeks as days"
+   ],
+   [
+    "24 May",
+    "counted one day too many"
+   ]
+  ],
+  "id": "Y3-Q-0078",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Today is Sunday. What day of the week will it be in 12 days?",
+  "expl": "Count on 12 days from Sunday (7 days later is Sunday again): Friday.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "Friday",
+  "options": [
+   [
+    "Tuesday",
+    "counted backwards"
+   ],
+   [
+    "Friday",
+    ""
+   ],
+   [
+    "Thursday",
+    "counted today as day 1"
+   ],
+   [
+    "Saturday",
+    "counted one day too many"
+   ]
+  ],
+  "id": "Y3-Q-0079",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Arjun's swimming lesson is on 4 October. The next lesson is 1 week later. What is the date of the next lesson?",
+  "expl": "1 week = 7 days. 4 + 7 = 11.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "11 October",
+  "options": [
+   [
+    "12 October",
+    "counted one day too many"
+   ],
+   [
+    "11 October",
+    ""
+   ],
+   [
+    "10 October",
+    "counted the first day"
+   ],
+   [
+    "5 October",
+    "added weeks as days"
+   ]
+  ],
+  "id": "Y3-Q-0080",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Tahlia's swimming lesson is on 12 October. The next lesson is 2 weeks later. What is the date of the next lesson?",
+  "expl": "2 weeks = 14 days. 12 + 14 = 26.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "26 October",
+  "options": [
+   [
+    "14 October",
+    "added weeks as days"
+   ],
+   [
+    "25 October",
+    "counted the first day"
+   ],
+   [
+    "26 October",
+    ""
+   ],
+   [
+    "27 October",
+    "counted one day too many"
+   ]
+  ],
+  "id": "Y3-Q-0081",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "On a clock, the short hand is just past 8. The long hand points to 3. What time is it?",
+  "expl": "The long hand on 3 means 15 minutes past. The short hand shows the hour. So it is quarter past 8.",
+  "hint": "",
+  "diagram": "Analog clock showing quarter past 8",
+  "fmt": "Multiple choice",
+  "answer": "quarter past 8",
+  "options": [
+   [
+    "quarter to 8",
+    "mixed up 'past' and 'to'"
+   ],
+   [
+    "quarter past 3",
+    "swapped the hour and minute hands"
+   ],
+   [
+    "8:03",
+    "read the number 3 as minutes"
+   ],
+   [
+    "quarter past 8",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0082",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "On a clock, the short hand is exactly on 7. The long hand points to 12. What time is it?",
+  "expl": "The long hand on 12 means o\u2019clock. The short hand shows the hour. So it is 7 o'clock.",
+  "hint": "",
+  "diagram": "Analog clock showing 7 o'clock",
+  "fmt": "Multiple choice",
+  "answer": "7 o'clock",
+  "options": [
+   [
+    "7:12",
+    "read the number 12 as minutes"
+   ],
+   [
+    "8 o'clock",
+    "swapped the hour and minute hands"
+   ],
+   [
+    "half past 7",
+    "misread the hour hand"
+   ],
+   [
+    "7 o'clock",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0083",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "On a clock, the short hand is just past 6. The long hand points to 3. What time is it?",
+  "expl": "The long hand on 3 means 15 minutes past. The short hand shows the hour. So it is quarter past 6.",
+  "hint": "",
+  "diagram": "Analog clock showing quarter past 6",
+  "fmt": "Multiple choice",
+  "answer": "quarter past 6",
+  "options": [
+   [
+    "quarter to 6",
+    "mixed up 'past' and 'to'"
+   ],
+   [
+    "quarter past 3",
+    "swapped the hour and minute hands"
+   ],
+   [
+    "quarter past 6",
+    ""
+   ],
+   [
+    "6:03",
+    "read the number 3 as minutes"
+   ]
+  ],
+  "id": "Y3-Q-0084",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "On a clock, the short hand is halfway between 8 and 9. The long hand points to 6. What time is it?",
+  "expl": "The long hand on 6 means 30 minutes past. The short hand shows the hour. So it is half past 8.",
+  "hint": "",
+  "diagram": "Analog clock showing half past 8",
+  "fmt": "Multiple choice",
+  "answer": "half past 8",
+  "options": [
+   [
+    "8:06",
+    "read the number 6 as minutes"
+   ],
+   [
+    "half past 9",
+    "misread the hour hand"
+   ],
+   [
+    "half past 6",
+    "swapped the hour and minute hands"
+   ],
+   [
+    "half past 8",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0085",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "On a clock, the short hand is exactly on 4. The long hand points to 12. What time is it?",
+  "expl": "The long hand on 12 means o\u2019clock. The short hand shows the hour. So it is 4 o'clock.",
+  "hint": "",
+  "diagram": "Analog clock showing 4 o'clock",
+  "fmt": "Multiple choice",
+  "answer": "4 o'clock",
+  "options": [
+   [
+    "5 o'clock",
+    "swapped the hour and minute hands"
+   ],
+   [
+    "4 o'clock",
+    ""
+   ],
+   [
+    "half past 4",
+    "misread the hour hand"
+   ],
+   [
+    "4:12",
+    "read the number 12 as minutes"
+   ]
+  ],
+  "id": "Y3-Q-0086",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A show starts at 7:20. It lasts 30 minutes. What time does it finish?",
+  "expl": "7:20 + 30 minutes = 7:50.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "7:50",
+  "options": [
+   [
+    "7:50",
+    ""
+   ],
+   [
+    "8:50",
+    "added an extra hour"
+   ],
+   [
+    "7:10",
+    "subtracted"
+   ],
+   [
+    "10:20",
+    "added the minutes as hours"
+   ]
+  ],
+  "id": "Y3-Q-0087",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many minutes are in one and a half hours?",
+  "expl": "1 hour = 60 minutes, half an hour = 30 minutes. 60 + 30 = 90.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "90",
+  "options": [
+   [
+    "60",
+    "gave one hour only"
+   ],
+   [
+    "90",
+    ""
+   ],
+   [
+    "130",
+    "added 30 to 100"
+   ],
+   [
+    "150",
+    "read 1.5 hours as 1 hour 50 minutes"
+   ]
+  ],
+  "id": "Y3-Q-0088",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-06",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Omar is facing north. They make a quarter turn anticlockwise. Which way are they facing now?",
+  "expl": "Clockwise goes north \u2192 east \u2192 south \u2192 west. From north, a quarter turn anticlockwise gives west.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "west",
+  "options": [
+   [
+    "north",
+    "thinks the turn brings you back"
+   ],
+   [
+    "west",
+    ""
+   ],
+   [
+    "south",
+    "turned too far"
+   ],
+   [
+    "east",
+    "turned the wrong way"
+   ]
+  ],
+  "id": "Y3-Q-0089",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-06",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Nia is facing east. They make a quarter turn anticlockwise. Which way are they facing now?",
+  "expl": "Clockwise goes north \u2192 east \u2192 south \u2192 west. From east, a quarter turn anticlockwise gives north.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "north",
+  "options": [
+   [
+    "east",
+    "thinks the turn brings you back"
+   ],
+   [
+    "west",
+    "turned too far"
+   ],
+   [
+    "north",
+    ""
+   ],
+   [
+    "south",
+    "turned the wrong way"
+   ]
+  ],
+  "id": "Y3-Q-0090",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-06",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Kai is facing north. They make a quarter turn clockwise. Which way are they facing now?",
+  "expl": "Clockwise goes north \u2192 east \u2192 south \u2192 west. From north, a quarter turn clockwise gives east.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "east",
+  "options": [
+   [
+    "north",
+    "thinks the turn brings you back"
+   ],
+   [
+    "east",
+    ""
+   ],
+   [
+    "south",
+    "turned too far"
+   ],
+   [
+    "west",
+    "turned the wrong way"
+   ]
+  ],
+  "id": "Y3-Q-0091",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A rectangle on grid paper is 4 squares long and 3 squares wide. Each square side is 1 metre. What is the perimeter (the distance around the outside)?",
+  "expl": "Go around the outside: 4 + 3 + 4 + 3 = 14 metres.",
+  "hint": "",
+  "diagram": "4 by 3 rectangle on a square grid",
+  "fmt": "Multiple choice",
+  "answer": "14 metres",
+  "options": [
+   [
+    "7 metres",
+    "added only two sides"
+   ],
+   [
+    "11 metres",
+    "missed one side"
+   ],
+   [
+    "12 metres",
+    "counted the squares inside (area)"
+   ],
+   [
+    "14 metres",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0092",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A rug covers 4 rows of 3 floor tiles. How many tiles does it cover?",
+  "expl": "4 rows of 3: 4 \u00d7 3 = 12 tiles.",
+  "hint": "",
+  "diagram": "4 by 3 rug on tiles",
+  "fmt": "Multiple choice",
+  "answer": "12",
+  "options": [
+   [
+    "7",
+    "added the sides"
+   ],
+   [
+    "9",
+    "missed a row"
+   ],
+   [
+    "12",
+    ""
+   ],
+   [
+    "14",
+    "counted around the edge (perimeter)"
+   ]
+  ],
+  "id": "Y3-Q-0093",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A rectangle on grid paper is 5 squares long and 3 squares wide. Each square side is 1 metre. What is the perimeter (the distance around the outside)?",
+  "expl": "Go around the outside: 5 + 3 + 5 + 3 = 16 metres.",
+  "hint": "",
+  "diagram": "5 by 3 rectangle on a square grid",
+  "fmt": "Multiple choice",
+  "answer": "16 metres",
+  "options": [
+   [
+    "8 metres",
+    "added only two sides"
+   ],
+   [
+    "13 metres",
+    "missed one side"
+   ],
+   [
+    "15 metres",
+    "counted the squares inside (area)"
+   ],
+   [
+    "16 metres",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0094",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A rectangle on grid paper is 5 squares long and 2 squares wide. Each square side is 1 metre. What is the perimeter (the distance around the outside)?",
+  "expl": "Go around the outside: 5 + 2 + 5 + 2 = 14 metres.",
+  "hint": "",
+  "diagram": "5 by 2 rectangle on a square grid",
+  "fmt": "Multiple choice",
+  "answer": "14 metres",
+  "options": [
+   [
+    "7 metres",
+    "added only two sides"
+   ],
+   [
+    "10 metres",
+    "counted the squares inside (area)"
+   ],
+   [
+    "12 metres",
+    "missed one side"
+   ],
+   [
+    "14 metres",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0095",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A rectangle on grid paper is 6 squares long and 4 squares wide. Each square side is 1 metre. What is the perimeter (the distance around the outside)?",
+  "expl": "Go around the outside: 6 + 4 + 6 + 4 = 20 metres.",
+  "hint": "",
+  "diagram": "6 by 4 rectangle on a square grid",
+  "fmt": "Multiple choice",
+  "answer": "20 metres",
+  "options": [
+   [
+    "10 metres",
+    "added only two sides"
+   ],
+   [
+    "16 metres",
+    "missed one side"
+   ],
+   [
+    "20 metres",
+    ""
+   ],
+   [
+    "24 metres",
+    "counted the squares inside (area)"
+   ]
+  ],
+  "id": "Y3-Q-0096",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "Which shape has exactly 4 straight sides?",
+  "expl": "A rectangle has 4 straight sides.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "rectangle",
+  "options": [
+   [
+    "hexagon",
+    "mixed up the hexagon with the rectangle"
+   ],
+   [
+    "triangle",
+    "mixed up the triangle with the rectangle"
+   ],
+   [
+    "pentagon",
+    "mixed up the pentagon with the rectangle"
+   ],
+   [
+    "rectangle",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0097",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "Which shape has exactly 8 straight sides?",
+  "expl": "A octagon has 8 straight sides.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "octagon",
+  "options": [
+   [
+    "hexagon",
+    "mixed up the hexagon with the octagon"
+   ],
+   [
+    "octagon",
+    ""
+   ],
+   [
+    "rectangle",
+    "mixed up the rectangle with the octagon"
+   ],
+   [
+    "square",
+    "mixed up the square with the octagon"
+   ]
+  ],
+  "id": "Y3-Q-0098",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "Which shape has exactly 8 straight sides?",
+  "expl": "A octagon has 8 straight sides.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "octagon",
+  "options": [
+   [
+    "square",
+    "mixed up the square with the octagon"
+   ],
+   [
+    "pentagon",
+    "mixed up the pentagon with the octagon"
+   ],
+   [
+    "hexagon",
+    "mixed up the hexagon with the octagon"
+   ],
+   [
+    "octagon",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0099",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "Which shape has exactly 4 straight sides?",
+  "expl": "A square has 4 straight sides.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "square",
+  "options": [
+   [
+    "hexagon",
+    "mixed up the hexagon with the square"
+   ],
+   [
+    "triangle",
+    "mixed up the triangle with the square"
+   ],
+   [
+    "octagon",
+    "mixed up the octagon with the square"
+   ],
+   [
+    "square",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0100",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "How many corners does a triangle have?",
+  "expl": "A triangle has 3 sides and 3 corners.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3",
+  "options": [
+   [
+    "2",
+    "missed a corner"
+   ],
+   [
+    "3",
+    ""
+   ],
+   [
+    "4",
+    "counted one corner twice"
+   ],
+   [
+    "6",
+    "counted sides and corners together"
+   ]
+  ],
+  "id": "Y3-Q-0101",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "Which shape has exactly 3 straight sides?",
+  "expl": "A triangle has 3 straight sides.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "triangle",
+  "options": [
+   [
+    "pentagon",
+    "mixed up the pentagon with the triangle"
+   ],
+   [
+    "triangle",
+    ""
+   ],
+   [
+    "hexagon",
+    "mixed up the hexagon with the triangle"
+   ],
+   [
+    "rectangle",
+    "mixed up the rectangle with the triangle"
+   ]
+  ],
+  "id": "Y3-Q-0102",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A camping tent is shaped like a triangular prism. How many edges does it have?",
+  "expl": "A triangular prism has 5 faces, 9 edges and 6 corners.",
+  "hint": "",
+  "diagram": "Picture of a camping tent (triangular prism)",
+  "fmt": "Multiple choice",
+  "answer": "9",
+  "options": [
+   [
+    "5",
+    "counted faces instead of edges"
+   ],
+   [
+    "6",
+    "counted corners instead of edges"
+   ],
+   [
+    "8",
+    "missed one that can't be seen"
+   ],
+   [
+    "9",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0103",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "A tin of beans is most like which 3D object?",
+  "expl": "A tin of beans is shaped like a cylinder.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "cylinder",
+  "options": [
+   [
+    "cylinder",
+    ""
+   ],
+   [
+    "cone",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cube",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "pyramid",
+    "mixed up the names of 3D objects"
+   ]
+  ],
+  "id": "Y3-Q-0104",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A cereal box is shaped like a rectangular prism. How many corners does it have?",
+  "expl": "A rectangular prism has 6 faces, 12 edges and 8 corners.",
+  "hint": "",
+  "diagram": "Picture of a cereal box (rectangular prism)",
+  "fmt": "Multiple choice",
+  "answer": "8",
+  "options": [
+   [
+    "6",
+    "counted faces instead of corners"
+   ],
+   [
+    "7",
+    "missed one that can't be seen"
+   ],
+   [
+    "8",
+    ""
+   ],
+   [
+    "12",
+    "counted edges instead of corners"
+   ]
+  ],
+  "id": "Y3-Q-0105",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A camping tent is shaped like a triangular prism. How many faces does it have?",
+  "expl": "A triangular prism has 5 faces, 9 edges and 6 corners.",
+  "hint": "",
+  "diagram": "Picture of a camping tent (triangular prism)",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "4",
+    "missed one that can't be seen"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "6",
+    "counted corners instead of faces"
+   ],
+   [
+    "9",
+    "counted edges instead of faces"
+   ]
+  ],
+  "id": "Y3-Q-0106",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "A tin of beans is most like which 3D object?",
+  "expl": "A tin of beans is shaped like a cylinder.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "cylinder",
+  "options": [
+   [
+    "cube",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cone",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "sphere",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cylinder",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0107",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A cereal box is shaped like a rectangular prism. How many faces does it have?",
+  "expl": "A rectangular prism has 6 faces, 12 edges and 8 corners.",
+  "hint": "",
+  "diagram": "Picture of a cereal box (rectangular prism)",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "5",
+    "missed one that can't be seen"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "8",
+    "counted corners instead of faces"
+   ],
+   [
+    "12",
+    "counted edges instead of faces"
+   ]
+  ],
+  "id": "Y3-Q-0108",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "A ice-cream cone is most like which 3D object?",
+  "expl": "A ice-cream cone is shaped like a cone.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "cone",
+  "options": [
+   [
+    "cone",
+    ""
+   ],
+   [
+    "pyramid",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cylinder",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cube",
+    "mixed up the names of 3D objects"
+   ]
+  ],
+  "id": "Y3-Q-0109",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A tetrahedron puzzle piece is shaped like a triangular pyramid. How many edges does it have?",
+  "expl": "A triangular pyramid has 4 faces, 6 edges and 4 corners.",
+  "hint": "",
+  "diagram": "Picture of a tetrahedron puzzle piece (triangular pyramid)",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "4",
+    "counted faces instead of edges"
+   ],
+   [
+    "5",
+    "missed one that can't be seen"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "8",
+    "counted some twice"
+   ]
+  ],
+  "id": "Y3-Q-0110",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A model of an Egyptian pyramid is shaped like a square pyramid. How many corners does it have?",
+  "expl": "A square pyramid has 5 faces, 8 edges and 5 corners.",
+  "hint": "",
+  "diagram": "Picture of a model of an Egyptian pyramid (square pyramid)",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "4",
+    "missed one that can't be seen"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "7",
+    "counted some twice"
+   ],
+   [
+    "8",
+    "counted edges instead of corners"
+   ]
+  ],
+  "id": "Y3-Q-0111",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A dice is shaped like a cube. How many edges does it have?",
+  "expl": "A cube has 6 faces, 12 edges and 8 corners.",
+  "hint": "",
+  "diagram": "Picture of a dice (cube)",
+  "fmt": "Multiple choice",
+  "answer": "12",
+  "options": [
+   [
+    "6",
+    "counted faces instead of edges"
+   ],
+   [
+    "8",
+    "counted corners instead of edges"
+   ],
+   [
+    "11",
+    "missed one that can't be seen"
+   ],
+   [
+    "12",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0112",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A dice is shaped like a cube. How many faces does it have?",
+  "expl": "A cube has 6 faces, 12 edges and 8 corners.",
+  "hint": "",
+  "diagram": "Picture of a dice (cube)",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "5",
+    "missed one that can't be seen"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "8",
+    "counted corners instead of faces"
+   ],
+   [
+    "12",
+    "counted edges instead of faces"
+   ]
+  ],
+  "id": "Y3-Q-0113",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-02",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "A ice-cream cone is most like which 3D object?",
+  "expl": "A ice-cream cone is shaped like a cone.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "cone",
+  "options": [
+   [
+    "sphere",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "cone",
+    ""
+   ],
+   [
+    "cube",
+    "mixed up the names of 3D objects"
+   ],
+   [
+    "pyramid",
+    "mixed up the names of 3D objects"
+   ]
+  ],
+  "id": "Y3-Q-0114",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The garden is at B1. The office is 2 squares to the right and 2 squares up from the garden. Where is the office?",
+  "expl": "Move right 2 from B to D, then up 2 from row 1 to row 3: D3.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "D3",
+  "options": [
+   [
+    "D3",
+    ""
+   ],
+   [
+    "B3",
+    "forgot to move across"
+   ],
+   [
+    "D2",
+    "moved one square short"
+   ],
+   [
+    "D1",
+    "forgot to move up"
+   ]
+  ],
+  "id": "Y3-Q-0115",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The library is at A2. The canteen is 2 squares to the right and 2 squares up from the library. Where is the canteen?",
+  "expl": "Move right 2 from A to C, then up 2 from row 2 to row 4: C4.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C4",
+  "options": [
+   [
+    "A4",
+    "forgot to move across"
+   ],
+   [
+    "C4",
+    ""
+   ],
+   [
+    "C2",
+    "forgot to move up"
+   ],
+   [
+    "C3",
+    "moved one square short"
+   ]
+  ],
+  "id": "Y3-Q-0116",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The oval is at B2. The library is 1 square to the right and 2 squares up from the oval. Where is the library?",
+  "expl": "Move right 1 from B to C, then up 2 from row 2 to row 4: C4.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C4",
+  "options": [
+   [
+    "B4",
+    "forgot to move across"
+   ],
+   [
+    "C4",
+    ""
+   ],
+   [
+    "C3",
+    "moved one square short"
+   ],
+   [
+    "D3",
+    "swapped across and up"
+   ]
+  ],
+  "id": "Y3-Q-0117",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The office is at B2. The oval is 1 square to the right and 1 square up from the office. Where is the oval?",
+  "expl": "Move right 1 from B to C, then up 1 from row 2 to row 3: C3.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C3",
+  "options": [
+   [
+    "B3",
+    "forgot to move across"
+   ],
+   [
+    "D3",
+    "moved one square too far across"
+   ],
+   [
+    "C2",
+    "forgot to move up"
+   ],
+   [
+    "C3",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0118",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The garden is at B1. The library is 1 square to the right and 1 square up from the garden. Where is the library?",
+  "expl": "Move right 1 from B to C, then up 1 from row 1 to row 2: C2.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C2",
+  "options": [
+   [
+    "B2",
+    "forgot to move across"
+   ],
+   [
+    "D2",
+    "moved one square too far across"
+   ],
+   [
+    "C2",
+    ""
+   ],
+   [
+    "C1",
+    "forgot to move up"
+   ]
+  ],
+  "id": "Y3-Q-0119",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The canteen is at B3. The office is 2 squares to the right and 2 squares up from the canteen. Where is the office?",
+  "expl": "Move right 2 from B to D, then up 2 from row 3 to row 5: D5.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "D5",
+  "options": [
+   [
+    "D5",
+    ""
+   ],
+   [
+    "D3",
+    "forgot to move up"
+   ],
+   [
+    "B5",
+    "forgot to move across"
+   ],
+   [
+    "D4",
+    "moved one square short"
+   ]
+  ],
+  "id": "Y3-Q-0120",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The oval is at B2. The canteen is 1 square to the right and 1 square up from the oval. Where is the canteen?",
+  "expl": "Move right 1 from B to C, then up 1 from row 2 to row 3: C3.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C3",
+  "options": [
+   [
+    "C3",
+    ""
+   ],
+   [
+    "B3",
+    "forgot to move across"
+   ],
+   [
+    "D3",
+    "moved one square too far across"
+   ],
+   [
+    "C2",
+    "forgot to move up"
+   ]
+  ],
+  "id": "Y3-Q-0121",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The office is at A1. The pool is 2 squares to the right and 2 squares up from the office. Where is the pool?",
+  "expl": "Move right 2 from A to C, then up 2 from row 1 to row 3: C3.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C3",
+  "options": [
+   [
+    "A3",
+    "forgot to move across"
+   ],
+   [
+    "C1",
+    "forgot to move up"
+   ],
+   [
+    "C2",
+    "moved one square short"
+   ],
+   [
+    "C3",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0122",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The oval is at B3. The garden is 2 squares to the right and 2 squares up from the oval. Where is the garden?",
+  "expl": "Move right 2 from B to D, then up 2 from row 3 to row 5: D5.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "D5",
+  "options": [
+   [
+    "B5",
+    "forgot to move across"
+   ],
+   [
+    "D5",
+    ""
+   ],
+   [
+    "D4",
+    "moved one square short"
+   ],
+   [
+    "D3",
+    "forgot to move up"
+   ]
+  ],
+  "id": "Y3-Q-0123",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a rectangle have?",
+  "expl": "A rectangle has 2 lines of symmetry.",
+  "hint": "",
+  "diagram": "A rectangle",
+  "fmt": "Multiple choice",
+  "answer": "2",
+  "options": [
+   [
+    "1",
+    "found only one line"
+   ],
+   [
+    "2",
+    ""
+   ],
+   [
+    "3",
+    "counted one twice"
+   ],
+   [
+    "4",
+    "counted the diagonals"
+   ]
+  ],
+  "id": "Y3-Q-0124",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which capital letter has a line of symmetry?",
+  "expl": "A fold line through T makes two halves that match exactly.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "T",
+  "options": [
+   [
+    "T",
+    ""
+   ],
+   [
+    "N",
+    "did not check that both halves match"
+   ],
+   [
+    "L",
+    "did not check that both halves match"
+   ],
+   [
+    "J",
+    "did not check that both halves match"
+   ]
+  ],
+  "id": "Y3-Q-0125",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which capital letter has a line of symmetry?",
+  "expl": "A fold line through A makes two halves that match exactly.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "A",
+  "options": [
+   [
+    "L",
+    "did not check that both halves match"
+   ],
+   [
+    "G",
+    "did not check that both halves match"
+   ],
+   [
+    "A",
+    ""
+   ],
+   [
+    "S",
+    "did not check that both halves match"
+   ]
+  ],
+  "id": "Y3-Q-0126",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which capital letter has a line of symmetry?",
+  "expl": "A fold line through W makes two halves that match exactly.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "W",
+  "options": [
+   [
+    "S",
+    "did not check that both halves match"
+   ],
+   [
+    "J",
+    "did not check that both halves match"
+   ],
+   [
+    "W",
+    ""
+   ],
+   [
+    "L",
+    "did not check that both halves match"
+   ]
+  ],
+  "id": "Y3-Q-0127",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a square have?",
+  "expl": "A square has 4 lines of symmetry.",
+  "hint": "",
+  "diagram": "A square",
+  "fmt": "Multiple choice",
+  "answer": "4",
+  "options": [
+   [
+    "1",
+    "found only one line"
+   ],
+   [
+    "2",
+    "missed the diagonal lines"
+   ],
+   [
+    "4",
+    ""
+   ],
+   [
+    "5",
+    "counted one twice"
+   ]
+  ],
+  "id": "Y3-Q-0128",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which capital letter has a line of symmetry?",
+  "expl": "A fold line through T makes two halves that match exactly.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "T",
+  "options": [
+   [
+    "T",
+    ""
+   ],
+   [
+    "R",
+    "did not check that both halves match"
+   ],
+   [
+    "N",
+    "did not check that both halves match"
+   ],
+   [
+    "F",
+    "did not check that both halves match"
+   ]
+  ],
+  "id": "Y3-Q-0129",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-S-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which capital letter has a line of symmetry?",
+  "expl": "A fold line through M makes two halves that match exactly.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "M",
+  "options": [
+   [
+    "S",
+    "did not check that both halves match"
+   ],
+   [
+    "M",
+    ""
+   ],
+   [
+    "Q",
+    "did not check that both halves match"
+   ],
+   [
+    "P",
+    "did not check that both halves match"
+   ]
+  ],
+  "id": "Y3-Q-0130",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: orange 9; green 8; yellow 4; purple 8. How many children voted altogether?",
+  "expl": "Add all the votes: 9 + 8 + 4 + 8 = 29.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "29",
+  "options": [],
+  "typed_wrong": "9 (gave the biggest number); 21 (left out one colour)",
+  "id": "Y3-Q-0131",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: orange 8; yellow 7; red 7; purple 12. How many more children chose orange than red?",
+  "expl": "8 \u2212 7 = 1.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "1",
+  "options": [
+   [
+    "1",
+    ""
+   ],
+   [
+    "2",
+    "counted on and included the start"
+   ],
+   [
+    "8",
+    "gave the orange total"
+   ],
+   [
+    "15",
+    "added instead of finding the difference"
+   ]
+  ],
+  "id": "Y3-Q-0132",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: green 11; purple 7; red 11; yellow 4. How many children voted altogether?",
+  "expl": "Add all the votes: 11 + 7 + 11 + 4 = 33.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "33",
+  "options": [],
+  "typed_wrong": "11 (gave the biggest number); 29 (left out one colour)",
+  "id": "Y3-Q-0133",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: yellow 5; blue 3; purple 11; orange 6. How many children voted altogether?",
+  "expl": "Add all the votes: 5 + 3 + 11 + 6 = 25.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "25",
+  "options": [],
+  "typed_wrong": "11 (gave the biggest number); 19 (left out one colour)",
+  "id": "Y3-Q-0134",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: green 12; red 10; orange 10; yellow 5. How many more children chose red than yellow?",
+  "expl": "10 \u2212 5 = 5.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "5",
+    ""
+   ],
+   [
+    "6",
+    "counted on and included the start"
+   ],
+   [
+    "10",
+    "gave the red total"
+   ],
+   [
+    "15",
+    "added instead of finding the difference"
+   ]
+  ],
+  "id": "Y3-Q-0135",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: green 3; orange 7; purple 3; yellow 8. How many children voted altogether?",
+  "expl": "Add all the votes: 3 + 7 + 3 + 8 = 21.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "21",
+  "options": [],
+  "typed_wrong": "8 (gave the biggest number); 13 (left out one colour)",
+  "id": "Y3-Q-0136",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A class voted for their favourite colour. Results: purple 11; blue 7; red 6; yellow 7. How many more children chose purple than yellow?",
+  "expl": "11 \u2212 7 = 4.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "4",
+  "options": [
+   [
+    "4",
+    ""
+   ],
+   [
+    "5",
+    "counted on and included the start"
+   ],
+   [
+    "11",
+    "gave the purple total"
+   ],
+   [
+    "18",
+    "added instead of finding the difference"
+   ]
+  ],
+  "id": "Y3-Q-0137",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. birds: 1 paw pictures; rabbits: 5 paw pictures; dogs: 1 paw pictures. How many birds are there?",
+  "expl": "1 pictures \u00d7 5 = 5.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "0",
+    "missed one picture"
+   ],
+   [
+    "1",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "6",
+    "added the key instead of multiplying"
+   ]
+  ],
+  "id": "Y3-Q-0138",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. rabbits: 4 paw pictures; dogs: 5 paw pictures; cats: 2 paw pictures. How many more dogs than rabbits are there?",
+  "expl": "Dogs: 5 \u00d7 5 = 25. Rabbits: 4 \u00d7 5 = 20. Difference: 5.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "1",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "20",
+    "gave the number of rabbits"
+   ],
+   [
+    "45",
+    "added instead of finding the difference"
+   ]
+  ],
+  "id": "Y3-Q-0139",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. birds: 2 paw pictures; fish: 5 paw pictures; cats: 6 paw pictures. How many cats are there?",
+  "expl": "6 pictures \u00d7 5 = 30.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "30",
+  "options": [
+   [
+    "6",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "11",
+    "added the key instead of multiplying"
+   ],
+   [
+    "25",
+    "missed one picture"
+   ],
+   [
+    "30",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0140",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. cats: 2 paw pictures; birds: 4 paw pictures; fish: 2 paw pictures. How many cats are there?",
+  "expl": "2 pictures \u00d7 5 = 10.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "10",
+  "options": [
+   [
+    "2",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "5",
+    "missed one picture"
+   ],
+   [
+    "7",
+    "added the key instead of multiplying"
+   ],
+   [
+    "10",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0141",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. dogs: 5 paw pictures; cats: 4 paw pictures; rabbits: 6 paw pictures. How many cats are there?",
+  "expl": "4 pictures \u00d7 5 = 20.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "20",
+  "options": [
+   [
+    "4",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "9",
+    "added the key instead of multiplying"
+   ],
+   [
+    "15",
+    "missed one picture"
+   ],
+   [
+    "20",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0142",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 5 pets. cats: 2 paw pictures; dogs: 6 paw pictures; rabbits: 2 paw pictures. How many cats are there?",
+  "expl": "2 pictures \u00d7 5 = 10.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "10",
+  "options": [
+   [
+    "2",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "5",
+    "missed one picture"
+   ],
+   [
+    "7",
+    "added the key instead of multiplying"
+   ],
+   [
+    "10",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0143",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 2 pets. birds: 3 paw pictures; dogs: 2 paw pictures; cats: 1 paw pictures. How many birds are there?",
+  "expl": "3 pictures \u00d7 2 = 6.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "3",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "4",
+    "missed one picture"
+   ],
+   [
+    "5",
+    "added the key instead of multiplying"
+   ],
+   [
+    "6",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0144",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-D-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A picture graph shows pets in a class. Key: each paw picture = 10 pets. birds: 1 paw pictures; fish: 5 paw pictures; rabbits: 2 paw pictures. How many fish are there?",
+  "expl": "5 pictures \u00d7 10 = 50.",
+  "hint": "",
+  "diagram": "Picture graph with key",
+  "fmt": "Multiple choice",
+  "answer": "50",
+  "options": [
+   [
+    "5",
+    "counted pictures and ignored the key"
+   ],
+   [
+    "15",
+    "added the key instead of multiplying"
+   ],
+   [
+    "40",
+    "missed one picture"
+   ],
+   [
+    "50",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0145",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A bag has only 9 red marbles. You take one without looking. Taking a green marble is\u2026",
+  "expl": "Compare how many of each colour there are. The answer is impossible.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "impossible",
+  "options": [
+   [
+    "unlikely",
+    "mixed up unlikely and impossible"
+   ],
+   [
+    "impossible",
+    ""
+   ],
+   [
+    "certain",
+    "thinks it must happen"
+   ],
+   [
+    "likely",
+    "thinks it will probably happen"
+   ]
+  ],
+  "id": "Y3-Q-0146",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A bag has only 10 red marbles. You take one without looking. Taking a red marble is\u2026",
+  "expl": "Compare how many of each colour there are. The answer is certain.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "certain",
+  "options": [
+   [
+    "certain",
+    ""
+   ],
+   [
+    "impossible",
+    "thinks unlikely means impossible"
+   ],
+   [
+    "likely",
+    "thinks it will probably happen"
+   ],
+   [
+    "unlikely",
+    "thinks it probably won't happen"
+   ]
+  ],
+  "id": "Y3-Q-0147",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A bag has only 9 red marbles. You take one without looking. Taking a red marble is\u2026",
+  "expl": "Compare how many of each colour there are. The answer is certain.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "certain",
+  "options": [
+   [
+    "impossible",
+    "thinks unlikely means impossible"
+   ],
+   [
+    "unlikely",
+    "thinks it probably won't happen"
+   ],
+   [
+    "certain",
+    ""
+   ],
+   [
+    "likely",
+    "thinks it will probably happen"
+   ]
+  ],
+  "id": "Y3-Q-0148",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A bag has only 7 red marbles. You take one without looking. Taking a green marble is\u2026",
+  "expl": "Compare how many of each colour there are. The answer is impossible.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "impossible",
+  "options": [
+   [
+    "likely",
+    "thinks it will probably happen"
+   ],
+   [
+    "certain",
+    "thinks it must happen"
+   ],
+   [
+    "unlikely",
+    "mixed up unlikely and impossible"
+   ],
+   [
+    "impossible",
+    ""
+   ]
+  ],
+  "id": "Y3-Q-0149",
+  "year": "3"
+ },
+ {
+  "skill": "Y3-P-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Mei flips a coin and gets heads 3 times in a row. What is true about the next flip?",
+  "expl": "A coin has no memory. Each flip has the same chance of heads or tails.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "Heads and tails are equally likely",
+  "options": [
+   [
+    "Heads and tails are equally likely",
+    ""
+   ],
+   [
+    "Heads is more likely",
+    "thinks the streak will continue"
+   ],
+   [
+    "Tails is more likely",
+    "thinks tails is 'due'"
+   ],
+   [
+    "It will definitely be tails",
+    "thinks a streak must end"
+   ]
+  ],
+  "id": "Y3-Q-0150",
+  "year": "3"
+ },
+ {
+  "skill": "Y5-N-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "In the number 54,274, what is the value of the digit 5?",
+  "expl": "The 5 is in the ten thousands place, so it is worth 50,000.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "50,000",
+  "options": [
+   [
+    "5",
+    "gave the digit, not its value"
+   ],
+   [
+    "5,000",
+    "used the place one to the right"
+   ],
+   [
+    "50,000",
+    ""
+   ],
+   [
+    "500,000",
+    "used the place one to the left"
+   ]
+  ],
+  "id": "Y5-Q-0001",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "In the number 53,257, what is the value of the digit 2?",
+  "expl": "The 2 is in the hundreds place, so it is worth 200.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "200",
+  "options": [
+   [
+    "2",
+    "gave the digit, not its value"
+   ],
+   [
+    "20",
+    "used the place one to the right"
+   ],
+   [
+    "200",
+    ""
+   ],
+   [
+    "2,000",
+    "used the place one to the left"
+   ]
+  ],
+  "id": "Y5-Q-0002",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which number is the largest?  0.09, 0.79, 0.8, 0.719",
+  "expl": "Compare the tenths first: 0.8 has 8 tenths, more than any other.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.8",
+  "options": [
+   [
+    "0.09",
+    "read the digit and ignored the zero after the point"
+   ],
+   [
+    "0.719",
+    "thinks the longest decimal is the biggest"
+   ],
+   [
+    "0.79",
+    "thinks 79 is bigger than 8, so 0.79 is bigger"
+   ],
+   [
+    "0.8",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0003",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which number is the largest?  0.08, 0.66, 0.659, 0.7",
+  "expl": "Compare the tenths first: 0.7 has 7 tenths, more than any other.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.7",
+  "options": [
+   [
+    "0.08",
+    "read the digit and ignored the zero after the point"
+   ],
+   [
+    "0.659",
+    "thinks the longest decimal is the biggest"
+   ],
+   [
+    "0.66",
+    "thinks 66 is bigger than 7, so 0.66 is bigger"
+   ],
+   [
+    "0.7",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0004",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Which number is the largest?  0.58, 0.565, 0.07, 0.6",
+  "expl": "Compare the tenths first: 0.6 has 6 tenths, more than any other.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.6",
+  "options": [
+   [
+    "0.07",
+    "read the digit and ignored the zero after the point"
+   ],
+   [
+    "0.565",
+    "thinks the longest decimal is the biggest"
+   ],
+   [
+    "0.58",
+    "thinks 58 is bigger than 6, so 0.58 is bigger"
+   ],
+   [
+    "0.6",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0005",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-03",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "Which list is in order from smallest to largest?",
+  "expl": "Line up the places: 0.600, 0.605, 0.615, 0.650. So the order is 0.6, 0.605, 0.615, 0.65.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.6, 0.605, 0.615, 0.65",
+  "options": [
+   [
+    "0.65, 0.615, 0.605, 0.6",
+    "ordered largest to smallest"
+   ],
+   [
+    "0.6, 0.65, 0.615, 0.605",
+    "compared the digits after the point as whole numbers"
+   ],
+   [
+    "0.6, 0.605, 0.615, 0.65",
+    ""
+   ],
+   [
+    "0.6, 0.65, 0.605, 0.615",
+    "ordered by number of digits"
+   ]
+  ],
+  "id": "Y5-Q-0006",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-03",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "Which list is in order from smallest to largest?",
+  "expl": "Line up the places: 0.700, 0.705, 0.715, 0.750. So the order is 0.7, 0.705, 0.715, 0.75.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.7, 0.705, 0.715, 0.75",
+  "options": [
+   [
+    "0.7, 0.705, 0.715, 0.75",
+    ""
+   ],
+   [
+    "0.7, 0.75, 0.715, 0.705",
+    "compared the digits after the point as whole numbers"
+   ],
+   [
+    "0.75, 0.715, 0.705, 0.7",
+    "ordered largest to smallest"
+   ],
+   [
+    "0.7, 0.75, 0.705, 0.715",
+    "ordered by number of digits"
+   ]
+  ],
+  "id": "Y5-Q-0007",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "When you add an even number and an even number, the answer is always\u2026",
+  "expl": "Example: 4 + 6 = 10. It is always even.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "even",
+  "options": [
+   [
+    "a multiple of 10",
+    "confused even with multiples of 10"
+   ],
+   [
+    "odd",
+    "tested one example and guessed"
+   ],
+   [
+    "even",
+    ""
+   ],
+   [
+    "sometimes odd and sometimes even",
+    "did not test enough examples"
+   ]
+  ],
+  "id": "Y5-Q-0008",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "When you add an odd number and an odd number, the answer is always\u2026",
+  "expl": "Example: 3 + 5 = 8. It is always even.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "even",
+  "options": [
+   [
+    "odd",
+    "tested one example and guessed"
+   ],
+   [
+    "sometimes odd and sometimes even",
+    "did not test enough examples"
+   ],
+   [
+    "even",
+    ""
+   ],
+   [
+    "a multiple of 10",
+    "confused even with multiples of 10"
+   ]
+  ],
+  "id": "Y5-Q-0009",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which fraction is equal to 3/5?",
+  "expl": "Multiply top and bottom by 3: 3\u00d73 = 9, 5\u00d73 = 15.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "9/15",
+  "options": [
+   [
+    "3/15",
+    "multiplied only the bottom number"
+   ],
+   [
+    "9/8",
+    "multiplied the top but added to the bottom"
+   ],
+   [
+    "6/8",
+    "added 3 to the top and bottom"
+   ],
+   [
+    "9/15",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0010",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which fraction is equal to 3/4?",
+  "expl": "Multiply top and bottom by 4: 3\u00d74 = 12, 4\u00d74 = 16.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "12/16",
+  "options": [
+   [
+    "3/16",
+    "multiplied only the bottom number"
+   ],
+   [
+    "7/8",
+    "added 4 to the top and bottom"
+   ],
+   [
+    "12/16",
+    ""
+   ],
+   [
+    "12/8",
+    "multiplied the top but added to the bottom"
+   ]
+  ],
+  "id": "Y5-Q-0011",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which fraction is equal to 1/4?",
+  "expl": "Multiply top and bottom by 3: 1\u00d73 = 3, 4\u00d73 = 12.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3/12",
+  "options": [
+   [
+    "3/7",
+    "multiplied the top but added to the bottom"
+   ],
+   [
+    "1/12",
+    "multiplied only the bottom number"
+   ],
+   [
+    "3/12",
+    ""
+   ],
+   [
+    "4/7",
+    "added 3 to the top and bottom"
+   ]
+  ],
+  "id": "Y5-Q-0012",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-06",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A number line from 1 to 2 is split into 8 equal spaces. An arrow points to the 5th mark after 1. What number is the arrow pointing to?",
+  "expl": "Each space is 1/8. The arrow is 5 spaces past 1: 1 5/8.",
+  "hint": "",
+  "diagram": "Number line with equal spaces and an arrow",
+  "fmt": "Multiple choice",
+  "answer": "1 5/8",
+  "options": [
+   [
+    "1 5/8",
+    ""
+   ],
+   [
+    "2 5/8",
+    "started from the wrong whole number"
+   ],
+   [
+    "1 5/9",
+    "counted the marks instead of the spaces"
+   ],
+   [
+    "1 1/5",
+    "mixed up the top and bottom numbers"
+   ]
+  ],
+  "id": "Y5-Q-0013",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-06",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A number line from 1 to 2 is split into 6 equal spaces. An arrow points to the 1st mark after 1. What number is the arrow pointing to?",
+  "expl": "Each space is 1/6. The arrow is 1 spaces past 1: 1 1/6.",
+  "hint": "",
+  "diagram": "Number line with equal spaces and an arrow",
+  "fmt": "Multiple choice",
+  "answer": "1 1/6",
+  "options": [
+   [
+    "1 1/7",
+    "counted the marks instead of the spaces"
+   ],
+   [
+    "1 1/5",
+    "counted one space too few"
+   ],
+   [
+    "1 1/6",
+    ""
+   ],
+   [
+    "2 1/6",
+    "started from the wrong whole number"
+   ]
+  ],
+  "id": "Y5-Q-0014",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-06",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A number line from 0 to 1 is split into 10 equal spaces. An arrow points to the 8th mark after 0. What number is the arrow pointing to?",
+  "expl": "Each space is 1/10. The arrow is 8 spaces past 0: 8/10.",
+  "hint": "",
+  "diagram": "Number line with equal spaces and an arrow",
+  "fmt": "Multiple choice",
+  "answer": "8/10",
+  "options": [
+   [
+    "1/8",
+    "mixed up the top and bottom numbers"
+   ],
+   [
+    "8/10",
+    ""
+   ],
+   [
+    "8/11",
+    "counted the marks instead of the spaces"
+   ],
+   [
+    "1 8/10",
+    "started from the wrong whole number"
+   ]
+  ],
+  "id": "Y5-Q-0015",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which decimal is equal to 1/2?",
+  "expl": "1/2 = 0.5.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.5",
+  "options": [
+   [
+    "0.12",
+    "wrote the digits after the point"
+   ],
+   [
+    "0.2",
+    "wrote the bottom number after the point"
+   ],
+   [
+    "0.5",
+    ""
+   ],
+   [
+    "1.2",
+    "wrote the top and bottom with a point between"
+   ]
+  ],
+  "id": "Y5-Q-0016",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which decimal is equal to 1/4?",
+  "expl": "1/4 = 0.25.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.25",
+  "options": [
+   [
+    "0.14",
+    "wrote the digits after the point"
+   ],
+   [
+    "0.25",
+    ""
+   ],
+   [
+    "0.4",
+    "wrote the bottom number after the point"
+   ],
+   [
+    "1.4",
+    "wrote the top and bottom with a point between"
+   ]
+  ],
+  "id": "Y5-Q-0017",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which decimal is equal to 3/10?",
+  "expl": "3/10 = 0.3.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "0.3",
+  "options": [
+   [
+    "0.03",
+    "used hundredths instead of tenths"
+   ],
+   [
+    "0.3",
+    ""
+   ],
+   [
+    "0.310",
+    "wrote the digits after the point"
+   ],
+   [
+    "3.10",
+    "wrote the top and bottom with a point between"
+   ]
+  ],
+  "id": "Y5-Q-0018",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-08",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "4/7 + 1/7 = ?",
+  "expl": "Same-sized parts: 4 + 1 = 5 parts of 7. Answer 5/7.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5/7",
+  "options": [
+   [
+    "5/14",
+    "added the bottom numbers too"
+   ],
+   [
+    "5/49",
+    "multiplied the bottom numbers"
+   ],
+   [
+    "4/7",
+    "multiplied the top numbers"
+   ],
+   [
+    "5/7",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0019",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-08",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "3/6 + 1/6 = ?",
+  "expl": "Same-sized parts: 3 + 1 = 4 parts of 6. Answer 4/6.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "4/6",
+  "options": [
+   [
+    "4/12",
+    "added the bottom numbers too"
+   ],
+   [
+    "4/6",
+    ""
+   ],
+   [
+    "4/36",
+    "multiplied the bottom numbers"
+   ],
+   [
+    "3/6",
+    "multiplied the top numbers"
+   ]
+  ],
+  "id": "Y5-Q-0020",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-09",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A jacket costs $40. It is on sale for 10% off. What is the sale price?",
+  "expl": "10% of $40 = $4. $40 \u2212 $4 = $36.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$36",
+  "options": [
+   [
+    "$4",
+    "gave the discount, not the sale price"
+   ],
+   [
+    "$30",
+    "took $10 off instead of 10%"
+   ],
+   [
+    "$36",
+    ""
+   ],
+   [
+    "$44",
+    "added the discount"
+   ]
+  ],
+  "id": "Y5-Q-0021",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-09",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "What is 25% of $120?",
+  "expl": "25% = 25/100. 25% of $120 = $30.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$30",
+  "options": [
+   [
+    "$25",
+    "gave the percentage as dollars"
+   ],
+   [
+    "$30",
+    ""
+   ],
+   [
+    "$90",
+    "found the amount left, not the percentage"
+   ],
+   [
+    "$95",
+    "took away 25"
+   ]
+  ],
+  "id": "Y5-Q-0022",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-09",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A jacket costs $50. It is on sale for 10% off. What is the sale price?",
+  "expl": "10% of $50 = $5. $50 \u2212 $5 = $45.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$45",
+  "options": [
+   [
+    "$5",
+    "gave the discount, not the sale price"
+   ],
+   [
+    "$40",
+    "took $10 off instead of 10%"
+   ],
+   [
+    "$45",
+    ""
+   ],
+   [
+    "$55",
+    "added the discount"
+   ]
+  ],
+  "id": "Y5-Q-0023",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-10",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "450 \u00f7 10 = ?",
+  "expl": "Dividing by 10 moves every digit 1 place to the right: 45.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "45",
+  "options": [
+   [
+    "4.5",
+    "moved one place too many"
+   ],
+   [
+    "45",
+    ""
+   ],
+   [
+    "440",
+    "subtracted"
+   ],
+   [
+    "4500",
+    "multiplied instead of dividing"
+   ]
+  ],
+  "id": "Y5-Q-0024",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-10",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "3600 \u00f7 10 = ?",
+  "expl": "Dividing by 10 moves every digit 1 place to the right: 360.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "360",
+  "options": [
+   [
+    "36",
+    "moved one place too many"
+   ],
+   [
+    "360",
+    ""
+   ],
+   [
+    "3590",
+    "subtracted"
+   ],
+   [
+    "36000",
+    "multiplied instead of dividing"
+   ]
+  ],
+  "id": "Y5-Q-0025",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-10",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "4.25 \u00d7 100 = ?",
+  "expl": "Multiplying by 100 moves every digit 2 places to the left: 425.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "425",
+  "options": [
+   [
+    "0.0425",
+    "divided instead of multiplying"
+   ],
+   [
+    "4.2500",
+    "added zeros on the end of a decimal"
+   ],
+   [
+    "42.5",
+    "moved the digits the wrong number of places"
+   ],
+   [
+    "425",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0026",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "700 \u2212 387 = ?",
+  "expl": "Regroup across the zeros: 700 \u2212 387 = 313. Check: 313 + 387 = 700.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "313",
+  "options": [
+   [
+    "303",
+    "took away an extra ten"
+   ],
+   [
+    "313",
+    ""
+   ],
+   [
+    "413",
+    "forgot to take away the borrowed hundred"
+   ],
+   [
+    "487",
+    "took the smaller digit from the larger"
+   ]
+  ],
+  "id": "Y5-Q-0027",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "800 \u2212 613 = ?",
+  "expl": "Regroup across the zeros: 800 \u2212 613 = 187. Check: 187 + 613 = 800.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "187",
+  "options": [
+   [
+    "177",
+    "took away an extra ten"
+   ],
+   [
+    "187",
+    ""
+   ],
+   [
+    "213",
+    "took the smaller digit from the larger"
+   ],
+   [
+    "287",
+    "forgot to take away the borrowed hundred"
+   ]
+  ],
+  "id": "Y5-Q-0028",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-11",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "800 \u2212 369 = ?",
+  "expl": "Regroup across the zeros: 800 \u2212 369 = 431. Check: 431 + 369 = 800.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "431",
+  "options": [
+   [
+    "421",
+    "took away an extra ten"
+   ],
+   [
+    "431",
+    ""
+   ],
+   [
+    "531",
+    "forgot to take away the borrowed hundred"
+   ],
+   [
+    "569",
+    "took the smaller digit from the larger"
+   ]
+  ],
+  "id": "Y5-Q-0029",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-12",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "87 \u00d7 9 = ?",
+  "expl": "80 \u00d7 9 = 720, 7 \u00d7 9 = 63. 720 + 63 = 783.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "783",
+  "options": [
+   [
+    "96",
+    "added"
+   ],
+   [
+    "723",
+    "forgot to add the carried digit"
+   ],
+   [
+    "783",
+    ""
+   ],
+   [
+    "7263",
+    "wrote the two part answers side by side"
+   ]
+  ],
+  "id": "Y5-Q-0030",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-12",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "85 \u00d7 8 = ?",
+  "expl": "80 \u00d7 8 = 640, 5 \u00d7 8 = 40. 640 + 40 = 680.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "680",
+  "options": [
+   [
+    "93",
+    "added"
+   ],
+   [
+    "640",
+    "forgot to add the carried digit"
+   ],
+   [
+    "680",
+    ""
+   ],
+   [
+    "6440",
+    "wrote the two part answers side by side"
+   ]
+  ],
+  "id": "Y5-Q-0031",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-12",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "77 \u00d7 5 = ?",
+  "expl": "70 \u00d7 5 = 350, 7 \u00d7 5 = 35. 350 + 35 = 385.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "385",
+  "options": [
+   [
+    "82",
+    "added"
+   ],
+   [
+    "355",
+    "forgot to add the carried digit"
+   ],
+   [
+    "385",
+    ""
+   ],
+   [
+    "3535",
+    "wrote the two part answers side by side"
+   ]
+  ],
+  "id": "Y5-Q-0032",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-13",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "35 \u00d7 28 = ?",
+  "expl": "35 \u00d7 8 = 280, 35 \u00d7 20 = 700. Total 980.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "980",
+  "options": [
+   [
+    "280",
+    "multiplied by the ones only"
+   ],
+   [
+    "350",
+    "left out the placeholder zero"
+   ],
+   [
+    "980",
+    ""
+   ],
+   [
+    "1330",
+    "added an extra ten lots"
+   ]
+  ],
+  "id": "Y5-Q-0033",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-14",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Amira shares 67 stickers equally among 8 friends, giving each friend as many as possible. Amira keeps the leftovers. How many stickers does Amira keep?",
+  "expl": "67 \u00f7 8 = 8 remainder 3. The remainder is kept.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "3",
+  "options": [],
+  "typed_wrong": "8 (gave the amount each friend gets); 8 (gave the number of friends)",
+  "id": "Y5-Q-0034",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-14",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "74 eggs need to travel. They use cartons that hold 12 each. What is the fewest number needed so everyone fits?",
+  "expl": "74 \u00f7 12 = 6 remainder 2. The leftover 2 still need a place, so 7.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "7",
+  "options": [
+   [
+    "2",
+    "gave the remainder"
+   ],
+   [
+    "6",
+    "ignored the remainder"
+   ],
+   [
+    "7",
+    ""
+   ],
+   [
+    "8",
+    "added an extra one"
+   ]
+  ],
+  "id": "Y5-Q-0035",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-14",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Ava shares 84 stickers equally among 9 friends, giving each friend as many as possible. Ava keeps the leftovers. How many stickers does Ava keep?",
+  "expl": "84 \u00f7 9 = 9 remainder 3. The remainder is kept.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "3",
+  "options": [],
+  "typed_wrong": "9 (gave the amount each friend gets); 9 (gave the number of friends)",
+  "id": "Y5-Q-0036",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-15",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Round 15 to the nearest 10.",
+  "expl": "Look at the ones digit: 5. 5 or more rounds up. Answer 20.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "20",
+  "options": [
+   [
+    "10",
+    "rounded down when it should round up"
+   ],
+   [
+    "15",
+    "did not round"
+   ],
+   [
+    "20",
+    ""
+   ],
+   [
+    "30",
+    "went one 10 too high"
+   ]
+  ],
+  "id": "Y5-Q-0037",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-15",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "Round 465 to the nearest 10.",
+  "expl": "Look at the ones digit: 5. 5 or more rounds up. Answer 470.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "470",
+  "options": [
+   [
+    "460",
+    "rounded down when it should round up"
+   ],
+   [
+    "465",
+    "did not round"
+   ],
+   [
+    "470",
+    ""
+   ],
+   [
+    "480",
+    "went one 10 too high"
+   ]
+  ],
+  "id": "Y5-Q-0038",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-16",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which of these is a factor of 42?",
+  "expl": "42 \u00f7 6 = 7 with no remainder, so 6 is a factor.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "5",
+    "guessed a nearby number"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "9",
+    "thinks every number in the times tables is a factor"
+   ],
+   [
+    "84",
+    "gave a multiple instead of a factor"
+   ]
+  ],
+  "id": "Y5-Q-0039",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-17",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "One drink costs $4.15. How much do 5 drinks cost?",
+  "expl": "$4.15 \u00d7 5 = $20.75.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$20.75",
+  "options": [
+   [
+    "$9.15",
+    "added instead of multiplying"
+   ],
+   [
+    "$19.75",
+    "forgot a carried dollar"
+   ],
+   [
+    "$20.75",
+    ""
+   ],
+   [
+    "$21.75",
+    "carried an extra dollar"
+   ]
+  ],
+  "id": "Y5-Q-0040",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-17",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Billy buys 4 drinks at $3.35 each and pays with a $20 note. How much change is given?",
+  "expl": "Cost: 4 \u00d7 $3.35 = $13.40. Change: $20.00 \u2212 $13.40 = $6.60.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$6.60",
+  "options": [
+   [
+    "$6.60",
+    ""
+   ],
+   [
+    "$7.60",
+    "made a regrouping error"
+   ],
+   [
+    "$13.40",
+    "gave the total cost, not the change"
+   ],
+   [
+    "$16.65",
+    "took away the price of only one"
+   ]
+  ],
+  "id": "Y5-Q-0041",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-17",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Billy buys 3 tickets at $17.35 each and pays with a $100 note. How much change is given?",
+  "expl": "Cost: 3 \u00d7 $17.35 = $52.05. Change: $100.00 \u2212 $52.05 = $47.95.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$47.95",
+  "options": [
+   [
+    "$47.95",
+    ""
+   ],
+   [
+    "$48.95",
+    "made a regrouping error"
+   ],
+   [
+    "$52.05",
+    "gave the total cost, not the change"
+   ],
+   [
+    "$82.65",
+    "took away the price of only one"
+   ]
+  ],
+  "id": "Y5-Q-0042",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-17",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Matilda buys 4 tickets at $17.80 each and pays with a $100 note. How much change is given?",
+  "expl": "Cost: 4 \u00d7 $17.80 = $71.20. Change: $100.00 \u2212 $71.20 = $28.80.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$28.80",
+  "options": [
+   [
+    "$28.80",
+    ""
+   ],
+   [
+    "$29.80",
+    "made a regrouping error"
+   ],
+   [
+    "$71.20",
+    "gave the total cost, not the change"
+   ],
+   [
+    "$82.20",
+    "took away the price of only one"
+   ]
+  ],
+  "id": "Y5-Q-0043",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-17",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "One sandwich costs $6.70. How much do 4 sandwichs cost?",
+  "expl": "$6.70 \u00d7 4 = $26.80.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$26.80",
+  "options": [
+   [
+    "$10.70",
+    "added instead of multiplying"
+   ],
+   [
+    "$25.80",
+    "forgot a carried dollar"
+   ],
+   [
+    "$26.80",
+    ""
+   ],
+   [
+    "$27.80",
+    "carried an extra dollar"
+   ]
+  ],
+  "id": "Y5-Q-0044",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "Nia and Chloe have 16 cards altogether. Chloe has 6 more cards than Nia. How many cards does Chloe have?",
+  "expl": "Remove the extra 6: 16 \u2212 6 = 10. Half each: 5. Chloe has 5 + 6 = 11.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "11",
+  "options": [],
+  "typed_wrong": "8 (halved the total); 10 (took away the difference only); 5 (gave Nia's amount)",
+  "id": "Y5-Q-0045",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "Liam and Lola have 33 cards altogether. Lola has 5 more cards than Liam. How many cards does Lola have?",
+  "expl": "Remove the extra 5: 33 \u2212 5 = 28. Half each: 14. Lola has 14 + 5 = 19.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "19",
+  "options": [],
+  "typed_wrong": "16 (halved the total); 28 (took away the difference only); 14 (gave Liam's amount)",
+  "id": "Y5-Q-0046",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "Ava and Matilda have 44 cards altogether. Matilda has 10 more cards than Ava. How many cards does Matilda have?",
+  "expl": "Remove the extra 10: 44 \u2212 10 = 34. Half each: 17. Matilda has 17 + 10 = 27.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "27",
+  "options": [],
+  "typed_wrong": "22 (halved the total); 34 (took away the difference only); 17 (gave Ava's amount)",
+  "id": "Y5-Q-0047",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Grace wants a skateboard that costs $77. They have already saved $12. They save $5 every week. How many more weeks until they have enough?",
+  "expl": "Still needed: $77 \u2212 $12 = $65. $65 \u00f7 $5 = 13 weeks.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "13",
+  "options": [],
+  "typed_wrong": "65 (stopped after the first step); 16 (forgot the money already saved); 17 (added instead of subtracting)",
+  "id": "Y5-Q-0048",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Pool entry costs $25 for adults and $6 for children. How much does it cost for 3 adults and 5 children?",
+  "expl": "Adults: 3 \u00d7 $25 = $75. Children: 5 \u00d7 $6 = $30. Total $105.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$105",
+  "options": [
+   [
+    "$31",
+    "added one adult and one child only"
+   ],
+   [
+    "$81",
+    "forgot to multiply the child price"
+   ],
+   [
+    "$105",
+    ""
+   ],
+   [
+    "$248",
+    "multiplied both prices by everyone"
+   ]
+  ],
+  "id": "Y5-Q-0049",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Ava wants a skateboard that costs $67. They have already saved $31. They save $6 every week. How many more weeks until they have enough?",
+  "expl": "Still needed: $67 \u2212 $31 = $36. $36 \u00f7 $6 = 6 weeks.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Typed answer",
+  "answer": "6",
+  "options": [],
+  "typed_wrong": "36 (stopped after the first step); 12 (forgot the money already saved); 16 (added instead of subtracting)",
+  "id": "Y5-Q-0050",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-18",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "Pool entry costs $15 for adults and $7 for children. How much does it cost for 3 adults and 2 children?",
+  "expl": "Adults: 3 \u00d7 $15 = $45. Children: 2 \u00d7 $7 = $14. Total $59.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "$59",
+  "options": [
+   [
+    "$22",
+    "added one adult and one child only"
+   ],
+   [
+    "$52",
+    "forgot to multiply the child price"
+   ],
+   [
+    "$59",
+    ""
+   ],
+   [
+    "$110",
+    "multiplied both prices by everyone"
+   ]
+  ],
+  "id": "Y5-Q-0051",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-19",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "On a map, 1 centimetre stands for 2 kilometres. Two towns are 3 centimetres apart on the map. How far apart are they really?",
+  "expl": "Each centimetre is 2 km, so 3 \u00d7 2 = 6 km.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "6 km",
+  "options": [
+   [
+    "1 km",
+    "subtracted the numbers"
+   ],
+   [
+    "5 km",
+    "added the numbers"
+   ],
+   [
+    "6 km",
+    ""
+   ],
+   [
+    "32 km",
+    "wrote the numbers side by side"
+   ]
+  ],
+  "id": "Y5-Q-0052",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-19",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A recipe uses 4 eggs to make 10 pancakes. How many eggs are needed to make 20 pancakes?",
+  "expl": "20 pancakes is 2 times as many as 10, so 2 \u00d7 4 = 8 eggs.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "8",
+  "options": [
+   [
+    "6",
+    "added instead of multiplying"
+   ],
+   [
+    "8",
+    ""
+   ],
+   [
+    "9",
+    "multiplied then added one"
+   ],
+   [
+    "14",
+    "added the difference instead of multiplying"
+   ]
+  ],
+  "id": "Y5-Q-0053",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-19",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "On a map, 1 centimetre stands for 10 kilometres. Two towns are 5 centimetres apart on the map. How far apart are they really?",
+  "expl": "Each centimetre is 10 km, so 5 \u00d7 10 = 50 km.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "50 km",
+  "options": [
+   [
+    "5 km",
+    "subtracted the numbers"
+   ],
+   [
+    "15 km",
+    "added the numbers"
+   ],
+   [
+    "50 km",
+    ""
+   ],
+   [
+    "510 km",
+    "wrote the numbers side by side"
+   ]
+  ],
+  "id": "Y5-Q-0054",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-N-19",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A recipe uses 3 eggs to make 12 pancakes. How many eggs are needed to make 36 pancakes?",
+  "expl": "36 pancakes is 3 times as many as 12, so 3 \u00d7 3 = 9 eggs.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "9",
+  "options": [
+   [
+    "6",
+    "added instead of multiplying"
+   ],
+   [
+    "9",
+    ""
+   ],
+   [
+    "10",
+    "multiplied then added one"
+   ],
+   [
+    "27",
+    "added the difference instead of multiplying"
+   ]
+  ],
+  "id": "Y5-Q-0055",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "9 \u00d7 9 = ?",
+  "expl": "9 \u00d7 9 = 81.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "81",
+  "options": [
+   [
+    "18",
+    "added"
+   ],
+   [
+    "72",
+    "counted one group short"
+   ],
+   [
+    "81",
+    ""
+   ],
+   [
+    "90",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y5-Q-0056",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "7 \u00d7 6 = ?",
+  "expl": "7 \u00d7 6 = 42.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "42",
+  "options": [
+   [
+    "13",
+    "added"
+   ],
+   [
+    "35",
+    "counted one group short"
+   ],
+   [
+    "42",
+    ""
+   ],
+   [
+    "48",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y5-Q-0057",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-01",
+  "diff": 1,
+  "steps": "One-step",
+  "text": "9 \u00d7 8 = ?",
+  "expl": "9 \u00d7 8 = 72.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "72",
+  "options": [
+   [
+    "17",
+    "added"
+   ],
+   [
+    "63",
+    "counted one group short"
+   ],
+   [
+    "72",
+    ""
+   ],
+   [
+    "80",
+    "counted one group too many"
+   ]
+  ],
+  "id": "Y5-Q-0058",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-02",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "\u25a1 + 388 = 620. What is the missing number?",
+  "expl": "620 \u2212 388 = 232.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "232",
+  "options": [
+   [
+    "132",
+    "took away an extra hundred"
+   ],
+   [
+    "232",
+    ""
+   ],
+   [
+    "242",
+    "made a regrouping error"
+   ],
+   [
+    "1008",
+    "added the numbers"
+   ]
+  ],
+  "id": "Y5-Q-0059",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "\u25a1 \u2212 220 = 743. What is the missing number?",
+  "expl": "Work backwards: 743 + 220 = 963.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "963",
+  "options": [
+   [
+    "523",
+    "subtracted instead of adding back"
+   ],
+   [
+    "743",
+    "copied the answer"
+   ],
+   [
+    "953",
+    "forgot to carry"
+   ],
+   [
+    "963",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0060",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "\u25a1 \u2212 274 = 916. What is the missing number?",
+  "expl": "Work backwards: 916 + 274 = 1190.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "1190",
+  "options": [
+   [
+    "642",
+    "subtracted instead of adding back"
+   ],
+   [
+    "916",
+    "copied the answer"
+   ],
+   [
+    "1180",
+    "forgot to carry"
+   ],
+   [
+    "1190",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0061",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "\u25a1 \u2212 252 = 875. What is the missing number?",
+  "expl": "Work backwards: 875 + 252 = 1127.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "1127",
+  "options": [
+   [
+    "623",
+    "subtracted instead of adding back"
+   ],
+   [
+    "875",
+    "copied the answer"
+   ],
+   [
+    "1117",
+    "forgot to carry"
+   ],
+   [
+    "1127",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0062",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "35 \u00f7 \u25a1 = 5. What is the missing number?",
+  "expl": "35 \u00f7 7 = 5.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "7",
+  "options": [
+   [
+    "5",
+    "copied the answer"
+   ],
+   [
+    "7",
+    ""
+   ],
+   [
+    "30",
+    "subtracted"
+   ],
+   [
+    "175",
+    "multiplied"
+   ]
+  ],
+  "id": "Y5-Q-0063",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "\u25a1 \u00d7 6 = 24. What is the missing number?",
+  "expl": "24 \u00f7 6 = 4.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "4",
+  "options": [
+   [
+    "4",
+    ""
+   ],
+   [
+    "5",
+    "made a times-table slip"
+   ],
+   [
+    "18",
+    "subtracted"
+   ],
+   [
+    "144",
+    "multiplied instead of dividing"
+   ]
+  ],
+  "id": "Y5-Q-0064",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-04",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A pattern goes 8, 11, 14, 17, \u2026 What is the 12th number in the pattern?",
+  "expl": "It adds 3 each time. From the 1st to the 12th there are 11 jumps: 8 + 11 \u00d7 3 = 41.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "41",
+  "options": [
+   [
+    "20",
+    "gave the next number, not the 12th"
+   ],
+   [
+    "36",
+    "multiplied 12 \u00d7 3 and ignored the start"
+   ],
+   [
+    "41",
+    ""
+   ],
+   [
+    "44",
+    "added 3 12 times instead of 11"
+   ]
+  ],
+  "id": "Y5-Q-0065",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-04",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A pattern goes 3, 10, 17, 24, \u2026 What is the 15th number in the pattern?",
+  "expl": "It adds 7 each time. From the 1st to the 15th there are 14 jumps: 3 + 14 \u00d7 7 = 101.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "101",
+  "options": [
+   [
+    "31",
+    "gave the next number, not the 15th"
+   ],
+   [
+    "101",
+    ""
+   ],
+   [
+    "105",
+    "multiplied 15 \u00d7 7 and ignored the start"
+   ],
+   [
+    "108",
+    "added 7 15 times instead of 14"
+   ]
+  ],
+  "id": "Y5-Q-0066",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-04",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A pattern goes 3, 10, 17, 24, \u2026 What is the 8th number in the pattern?",
+  "expl": "It adds 7 each time. From the 1st to the 8th there are 7 jumps: 3 + 7 \u00d7 7 = 52.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "52",
+  "options": [
+   [
+    "31",
+    "gave the next number, not the 8th"
+   ],
+   [
+    "52",
+    ""
+   ],
+   [
+    "56",
+    "multiplied 8 \u00d7 7 and ignored the start"
+   ],
+   [
+    "59",
+    "added 7 8 times instead of 7"
+   ]
+  ],
+  "id": "Y5-Q-0067",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-04",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "A pattern goes 5, 12, 19, 26, \u2026 What is the 15th number in the pattern?",
+  "expl": "It adds 7 each time. From the 1st to the 15th there are 14 jumps: 5 + 14 \u00d7 7 = 103.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "103",
+  "options": [
+   [
+    "33",
+    "gave the next number, not the 15th"
+   ],
+   [
+    "103",
+    ""
+   ],
+   [
+    "105",
+    "multiplied 15 \u00d7 7 and ignored the start"
+   ],
+   [
+    "110",
+    "added 7 15 times instead of 14"
+   ]
+  ],
+  "id": "Y5-Q-0068",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-A-04",
+  "diff": 4,
+  "steps": "Multi-step",
+  "text": "The first number in a pattern is 5.5. Each number is 0.05 less than the one before. What is the third number?",
+  "expl": "5.5 \u2212 0.05 = 5.45, then \u2212 0.05 = 5.40.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5.40",
+  "options": [
+   [
+    "5.35",
+    "took away one step too many"
+   ],
+   [
+    "5.40",
+    ""
+   ],
+   [
+    "5.45",
+    "gave the second number"
+   ],
+   [
+    "5.60",
+    "added instead of subtracting"
+   ]
+  ],
+  "id": "Y5-Q-0069",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A scale goes from 0 to 50 mL, with 4 equal spaces and only 0 and 50 labelled. The pointer is on the 3rd mark after 0. What does it read?",
+  "expl": "Each space is 50 \u00f7 4 = 12 mL. 3 spaces = 37 mL.",
+  "hint": "",
+  "diagram": "Scale with unlabelled marks",
+  "fmt": "Multiple choice",
+  "answer": "37 mL",
+  "options": [
+   [
+    "3 mL",
+    "counted the marks as 1 each"
+   ],
+   [
+    "13 mL",
+    "counted from the wrong end"
+   ],
+   [
+    "30 mL",
+    "assumed each mark is worth 10"
+   ],
+   [
+    "37 mL",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0070",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A scale goes from 0 to 500 g, with 10 equal spaces and only 0 and 500 labelled. The pointer is on the 1st mark after 0. What does it read?",
+  "expl": "Each space is 500 \u00f7 10 = 50 g. 1 spaces = 50 g.",
+  "hint": "",
+  "diagram": "Scale with unlabelled marks",
+  "fmt": "Multiple choice",
+  "answer": "50 g",
+  "options": [
+   [
+    "1 g",
+    "counted the marks as 1 each"
+   ],
+   [
+    "10 g",
+    "assumed each mark is worth 10"
+   ],
+   [
+    "50 g",
+    ""
+   ],
+   [
+    "450 g",
+    "counted from the wrong end"
+   ]
+  ],
+  "id": "Y5-Q-0071",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A scale goes from 0 to 1000 g, with 5 equal spaces and only 0 and 1000 labelled. The pointer is on the 4th mark after 0. What does it read?",
+  "expl": "Each space is 1000 \u00f7 5 = 200 g. 4 spaces = 800 g.",
+  "hint": "",
+  "diagram": "Scale with unlabelled marks",
+  "fmt": "Multiple choice",
+  "answer": "800 g",
+  "options": [
+   [
+    "4 g",
+    "counted the marks as 1 each"
+   ],
+   [
+    "40 g",
+    "assumed each mark is worth 10"
+   ],
+   [
+    "200 g",
+    "counted from the wrong end"
+   ],
+   [
+    "800 g",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0072",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A scale goes from 0 to 200 g, with 5 equal spaces and only 0 and 200 labelled. The pointer is on the 1st mark after 0. What does it read?",
+  "expl": "Each space is 200 \u00f7 5 = 40 g. 1 spaces = 40 g.",
+  "hint": "",
+  "diagram": "Scale with unlabelled marks",
+  "fmt": "Multiple choice",
+  "answer": "40 g",
+  "options": [
+   [
+    "1 g",
+    "counted the marks as 1 each"
+   ],
+   [
+    "10 g",
+    "assumed each mark is worth 10"
+   ],
+   [
+    "40 g",
+    ""
+   ],
+   [
+    "160 g",
+    "counted from the wrong end"
+   ]
+  ],
+  "id": "Y5-Q-0073",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "3.2 kg = how many g?",
+  "expl": "1 kg = 1000 g. 3.2 \u00d7 1000 = 3200 g.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3200 g",
+  "options": [
+   [
+    "32 g",
+    "removed the decimal point"
+   ],
+   [
+    "320 g",
+    "used the wrong conversion number"
+   ],
+   [
+    "3200 g",
+    ""
+   ],
+   [
+    "32000 g",
+    "multiplied by 10 too many"
+   ]
+  ],
+  "id": "Y5-Q-0074",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "1.5 kg = how many g?",
+  "expl": "1 kg = 1000 g. 1.5 \u00d7 1000 = 1500 g.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "1500 g",
+  "options": [
+   [
+    "15 g",
+    "removed the decimal point"
+   ],
+   [
+    "150 g",
+    "used the wrong conversion number"
+   ],
+   [
+    "1500 g",
+    ""
+   ],
+   [
+    "15000 g",
+    "multiplied by 10 too many"
+   ]
+  ],
+  "id": "Y5-Q-0075",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "2.5 kg = how many g?",
+  "expl": "1 kg = 1000 g. 2.5 \u00d7 1000 = 2500 g.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "2500 g",
+  "options": [
+   [
+    "25 g",
+    "removed the decimal point"
+   ],
+   [
+    "250 g",
+    "used the wrong conversion number"
+   ],
+   [
+    "2500 g",
+    ""
+   ],
+   [
+    "25000 g",
+    "multiplied by 10 too many"
+   ]
+  ],
+  "id": "Y5-Q-0076",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-03",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A equilateral triangle has sides of 11 cm. What is its perimeter?",
+  "expl": "3 equal sides: 3 \u00d7 11 = 33 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "33 cm",
+  "options": [
+   [
+    "14 cm",
+    "added instead of multiplying"
+   ],
+   [
+    "22 cm",
+    "missed one side"
+   ],
+   [
+    "33 cm",
+    ""
+   ],
+   [
+    "44 cm",
+    "assumed it has 4 sides"
+   ]
+  ],
+  "id": "Y5-Q-0077",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-03",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A rectangle is 6 cm long and 8 cm wide. What is its perimeter?",
+  "expl": "6 + 8 + 6 + 8 = 28 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "28 cm",
+  "options": [
+   [
+    "14 cm",
+    "added only two sides"
+   ],
+   [
+    "20 cm",
+    "missed one side"
+   ],
+   [
+    "28 cm",
+    ""
+   ],
+   [
+    "48 cm",
+    "found the area"
+   ]
+  ],
+  "id": "Y5-Q-0078",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-03",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A rectangle is 14 cm long and 3 cm wide. What is its perimeter?",
+  "expl": "14 + 3 + 14 + 3 = 34 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "34 cm",
+  "options": [
+   [
+    "17 cm",
+    "added only two sides"
+   ],
+   [
+    "31 cm",
+    "missed one side"
+   ],
+   [
+    "34 cm",
+    ""
+   ],
+   [
+    "42 cm",
+    "found the area"
+   ]
+  ],
+  "id": "Y5-Q-0079",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-03",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A rectangle is 13 cm long and 4 cm wide. What is its perimeter?",
+  "expl": "13 + 4 + 13 + 4 = 34 cm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "34 cm",
+  "options": [
+   [
+    "17 cm",
+    "added only two sides"
+   ],
+   [
+    "30 cm",
+    "missed one side"
+   ],
+   [
+    "34 cm",
+    ""
+   ],
+   [
+    "52 cm",
+    "found the area"
+   ]
+  ],
+  "id": "Y5-Q-0080",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A garden bed is 4 m long and 5 m wide. What is its area?",
+  "expl": "Area = length \u00d7 width = 4 \u00d7 5 = 20 m\u00b2.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "20 m\u00b2",
+  "options": [
+   [
+    "9 m\u00b2",
+    "added the length and width"
+   ],
+   [
+    "15 m\u00b2",
+    "missed a row"
+   ],
+   [
+    "18 m\u00b2",
+    "found the perimeter"
+   ],
+   [
+    "20 m\u00b2",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0081",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A garden bed is 12 m long and 7 m wide. What is its area?",
+  "expl": "Area = length \u00d7 width = 12 \u00d7 7 = 84 m\u00b2.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "84 m\u00b2",
+  "options": [
+   [
+    "19 m\u00b2",
+    "added the length and width"
+   ],
+   [
+    "38 m\u00b2",
+    "found the perimeter"
+   ],
+   [
+    "77 m\u00b2",
+    "missed a row"
+   ],
+   [
+    "84 m\u00b2",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0082",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-04",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A garden bed is 9 m long and 8 m wide. What is its area?",
+  "expl": "Area = length \u00d7 width = 9 \u00d7 8 = 72 m\u00b2.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "72 m\u00b2",
+  "options": [
+   [
+    "17 m\u00b2",
+    "added the length and width"
+   ],
+   [
+    "34 m\u00b2",
+    "found the perimeter"
+   ],
+   [
+    "64 m\u00b2",
+    "missed a row"
+   ],
+   [
+    "72 m\u00b2",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0083",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-05",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "An L-shaped garden is made from two rectangles joined along a side: one is 9 m by 5 m, the other is 2 m by 2 m. What is the total area in square metres?",
+  "expl": "9 \u00d7 5 = 45; 2 \u00d7 2 = 4; total 49 m\u00b2.",
+  "hint": "",
+  "diagram": "L-shape made of two labelled rectangles",
+  "fmt": "Typed answer",
+  "answer": "49",
+  "options": [],
+  "typed_wrong": "18 (added the side lengths); 45 (found only the bigger rectangle); 180 (multiplied all four numbers)",
+  "id": "Y5-Q-0084",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-05",
+  "diff": 5,
+  "steps": "Multi-step",
+  "text": "An L-shaped garden is made from two rectangles joined along a side: one is 9 m by 4 m, the other is 4 m by 2 m. What is the total area in square metres?",
+  "expl": "9 \u00d7 4 = 36; 4 \u00d7 2 = 8; total 44 m\u00b2.",
+  "hint": "",
+  "diagram": "L-shape made of two labelled rectangles",
+  "fmt": "Typed answer",
+  "answer": "44",
+  "options": [],
+  "typed_wrong": "19 (added the side lengths); 36 (found only the bigger rectangle); 288 (multiplied all four numbers)",
+  "id": "Y5-Q-0085",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A school concert starts at 12:30 pm and lasts 2 hours and 50 minutes. What time does it finish?",
+  "expl": "12:30 pm + 2 h = 2:30 pm. Then + 50 minutes = 3:20 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3:20 pm",
+  "options": [
+   [
+    "4:20 pm",
+    "added an extra hour"
+   ],
+   [
+    "3:30 pm",
+    "miscounted the minutes"
+   ],
+   [
+    "3:20 pm",
+    ""
+   ],
+   [
+    "2:20 pm",
+    "forgot the extra hour from the minutes"
+   ]
+  ],
+  "id": "Y5-Q-0086",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A school concert starts at 7:30 pm and lasts 2 hours and 40 minutes. What time does it finish?",
+  "expl": "7:30 pm + 2 h = 9:30 pm. Then + 40 minutes = 10:10 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "10:10 pm",
+  "options": [
+   [
+    "10:20 pm",
+    "miscounted the minutes"
+   ],
+   [
+    "11:10 pm",
+    "added an extra hour"
+   ],
+   [
+    "9:10 pm",
+    "forgot the extra hour from the minutes"
+   ],
+   [
+    "10:10 pm",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0087",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A bushwalk starts at 2:45 pm and lasts 2 hours and 15 minutes. What time does it finish?",
+  "expl": "2:45 pm + 2 h = 4:45 pm. Then + 15 minutes = 5:00 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "5:00 pm",
+  "options": [
+   [
+    "6:00 pm",
+    "added an extra hour"
+   ],
+   [
+    "5:00 pm",
+    ""
+   ],
+   [
+    "5:10 pm",
+    "miscounted the minutes"
+   ],
+   [
+    "4:00 pm",
+    "forgot the extra hour from the minutes"
+   ]
+  ],
+  "id": "Y5-Q-0088",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A school concert starts at 3:45 pm and lasts 2 hours and 50 minutes. What time does it finish?",
+  "expl": "3:45 pm + 2 h = 5:45 pm. Then + 50 minutes = 6:35 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "6:35 pm",
+  "options": [
+   [
+    "6:45 pm",
+    "miscounted the minutes"
+   ],
+   [
+    "5:35 pm",
+    "forgot the extra hour from the minutes"
+   ],
+   [
+    "6:35 pm",
+    ""
+   ],
+   [
+    "7:35 pm",
+    "added an extra hour"
+   ]
+  ],
+  "id": "Y5-Q-0089",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A school concert starts at 1:35 pm and lasts 1 hour and 35 minutes. What time does it finish?",
+  "expl": "1:35 pm + 1 h = 2:35 pm. Then + 35 minutes = 3:10 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3:10 pm",
+  "options": [
+   [
+    "3:20 pm",
+    "miscounted the minutes"
+   ],
+   [
+    "2:10 pm",
+    "forgot the extra hour from the minutes"
+   ],
+   [
+    "4:10 pm",
+    "added an extra hour"
+   ],
+   [
+    "3:10 pm",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0090",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-06",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A school concert starts at 12:50 pm and lasts 2 hours and 20 minutes. What time does it finish?",
+  "expl": "12:50 pm + 2 h = 2:50 pm. Then + 20 minutes = 3:10 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "3:10 pm",
+  "options": [
+   [
+    "3:10 pm",
+    ""
+   ],
+   [
+    "2:10 pm",
+    "forgot the extra hour from the minutes"
+   ],
+   [
+    "4:10 pm",
+    "added an extra hour"
+   ],
+   [
+    "3:20 pm",
+    "miscounted the minutes"
+   ]
+  ],
+  "id": "Y5-Q-0091",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A train leaves at 20:45 (24-hour time). What is this in 12-hour time?",
+  "expl": "Subtract 12 from hours after 12: 20 \u2212 12 = 8. So 8:45 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "8:45 pm",
+  "options": [
+   [
+    "20:45 pm",
+    "added pm without converting"
+   ],
+   [
+    "8:45 am",
+    "used am instead of pm"
+   ],
+   [
+    "10:45 pm",
+    "took away 10 instead of 12"
+   ],
+   [
+    "8:45 pm",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0092",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-07",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A train leaves at 23:15 (24-hour time). What is this in 12-hour time?",
+  "expl": "Subtract 12 from hours after 12: 23 \u2212 12 = 11. So 11:15 pm.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "11:15 pm",
+  "options": [
+   [
+    "13:15 pm",
+    "took away 10 instead of 12"
+   ],
+   [
+    "23:15 pm",
+    "added pm without converting"
+   ],
+   [
+    "11:15 am",
+    "used am instead of pm"
+   ],
+   [
+    "11:15 pm",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0093",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "An angle measures 120\u00b0. What type of angle is it?",
+  "expl": "Acute < 90\u00b0, right = 90\u00b0, obtuse between 90\u00b0 and 180\u00b0, straight = 180\u00b0. 120\u00b0 is obtuse.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "obtuse",
+  "options": [
+   [
+    "obtuse",
+    ""
+   ],
+   [
+    "right",
+    "thinks any angle near 90\u00b0 is right"
+   ],
+   [
+    "straight",
+    "confused straight with obtuse"
+   ],
+   [
+    "acute",
+    "thinks acute means large"
+   ]
+  ],
+  "id": "Y5-Q-0094",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-08",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "An angle measures 60\u00b0. What type of angle is it?",
+  "expl": "Acute < 90\u00b0, right = 90\u00b0, obtuse between 90\u00b0 and 180\u00b0, straight = 180\u00b0. 60\u00b0 is acute.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "acute",
+  "options": [
+   [
+    "acute",
+    ""
+   ],
+   [
+    "right",
+    "thinks any angle near 90\u00b0 is right"
+   ],
+   [
+    "straight",
+    "confused straight with obtuse"
+   ],
+   [
+    "obtuse",
+    "mixed up obtuse and acute"
+   ]
+  ],
+  "id": "Y5-Q-0095",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-M-09",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "Two angles sit side by side on a straight line. One angle is 32\u00b0. What is the other angle?",
+  "expl": "Angles on a straight line add to 180\u00b0. 180 \u2212 32 = 148\u00b0.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "148 \u00b0",
+  "options": [
+   [
+    "32 \u00b0",
+    "thinks the angles are equal"
+   ],
+   [
+    "58 \u00b0",
+    "used 90\u00b0 instead of 180\u00b0"
+   ],
+   [
+    "148 \u00b0",
+    ""
+   ],
+   [
+    "328 \u00b0",
+    "used 360\u00b0 instead of 180\u00b0"
+   ]
+  ],
+  "id": "Y5-Q-0096",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 2 cubes long, 2 cubes wide and 3 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 2 \u00d7 2 = 4 cubes. 3 layers: 12.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "12",
+  "options": [
+   [
+    "4",
+    "counted only the bottom layer"
+   ],
+   [
+    "7",
+    "added the dimensions"
+   ],
+   [
+    "11",
+    "counted only the cubes you can see"
+   ],
+   [
+    "12",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0097",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 2 cubes long, 3 cubes wide and 2 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 2 \u00d7 3 = 6 cubes. 2 layers: 12.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "12",
+  "options": [
+   [
+    "6",
+    "counted only the bottom layer"
+   ],
+   [
+    "7",
+    "added the dimensions"
+   ],
+   [
+    "11",
+    "counted only the cubes you can see"
+   ],
+   [
+    "12",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0098",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 4 cubes long, 3 cubes wide and 3 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 4 \u00d7 3 = 12 cubes. 3 layers: 36.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "36",
+  "options": [
+   [
+    "10",
+    "added the dimensions"
+   ],
+   [
+    "12",
+    "counted only the bottom layer"
+   ],
+   [
+    "34",
+    "counted only the cubes you can see"
+   ],
+   [
+    "36",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0099",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 4 cubes long, 3 cubes wide and 2 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 4 \u00d7 3 = 12 cubes. 2 layers: 24.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "24",
+  "options": [
+   [
+    "9",
+    "added the dimensions"
+   ],
+   [
+    "12",
+    "counted only the bottom layer"
+   ],
+   [
+    "22",
+    "counted only the cubes you can see"
+   ],
+   [
+    "24",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0100",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many vertices (corners) does a hexagonal pyramid have?",
+  "expl": "A hexagonal pyramid has 7 faces, 12 edges and 7 vertices.",
+  "hint": "",
+  "diagram": "Picture of a hexagonal pyramid",
+  "fmt": "Multiple choice",
+  "answer": "7",
+  "options": [
+   [
+    "6",
+    "missed a hidden one"
+   ],
+   [
+    "7",
+    ""
+   ],
+   [
+    "8",
+    "counted one twice"
+   ],
+   [
+    "12",
+    "counted edges instead"
+   ]
+  ],
+  "id": "Y5-Q-0101",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many vertices (corners) does a triangular pyramid have?",
+  "expl": "A triangular pyramid has 4 faces, 6 edges and 4 vertices.",
+  "hint": "",
+  "diagram": "Picture of a triangular pyramid",
+  "fmt": "Multiple choice",
+  "answer": "4",
+  "options": [
+   [
+    "3",
+    "missed a hidden one"
+   ],
+   [
+    "4",
+    ""
+   ],
+   [
+    "5",
+    "counted one twice"
+   ],
+   [
+    "6",
+    "counted edges instead"
+   ]
+  ],
+  "id": "Y5-Q-0102",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many edges does a cube have?",
+  "expl": "A cube has 6 faces, 12 edges and 8 vertices.",
+  "hint": "",
+  "diagram": "Picture of a cube",
+  "fmt": "Multiple choice",
+  "answer": "12",
+  "options": [
+   [
+    "6",
+    "counted faces instead"
+   ],
+   [
+    "8",
+    "counted vertices instead"
+   ],
+   [
+    "11",
+    "missed a hidden one"
+   ],
+   [
+    "12",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0103",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many vertices (corners) does a triangular prism have?",
+  "expl": "A triangular prism has 5 faces, 9 edges and 6 vertices.",
+  "hint": "",
+  "diagram": "Picture of a triangular prism",
+  "fmt": "Multiple choice",
+  "answer": "6",
+  "options": [
+   [
+    "5",
+    "counted faces instead"
+   ],
+   [
+    "6",
+    ""
+   ],
+   [
+    "7",
+    "counted one twice"
+   ],
+   [
+    "9",
+    "counted edges instead"
+   ]
+  ],
+  "id": "Y5-Q-0104",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 4 cubes long, 2 cubes wide and 3 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 4 \u00d7 2 = 8 cubes. 3 layers: 24.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "24",
+  "options": [
+   [
+    "8",
+    "counted only the bottom layer"
+   ],
+   [
+    "9",
+    "added the dimensions"
+   ],
+   [
+    "22",
+    "counted only the cubes you can see"
+   ],
+   [
+    "24",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0105",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many vertices (corners) does a pentagonal prism have?",
+  "expl": "A pentagonal prism has 7 faces, 15 edges and 10 vertices.",
+  "hint": "",
+  "diagram": "Picture of a pentagonal prism",
+  "fmt": "Multiple choice",
+  "answer": "10",
+  "options": [
+   [
+    "7",
+    "counted faces instead"
+   ],
+   [
+    "9",
+    "missed a hidden one"
+   ],
+   [
+    "10",
+    ""
+   ],
+   [
+    "15",
+    "counted edges instead"
+   ]
+  ],
+  "id": "Y5-Q-0106",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A solid rectangular stack of cubes is 4 cubes long, 4 cubes wide and 2 cubes high. How many cubes are in the stack?",
+  "expl": "Each layer has 4 \u00d7 4 = 16 cubes. 2 layers: 32.",
+  "hint": "",
+  "diagram": "Stack of cubes",
+  "fmt": "Multiple choice",
+  "answer": "32",
+  "options": [
+   [
+    "10",
+    "added the dimensions"
+   ],
+   [
+    "16",
+    "counted only the bottom layer"
+   ],
+   [
+    "28",
+    "counted only the cubes you can see"
+   ],
+   [
+    "32",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0107",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A net is made of 2 triangles and 3 rectangles. Which 3D object does it fold into?",
+  "expl": "Count the faces of each object: a triangular prism has exactly 2 triangles and 3 rectangles.",
+  "hint": "",
+  "diagram": "Net of a triangular prism",
+  "fmt": "Multiple choice",
+  "answer": "triangular prism",
+  "options": [
+   [
+    "triangular pyramid",
+    "matched only some of the faces"
+   ],
+   [
+    "triangular prism",
+    ""
+   ],
+   [
+    "cylinder",
+    "matched only some of the faces"
+   ],
+   [
+    "hexagonal prism",
+    "matched only some of the faces"
+   ]
+  ],
+  "id": "Y5-Q-0108",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A net is made of 2 triangles and 3 rectangles. Which 3D object does it fold into?",
+  "expl": "Count the faces of each object: a triangular prism has exactly 2 triangles and 3 rectangles.",
+  "hint": "",
+  "diagram": "Net of a triangular prism",
+  "fmt": "Multiple choice",
+  "answer": "triangular prism",
+  "options": [
+   [
+    "square pyramid",
+    "matched only some of the faces"
+   ],
+   [
+    "cylinder",
+    "matched only some of the faces"
+   ],
+   [
+    "triangular prism",
+    ""
+   ],
+   [
+    "triangular pyramid",
+    "matched only some of the faces"
+   ]
+  ],
+  "id": "Y5-Q-0109",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A net is made of 4 triangles. Which 3D object does it fold into?",
+  "expl": "Count the faces of each object: a triangular pyramid has exactly 4 triangles.",
+  "hint": "",
+  "diagram": "Net of a triangular pyramid",
+  "fmt": "Multiple choice",
+  "answer": "triangular pyramid",
+  "options": [
+   [
+    "square pyramid",
+    "matched only some of the faces"
+   ],
+   [
+    "triangular pyramid",
+    ""
+   ],
+   [
+    "cone",
+    "matched only some of the faces"
+   ],
+   [
+    "triangular prism",
+    "matched only some of the faces"
+   ]
+  ],
+  "id": "Y5-Q-0110",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A net is made of 2 hexagons and 6 rectangles. Which 3D object does it fold into?",
+  "expl": "Count the faces of each object: a hexagonal prism has exactly 2 hexagons and 6 rectangles.",
+  "hint": "",
+  "diagram": "Net of a hexagonal prism",
+  "fmt": "Multiple choice",
+  "answer": "hexagonal prism",
+  "options": [
+   [
+    "cube",
+    "matched only some of the faces"
+   ],
+   [
+    "hexagonal prism",
+    ""
+   ],
+   [
+    "cone",
+    "matched only some of the faces"
+   ],
+   [
+    "square pyramid",
+    "matched only some of the faces"
+   ]
+  ],
+  "id": "Y5-Q-0111",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A net is made of 2 hexagons and 6 rectangles. Which 3D object does it fold into?",
+  "expl": "Count the faces of each object: a hexagonal prism has exactly 2 hexagons and 6 rectangles.",
+  "hint": "",
+  "diagram": "Net of a hexagonal prism",
+  "fmt": "Multiple choice",
+  "answer": "hexagonal prism",
+  "options": [
+   [
+    "cone",
+    "matched only some of the faces"
+   ],
+   [
+    "hexagonal prism",
+    ""
+   ],
+   [
+    "cylinder",
+    "matched only some of the faces"
+   ],
+   [
+    "triangular pyramid",
+    "matched only some of the faces"
+   ]
+  ],
+  "id": "Y5-Q-0112",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The oval is at A1. The pool is 2 squares to the right and 1 square up from the oval. Where is the pool?",
+  "expl": "Move right 2 from A to C, then up 1 from row 1 to row 2: C2.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C2",
+  "options": [
+   [
+    "A2",
+    "forgot to move across"
+   ],
+   [
+    "B3",
+    "swapped across and up"
+   ],
+   [
+    "C2",
+    ""
+   ],
+   [
+    "C1",
+    "moved one square short"
+   ]
+  ],
+  "id": "Y5-Q-0113",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "Sam faces west. They make a quarter turn anticlockwise, then an eighth of a turn clockwise. Which direction are they facing now?",
+  "expl": "After a quarter turn anticlockwise: south. After an eighth of a turn clockwise: south-west.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "south-west",
+  "options": [
+   [
+    "north-east",
+    "turned the wrong way on the first turn"
+   ],
+   [
+    "south-east",
+    "turned the wrong way on the second turn"
+   ],
+   [
+    "south-west",
+    ""
+   ],
+   [
+    "south",
+    "forgot the second turn"
+   ]
+  ],
+  "id": "Y5-Q-0114",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The canteen is at A1. The pool is 1 square to the right and 1 square up from the canteen. Where is the pool?",
+  "expl": "Move right 1 from A to B, then up 1 from row 1 to row 2: B2.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "B2",
+  "options": [
+   [
+    "B2",
+    ""
+   ],
+   [
+    "B1",
+    "forgot to move up"
+   ],
+   [
+    "C2",
+    "moved one square too far across"
+   ],
+   [
+    "A2",
+    "forgot to move across"
+   ]
+  ],
+  "id": "Y5-Q-0115",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "Finn faces west. They make a quarter turn anticlockwise, then an eighth of a turn clockwise. Which direction are they facing now?",
+  "expl": "After a quarter turn anticlockwise: south. After an eighth of a turn clockwise: south-west.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "south-west",
+  "options": [
+   [
+    "south-east",
+    "turned the wrong way on the second turn"
+   ],
+   [
+    "south-west",
+    ""
+   ],
+   [
+    "north-east",
+    "turned the wrong way on the first turn"
+   ],
+   [
+    "south",
+    "forgot the second turn"
+   ]
+  ],
+  "id": "Y5-Q-0116",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The office is at B2. The library is 1 square to the right and 2 squares up from the office. Where is the library?",
+  "expl": "Move right 1 from B to C, then up 2 from row 2 to row 4: C4.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C4",
+  "options": [
+   [
+    "B4",
+    "forgot to move across"
+   ],
+   [
+    "C4",
+    ""
+   ],
+   [
+    "D3",
+    "swapped across and up"
+   ],
+   [
+    "C3",
+    "moved one square short"
+   ]
+  ],
+  "id": "Y5-Q-0117",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The pool is at B2. The canteen is 1 square to the right and 2 squares up from the pool. Where is the canteen?",
+  "expl": "Move right 1 from B to C, then up 2 from row 2 to row 4: C4.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "C4",
+  "options": [
+   [
+    "C4",
+    ""
+   ],
+   [
+    "C3",
+    "moved one square short"
+   ],
+   [
+    "D3",
+    "swapped across and up"
+   ],
+   [
+    "B4",
+    "forgot to move across"
+   ]
+  ],
+  "id": "Y5-Q-0118",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "Tahlia faces south. They make a quarter turn clockwise, then an eighth of a turn clockwise. Which direction are they facing now?",
+  "expl": "After a quarter turn clockwise: west. After an eighth of a turn clockwise: north-west.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "north-west",
+  "options": [
+   [
+    "west",
+    "forgot the second turn"
+   ],
+   [
+    "south-west",
+    "turned the wrong way on the second turn"
+   ],
+   [
+    "north-west",
+    ""
+   ],
+   [
+    "south-east",
+    "turned the wrong way on the first turn"
+   ]
+  ],
+  "id": "Y5-Q-0119",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-03",
+  "diff": 3,
+  "steps": "Multi-step",
+  "text": "On a map grid, columns are labelled A to E (left to right) and rows 1 to 5 (bottom to top). The pool is at B2. The garden is 2 squares to the right and 2 squares up from the pool. Where is the garden?",
+  "expl": "Move right 2 from B to D, then up 2 from row 2 to row 4: D4.",
+  "hint": "",
+  "diagram": "5 \u00d7 5 map grid with labelled columns and rows",
+  "fmt": "Multiple choice",
+  "answer": "D4",
+  "options": [
+   [
+    "D3",
+    "moved one square short"
+   ],
+   [
+    "D4",
+    ""
+   ],
+   [
+    "B4",
+    "forgot to move across"
+   ],
+   [
+    "D2",
+    "forgot to move up"
+   ]
+  ],
+  "id": "Y5-Q-0120",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a equilateral triangle have?",
+  "expl": "A equilateral triangle has 3 lines of symmetry.",
+  "hint": "",
+  "diagram": "A equilateral triangle",
+  "fmt": "Multiple choice",
+  "answer": "3",
+  "options": [
+   [
+    "2",
+    "missed a line"
+   ],
+   [
+    "3",
+    ""
+   ],
+   [
+    "4",
+    "counted one too many"
+   ],
+   [
+    "6",
+    "counted each line twice"
+   ]
+  ],
+  "id": "Y5-Q-0121",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a isosceles triangle have?",
+  "expl": "A isosceles triangle has 1 line of symmetry.",
+  "hint": "",
+  "diagram": "A isosceles triangle",
+  "fmt": "Multiple choice",
+  "answer": "1",
+  "options": [
+   [
+    "0",
+    "missed a line"
+   ],
+   [
+    "1",
+    ""
+   ],
+   [
+    "2",
+    "counted each line twice"
+   ],
+   [
+    "4",
+    "assumed four lines"
+   ]
+  ],
+  "id": "Y5-Q-0122",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a rhombus (not a square) have?",
+  "expl": "A rhombus (not a square) has 2 lines of symmetry.",
+  "hint": "",
+  "diagram": "A rhombus (not a square)",
+  "fmt": "Multiple choice",
+  "answer": "2",
+  "options": [
+   [
+    "1",
+    "missed a line"
+   ],
+   [
+    "2",
+    ""
+   ],
+   [
+    "3",
+    "counted one too many"
+   ],
+   [
+    "4",
+    "counted diagonals that are not mirror lines"
+   ]
+  ],
+  "id": "Y5-Q-0123",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a square have?",
+  "expl": "A square has 4 lines of symmetry.",
+  "hint": "",
+  "diagram": "A square",
+  "fmt": "Multiple choice",
+  "answer": "4",
+  "options": [
+   [
+    "3",
+    "missed a line"
+   ],
+   [
+    "4",
+    ""
+   ],
+   [
+    "5",
+    "counted one too many"
+   ],
+   [
+    "8",
+    "counted each line twice"
+   ]
+  ],
+  "id": "Y5-Q-0124",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-04",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "How many lines of symmetry does a regular pentagon have?",
+  "expl": "A regular pentagon has 5 lines of symmetry.",
+  "hint": "",
+  "diagram": "A regular pentagon",
+  "fmt": "Multiple choice",
+  "answer": "5",
+  "options": [
+   [
+    "4",
+    "missed a line"
+   ],
+   [
+    "5",
+    ""
+   ],
+   [
+    "6",
+    "counted one too many"
+   ],
+   [
+    "10",
+    "counted each line twice"
+   ]
+  ],
+  "id": "Y5-Q-0125",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter b is flipped over a horizontal mirror line (top to bottom). Which letter does it look like now?",
+  "expl": "After being flipped over a horizontal mirror line (top to bottom), b looks like p.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "p",
+  "options": [
+   [
+    "b",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "q",
+    "turned it instead of flipping"
+   ],
+   [
+    "d",
+    "flipped left to right instead"
+   ],
+   [
+    "p",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0126",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter b is turned a half turn. Which letter does it look like now?",
+  "expl": "After being turned a half turn, b looks like q.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "q",
+  "options": [
+   [
+    "q",
+    ""
+   ],
+   [
+    "p",
+    "flipped top to bottom instead"
+   ],
+   [
+    "b",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "d",
+    "flipped left to right instead"
+   ]
+  ],
+  "id": "Y5-Q-0127",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter d is turned a half turn. Which letter does it look like now?",
+  "expl": "After being turned a half turn, d looks like p.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "p",
+  "options": [
+   [
+    "q",
+    "flipped top to bottom instead"
+   ],
+   [
+    "d",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "b",
+    "flipped left to right instead"
+   ],
+   [
+    "p",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0128",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter b is flipped over a vertical mirror line (left to right). Which letter does it look like now?",
+  "expl": "After being flipped over a vertical mirror line (left to right), b looks like d.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "d",
+  "options": [
+   [
+    "b",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "q",
+    "turned it instead of flipping"
+   ],
+   [
+    "p",
+    "flipped top to bottom instead"
+   ],
+   [
+    "d",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0129",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter p is flipped over a vertical mirror line (left to right). Which letter does it look like now?",
+  "expl": "After being flipped over a vertical mirror line (left to right), p looks like q.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "q",
+  "options": [
+   [
+    "b",
+    "flipped top to bottom instead"
+   ],
+   [
+    "d",
+    "turned it instead of flipping"
+   ],
+   [
+    "p",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "q",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0130",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-S-05",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "The lowercase letter q is flipped over a horizontal mirror line (top to bottom). Which letter does it look like now?",
+  "expl": "After being flipped over a horizontal mirror line (top to bottom), q looks like d.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "d",
+  "options": [
+   [
+    "b",
+    "turned it instead of flipping"
+   ],
+   [
+    "p",
+    "flipped left to right instead"
+   ],
+   [
+    "q",
+    "thinks it stays the same (a slide)"
+   ],
+   [
+    "d",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0131",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "On a column graph of cricket runs, each gridline is worth 5 runs. The Tigers' column reaches the 6th gridline. How many runs did the Tigers score?",
+  "expl": "6 gridlines \u00d7 5 = 30 runs.",
+  "hint": "",
+  "diagram": "Column graph with scale",
+  "fmt": "Multiple choice",
+  "answer": "30",
+  "options": [
+   [
+    "6",
+    "counted gridlines and ignored the scale"
+   ],
+   [
+    "11",
+    "added instead of multiplying"
+   ],
+   [
+    "25",
+    "miscounted one gridline"
+   ],
+   [
+    "30",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0132",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Bremer\u2013Ashby 43 km; Bremer\u2013Dunmore 44 km; Bremer\u2013Cole 32 km; Ashby\u2013Dunmore 28 km; Ashby\u2013Cole 47 km; Dunmore\u2013Cole 12 km. How far is it from Dunmore to Ashby?",
+  "expl": "The distance between two towns is the same both ways: 28 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "28 km",
+  "options": [
+   [
+    "28 km",
+    ""
+   ],
+   [
+    "47 km",
+    "read the wrong row"
+   ],
+   [
+    "75 km",
+    "added two distances"
+   ],
+   [
+    "119 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0133",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Cole\u2013Dunmore 40 km; Cole\u2013Ashby 20 km; Cole\u2013Bremer 23 km; Dunmore\u2013Ashby 38 km; Dunmore\u2013Bremer 34 km; Ashby\u2013Bremer 44 km. How far is it from Ashby to Cole?",
+  "expl": "The distance between two towns is the same both ways: 20 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "20 km",
+  "options": [
+   [
+    "20 km",
+    ""
+   ],
+   [
+    "38 km",
+    "read the wrong row"
+   ],
+   [
+    "58 km",
+    "added two distances"
+   ],
+   [
+    "83 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0134",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Bremer\u2013Cole 37 km; Bremer\u2013Ashby 13 km; Bremer\u2013Elton 17 km; Cole\u2013Ashby 43 km; Cole\u2013Elton 26 km; Ashby\u2013Elton 27 km. How far is it from Elton to Bremer?",
+  "expl": "The distance between two towns is the same both ways: 17 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "17 km",
+  "options": [
+   [
+    "17 km",
+    ""
+   ],
+   [
+    "27 km",
+    "read the wrong row"
+   ],
+   [
+    "44 km",
+    "added two distances"
+   ],
+   [
+    "67 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0135",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Elton\u2013Dunmore 15 km; Elton\u2013Ashby 46 km; Elton\u2013Cole 35 km; Dunmore\u2013Ashby 35 km; Dunmore\u2013Cole 37 km; Ashby\u2013Cole 20 km. How far is it from Ashby to Elton?",
+  "expl": "The distance between two towns is the same both ways: 46 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "46 km",
+  "options": [
+   [
+    "35 km",
+    "read the wrong row"
+   ],
+   [
+    "46 km",
+    ""
+   ],
+   [
+    "81 km",
+    "added two distances"
+   ],
+   [
+    "96 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0136",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Bremer\u2013Ashby 34 km; Bremer\u2013Dunmore 29 km; Bremer\u2013Cole 47 km; Ashby\u2013Dunmore 14 km; Ashby\u2013Cole 27 km; Dunmore\u2013Cole 21 km. How far is it from Cole to Dunmore?",
+  "expl": "The distance between two towns is the same both ways: 21 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "21 km",
+  "options": [
+   [
+    "21 km",
+    ""
+   ],
+   [
+    "34 km",
+    "read the wrong row"
+   ],
+   [
+    "55 km",
+    "added two distances"
+   ],
+   [
+    "110 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0137",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "On a column graph of cricket runs, each gridline is worth 20 runs. The Hawks' column reaches the 7th gridline. How many runs did the Hawks score?",
+  "expl": "7 gridlines \u00d7 20 = 140 runs.",
+  "hint": "",
+  "diagram": "Column graph with scale",
+  "fmt": "Multiple choice",
+  "answer": "140",
+  "options": [
+   [
+    "7",
+    "counted gridlines and ignored the scale"
+   ],
+   [
+    "27",
+    "added instead of multiplying"
+   ],
+   [
+    "120",
+    "miscounted one gridline"
+   ],
+   [
+    "140",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0138",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Ashby\u2013Bremer 13 km; Ashby\u2013Dunmore 33 km; Ashby\u2013Elton 35 km; Bremer\u2013Dunmore 21 km; Bremer\u2013Elton 25 km; Dunmore\u2013Elton 47 km. How far is it from Bremer to Ashby?",
+  "expl": "The distance between two towns is the same both ways: 13 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "13 km",
+  "options": [
+   [
+    "13 km",
+    ""
+   ],
+   [
+    "21 km",
+    "read the wrong row"
+   ],
+   [
+    "34 km",
+    "added two distances"
+   ],
+   [
+    "81 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0139",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "On a column graph of cricket runs, each gridline is worth 5 runs. The Possums' column reaches the 7th gridline. How many runs did the Possums score?",
+  "expl": "7 gridlines \u00d7 5 = 35 runs.",
+  "hint": "",
+  "diagram": "Column graph with scale",
+  "fmt": "Multiple choice",
+  "answer": "35",
+  "options": [
+   [
+    "7",
+    "counted gridlines and ignored the scale"
+   ],
+   [
+    "12",
+    "added instead of multiplying"
+   ],
+   [
+    "30",
+    "miscounted one gridline"
+   ],
+   [
+    "35",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0140",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "On a column graph of cricket runs, each gridline is worth 20 runs. The Hawks' column reaches the 8th gridline. How many runs did the Hawks score?",
+  "expl": "8 gridlines \u00d7 20 = 160 runs.",
+  "hint": "",
+  "diagram": "Column graph with scale",
+  "fmt": "Multiple choice",
+  "answer": "160",
+  "options": [
+   [
+    "8",
+    "counted gridlines and ignored the scale"
+   ],
+   [
+    "28",
+    "added instead of multiplying"
+   ],
+   [
+    "140",
+    "miscounted one gridline"
+   ],
+   [
+    "160",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0141",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A distance table shows: Elton\u2013Bremer 27 km; Elton\u2013Cole 37 km; Elton\u2013Dunmore 48 km; Bremer\u2013Cole 22 km; Bremer\u2013Dunmore 45 km; Cole\u2013Dunmore 17 km. How far is it from Dunmore to Elton?",
+  "expl": "The distance between two towns is the same both ways: 48 km.",
+  "hint": "",
+  "diagram": "Distance table",
+  "fmt": "Multiple choice",
+  "answer": "48 km",
+  "options": [
+   [
+    "17 km",
+    "read the wrong row"
+   ],
+   [
+    "48 km",
+    ""
+   ],
+   [
+    "65 km",
+    "added two distances"
+   ],
+   [
+    "112 km",
+    "added a whole row"
+   ]
+  ],
+  "id": "Y5-Q-0142",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which display is best for showing how many students chose each sport?",
+  "expl": "A column graph suits this kind of data best.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "column graph",
+  "options": [
+   [
+    "line graph",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "pie chart",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "list of names",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "column graph",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0143",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-02",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "Which display is best for showing how the temperature changed during one day?",
+  "expl": "A line graph suits this kind of data best.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "line graph",
+  "options": [
+   [
+    "pie chart",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "column graph",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "list of names",
+    "did not match the display to the kind of data"
+   ],
+   [
+    "line graph",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0144",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-03",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A line graph shows the temperature: 9 am: 25\u00b0C; 10 am: 15\u00b0C; 11 am: 18\u00b0C; 12 pm: 19\u00b0C; 1 pm: 14\u00b0C. Between which two times did the temperature rise the most?",
+  "expl": "The rises are -10, 3, 1, -5. The biggest rise is 3\u00b0C, from 10 am to 11 am.",
+  "hint": "",
+  "diagram": "Line graph of temperature over time",
+  "fmt": "Multiple choice",
+  "answer": "10 am to 11 am",
+  "options": [
+   [
+    "12 pm to 1 pm",
+    "picked a fall"
+   ],
+   [
+    "11 am to 12 pm",
+    "picked a smaller rise"
+   ],
+   [
+    "9 am to 10 am",
+    "picked a fall"
+   ],
+   [
+    "10 am to 11 am",
+    ""
+   ]
+  ],
+  "id": "Y5-Q-0145",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-D-03",
+  "diff": 4,
+  "steps": "One-step",
+  "text": "A line graph shows the temperature: 9 am: 10\u00b0C; 10 am: 16\u00b0C; 11 am: 15\u00b0C; 12 pm: 13\u00b0C; 1 pm: 29\u00b0C. Between which two times did the temperature rise the most?",
+  "expl": "The rises are 6, -1, -2, 16. The biggest rise is 16\u00b0C, from 12 pm to 1 pm.",
+  "hint": "",
+  "diagram": "Line graph of temperature over time",
+  "fmt": "Multiple choice",
+  "answer": "12 pm to 1 pm",
+  "options": [
+   [
+    "12 pm to 1 pm",
+    ""
+   ],
+   [
+    "9 am to 10 am",
+    "picked a smaller rise"
+   ],
+   [
+    "10 am to 11 am",
+    "picked a fall"
+   ],
+   [
+    "11 am to 12 pm",
+    "picked a fall"
+   ]
+  ],
+  "id": "Y5-Q-0146",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A spinner has 12 equal sections: 3 red, 4 blue, 1 green, 4 yellow. Which colour is it most likely to land on?",
+  "expl": "Blue has the most sections (4 of 12), so it is most likely.",
+  "hint": "",
+  "diagram": "Spinner with 12 coloured sections",
+  "fmt": "Multiple choice",
+  "answer": "blue",
+  "options": [
+   [
+    "all colours are equally likely",
+    "thinks every colour has the same chance"
+   ],
+   [
+    "green",
+    "picked the colour with the fewest sections"
+   ],
+   [
+    "blue",
+    ""
+   ],
+   [
+    "yellow",
+    "picked a colour with fewer sections"
+   ]
+  ],
+  "id": "Y5-Q-0147",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A spinner has 12 equal sections: 1 red, 8 blue, 1 green, 2 yellow. Which colour is it most likely to land on?",
+  "expl": "Blue has the most sections (8 of 12), so it is most likely.",
+  "hint": "",
+  "diagram": "Spinner with 12 coloured sections",
+  "fmt": "Multiple choice",
+  "answer": "blue",
+  "options": [
+   [
+    "all colours are equally likely",
+    "thinks every colour has the same chance"
+   ],
+   [
+    "yellow",
+    "picked a colour with fewer sections"
+   ],
+   [
+    "blue",
+    ""
+   ],
+   [
+    "green",
+    "picked the colour with the fewest sections"
+   ]
+  ],
+  "id": "Y5-Q-0148",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-P-01",
+  "diff": 3,
+  "steps": "One-step",
+  "text": "A normal dice is rolled. Which is most likely?",
+  "expl": "Even numbers: 2, 4, 6 = 3 outcomes out of 6. Greater than 5: only 6. A 1 or 2: 2 outcomes.",
+  "hint": "",
+  "diagram": "",
+  "fmt": "Multiple choice",
+  "answer": "rolling an even number",
+  "options": [
+   [
+    "rolling a 6",
+    "thinks 6 is special"
+   ],
+   [
+    "rolling an even number",
+    ""
+   ],
+   [
+    "rolling a 1 or a 2",
+    "did not count the outcomes"
+   ],
+   [
+    "rolling a number greater than 5",
+    "did not count the outcomes"
+   ]
+  ],
+  "id": "Y5-Q-0149",
+  "year": "5"
+ },
+ {
+  "skill": "Y5-P-01",
+  "diff": 2,
+  "steps": "One-step",
+  "text": "A spinner has 12 equal sections: 3 red, 6 blue, 1 green, 2 yellow. Which colour is it most likely to land on?",
+  "expl": "Blue has the most sections (6 of 12), so it is most likely.",
+  "hint": "",
+  "diagram": "Spinner with 12 coloured sections",
+  "fmt": "Multiple choice",
+  "answer": "blue",
+  "options": [
+   [
+    "green",
+    "picked the colour with the fewest sections"
+   ],
+   [
+    "yellow",
+    "picked a colour with fewer sections"
+   ],
+   [
+    "blue",
+    ""
+   ],
+   [
+    "all colours are equally likely",
+    "thinks every colour has the same chance"
+   ]
+  ],
+  "id": "Y5-Q-0150",
+  "year": "5"
+ }
+]
