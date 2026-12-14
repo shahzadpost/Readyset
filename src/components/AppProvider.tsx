@@ -93,7 +93,14 @@ function DataProvider({
       })
       .catch((e) => {
         console.error(e);
-        setError('Something went wrong while loading. Please reload the page.');
+        const m = e?.message || String(e);
+        setError(
+          /permission denied/i.test(m)
+            ? `The database isn't fully set up yet (${m}). Run the latest supabase/schema.sql in Supabase's SQL Editor, then reload this page.`
+            : /relation .* does not exist|could not find the table/i.test(m)
+              ? `The database tables are missing (${m}). Run supabase/schema.sql in Supabase's SQL Editor, then reload this page.`
+              : `Something went wrong while loading: ${m}`,
+        );
       });
     // Send any unsaved answers when the tab is hidden or closed.
     const onHide = () => void store.flush();
@@ -134,7 +141,23 @@ function DataProvider({
     await storeRef.current?.flush();
   }, []);
 
-  if (error) return <p className="loading">{error}</p>;
+  if (error)
+    return (
+      <section className="wrap" style={{ padding: '40px 0', maxWidth: 640 }}>
+        <h1>ReadySet couldn&apos;t load</h1>
+        <p className="fbk no">{error}</p>
+        <div className="actions">
+          <button className="btn yl" onClick={() => window.location.reload()}>
+            Try again
+          </button>
+          {email && (
+            <button className="btn alt" onClick={() => supabase().auth.signOut()}>
+              Sign out
+            </button>
+          )}
+        </div>
+      </section>
+    );
   if (!bank || !stateRef.current) return <p className="loading">Loading ReadySet…</p>;
 
   const state = stateRef.current;

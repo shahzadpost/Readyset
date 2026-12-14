@@ -28,9 +28,23 @@ function SetupProblem({ problem }: { problem: string }) {
   );
 }
 
+/** Reads an error Supabase put in the address after an email link, e.g. #error_code=otp_expired */
+function linkErrorFromUrl(): string {
+  if (typeof window === 'undefined') return '';
+  const p = new URLSearchParams(window.location.hash.slice(1) || window.location.search.slice(1));
+  const code = p.get('error_code') || p.get('error');
+  if (!code) return '';
+  // Tidy the address so a reload doesn't show the message again.
+  history.replaceState(null, '', window.location.pathname);
+  if (code === 'otp_expired')
+    return 'That email link has expired or was already used. If you already confirmed your email, just sign in below. Otherwise, use "Send the confirmation email again".';
+  return p.get('error_description')?.replace(/\+/g, ' ') || 'That email link did not work. Please try again.';
+}
+
 function AuthGateInner({ children }: { children: (user: User) => React.ReactNode }) {
   const [user, setUser] = useState<User | null | undefined>(undefined);
   const [mode, setMode] = useState<Mode>('signin');
+  const [linkError] = useState(linkErrorFromUrl);
 
   useEffect(() => {
     const sb = supabase();
@@ -44,15 +58,16 @@ function AuthGateInner({ children }: { children: (user: User) => React.ReactNode
 
   if (user === undefined) return <p className="loading">Loading ReadySet…</p>;
   if (user && mode !== 'recovery') return <>{children(user)}</>;
-  return <AuthScreen mode={mode} setMode={setMode} />;
+  return <AuthScreen mode={mode} setMode={setMode} linkError={linkError} />;
 }
 
-function AuthScreen({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void }) {
+function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mode) => void; linkError: string }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [agree, setAgree] = useState(false);
   const [msg, setMsg] = useState('');
-  const [err, setErr] = useState('');
+  const [err, setErr] = useState(linkError);
+  const [showResend, setShowResend] = useState(!!linkError);
   const [busy, setBusy] = useState(false);
 
   const run = async (fn: () => Promise<void>) => {
@@ -68,6 +83,18 @@ function AuthScreen({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void 
     }
   };
 
+  const resend = () =>
+    run(async () => {
+      if (!email) throw new Error('Type your email address above first.');
+      const { error } = await supabase().auth.resend({
+        type: 'signup',
+        email,
+        options: { emailRedirectTo: window.location.origin },
+      });
+      if (error) throw error;
+      setMsg(`We've sent a new confirmation email to ${email}. Click the link in it once.`);
+    });
+
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     const sb = supabase();
@@ -75,7 +102,10 @@ function AuthScreen({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void 
     if (mode === 'signin')
       run(async () => {
         const { error } = await sb.auth.signInWithPassword({ email, password });
-        if (error) throw error;
+        if (error) {
+          if (/email not confirmed/i.test(error.message)) setShowResend(true);
+          throw error;
+        }
       });
     if (mode === 'signup')
       run(async () => {
@@ -184,6 +214,11 @@ function AuthScreen({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void 
                 <button className="btn yl" type="submit" disabled={busy}>
                   {busy ? 'Please wait…' : mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Send reset link' : mode === 'recovery' ? 'Save new password' : 'Sign in'}
                 </button>
+                {showResend && mode === 'signin' && (
+                  <button className="btn alt" type="button" disabled={busy} onClick={resend}>
+                    Send the confirmation email again
+                  </button>
+                )}
               </div>
             </form>
             <p style={{ marginTop: 16 }}>

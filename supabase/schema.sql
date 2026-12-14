@@ -61,6 +61,15 @@ create table if not exists public.admin (
   user_id uuid primary key references auth.users on delete cascade
 );
 
+-- Let signed-in parents use these tables through the website (row level security
+-- below still limits each parent to their own rows). Newer Supabase projects
+-- no longer grant this automatically.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.parent, public.child, public.consent, public.attempt, public.settings to authenticated;
+grant select on public.admin to authenticated;
+grant select on public.settings to anon;
+grant usage, select on all sequences in schema public to authenticated;
+
 alter table public.parent enable row level security;
 alter table public.child enable row level security;
 alter table public.consent enable row level security;
