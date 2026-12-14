@@ -3,12 +3,32 @@ import Link from 'next/link';
 import type { User } from '@supabase/supabase-js';
 import { useEffect, useState } from 'react';
 import { PRIVACY_NOTICE_VERSION } from '@/lib/config';
-import { supabase } from '@/lib/store/supabase';
+import { supabase, supabaseConfigProblem } from '@/lib/store/supabase';
 
 type Mode = 'signin' | 'signup' | 'forgot' | 'recovery';
 
 /** Shows the parent sign-in screens until someone is signed in, then renders the app for that parent. */
 export function AuthGate({ children }: { children: (user: User) => React.ReactNode }) {
+  const problem = supabaseConfigProblem();
+  if (problem) return <SetupProblem problem={problem} />;
+  return <AuthGateInner>{children}</AuthGateInner>;
+}
+
+function SetupProblem({ problem }: { problem: string }) {
+  return (
+    <section className="wrap" style={{ padding: '40px 0', maxWidth: 640 }}>
+      <h1>ReadySet isn&apos;t connected yet</h1>
+      <p>The site can&apos;t reach its database because of a setting in Vercel:</p>
+      <p className="fbk no">{problem}</p>
+      <p>
+        In Vercel, open the project, then Settings, then Environment Variables. Fix the value (copy it again from
+        Supabase), save, then redeploy.
+      </p>
+    </section>
+  );
+}
+
+function AuthGateInner({ children }: { children: (user: User) => React.ReactNode }) {
   const [user, setUser] = useState<User | null | undefined>(undefined);
   const [mode, setMode] = useState<Mode>('signin');
 

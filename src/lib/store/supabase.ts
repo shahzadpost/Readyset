@@ -7,14 +7,44 @@ import { isTest, type AppState, type Attempt, type Child } from '../types';
 import type { DataStore } from './index';
 import { emptyState } from './local';
 
-const URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const clean = (v?: string) => (v ?? '').trim().replace(/^['"]|['"]$/g, '').trim();
 
-export const supabaseConfigured = () => Boolean(URL && KEY);
+/**
+ * Accepts the Project URL as pasted from Supabase, and forgives common slips:
+ * missing https://, a trailing slash or /rest/v1, or just the project id.
+ */
+export function normaliseSupabaseUrl(raw?: string): string {
+  let u = clean(raw);
+  if (!u) return '';
+  if (/^[a-z0-9]{20}$/.test(u)) u = `${u}.supabase.co`; // project id only
+  const dash = u.match(/supabase\.com\/dashboard\/project\/([a-z0-9]{20})/); // dashboard link
+  if (dash) u = `${dash[1]}.supabase.co`;
+  if (!/^https?:\/\//i.test(u)) u = `https://${u}`;
+  return u.replace(/\/(rest|auth)\/v1.*$/i, '').replace(/\/+$/, '');
+}
+
+const SUPABASE_URL = normaliseSupabaseUrl(process.env.NEXT_PUBLIC_SUPABASE_URL);
+const SUPABASE_KEY = clean(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+
+export const supabaseConfigured = () => Boolean(SUPABASE_URL || SUPABASE_KEY);
+
+/** A plain-words problem with the two Vercel settings, or '' if they look fine. */
+export function supabaseConfigProblem(): string {
+  if (!SUPABASE_URL) return 'NEXT_PUBLIC_SUPABASE_URL is empty.';
+  if (!SUPABASE_KEY) return 'NEXT_PUBLIC_SUPABASE_ANON_KEY is empty.';
+  try {
+    new globalThis.URL(SUPABASE_URL);
+  } catch {
+    return `NEXT_PUBLIC_SUPABASE_URL is not a web address (it is "${SUPABASE_URL}").`;
+  }
+  if (/^sb_secret_/.test(SUPABASE_KEY) || /service_role/.test(SUPABASE_KEY))
+    return 'NEXT_PUBLIC_SUPABASE_ANON_KEY is the secret key. Use the publishable (anon) key instead.';
+  return '';
+}
 
 let client: SupabaseClient | null = null;
 export function supabase(): SupabaseClient {
-  if (!client) client = createClient(URL!, KEY!, { auth: { persistSession: true, autoRefreshToken: true } });
+  if (!client) client = createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: true, autoRefreshToken: true } });
   return client;
 }
 
