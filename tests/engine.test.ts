@@ -119,3 +119,36 @@ describe('practice and skills', () => {
     expect(skillMap(state, bank, child)[q.sk].status).toBe('n');
   });
 });
+
+import { answerText, hasAnswer, isRight as isRightFmt } from '../src/lib/engine/scoring';
+import { DEMO_QUESTIONS } from '../src/lib/demo';
+import { splitStem } from '../src/components/player/PlayerView';
+
+describe('new answer types', () => {
+  const by = Object.fromEntries(DEMO_QUESTIONS.map((x) => [x.id, x]));
+  it('pick two ignores the order picked', () => {
+    expect(isRightFmt(by['DEMO-3'], '2 × 6|3 × 4')).toBe(true);
+    expect(isRightFmt(by['DEMO-3'], '3 × 4')).toBe(false);
+  });
+  it('table grid needs every row right', () => {
+    expect(isRightFmt(by['DEMO-4'], '1|0|1')).toBe(true);
+    expect(isRightFmt(by['DEMO-4'], '1|0|')).toBe(false);
+    expect(answerText(by['DEMO-4'], '1|0|1')).toBe('14: Even; 9: Odd; 30: Even');
+  });
+  it('order and match compare position by position', () => {
+    expect(isRightFmt(by['DEMO-5'], '35|53|305|350')).toBe(true);
+    expect(isRightFmt(by['DEMO-5'], '53|35|305|350')).toBe(false);
+    expect(isRightFmt(by['DEMO-6'], 'kilograms|centimetres|litres')).toBe(true);
+  });
+  it('a part-filled answer counts as answered', () => {
+    expect(hasAnswer('||')).toBe(false);
+    expect(hasAnswer('|0|')).toBe(true);
+  });
+  it('every demo answer is right against itself', () => {
+    for (const q of DEMO_QUESTIONS) expect(isRightFmt(q, q.a)).toBe(true);
+  });
+  it('splits the lead-in from the question', () => {
+    expect(splitStem('Mia has 3 bags. How many?')).toEqual([['Mia has 3 bags.'], 'How many?']);
+    expect(splitStem('It costs $3.60 now.')).toEqual([[], 'It costs $3.60 now.']);
+  });
+});

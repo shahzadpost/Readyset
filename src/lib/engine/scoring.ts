@@ -10,8 +10,24 @@ const norm = (s: unknown) =>
     .toLowerCase()
     .replace(/[\s,$]/g, '');
 
+/** Formats whose answer is several parts joined with "|" */
+export const MULTI_PART = ['multi', 'grid', 'order', 'match'];
+export const parts = (v: string | undefined | null) => (v ? String(v).split('|') : []);
+
+/** True when the child has given any answer (a part-filled table or order counts) */
+export const hasAnswer = (v: string | undefined | null) => !!v && v.replace(/\|/g, '').trim() !== '';
+
 export function isRight(q: Question, v: string | undefined | null): boolean {
   if (v == null || v === '') return false;
+  if (MULTI_PART.includes(q.fmt)) {
+    const got = parts(v).map(norm),
+      want = parts(q.a).map(norm);
+    if (q.fmt === 'multi') {
+      got.sort();
+      want.sort();
+    }
+    return got.length === want.length && got.every((x, i) => x === want[i]);
+  }
   if (norm(v) === norm(q.a)) return true;
   const n = parseFloat(String(q.a).replace(/[,$]/g, ''));
   if (q.fmt === 'typed' && !isNaN(n) && /^[\d.,$\s]+$/.test(String(q.a))) {
@@ -21,6 +37,17 @@ export function isRight(q: Question, v: string | undefined | null): boolean {
     return !!m && parseFloat(m[0]) === n;
   }
   return false;
+}
+
+/** An answer in words, for results pages (e.g. a table answer as "14: Even; 9: Odd") */
+export function answerText(q: Question, v: string | undefined | null): string {
+  if (!hasAnswer(v)) return '';
+  const p = parts(v);
+  if (q.fmt === 'multi') return p.join(' and ');
+  if (q.fmt === 'grid') return (q.rows || []).map((r, i) => `${r}: ${q.cols?.[+p[i]] ?? '—'}`).join('; ');
+  if (q.fmt === 'match') return (q.rows || []).map((r, i) => `${r}: ${p[i] || '—'}`).join('; ');
+  if (q.fmt === 'order') return p.map((x) => x || '—').join(', ');
+  return String(v);
 }
 
 /** The "mistake if chosen" label for a wrong answer, or '' */

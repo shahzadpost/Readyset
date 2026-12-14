@@ -12,7 +12,13 @@ export interface Question {
   y: YearLevel;
   sk: string; // skill id, e.g. Y3-N-04
   d: number; // difficulty 1-5
-  fmt: 'mc' | 'typed' | string;
+  /**
+   * mc = pick one, typed = type a number, multi = pick more than one (answer "x|y"),
+   * grid = one tick per table row (answer = column number per row, "0|2|1"),
+   * order = drag cards into slots (answer = cards in order, "a|b|c"),
+   * match = drag a right-hand card next to each left item (answer = card per row, "a|b|c").
+   */
+  fmt: 'mc' | 'typed' | 'multi' | 'grid' | 'order' | 'match' | string;
   t: string; // question text
   dg: string; // picture description
   svg?: string; // drawn picture (built by content/numeracy/generator/diagrams.py)
@@ -24,6 +30,9 @@ export interface Question {
   pool: 'practice' | 'test';
   st: string; // review status
   th?: string; // thinking type
+  rows?: string[]; // grid: row labels; match: left-hand items
+  cols?: string[]; // grid: column headings
+  slots?: string[]; // order: slot headings, e.g. Smallest ... Largest
 }
 
 export interface Skill {

@@ -5,7 +5,7 @@ import { useApp } from '@/components/AppProvider';
 import { QuestionFigure } from '@/components/QuestionFigure';
 import { Shell } from '@/components/Shell';
 import { order } from '@/lib/engine/adaptive';
-import { isRight, mistakeOf } from '@/lib/engine/scoring';
+import { answerText, isRight, mistakeOf } from '@/lib/engine/scoring';
 import { isTest } from '@/lib/types';
 import { fmtDate } from '@/lib/util';
 
@@ -56,11 +56,11 @@ export default function Review() {
                         <p>{qq.t}</p>
                         <QuestionFigure q={qq} />
                         <p>
-                          {child?.name}&apos;s answer: <b>{v || 'Not answered'}</b>
+                          {child?.name}&apos;s answer: <b>{answerText(qq, v) || 'Not answered'}</b>
                           {!ok && (
                             <>
                               {' '}
-                              · Right answer: <b>{qq.a}</b>
+                              · Right answer: <b>{answerText(qq, qq.a)}</b>
                             </>
                           )}
                         </p>
