@@ -4,8 +4,8 @@ import { QuestionFigure } from '@/components/QuestionFigure';
 import { hasAnswer } from '@/lib/engine/scoring';
 import type { Answer, Question } from '@/lib/types';
 import { AnswerArea } from './AnswerArea';
-import { Arrow, FlagIcon, GridIcon, Lock, Play, ProtractorIcon, RulerIcon, Speaker, StopSign, Zoom } from './icons';
-import { FloatingTool } from './Tools';
+import { Arrow, CalcIcon, FlagIcon, GridIcon, Lock, Play, ProtractorIcon, RulerIcon, Speaker, StopSign, Zoom } from './icons';
+import { Calculator, FloatingTool } from './Tools';
 
 export interface PlayerProps {
   ids: string[]; // questions loaded so far, in order
@@ -32,9 +32,14 @@ export interface PlayerProps {
   onNextSection: () => void;
   onFinish: () => void;
   onPause?: () => void;
+  /** Years 7 and 9: index of the last non-calculator question (none if undefined) */
+  ncEnd?: number;
+  /** the non-calculator part is closed: its questions are locked and the calculator is open */
+  ncDone?: boolean;
+  onCloseNc?: () => void;
 }
 
-type View = 'q' | 'summary' | 'final' | 'stop' | 'confirm';
+type View = 'q' | 'summary' | 'final' | 'stop' | 'confirm' | 'ncstop';
 type Filter = 'all' | 'ans' | 'un' | 'nr' | 'fl';
 const ZOOMS = [1, 1.25, 1.5, 2, 3];
 
@@ -56,6 +61,7 @@ export function PlayerView(p: PlayerProps) {
   const [view, setView] = useState<View>('q');
   const [filter, setFilter] = useState<Filter>('all');
   const [tool, setTool] = useState<'ruler' | 'protractor' | null>(null);
+  const [calcOn, setCalcOn] = useState(false);
   const [muted, setMuted] = useState(false);
   const [audio, setAudio] = useState({ playing: false, t: 0, dur: 0 });
   const mainRef = useRef<HTMLDivElement>(null);
@@ -89,7 +95,13 @@ export function PlayerView(p: PlayerProps) {
     readAloud(q.t, muted, () => setAudio((a) => ({ ...a, playing: false, t: a.dur })));
   };
 
+  const ncPart = p.ncEnd !== undefined && p.ncEnd >= 0;
+  const locked = (k: number) => ncPart && !!p.ncDone && k <= p.ncEnd!;
+  const inNc = ncPart && !p.ncDone && p.i <= p.ncEnd!;
+  const calculator = ncPart && !!p.ncDone;
+
   const next = () => {
+    if (inNc && p.i === p.ncEnd) return setView('ncstop');
     if (p.i < p.stageEnd || p.section < p.loadedSections - 1) return p.onGo(p.i + 1);
     if (p.loadedSections < p.sections) setView('stop');
     else {
@@ -111,6 +123,7 @@ export function PlayerView(p: PlayerProps) {
     nr: p.total - p.ids.filter((x) => p.answers[x]?.seen).length,
     fl: p.ids.filter((x) => p.answers[x]?.f).length,
   };
+  const ncUn = ncPart ? p.ids.slice(0, p.ncEnd! + 1).filter((x) => !hasAnswer(p.answers[x]?.v)).length : 0;
   const secUn = p.sectionQids.filter((x) => !hasAnswer(p.answers[x]?.v)).length;
   const [lead, ask] = splitStem(q.t);
 
@@ -160,6 +173,11 @@ export function PlayerView(p: PlayerProps) {
           <button className="ib" aria-pressed={muted} aria-label={muted ? 'Sound off. Turn sound on' : 'Sound on. Turn sound off'} onClick={() => setMuted((m) => !m)}>
             <Speaker size={32} muted={muted} />
           </button>
+          {calculator && (
+            <button className="ib" aria-pressed={calcOn} aria-label="Calculator" onClick={() => setCalcOn((c) => !c)}>
+              <CalcIcon size={30} />
+            </button>
+          )}
           {tools && (
             <>
               <button className="ib" aria-pressed={tool === 'ruler'} aria-label="Ruler" onClick={() => setTool((t) => (t === 'ruler' ? null : 'ruler'))}>
@@ -199,6 +217,7 @@ export function PlayerView(p: PlayerProps) {
                 {l}
               </p>
             ))}
+            {inNc && p.i === 0 && <p className="ncnote">Questions 1 to {p.ncEnd! + 1}: no calculator.</p>}
             <QuestionFigure q={q} />
             <p className="qt ask">{ask}</p>
             <AnswerArea q={q} v={ans.v} onChange={p.onAnswer} />
@@ -238,7 +257,7 @@ export function PlayerView(p: PlayerProps) {
                   <button
                     key={k}
                     className={`tile ${st}${r.f ? ' fl' : ''}${k === p.i ? ' cur' : ''}`}
-                    disabled={!x || k > p.max}
+                    disabled={!x || k > p.max || locked(k)}
                     aria-label={`Question ${k + 1}, ${st === 'ans' ? 'answered' : st === 'un' ? 'not answered' : 'not read'}${r.f ? ', flagged' : ''}`}
                     onClick={() => {
                       p.onGo(k);
@@ -284,6 +303,37 @@ export function PlayerView(p: PlayerProps) {
           </div>
         )}
 
+        {view === 'ncstop' && (
+          <div className="stopcard" role="alertdialog" aria-labelledby="nc-h">
+            <Lock />
+            <h2 id="nc-h">You have finished the non-calculator questions.</h2>
+            <p className="big-line">
+              You have <b>{ncUn}</b> unanswered question{ncUn === 1 ? '' : 's'} in this part.
+            </p>
+            <StopSign />
+            <p>
+              After you click <b>Yes, I want to continue</b>, you <b>cannot come back</b> to questions 1 to {p.ncEnd! + 1}. The
+              calculator will then be available in the top bar.
+            </p>
+            <p>
+              <b>Are you ready to go on?</b>
+            </p>
+            <button className="wide" onClick={() => setView('q')}>
+              No, I want to check my answers.
+            </button>
+            <button
+              className="wide"
+              onClick={() => {
+                setView('q');
+                p.onCloseNc?.();
+                p.onGo(p.ncEnd! + 1);
+              }}
+            >
+              Yes, I want to continue.
+            </button>
+          </div>
+        )}
+
         {view === 'confirm' && (
           <div className="stopcard" role="alertdialog" aria-labelledby="fin-h">
             <h2 id="fin-h">Have you finished checking your questions and answers?</h2>
@@ -304,7 +354,7 @@ export function PlayerView(p: PlayerProps) {
       {(view === 'q' || onSummary) && (
         <div className="foot tfoot">
           <div className="fl">
-            {((view === 'q' && p.i > 0) || onSummary) && (
+            {((view === 'q' && p.i > 0 && !locked(p.i - 1)) || onSummary) && (
               <button className="nav" onClick={() => (onSummary ? setView('q') : p.onGo(p.i - 1))}>
                 <Arrow left size={28} /> Back
               </button>
@@ -336,6 +386,7 @@ export function PlayerView(p: PlayerProps) {
       )}
 
       {tool && <FloatingTool kind={tool} onClose={() => setTool(null)} />}
+      {calculator && calcOn && <Calculator onClose={() => setCalcOn(false)} />}
     </div>
   );
 }

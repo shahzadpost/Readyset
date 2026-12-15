@@ -6,7 +6,9 @@ import { useApp } from '@/components/AppProvider';
 import { QuestionFigure, speak } from '@/components/QuestionFigure';
 import { Shell } from '@/components/Shell';
 import { usePractice } from '@/components/usePractice';
-import { THEMES } from '@/lib/config';
+import { CalcIcon } from '@/components/player/icons';
+import { Calculator } from '@/components/player/Tools';
+import { hasCalculator, THEMES } from '@/lib/config';
 import { answerPractice, nextPracticeQ } from '@/lib/engine/practice';
 import type { PracticeAttempt } from '@/lib/types';
 
@@ -17,6 +19,7 @@ export default function Practice() {
   const router = useRouter();
   const startPractice = usePractice();
   const [typed, setTyped] = useState('');
+  const [calcOn, setCalcOn] = useState(false);
   const p = state.attempts.find((x) => x.id === id && 'items' in x) as PracticeAttempt | undefined;
 
   useEffect(() => {
@@ -82,7 +85,13 @@ export default function Practice() {
         <div className="qno">
           {p.type === 'focus' ? 'Focus check' : 'Practice'} · {p.items.length} of {p.n}
         </div>
-        <div className="r" />
+        <div className="r">
+          {hasCalculator(c.year) && qq.calc !== 'nc' && (
+            <button className="ib" aria-pressed={calcOn} aria-label="Calculator" onClick={() => setCalcOn((v) => !v)}>
+              <CalcIcon size={30} />
+            </button>
+          )}
+        </div>
       </div>
       <div className="pmain" id="qmain" tabIndex={-1}>
         <div className="qwrap">
@@ -94,6 +103,7 @@ export default function Practice() {
               ▶ Read to me
             </button>
           )}
+          {hasCalculator(c.year) && qq.calc === 'nc' && <p className="ncnote">Try this one without a calculator.</p>}
           <p className="qt">{qq.t}</p>
           <QuestionFigure q={qq} />
           {qq.o.length ? (
@@ -165,6 +175,7 @@ export default function Practice() {
           )}
         </div>
       </div>
+      {calcOn && hasCalculator(c.year) && qq.calc !== 'nc' && <Calculator onClose={() => setCalcOn(false)} />}
     </div>
   );
 }

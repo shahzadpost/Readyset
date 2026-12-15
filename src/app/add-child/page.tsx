@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { Shell } from '@/components/Shell';
-import { PRIVACY_NOTICE_VERSION } from '@/lib/config';
+import { PRIVACY_NOTICE_VERSION, YEARS } from '@/lib/config';
 import type { YearLevel } from '@/lib/types';
 import { uid } from '@/lib/util';
 
@@ -46,7 +46,7 @@ export default function AddChild() {
             <fieldset style={{ border: 0, padding: 0 }}>
               <legend>School year</legend>
               <div className="radios">
-                {([3, 5] as const).map((y) => (
+                {YEARS.map((y) => (
                   <label key={y}>
                     <input type="radio" name="yr" checked={year === y} onChange={() => setYear(y)} /> Year {y}
                   </label>

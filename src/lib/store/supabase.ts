@@ -2,8 +2,8 @@
 // Row level security (supabase/schema.sql) makes sure a parent only ever
 // reaches their own children.
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { DEFAULT_SETTINGS, PRIVACY_NOTICE_VERSION } from '../config';
-import { isTest, type AppState, type Attempt, type Child } from '../types';
+import { PRIVACY_NOTICE_VERSION, withDefaults } from '../config';
+import { isTest, type AppState, type Attempt, type Child, type Settings } from '../types';
 import type { DataStore } from './index';
 import { emptyState } from './local';
 
@@ -154,7 +154,7 @@ export function createSupabaseStore(userId: string, onError: (msg: string) => vo
       const s = emptyState();
       s.seeded = true;
       s.isAdmin = !!admin.data;
-      s.settings = { ...structuredClone(DEFAULT_SETTINGS), ...((settings.data?.value as object) || {}) };
+      s.settings = withDefaults(settings.data?.value as Partial<Settings> | null);
       sent.set('settings', JSON.stringify(s.settings));
       for (const k of kids.data!) {
         const cons = consents.data!.find((c) => c.child_id === k.id);

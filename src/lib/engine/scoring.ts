@@ -10,6 +10,9 @@ const norm = (s: unknown) =>
     .toLowerCase()
     .replace(/[\s,$]/g, '');
 
+/** A number with an optional unit, e.g. "1,250", "$8.75", "-3", "22 cm", "35%", "48°" */
+const TYPED_NUMBER = /^\s*(-?\$?-?[\d,]+(\.\d+)?)\s*(cm|mm|m|km|g|kg|t|L|mL|cm²|m²|cm³|m³|km²|°|%)?\s*$/;
+
 /** Formats whose answer is several parts joined with "|" */
 export const MULTI_PART = ['multi', 'grid', 'order', 'match'];
 export const parts = (v: string | undefined | null) => (v ? String(v).split('|') : []);
@@ -29,12 +32,16 @@ export function isRight(q: Question, v: string | undefined | null): boolean {
     return got.length === want.length && got.every((x, i) => x === want[i]);
   }
   if (norm(v) === norm(q.a)) return true;
-  const n = parseFloat(String(q.a).replace(/[,$]/g, ''));
-  if (q.fmt === 'typed' && !isNaN(n) && /^[\d.,$\s]+$/.test(String(q.a))) {
+  // Typed numbers: the child may leave out (or add) "$", commas and the unit, e.g. "22" for "22 cm".
+  const unit = String(q.a).match(TYPED_NUMBER);
+  if (q.fmt === 'typed' && unit) {
+    const n = parseFloat(unit[1].replace(/[,$]/g, ''));
     const m = String(v)
       .replace(/[,$\s]/g, '')
-      .match(/^-?\d+(\.\d+)?/);
-    return !!m && parseFloat(m[0]) === n;
+      .match(/^(-?\d+(\.\d+)?)(.*)$/);
+    if (!m || parseFloat(m[1]) !== n) return false;
+    const extra = m[3].toLowerCase();
+    return extra === '' || extra === (unit[3] || '').replace(/\s/g, '').toLowerCase();
   }
   return false;
 }

@@ -1,4 +1,4 @@
-import { DEFAULT_SETTINGS } from '../config';
+import { DEFAULT_SETTINGS, withDefaults } from '../config';
 import type { AppState } from '../types';
 import type { DataStore } from './index';
 
@@ -23,7 +23,7 @@ export const localStore: DataStore = {
       s = null;
     }
     if (!s) return emptyState();
-    s.settings = { ...structuredClone(DEFAULT_SETTINGS), ...(s.settings || {}) };
+    s.settings = withDefaults(s.settings);
     s.version = 1;
     return s;
   },

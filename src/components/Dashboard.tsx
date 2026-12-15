@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { DOMAINS, LEVELS, NOT_OFFICIAL, STATUS_LABEL, STRANDS } from '@/lib/config';
+import { DOMAINS, LEVELS, NOT_OFFICIAL, SET_SIZE, STATUS_LABEL, STRANDS } from '@/lib/config';
 import { order } from '@/lib/engine/adaptive';
 import { levelOf, progressScore } from '@/lib/engine/scoring';
 import { skillMap, topMistake, type SkillEstimate } from '@/lib/engine/skills';
@@ -39,7 +39,7 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
       <div className="card empty">
         <h1>Let&apos;s see where {c.name} is at</h1>
         <p>
-          Start with the free quick check-up: {c.year == 3 ? 18 : 21} questions, about {set.minutes.check[c.year]}{' '}
+          Start with the free quick check-up: {(SET_SIZE[c.year] / 2) * 3} questions, about {set.minutes.check[c.year]}{' '}
           minutes. It adapts to {c.name} as they go, like the real online test.
         </p>
         <div className="actions" style={{ justifyContent: 'center' }}>

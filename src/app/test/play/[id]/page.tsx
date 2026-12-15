@@ -68,6 +68,9 @@ export default function Player() {
   if (!a || !c || a.done) return null;
 
   const s = stageOf(a, a.i);
+  // Years 7 and 9: the first questions of the test are the non-calculator part
+  let nc = 0;
+  while (nc < a.stages[0].qids.length && q(a.stages[0].qids[nc])?.nc) nc++;
   return (
     <PlayerView
       ids={ids}
@@ -100,6 +103,9 @@ export default function Player() {
       // the effect above opens the "Well done" page once the test is marked done
       onFinish={() => update(() => finishTest(bank, a))}
       onPause={() => router.push('/')}
+      ncEnd={nc ? nc - 1 : undefined}
+      ncDone={!!a.ncDone}
+      onCloseNc={() => update(() => void (a.ncDone = true))}
     />
   );
 }

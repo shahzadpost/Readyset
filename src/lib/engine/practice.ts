@@ -4,9 +4,12 @@ import { indexBank } from './adaptive';
 import { isRight, levelFromTheta } from './scoring';
 import { childTheta, skillMap } from './skills';
 
-/** Practice only ever uses the practice pool, so mock tests stay fresh. */
+/** Practice only ever uses the practice pool, so mock tests stay fresh.
+ * The practice screen shows one-choice and typed answers, so other formats are kept for tests. */
 const practicePool = (bank: QuestionBank, year: string) =>
-  bank.questions.filter((q) => q.pool === 'practice' && String(q.y) === year && !/needs/i.test(q.st));
+  bank.questions.filter(
+    (q) => q.pool === 'practice' && String(q.y) === year && !/needs/i.test(q.st) && (q.fmt === 'mc' || q.fmt === 'typed'),
+  );
 
 export function practiceSkills(state: AppState, bank: QuestionBank, child: Child, only?: string | null) {
   if (only) return [only];

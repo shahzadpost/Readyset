@@ -1,6 +1,6 @@
 # ReadySet
 
-NAPLAN-style practice website for Year 3 and Year 5 Numeracy. A child takes an
+NAPLAN-style practice website for Years 3, 5, 7 and 9 Numeracy. A child takes an
 adaptive three-section practice test (like NAPLAN Online), then the parent sees
 the score, an estimated level range, strong skills, skills to work on, and a
 worked explanation for every question. Targeted practice sets are built from the
@@ -65,3 +65,15 @@ The bank is built from the spreadsheets in `content/numeracy/`. After a change,
 rebuild `numeracy.json`, then run `content/numeracy/generator/diagrams.py` on it
 so every "diagram needed" question gets its drawn picture, and copy the result to
 `public/data/numeracy.json`. Run `npm test` to check set sizes and answers.
+
+Years 7 and 9 are generated from code templates, which also draw their pictures:
+
+    cd content/numeracy/generator
+    python3 -I build79.py ../../../public/data/numeracy.json ../numeracy-y7-y9-bank.xlsx 7 9
+
+This replaces only the Year 7 and 9 questions, skills and sets in the bank and writes the
+review spreadsheet. Each test has 18 sets of 16 questions; the first 8 questions of every
+A set are the non-calculator part (`nc: true`). In the test, once a child moves past them
+they cannot go back, and the on-screen calculator appears in the top bar.
+New questions are marked "Draft: awaiting teacher review". Practice uses them; change the
+status once a teacher has checked them.

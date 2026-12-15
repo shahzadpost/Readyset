@@ -1,4 +1,11 @@
-import type { DomainId, Settings } from './types';
+import type { DomainId, Settings, YearLevel } from './types';
+
+/** Year levels the site offers. */
+export const YEARS: YearLevel[] = [3, 5, 7, 9];
+/** Questions in each test section (one set), per year level. */
+export const SET_SIZE: Record<string, number> = { '3': 12, '5': 14, '7': 16, '9': 16 };
+/** Years 7 and 9 start with a non-calculator part and then get an on-screen calculator. */
+export const hasCalculator = (year: number | string) => Number(year) >= 7;
 
 export interface DomainInfo {
   id: DomainId;
@@ -22,8 +29,11 @@ export const DEFAULT_SETTINGS: Settings = {
   branching: {
     '3': { A: [2, 7], B: [5, 10], D: [3, 8] },
     '5': { A: [2, 8], B: [6, 12], D: [4, 10] },
+    '7': { A: [2, 9], B: [7, 13], D: [5, 11] },
+    '9': { A: [2, 9], B: [7, 13], D: [5, 11] },
   },
-  minutes: { full: { '3': 45, '5': 50 }, check: { '3': 20, '5': 25 } },
+  // Years 7 and 9 match NAPLAN Online: 48 questions in 65 minutes
+  minutes: { full: { '3': 45, '5': 50, '7': 65, '9': 65 }, check: { '3': 20, '5': 25, '7': 33, '9': 33 } },
   levelCuts: [-1.5, -0.45, 1.25], // provisional, in logits, until teacher standard-setting
   skill: { strong: 0.75, weak: 0.45, min: 3 },
   showScoreToChild: true,
@@ -58,3 +68,18 @@ export type SkillStatus = keyof typeof STATUS_LABEL;
 export const NOT_OFFICIAL =
   'This is an estimate from our practice test. It is not an official NAPLAN result.';
 export const PRIVACY_NOTICE_VERSION = 'v0.1-beta';
+
+/** Saved settings filled in with defaults, so years and options added later still have values. */
+export function withDefaults(saved?: Partial<Settings> | null): Settings {
+  const d = structuredClone(DEFAULT_SETTINGS);
+  if (!saved) return d;
+  return {
+    ...d,
+    ...saved,
+    branching: { ...d.branching, ...(saved.branching || {}) },
+    minutes: {
+      full: { ...d.minutes.full, ...(saved.minutes?.full || {}) },
+      check: { ...d.minutes.check, ...(saved.minutes?.check || {}) },
+    },
+  };
+}

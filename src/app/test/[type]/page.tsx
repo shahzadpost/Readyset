@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { speak } from '@/components/QuestionFigure';
 import { Zoom } from '@/components/player/icons';
-import { THEMES } from '@/lib/config';
+import { hasCalculator, SET_SIZE, THEMES } from '@/lib/config';
 import { newTest } from '@/lib/engine/adaptive';
 
 // Start screen, laid out like the NAPLAN Online start screen: the test name, the child's name and one big button.
@@ -23,7 +23,8 @@ export default function PreTest() {
   if (!c || !valid) return null;
   const full = type === 'full';
   const y = c.year;
-  const per = full ? (y == 3 ? 12 : 14) : y == 3 ? 6 : 7;
+  const per = full ? SET_SIZE[y] : SET_SIZE[y] / 2;
+  const calc = hasCalculator(y);
 
   const begin = () => {
     const a = newTest(bank, state.settings, state.attempts, c, type);
@@ -50,7 +51,7 @@ export default function PreTest() {
         </h1>
         <p className="sname">{c.name}</p>
         <p className="note">
-          {per * 3} questions in 3 sections · {state.settings.minutes[full ? 'full' : 'check'][y]} minutes · no calculator
+          {per * 3} questions in 3 sections · {state.settings.minutes[full ? 'full' : 'check'][y]} minutes · {calc ? `first ${full ? 8 : 4} questions without a calculator, then an on-screen calculator` : 'no calculator'}
         </p>
         <button className="bigbtn" onClick={begin}>
           Test
