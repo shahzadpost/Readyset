@@ -1654,3 +1654,635 @@ Privacy regulators in Australia and overseas are paying closer attention, and so
 - to tell a story about a gamer ~P
 - to teach readers to code ~N
 = It explains the business model and gives advice.
+
+# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+
+@link R7-P68 | C5
+
+@link R7-P69 | C5
+
+@passage 50 | The Debate Team | Narrative | B5
+Priya had been told her whole life that she was "too quiet". Teachers wrote it on reports. Relatives said it at dinner. So when Mr Hollis asked her to join the debate team, she assumed he had mixed her up with someone else.
+
+"You listen," he said. "That's rarer than talking."
+
+The first practice was a disaster. When it was her turn, Priya's mind went blank. She read her notes word for word in a voice so soft that the timekeeper asked her to start again.
+
+But Mr Hollis gave her a different job. "Don't prepare a speech," he said. "Just listen to the other team. Write down every weak point. Then answer them."
+
+At the regional final, the opposing team's first speaker was confident and loud. He made a clever joke that had the audience laughing. Priya wrote one line on her card.
+
+When it was her turn, she stood, waited for silence, and said calmly: "My opponent's joke was very funny. It was also the only evidence he gave."
+
+The room went quiet, then erupted. They won by two points.
+
+On the bus home, Priya realised she had not been too quiet. She had just been waiting for the right moment.
+
+@q L-01 1 | Why did Mr Hollis want Priya on the team?
++ She listens well.
+- She is loud. ~O
+- She is good at jokes. ~N
+- She had debated before. ~N
+= "You listen. That's rarer than talking."
+@q L-01 2 | What happened at the first practice?
++ Her mind went blank and she spoke too softly.
+- She won the debate. ~O
+- She made a joke. ~D
+- She did not attend. ~N
+= "The first practice was a disaster."
+@q I-02 2 | What new job did Mr Hollis give her?
++ to listen for weak points and answer them
+- to write the opening speech ~O
+- to keep time ~N
+- to tell jokes ~N
+= The text explains this.
+@q W-02 2 | What does "the room went quiet, then erupted" suggest?
++ The audience was stunned, then burst into applause.
+- A volcano erupted. ~L
+- The room was empty. ~N
+- People left angrily. ~O
+= The reaction shows her point hit home.
+@q I-01 2 | Why was Priya's line effective?
++ It exposed that the opponent had no real evidence.
+- It was very loud. ~O
+- It was a better joke. ~O
+- It was very long. ~N
+= She showed his joke replaced evidence.
+@q I-02 3 | What does Priya realise on the bus?
++ Her quietness was a strength when used at the right time.
+- She should talk more often. ~O
+- She does not like debating. ~O
+- She is too loud. ~O
+= "She had just been waiting for the right moment."
+@q T-03 3 | Why does the writer mention that teachers and relatives called her "too quiet"?
++ to set up a belief that the story challenges
+- to show she was rude ~N
+- to describe her family ~N
+- to explain debating rules ~N
+= The ending overturns the label.
+@q I-03 3 | What is a theme of the story?
++ Qualities others see as weaknesses can be strengths.
+- Loud people always win. ~O
+- Debating is boring. ~O
+- Jokes are never useful. ~G
+= Priya's listening won the debate.
+
+@passage 51 | The Problem with Daylight | Explanation | B5
+Most living things, including humans, have an internal body clock, known as a circadian rhythm. It runs on a cycle of roughly 24 hours and controls when we feel sleepy, when we feel alert and even when we feel hungry.
+
+The body clock is set mainly by light. When light enters the eyes, special cells send signals to a small region of the brain. In the morning, bright light tells the brain it is daytime, and the body reduces production of melatonin, the hormone that makes us sleepy. In the evening, as light fades, melatonin levels rise.
+
+Modern life confuses this system. Artificial lighting, and especially the blue light from phone and computer screens, can trick the brain into thinking it is still daytime. This can delay sleep. Shift workers, whose hours change, and travellers crossing time zones can also have disrupted body clocks. The result is often called "jet lag".
+
+To keep the body clock steady, sleep experts suggest getting natural light in the morning, keeping regular sleep and wake times, and dimming screens in the hour before bed.
+
+@q L-01 1 | What is another name for the body clock?
++ circadian rhythm
+- melatonin ~D
+- jet lag ~D
+- blue light ~D
+= The first paragraph gives this term.
+@q L-01 2 | What mainly sets the body clock?
++ light
+- food ~N
+- exercise ~N
+- noise ~N
+= "The body clock is set mainly by light."
+@q I-02 2 | Why might screens delay sleep?
++ Blue light can trick the brain into thinking it is daytime.
+- Screens are noisy. ~N
+- Screens make people hungry. ~N
+- Screens produce melatonin. ~O
+= The third paragraph explains this.
+@q W-01 2 | In the text, "disrupted" means
++ disturbed or interrupted
+- improved ~O
+- stopped forever ~O
+- measured ~N
+= Shift work and travel upset the body clock.
+@q I-04 2 | What happens to melatonin in the morning?
++ The body produces less of it.
+- The body produces more of it. ~O
+- It disappears completely. ~O
+- It turns into light. ~L
+= Bright light reduces melatonin.
+@q T-02 2 | What is the purpose of the final paragraph?
++ to give advice for keeping the body clock steady
+- to explain what melatonin is ~D
+- to describe jet lag ~D
+- to define circadian rhythm ~D
+= Sleep experts' suggestions.
+@q T-01 2 | What kind of text is this?
++ an explanation
+- a narrative ~P
+- a persuasive letter ~P
+- a poem ~P
+= It explains how the body clock works.
+@q I-03 3 | Which statement sums up the text?
++ Light controls our body clocks, and modern habits can disrupt them.
+- Melatonin is dangerous. ~O
+- Travel is always bad. ~O
+- Screens should be banned. ~O
+= The text covers both ideas.
+
+@passage 52 | The Bakery on Fifth Street | Narrative | A5
+For thirty years, the Rossi family bakery had opened at five every morning. The smell of fresh bread drifted down Fifth Street before the sun came up.
+
+When a big supermarket chain opened across the road, with a bakery section selling loaves at half the price, everyone said the Rossis were finished.
+
+Sixteen-year-old Gianna, who worked weekends, watched the customers dwindle. Her grandfather said nothing. He just kept baking.
+
+Then Gianna had an idea. She began posting short videos online: her grandfather's hands shaping dough at four in the morning, the oven door opening in a burst of steam, the old man smiling as he broke open a crusty loaf. No music, no captions, just the sound of the bakery.
+
+The videos spread. People started coming from other suburbs, then other cities. They didn't just want bread. They wanted to meet the man in the videos.
+
+A year later, the queue on Saturday mornings stretched around the corner. Her grandfather still said very little. But one morning, Gianna found a new sign above the counter, hand-painted: "Rossi & Granddaughter."
+
+@q L-01 1 | What time did the bakery open?
++ five every morning
+- four in the morning ~D
+- seven in the morning ~N
+- at noon ~N
+= "Opened at five every morning."
+@q W-01 2 | In the story, "dwindle" means
++ become fewer
+- increase ~O
+- stay the same ~O
+- argue ~N
+= Customers left for the supermarket.
+@q I-02 2 | Why did people think the Rossis were finished?
++ A supermarket opened nearby selling cheaper bread.
+- The bakery burned down. ~N
+- The grandfather retired. ~N
+- The bread was bad. ~N
+= The supermarket sold loaves at half the price.
+@q I-02 3 | Why might Gianna's videos have attracted so many people?
++ They showed the care and tradition behind the bread.
+- They were very funny. ~N
+- They had loud music. ~O
+- They advertised cheap prices. ~O
+= People wanted the experience and the man behind it.
+@q I-01 3 | What does her grandfather's silence suggest about him?
++ He lets his work speak for him.
+- He is angry with Gianna. ~O
+- He cannot speak English. ~N
+- He does not care about the bakery. ~O
+= He "just kept baking".
+@q W-02 3 | What does the new sign "Rossi & Granddaughter" show?
++ The grandfather recognises Gianna's contribution.
+- Gianna has bought the bakery. ~O
+- The bakery has a new owner. ~N
+- It is a joke. ~O
+= Adding her to the name honours her.
+@q T-03 3 | Why does the writer describe the videos as having "no music, no captions"?
++ to show their honest, simple appeal
+- to show Gianna was lazy ~O
+- to show the videos were broken ~N
+- because music is banned ~N
+= Simplicity made them authentic.
+@q I-03 3 | What is a theme of the story?
++ Authenticity and tradition can compete with cheaper alternatives.
+- Supermarkets are always better. ~O
+- Videos are a waste of time. ~O
+- Bread should be cheap. ~D
+= The bakery succeeds through its genuine character.
+
+@passage 53 | Microbes: Our Invisible Partners | Information report | A5
+For most of history, people thought of germs only as causes of disease. Today, scientists know that most microbes, including bacteria, fungi and viruses, are harmless, and many are essential to life.
+
+The human body is home to trillions of microbes, most of them living in the gut. Together, they are known as the microbiome. These microbes help digest food, produce some vitamins and train the immune system to recognise threats. Research suggests the microbiome may even influence mood and sleep, although scientists are still studying how.
+
+Each person's microbiome is unique, shaped by their birth, diet, environment and medicines. Antibiotics, which kill harmful bacteria, can also kill helpful ones, which is one reason doctors prescribe them carefully.
+
+Microbes are vital outside the body too. In soil, they break down dead plants and animals, recycling nutrients. In the ocean, tiny microbes called phytoplankton produce a large share of the oxygen in the atmosphere.
+
+Scientists believe we have identified only a small fraction of Earth's microbes. Many more remain to be discovered, and some may hold answers to problems in medicine and the environment.
+
+@q L-01 1 | Where do most of the body's microbes live?
++ in the gut
+- on the skin ~D
+- in the lungs ~N
+- in the blood ~N
+= "Most of them living in the gut."
+@q W-01 2 | In the text, "microbiome" means
++ the community of microbes living in the body
+- a type of medicine ~N
+- a disease ~O
+- a microscope ~N
+= The text defines it.
+@q I-04 2 | Which is a job microbes do in the body?
++ help digest food
+- pump blood ~N
+- cause all diseases ~O
+- make bones grow ~N
+= The second paragraph lists this.
+@q I-02 3 | Why do doctors prescribe antibiotics carefully?
++ They can kill helpful bacteria as well as harmful ones.
+- They are too expensive. ~N
+- They create new microbes. ~O
+- They only work on viruses. ~N
+= The third paragraph explains this.
+@q I-04 3 | Why are phytoplankton important?
++ They produce a large share of the atmosphere's oxygen.
+- They break down dead plants in soil. ~D
+- They live in the human gut. ~D
+- They cause disease in fish. ~N
+= The fourth paragraph explains this.
+@q T-03 3 | Why does the writer begin with how people used to think about germs?
++ to contrast an old belief with current understanding
+- to argue all germs are harmful ~O
+- to tell a history of medicine ~G
+- to describe diseases ~N
+= It sets up the text's main point.
+@q T-02 3 | How is the text organised?
++ from microbes in the body to microbes in the environment to future discoveries
+- as a story ~P
+- as arguments for and against ~P
+- in alphabetical order ~N
+= The focus moves outward.
+@q I-03 3 | What is the main idea?
++ Most microbes are harmless or helpful and essential to life.
+- Microbes should be destroyed. ~O
+- The microbiome is fully understood. ~O
+- Antibiotics are always bad. ~O
+= The text shows microbes' positive roles.
+
+@passage 54 | Elegy for a Creek | Poem | E5
+When I was small this creek was wide,
+a brown slow road between the gums.
+We swung on ropes and dropped inside
+the cool, and swam till dusk and drums
+
+of frogs began. My father showed
+me where the yabbies hid in mud.
+The kingfishers like jewels glowed.
+The water tasted green, like blood
+
+tastes red. And now I bring my son.
+The ropes are gone. The banks are bare.
+A trickle, warm beneath the sun,
+lies thin as breath. The frogs aren't there.
+
+He asks me, "Was it always so?"
+I tell him no. I tell him no.
+
+@q L-01 2 | What did the speaker's father show them?
++ where yabbies hid in mud
+- how to swing on ropes ~D
+- where kingfishers nested ~D
+- how to fish ~N
+= "My father showed / me where the yabbies hid."
+@q W-02 3 | The creek is called "a brown slow road". This suggests
++ it was wide and gently flowing
+- it was a dirt road ~L
+- it was polluted ~O
+- cars drove on it ~L
+= A slow road is calm and wide.
+@q W-02 3 | Kingfishers "like jewels glowed" suggests they were
++ brightly coloured and precious
+- made of stones ~L
+- very large ~N
+- dull ~O
+= Jewels are colourful and valuable.
+@q I-04 3 | What has changed about the creek now?
++ It is a thin trickle and the frogs are gone.
+- It is wider. ~O
+- It has more birds. ~O
+- It is cold. ~O
+= "A trickle ... The frogs aren't there."
+@q W-02 4 | "Thin as breath" emphasises that the creek is
++ fragile and barely there
+- full of life ~O
+- noisy ~N
+- polluted ~G
+= Breath is faint and slight.
+@q I-01 4 | Why does the speaker repeat "I tell him no"?
++ to stress grief and insistence that it was once much better
+- because the son did not hear ~L
+- to refuse to answer ~O
+- because the speaker is angry with the son ~O
+= Repetition adds emotional weight.
+@q T-01 4 | An elegy is a poem of mourning. Why is the title fitting?
++ The poem mourns the loss of the creek as it was.
+- The creek has died and been buried. ~L
+- It is about a funeral. ~L
+- It praises the new creek. ~O
+= The speaker grieves the creek's decline.
+@q I-03 4 | What is the main idea of the poem?
++ A loved natural place has been lost over one generation.
+- Children should swim in creeks. ~D
+- Fathers are good teachers. ~D
+- Frogs are noisy. ~D
+= The contrast between past and present shows loss.
+
+@passage 55 | Should Social Media Have an Age Limit? | Discussion | E5
+In late 2024, the Australian Parliament passed a law setting a minimum age of 16 for many social media platforms. The law, which began to take effect in late 2025, requires companies to take reasonable steps to stop younger users from having accounts. It was one of the strictest laws of its kind in the world and sparked intense debate.
+
+Supporters argued that social media can harm young people's mental health. They pointed to concerns about cyberbullying, harmful content, addictive design and pressure around body image. Many parents said the law gave them backing to say "no" when children asked for accounts.
+
+Critics raised several concerns. Some young people use social media to connect with friends, find support and explore interests, especially those who feel isolated, such as young people in remote areas. Others questioned how age could be checked without collecting sensitive personal information. Some argued that a ban would push teenagers to less safe corners of the internet, and that education about safe use would be more effective.
+
+Others suggested that the responsibility should lie with technology companies, which could make their platforms safer for everyone, rather than relying only on age limits.
+
+How well the law works, and whether other countries follow, is still being watched closely.
+
+@q L-01 2 | What minimum age did the law set?
++ 16
+- 13 ~N
+- 18 ~N
+- 14 ~N
+= "A minimum age of 16."
+@q I-04 3 | Which concern did supporters raise?
++ social media can harm young people's mental health
+- age checks could collect personal information ~O
+- remote young people would be isolated ~O
+- teenagers would move to unsafe sites ~O
+= Supporters pointed to mental health.
+@q I-02 3 | Why might the law particularly affect young people in remote areas?
++ They may use social media to connect when they feel isolated.
+- They do not have internet. ~N
+- They are older. ~N
+- They prefer television. ~N
+= Critics made this point.
+@q W-01 3 | In the text, "addictive design" means
++ features made to keep people using an app
+- attractive colours ~N
+- a type of computer ~N
+- safe settings ~O
+= Design that makes it hard to stop.
+@q I-02 4 | Why might age checks be a privacy concern?
++ They may require collecting sensitive personal information.
+- They are too easy. ~N
+- They take too long. ~G
+- They are done by parents. ~N
+= Critics questioned how age could be checked safely.
+@q T-02 3 | What is the role of the fourth paragraph?
++ to suggest a different approach focused on technology companies
+- to support the age limit ~O
+- to describe the law ~D
+- to conclude the debate ~D
+= It shifts responsibility to companies.
+@q T-03 4 | Why does the writer end by saying the law is "still being watched closely"?
++ to show its effects are not yet known
+- to say the law has failed ~O
+- to argue for the law ~O
+- to say the law was cancelled ~N
+= It leaves the outcome open.
+@q T-01 3 | What is the writer's approach?
++ to present different views on the law
+- to persuade readers to delete social media ~O
+- to tell a personal story ~P
+- to explain how to make an account ~P
+= It is a discussion.
+
+@passage 56 | The Last Light | Narrative | D5
+The power had been out for three days when Grandad decided to tell the story.
+
+We were sitting around the kerosene lamp in the kitchen, Mum, my brother Kai and me, listening to the wind throw rain against the windows. The flood had cut the road in both directions. The phone towers were down. For the first time in my life, nobody could reach us and we could reach nobody.
+
+"In 1974," Grandad began, "the river came up higher than this."
+
+He told us about the night he and his brothers had rowed a tin boat down the main street, collecting neighbours from rooftops. About Mrs Pickering, who refused to leave without her piano, and how they had floated it on two doors tied together. About the dog that swam into the boat and refused to leave and lived with them for twelve years.
+
+We had heard none of this before. Grandad was not a talker.
+
+When the lamp flickered, Kai turned on his phone torch out of habit, then switched it off again. It seemed wrong somehow.
+
+The next morning, the water began to drop. By the end of the week, the power was back and the phones were buzzing. But Kai and I kept asking Grandad for stories, and for the first time, he kept telling them.
+
+@q L-01 3 | How long had the power been out?
++ three days
+- three hours ~N
+- a week ~D
+- one night ~N
+= "The power had been out for three days."
+@q I-02 3 | Why could nobody reach the family?
++ The flood had cut the roads and the phone towers were down.
+- They had turned off their phones. ~O
+- They had moved away. ~N
+- Grandad hid the phones. ~N
+= The second paragraph explains this.
+@q I-01 4 | Why might Grandad choose this moment to tell his story?
++ The flood reminded him of 1974 and there were no distractions.
+- He was asked by the police. ~N
+- He wanted to scare them. ~O
+- He had just remembered it. ~N
+= The situation echoed his past.
+@q I-04 4 | Which detail shows the 1974 rescuers' creativity?
++ floating a piano on two doors tied together
+- rowing a tin boat ~D
+- collecting neighbours from rooftops ~D
+- a dog swimming into the boat ~D
+= Using doors as a raft was an inventive solution.
+@q I-01 4 | Why did Kai switch his phone torch off again?
++ Using the phone felt like it would break the special atmosphere.
+- The battery was flat. ~O
+- Grandad told him to. ~N
+- The torch was broken. ~N
+= "It seemed wrong somehow."
+@q W-02 4 | What does "Grandad was not a talker" add to the story?
++ It shows how unusual and special the storytelling was.
+- It shows Grandad was rude. ~O
+- It shows Grandad could not speak. ~L
+- It shows Grandad was bored. ~N
+= His usual silence makes the moment significant.
+@q T-03 5 | Why does the writer contrast the dark kitchen with the phones "buzzing" later?
++ to show how disconnection allowed a deeper family connection
+- to show phones are dangerous ~O
+- to describe the flood damage ~N
+- to explain how power works ~N
+= Losing technology led to sharing stories.
+@q I-03 5 | What is a theme of the story?
++ Hardship can create unexpected moments of connection.
+- Floods are always fun. ~O
+- Phones should be banned. ~O
+- Pianos are heavy. ~D
+= The flood brought the family together.
+
+@passage 57 | Antibiotic Resistance | Information report | D5
+When penicillin became widely available in the 1940s, it transformed medicine. Infections that had once killed people, such as pneumonia and infected wounds, could suddenly be cured. Antibiotics became one of the most important medical tools in history.
+
+But almost from the start, scientists noticed a problem. Bacteria reproduce very quickly, and random changes in their genes sometimes make a few of them resistant to an antibiotic. When the antibiotic kills the other bacteria, the resistant ones survive and multiply. Over time, the antibiotic stops working against that type of bacteria.
+
+Overuse speeds up this process. Antibiotics are sometimes prescribed for illnesses they cannot treat, such as colds and flu, which are caused by viruses. People sometimes stop taking antibiotics early, or use leftover tablets. In many countries, large amounts of antibiotics are given to farm animals to help them grow.
+
+The World Health Organization describes antimicrobial resistance as one of the top global public health threats. Without action, it warns, common infections and minor injuries could once again become deadly.
+
+Solutions include using antibiotics only when needed, finishing prescribed courses as directed by a doctor, improving hygiene to prevent infections, and developing new antibiotics, a process that is slow and expensive.
+
+@q L-01 3 | When did penicillin become widely available?
++ the 1940s
+- the 1840s ~N
+- the 1990s ~N
+- the 1740s ~N
+= "In the 1940s."
+@q I-02 3 | How do bacteria become resistant?
++ Random gene changes let a few survive and multiply.
+- They learn from doctors. ~L
+- They eat the antibiotics. ~N
+- They hide in viruses. ~N
+= The second paragraph explains this.
+@q I-02 4 | Why don't antibiotics help with colds and flu?
++ Colds and flu are caused by viruses.
+- They are too mild. ~N
+- They are caused by bacteria. ~O
+- Antibiotics only work on adults. ~N
+= Antibiotics work against bacteria, not viruses.
+@q I-04 4 | Which practice can speed up resistance?
++ stopping antibiotics early or using leftovers
+- improving hygiene ~O
+- finishing prescribed courses ~O
+- developing new antibiotics ~O
+= The third paragraph lists this.
+@q W-01 4 | In the text, "transformed" means
++ changed greatly
+- slowed down ~O
+- harmed ~O
+- copied ~N
+= Penicillin greatly changed medicine.
+@q T-02 4 | How is the report organised?
++ history, cause, contributing factors, threat, solutions
+- a story told in first person ~P
+- arguments for and against ~P
+- a list of medicines ~N
+= Each paragraph has a clear role.
+@q T-03 5 | Why does the writer quote the World Health Organization?
++ to add authority and show the seriousness of the issue
+- to criticise the WHO ~O
+- to give a definition of penicillin ~D
+- to tell a story ~P
+= A respected source strengthens the point.
+@q I-03 5 | What is the main idea?
++ Antibiotic resistance is a serious, growing threat that requires careful action.
+- Antibiotics no longer work at all. ~O
+- Penicillin should be banned. ~O
+- Farm animals are healthy. ~N
+= The text explains the threat and solutions.
+
+@passage 58 | The Cartographer's Error | Narrative | F5
+In 1862, a surveyor named Elias Grant was sent to map an unexplored stretch of coastline in the colony. He returned after four months with a chart of exquisite detail: every cove, reef and headland drawn in fine black ink. The colonial office praised it. Ships began to use it.
+
+Only Grant knew about the island.
+
+On his twelfth day out, in fog, he had sighted it: a low green shape, perhaps two miles offshore. When the fog lifted, it was gone. He searched for three days and found nothing. His instruments said there was only deep water.
+
+He could have left it off. Instead, he drew it faintly, in pencil, with a question mark beside it.
+
+The office was furious. "A chart is a statement of fact," wrote his superior. "Not a confession of doubt." Grant was told to erase it. He refused, and was quietly dismissed.
+
+Twenty years later, a navy ship carrying a new kind of depth-sounding equipment passed the same stretch of water. The crew found a shallow reef, just below the surface at low tide, at exactly the spot Grant had marked. The fog, the light and the tide had made it look, for a moment, like land.
+
+Grant had died two years earlier. His chart, with its pencil island and question mark, now hangs in a maritime museum under a small brass plaque: "He drew what he saw."
+
+Note: This is a fictional story set in colonial Australia.
+
+@q I-02 4 | Why did Grant search for three days?
++ He wanted to confirm the island he had glimpsed in the fog.
+- He was lost. ~N
+- He was ordered to. ~N
+- He wanted to land there. ~O
+= He saw it once, then it vanished.
+@q I-01 4 | Why did Grant draw the island in pencil with a question mark?
++ He was honest about what he had seen while showing he was unsure.
+- He ran out of ink. ~L
+- He wanted to trick the office. ~O
+- He was certain it was there. ~O
+= The pencil and question mark show doubt.
+@q W-02 5 | What does the superior mean by "Not a confession of doubt"?
++ Charts should only show certainties, not uncertain observations.
+- Grant confessed to a crime. ~L
+- Charts should be written as stories. ~N
+- The superior doubted Grant's skill. ~G
+= The office saw uncertainty as unacceptable.
+@q I-01 5 | What does Grant's refusal to erase the island reveal about him?
++ He valued honesty over his own career.
+- He was stubborn without reason. ~O
+- He wanted to be famous. ~O
+- He did not understand the order. ~N
+= He was dismissed rather than remove it.
+@q I-02 5 | Why might the reef have looked like an island?
++ Fog, light and tide made it appear like land for a moment.
+- It was a real island that sank. ~O
+- It was covered in trees. ~N
+- Grant's instruments were broken. ~N
+= The text explains this.
+@q T-03 5 | Why is the plaque "He drew what he saw" significant?
++ It honours Grant's honesty, the quality that got him dismissed.
+- It criticises Grant for drawing badly. ~O
+- It describes his drawing style. ~G
+- It is the museum's motto. ~N
+= It reverses the office's judgement.
+@q T-02 4 | Why does the writer reveal the reef only near the end?
++ to create suspense and vindicate Grant
+- because the reef was unimportant ~O
+- to explain how charts are drawn ~N
+- to introduce a new character ~N
+= Delaying the discovery builds impact.
+@q I-03 5 | What is a central theme?
++ Honest uncertainty can be more valuable than false certainty.
+- Fog is dangerous. ~G
+- Maps are always correct. ~O
+- Surveyors should obey orders. ~O
+= Grant's honest mark proved important.
+
+@passage 59 | In Defence of Boredom | Persuasive | F5
+We live in an age that treats boredom as a problem to be solved. Waiting for a bus? Check your phone. A pause in conversation? Scroll. A long car trip? Screens for everyone. We have almost eliminated the empty moment. I want to argue that we should bring it back.
+
+Boredom is uncomfortable, and that is precisely its value. When the mind has nothing to occupy it, it begins to wander, and research suggests that mind-wandering is closely linked to creativity. In one well-known study, participants who first completed a dull task, copying numbers from a phone book, came up with more creative ideas afterwards than those who had not.
+
+Boredom also pushes us to act. It is a signal that our current situation is not satisfying, nudging us to seek new goals, hobbies or challenges. Many people can trace a lifelong interest back to a long, empty afternoon in childhood when there was "nothing to do".
+
+When we fill every gap with a screen, we deny ourselves these benefits. We also lose the ability to tolerate discomfort, an important skill in a world that is not always entertaining.
+
+Of course, not all boredom is useful. Chronic boredom, at school or work, can be a sign that something needs to change. But the brief, ordinary boredom of waiting is different.
+
+So next time you are bored, resist the urge to reach for your phone. Look out the window. Let your thoughts drift. You might be surprised where they take you.
+
+@q I-02 4 | What does the writer suggest is the main value of boredom?
++ It allows the mind to wander, which can lead to creativity.
+- It helps people sleep. ~N
+- It makes time go faster. ~O
+- It improves eyesight. ~N
+= The second paragraph explains this.
+@q I-04 4 | What did the study described in the text suggest?
++ People who did a dull task first were more creative afterwards.
+- Phone books are interesting. ~L
+- Boredom reduces creativity. ~O
+- Copying numbers is useful work. ~N
+= The study supports the writer's argument.
+@q W-02 5 | What does "We have almost eliminated the empty moment" mean?
++ We fill nearly every spare moment with activity, especially screens.
+- We have no time at all. ~O
+- Moments are disappearing. ~L
+- Rooms are always full. ~L
+= Phones fill gaps that used to be empty.
+@q T-03 5 | Why does the writer open with a series of short questions and answers?
++ to show quickly and vividly how we avoid boredom
+- to quiz the reader ~P
+- to argue for screens ~O
+- to describe a bus trip ~G
+= The rapid examples reflect constant screen use.
+@q T-03 5 | Why does the writer distinguish chronic boredom from ordinary boredom?
++ to show a balanced view and limit the argument to ordinary boredom
+- to argue that all boredom is good ~O
+- to argue that all boredom is bad ~O
+- to change topic ~N
+= The concession strengthens credibility.
+@q I-02 5 | Why does the writer think tolerating discomfort is important?
++ The world is not always entertaining.
+- Discomfort is always good. ~O
+- Screens are uncomfortable. ~N
+- It helps people sleep. ~N
+= The fourth paragraph explains this.
+@q T-02 4 | What is the role of the final paragraph?
++ to give readers a direct suggestion to act on
+- to introduce new research ~D
+- to give a counter-argument ~D
+- to define boredom ~D
+= It urges readers to resist their phones.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers that some boredom is valuable
+- to explain how phones work ~P
+- to describe a study in detail ~D
+- to complain about school ~N
+= The text argues for boredom.
