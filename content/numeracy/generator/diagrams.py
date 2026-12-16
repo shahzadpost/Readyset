@@ -514,6 +514,7 @@ if __name__ == '__main__':
     ok = fail = 0
     for q in data['questions']:
         if not q['dg']: continue
+        if q['y'] in (7, 9): continue  # Years 7 and 9 draw their own pictures in gen79.py
         try:
             q['svg'] = route(q); ok += 1
         except Exception as e:

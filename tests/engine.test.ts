@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { DEFAULT_SETTINGS } from '@/lib/config';
+import { DEFAULT_SETTINGS, withDefaults } from '@/lib/config';
+import { evaluate, show } from '@/lib/calc';
 import { advanceStage, finishTest, newTest, nextNodes, order } from '@/lib/engine/adaptive';
 import { isRight, levelOf, rasch } from '@/lib/engine/scoring';
 import { addSampleChild } from '@/lib/engine/sample';
@@ -21,23 +22,80 @@ const fresh = (): AppState => ({
 
 describe('question bank', () => {
   it('has 18 test sets per year of the right size', () => {
-    for (const [y, n] of [['3', 12], ['5', 14]] as const) {
+    for (const [y, n] of [['3', 12], ['5', 14], ['7', 16], ['9', 16]] as const) {
       const sets = bank.sets[y];
       expect(Object.keys(sets)).toHaveLength(18);
       for (const ids of Object.values(sets)) expect(ids).toHaveLength(n);
     }
   });
   it('multiple-choice questions have exactly one right option', () => {
-    for (const q of bank.questions.filter((q) => q.o.length))
+    for (const q of bank.questions.filter((q) => q.fmt === 'mc'))
       expect(q.o.filter((o) => isRight(q, o[0])), q.id).toHaveLength(1);
   });
   it('test sets only use test-pool questions', () => {
     const byId = Object.fromEntries(bank.questions.map((q) => [q.id, q]));
-    for (const y of ['3', '5']) for (const ids of Object.values(bank.sets[y])) for (const id of ids) expect(byId[id].pool).toBe('test');
+    for (const y of ['3', '5', '7', '9']) for (const ids of Object.values(bank.sets[y])) for (const id of ids) expect(byId[id].pool).toBe('test');
+  });
+});
+
+describe('Years 7 and 9', () => {
+  const byId = Object.fromEntries(bank.questions.map((q) => [q.id, q]));
+  it('the first 8 questions of every A set, and no others, are non-calculator', () => {
+    for (const y of ['7', '9'])
+      for (const [set, ids] of Object.entries(bank.sets[y]))
+        ids.forEach((id, i) => expect(!!byId[id].nc, `${set} ${i}`).toBe(set.startsWith('A') && i < 8));
+  });
+  it('non-calculator questions are not written for a calculator', () => {
+    for (const q of bank.questions.filter((q) => q.nc)) expect(q.calc, q.id).not.toBe('calc');
+  });
+  it('a full test has 48 questions and a quick check-up starts with 4 non-calculator ones', () => {
+    for (const year of [7, 9] as const) {
+      const child = { id: 'k', name: 'K', year };
+      const full = newTest(bank, DEFAULT_SETTINGS, [], child, 'full', seeded(3));
+      expect(full.total).toBe(48);
+      expect(full.remaining).toBe(65 * 60);
+      const check = newTest(bank, DEFAULT_SETTINGS, [], child, 'check', seeded(3));
+      expect(check.stages[0].qids.map((id) => !!byId[id].nc)).toEqual([true, true, true, true, false, false, false, false]);
+    }
+  });
+  it('saved settings from before Years 7 and 9 still get their branching rules', () => {
+    const old = { branching: { '3': DEFAULT_SETTINGS.branching['3'] }, minutes: { full: { '3': 40 }, check: {} } };
+    const s = withDefaults(old as never);
+    expect(s.branching['9']).toEqual(DEFAULT_SETTINGS.branching['9']);
+    expect(s.minutes.full['3']).toBe(40);
+    expect(s.minutes.full['7']).toBe(65);
+  });
+});
+
+describe('calculator', () => {
+  it.each([
+    ['2+3×4', '14'],
+    ['(2+3)×4', '20'],
+    ['10÷4', '2.5'],
+    ['0.1+0.2', '0.3'],
+    ['-3×-2', '6'],
+    ['√49+3²', '16'],
+    ['2π', '6.283185307'],
+    ['15%×80', '12'],
+    ['1.8e8', 'Error'],
+    ['5÷0', 'Error'],
+    ['3+', 'Error'],
+  ])('%s = %s', (e, want) => {
+    const r = evaluate(e);
+    expect(r.ok ? show(r.value) : 'Error').toBe(want);
   });
 });
 
 describe('scoring', () => {
+  it('typed answers with a unit accept the number on its own', () => {
+    const q = { ...bank.questions[0], fmt: 'typed', o: [], a: '9 cm' };
+    expect(isRight(q, '9')).toBe(true);
+    expect(isRight(q, '9cm')).toBe(true);
+    expect(isRight(q, '9 m')).toBe(false);
+    expect(isRight(q, '90')).toBe(false);
+    const neg = { ...q, a: '-$3.20' };
+    expect(isRight(neg, '-3.2')).toBe(true);
+  });
   it('typed numbers accept commas and dollars', () => {
     const q = { ...bank.questions[0], fmt: 'typed', o: [], a: '1250' };
     expect(isRight(q, '1,250')).toBe(true);
@@ -61,7 +119,7 @@ describe('scoring', () => {
 describe('branching', () => {
   const S = DEFAULT_SETTINGS;
   it('every possible score gives the right next node (full tests)', () => {
-    for (const [y, n] of [['3', 12], ['5', 14]] as const) {
+    for (const [y, n] of [['3', 12], ['5', 14], ['7', 16], ['9', 16]] as const) {
       const r = S.branching[y];
       for (let c = 0; c <= n; c++) {
         expect(nextNodes(S, y, 'A', c, false)).toEqual(c <= r.A[0] ? ['C', 'B'] : c <= r.A[1] ? ['B'] : ['D']);

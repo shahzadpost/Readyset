@@ -2,7 +2,7 @@
 // (built from the spreadsheets in content/numeracy), so keep them short.
 
 export type DomainId = 'numeracy' | 'conventions' | 'reading' | 'writing';
-export type YearLevel = 3 | 5;
+export type YearLevel = 3 | 5 | 7 | 9;
 
 /** [option text, "mistake if chosen" label] */
 export type Option = [string, string];
@@ -33,6 +33,12 @@ export interface Question {
   rows?: string[]; // grid: row labels; match: left-hand items
   cols?: string[]; // grid: column headings
   slots?: string[]; // order: slot headings, e.g. Smallest ... Largest
+  /** Years 7 and 9: part of the non-calculator section at the start of the test */
+  nc?: boolean;
+  /** Years 7 and 9: written for no calculator (nc), needs one (calc) or either (any) */
+  calc?: 'nc' | 'calc' | 'any';
+  /** Year 9 link item: the Year 7 skill this question type also appears under */
+  link?: string;
 }
 
 export interface Skill {
@@ -90,6 +96,8 @@ export interface TestAttempt {
   total: number;
   z?: number; // zoom
   hideTime?: boolean;
+  /** Years 7 and 9: the non-calculator questions are closed and the calculator is open */
+  ncDone?: boolean;
   score?: number;
   th?: number; // ability (logits)
   se?: number; // standard error

@@ -54,6 +54,14 @@ export const RulerIcon = ({ size }: P) => (
   </svg>
 );
 
+export const CalcIcon = ({ size }: P) => (
+  <svg viewBox="0 0 24 30" {...s(size)} width={(size ?? 30) * 0.8}>
+    <rect x="2" y="2" width="20" height="26" rx="3" fill="none" stroke="currentColor" strokeWidth="2.5" />
+    <rect x="5.5" y="5.5" width="13" height="6" rx="1" fill="currentColor" />
+    {[0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => <circle key={`${r}${c}`} cx={7 + c * 5} cy={16 + r * 4.5} r="1.6" fill="currentColor" />))}
+  </svg>
+);
+
 export const ProtractorIcon = ({ size }: P) => (
   <svg viewBox="0 0 36 24" {...s(size)} width={(size ?? 30) * 1.3}>
     <path d="M3 20a15 15 0 0 1 30 0z" fill="none" stroke="currentColor" strokeWidth="3" />

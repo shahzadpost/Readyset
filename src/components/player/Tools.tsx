@@ -1,5 +1,6 @@
 'use client';
 import { useRef, useState } from 'react';
+import { evaluate, show } from '@/lib/calc';
 
 // A floating ruler or protractor the child can drag and turn, like the on-screen tools in NAPLAN Online.
 // Tap the tool's button in the top bar again to put it away.
@@ -78,6 +79,86 @@ export function FloatingTool({ kind, onClose }: { kind: 'ruler' | 'protractor'; 
         <button type="button" onClick={onClose} aria-label="Put the tool away">
           ✕
         </button>
+      </div>
+    </div>
+  );
+}
+
+const KEYS = ['C', '⌫', '(', ')', '7', '8', '9', '÷', '4', '5', '6', '×', '1', '2', '3', '-', '0', '.', '%', '+', 'x²', '√', 'π', '='];
+
+// On-screen calculator for Years 7 and 9, opened from the top bar once the non-calculator part is over.
+// It keeps its working when closed and opened again on the same question.
+export function Calculator({ onClose }: { onClose: () => void }) {
+  const [pos, setPos] = useState({ x: 0, y: 0 });
+  const [expr, setExpr] = useState('');
+  const [out, setOut] = useState('0');
+  const [fresh, setFresh] = useState(false); // last key was =
+  const drag = useRef<{ dx: number; dy: number } | null>(null);
+
+  const press = (k: string) => {
+    if (k === 'C') {
+      setExpr('');
+      setOut('0');
+      setFresh(false);
+      return;
+    }
+    if (k === '⌫') {
+      setExpr((e) => (fresh ? '' : e.slice(0, -1)));
+      setFresh(false);
+      return;
+    }
+    if (k === '=') {
+      const r = evaluate(expr);
+      if (!expr) return;
+      setOut(r.ok ? show(r.value) : 'Error');
+      setFresh(true);
+      return;
+    }
+    const t = k === 'x²' ? '²' : k;
+    // after =, a number starts a new sum; an operator carries the answer on
+    setExpr((e) => (!fresh ? e + t : /^[0-9.π√(]$/.test(t) || out === 'Error' ? t : out + t));
+    setFresh(false);
+  };
+
+  return (
+    <div
+      className="tool calc"
+      style={{ right: 24 - pos.x, top: 90 + pos.y }}
+      role="dialog"
+      aria-label="Calculator. Drag to move."
+      tabIndex={-1}
+      onKeyDown={(e) => {
+        const map: Record<string, string> = { '*': '×', '/': '÷', Enter: '=', Backspace: '⌫', Escape: 'C', '^': 'x²' };
+        const k = map[e.key] ?? e.key;
+        if (KEYS.includes(k) || k === '²') {
+          e.preventDefault();
+          press(k);
+        }
+      }}
+      onPointerDown={(e) => {
+        if ((e.target as HTMLElement).closest('button')) return;
+        (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+        drag.current = { dx: e.clientX - pos.x, dy: e.clientY - pos.y };
+      }}
+      onPointerMove={(e) => drag.current && setPos({ x: e.clientX - drag.current.dx, y: e.clientY - drag.current.dy })}
+      onPointerUp={() => (drag.current = null)}
+    >
+      <div className="calc-top">
+        <span>Calculator</span>
+        <button type="button" onClick={onClose} aria-label="Close the calculator">
+          ✕
+        </button>
+      </div>
+      <div className="calc-screen" aria-live="polite">
+        <div className="calc-expr">{expr ? expr + (fresh ? ' =' : '') : ' '}</div>
+        <div className="calc-out">{fresh ? out : ' '}</div>
+      </div>
+      <div className="calc-keys">
+        {KEYS.map((k) => (
+          <button key={k} type="button" className={k === '=' ? 'eq' : /[÷×+\-]/.test(k) && k.length === 1 ? 'op' : ''} onClick={() => press(k)}>
+            {k}
+          </button>
+        ))}
       </div>
     </div>
   );

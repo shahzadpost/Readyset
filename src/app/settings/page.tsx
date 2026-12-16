@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { Overlay, Shell } from '@/components/Shell';
+import { SET_SIZE, YEARS } from '@/lib/config';
 import type { Settings } from '@/lib/types';
 
 // Owner settings. In the full site this moves to an admin area behind two-factor sign-in.
@@ -82,11 +83,11 @@ export default function SettingsPage() {
         <div className="scroll">
           <table>
             <tbody>
-              {(['3', '5'] as const).flatMap((y) =>
+              {YEARS.map(String).flatMap((y) =>
                 (['A', 'B', 'D'] as const).map((n) => (
                   <tr key={y + n}>
                     <td>
-                      After {n} (Year {y}, out of {y === '3' ? 12 : 14})
+                      After {n} (Year {y}, out of {SET_SIZE[y]})
                     </td>
                     <td>
                       0 to{' '}
@@ -159,30 +160,41 @@ export default function SettingsPage() {
             <thead>
               <tr>
                 <th />
-                <th>Year 3</th>
-                <th>Year 5</th>
+                {YEARS.map((y) => (
+                  <th key={y}>Year {y}</th>
+                ))}
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Practice questions</td>
-                <td>{cnt((q) => q.y == 3 && q.pool === 'practice')}</td>
-                <td>{cnt((q) => q.y == 5 && q.pool === 'practice')}</td>
+                {YEARS.map((y) => (
+                  <td key={y}>{cnt((q) => q.y == y && q.pool === 'practice')}</td>
+                ))}
               </tr>
               <tr>
                 <td>Test questions (18 sets each)</td>
-                <td>{cnt((q) => q.y == 3 && q.pool === 'test')}</td>
-                <td>{cnt((q) => q.y == 5 && q.pool === 'test')}</td>
+                {YEARS.map((y) => (
+                  <td key={y}>{cnt((q) => q.y == y && q.pool === 'test')}</td>
+                ))}
               </tr>
               <tr>
                 <td>Still need teacher review</td>
-                <td>{cnt((q) => q.y == 3 && /needs/i.test(q.st))}</td>
-                <td>{cnt((q) => q.y == 5 && /needs/i.test(q.st))}</td>
+                {YEARS.map((y) => (
+                  <td key={y}>{cnt((q) => q.y == y && /needs/i.test(q.st))}</td>
+                ))}
+              </tr>
+              <tr>
+                <td>Draft, awaiting teacher review (used in practice)</td>
+                {YEARS.map((y) => (
+                  <td key={y}>{cnt((q) => q.y == y && /draft/i.test(q.st))}</td>
+                ))}
               </tr>
               <tr>
                 <td>Have a drawn picture</td>
-                <td>{cnt((q) => q.y == 3 && !!q.svg)}</td>
-                <td>{cnt((q) => q.y == 5 && !!q.svg)}</td>
+                {YEARS.map((y) => (
+                  <td key={y}>{cnt((q) => q.y == y && !!q.svg)}</td>
+                ))}
               </tr>
             </tbody>
           </table>
