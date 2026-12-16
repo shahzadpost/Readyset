@@ -51,3 +51,47 @@
 .trycta .btn.yl{border:3px solid #173a2a;box-shadow:0 4px 0 #173a2a}
 .tryhero > .wrap > .note{color:#3f6152}
 @media(prefers-reduced-motion:reduce){.trybtn:hover,.trybtn:active{transform:none}}
+
+/* sign-in: the 4-step loop */
+.loop{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:none}
+.loop li{position:relative;background:#fff;border:3px solid #173a2a;border-radius:20px;box-shadow:0 6px 0 #173a2a;padding:16px 16px 14px}
+.loop h3{margin:8px 0 6px;font-size:18px}
+.loop p{margin:0;color:#3f6152;font-size:15.5px;line-height:1.45}
+.lnum{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ffd166;border:3px solid #173a2a;font-weight:800}
+@media(min-width:900px){.loop li:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:22px;font-weight:800;color:#173a2a;z-index:1}}
+
+/* free test: section steps, intro, writing */
+.trysteps{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.trysteps li{padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.7);border:2px solid #173a2a;font-weight:700;font-size:14px;color:#3f6152}
+.trysteps li.now{background:#ffd166;color:#173a2a}
+.trysteps li.done{background:#22b35e;color:#fff}
+.trysteps li.done::before{content:"✓ "}
+.tryintro{max-width:640px}
+.tryintro h1{margin:4px 0 8px;font-size:clamp(30px,4vw,44px);text-shadow:none}
+.tryintro .actions,.trywrite .actions{display:flex;flex-wrap:wrap;gap:12px}
+.trywrite{max-width:760px}
+.trywrite h1{font-size:clamp(26px,3.4vw,36px);margin:0 0 8px;text-shadow:none}
+.trywrite textarea{display:block;width:100%;margin:8px 0 12px;border:2px solid #173a2a;border-radius:14px;padding:12px;font:inherit;font-size:18px;line-height:1.6;resize:vertical}
+
+/* free test results */
+.tryscores{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:16px 0 20px}
+.tscore{background:#fff;border:3px solid #173a2a;border-radius:18px;box-shadow:0 5px 0 #173a2a;padding:12px 14px;display:flex;flex-direction:column}
+.tscore span{font-size:14px;font-weight:700;color:#3f6152}
+.tscore b{font-size:26px;color:#173a2a}
+.tryhow{background:#fff8dc!important}
+.tryhow ol{margin:8px 0 0;padding-left:22px}
+.tryhow li{margin-bottom:8px}
+.tryarea h2{display:flex;align-items:center;gap:10px}
+.aicon{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;border:3px solid #173a2a;color:#fff;font-weight:800;font-size:15px;flex:none;background:#22b35e}
+.aicon.a-numeracy{background:#2f80ed}.aicon.a-conventions{background:#ff8a3d}.aicon.a-reading{background:#8b5cf6}.aicon.a-writing{background:#0f8a7a}
+.skillfix{border-top:2px dashed #cfe3d6;padding-top:14px;margin-top:14px}
+.skillhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.skillhead h3{margin:0;font-size:18px}
+.skillhead .btn{border:3px solid #173a2a;box-shadow:0 3px 0 #173a2a}
+.wrongq{background:#f3fbf5;border-radius:14px;padding:12px 14px;margin-top:10px}
+.wrongq p{margin:0 0 6px}
+.wrongq p:last-child{margin-bottom:0}
+.wrongq .qtext{font-weight:600}
+.wrongq .ans{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.wrongq .ans .tag.g{margin-left:8px}
+.tryhero .dlg{border:3px solid #173a2a}

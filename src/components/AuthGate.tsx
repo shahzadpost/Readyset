@@ -162,13 +162,13 @@ function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mod
               <p className="eyebrow">NAPLAN-style practice · Years 3, 5, 7 and 9</p>
               <h1>Find the gaps. Fill them. Feel ready.</h1>
               <p className="lede">
-                Adaptive tests that work like the real NAPLAN online test, then practice aimed at exactly the skills your
-                child finds hard.
+                ReadySet&apos;s tests adapt to your child like the real NAPLAN online test, pinpoint the exact skills they
+                find hard, then build each one up with targeted practice until it is strong.
               </p>
               <Link className="btn yl trybig" href="/try">
-                Try a free 12-question test
+                Try a free test in all 4 areas
               </Link>
-              <p className="note">No sign-up needed. About 15 minutes.</p>
+              <p className="note">No sign-up needed. About 25 minutes, with a full skills report.</p>
             </div>
             <div className="authbox">
               <h2>{titles[mode]}</h2>
@@ -268,20 +268,37 @@ function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mod
   );
 }
 
+const LOOP: [string, string][] = [
+  ['Test that adapts', 'Questions get harder or easier as your child answers, so the test finds their real level quickly.'],
+  ['Find each weak skill', 'Every question is tied to one curriculum skill. Results show which skills are strong and which need work, and why answers went wrong.'],
+  ['Fix it with practice', 'Practice aims at the weakest skills first: easier questions first, hints when stuck, a worked answer every time.'],
+  ['Check and celebrate', 'A quick re-check shows when a skill is fixed. Children earn stars and watch their skills turn green.'],
+];
+
 const FEATURES: [string, string, string][] = [
   ['adaptive', 'Adaptive tests, like the real thing', 'Questions get harder or easier as your child answers, the way the NAPLAN online test branches. Same screen, same buttons, same timer.'],
   ['target', 'Spots weak skills', 'Every question is linked to a curriculum skill, so after each test you see which skills are strong and which need work, not just a score.'],
   ['practice', 'Practice that targets the gaps', 'Short practice sets aim at the weakest skills first, with a hint when stuck and a worked answer after every question.'],
   ['star', 'Rewards that keep them going', 'Children earn stars, badges and a growing companion, with extra stars for turning a weak skill into a strong one.'],
   ['book', 'All four NAPLAN areas', 'Numeracy, Language conventions (spelling read aloud), Reading with original texts, and Writing with a self-check rubric.'],
-  ['shield', 'Made for families', 'Children use a nickname, no email. Original questions, written for each year level and checked by a teacher.'],
+  ['shield', 'Made for families', 'Children use a nickname, no email. Every question is our own, written for each year level.'],
 ];
 
 function Features() {
   return (
     <section className="feats">
       <div className="wrap">
-        <h2>How ReadySet helps</h2>
+        <h2>How ReadySet works</h2>
+        <ol className="loop">
+          {LOOP.map(([h, p], n) => (
+            <li key={h}>
+              <span className="lnum">{n + 1}</span>
+              <h3>{h}</h3>
+              <p>{p}</p>
+            </li>
+          ))}
+        </ol>
+        <h2>Why parents choose it</h2>
         <div className="featgrid">
           {FEATURES.map(([icon, h, p]) => (
             <div key={icon} className={`feat f-${icon}`}>
@@ -295,7 +312,7 @@ function Features() {
         </div>
         <div className="featcta">
           <Link className="btn yl" href="/try">
-            Try the free sample test
+            Try the free test
           </Link>
         </div>
       </div>
