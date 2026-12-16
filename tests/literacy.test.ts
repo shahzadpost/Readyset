@@ -146,4 +146,22 @@ describe('tests in different areas', () => {
       p.items.push({ id });
     }
   });
+  it('reading practice stays on one passage while it has questions on the skills being practised', () => {
+    const s = fresh();
+    const y3 = { ...child, id: 'r3', year: 3 } as Child;
+    s.children.push(y3);
+    const p = newPractice(s, read, y3);
+    let switches = 0;
+    let last: string | undefined;
+    for (let i = 0; i < 10; i++) {
+      const id = nextPracticeQ(s, read, p, seeded(i));
+      const q = read.questions.find((x) => x.id === id)!;
+      expect(q.pool).toBe('practice');
+      if (last && q.p !== last) switches++;
+      last = q.p;
+      p.items.push({ id });
+    }
+    // 10 questions from passages of 6-8 questions: only a few changes of text, not one per question
+    expect(switches).toBeLessThanOrEqual(3);
+  });
 });
