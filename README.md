@@ -72,6 +72,10 @@ After editing a source file, rebuild:
 
 Each builder checks set sizes (A1 to F2, 12/14/16/16 questions) and prints the average
 difficulty of every set. The comment at the top of each `build.py` explains the text format.
+Language conventions follows the 2008-2016 papers: spelling as highlighted mistake, unmarked
+mistake to find and fix, tap-the-misspelt-word (Years 3 and 5) and dictation; grammar and
+punctuation in the papers' mix of question types. "Tap the place" questions (`fmt: "pick"`,
+answer `w3` = word 3 or `g3` = gap after word 3) come from `source/pick-y*.txt`.
 Spelling dictation questions are read aloud by the browser (`say`); reading questions
 point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
 the hardest Year 3 and Year 7 passages. Everything is "Draft: awaiting teacher review".
