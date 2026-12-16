@@ -1886,3 +1886,766 @@ Language revival programs are already working. In South Australia, Kaurna, once 
 - to compare Mandarin and Spanish ~D
 - to describe the history of 1788 ~D
 = The text argues for a specific change.
+
+# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+
+@passage 58 | The Cake Disaster | Narrative | C5
+It was Mum's fortieth birthday, and Leo and his sister Tess had decided to bake her a cake. A surprise. Dad had taken Mum to the movies to keep her out of the house.
+
+They found a recipe for a chocolate cake with three layers. It looked easy in the photo.
+
+It was not easy. Leo forgot to put baking powder in the first batch, and it came out as flat as a pancake. Tess dropped an egg on the floor, and the dog ate it. The icing was too runny and slid off the sides.
+
+At five o'clock, the cake leaned to one side like a tower about to fall. There was icing on the ceiling. Nobody knew how.
+
+When Mum walked in, she stopped. She looked at the cake. She looked at the kitchen. She looked at the two of them, covered in chocolate.
+
+Then she started to laugh, and she laughed until tears ran down her face.
+
+"It's the best cake I've ever had," she said, before she had even tasted it.
+
+@q L-01 1 | Whose birthday was it?
++ Mum's
+- Dad's ~N
+- Tess's ~N
+- Leo's ~N
+= "It was Mum's fortieth birthday."
+@q L-01 1 | Where did Dad take Mum?
++ to the movies
+- to a restaurant ~N
+- to the shops ~N
+- to work ~N
+= "Dad had taken Mum to the movies."
+@q I-02 2 | Why did the first cake come out flat?
++ Leo forgot the baking powder.
+- The oven was too hot. ~N
+- Tess dropped an egg. ~D
+- The icing was runny. ~D
+= "Leo forgot to put baking powder in the first batch."
+@q L-02 2 | What happened to the egg Tess dropped?
++ The dog ate it.
+- It went in the cake. ~N
+- Leo cleaned it up. ~N
+- It landed on the ceiling. ~D
+= "The dog ate it."
+@q W-02 2 | The cake "leaned to one side like a tower about to fall". This shows it was
++ crooked and unsteady
+- very tall and strong ~O
+- made of bricks ~L
+- perfectly straight ~O
+= The comparison shows it was about to topple.
+@q I-01 2 | Why did Mum laugh until she cried?
++ She found the mess funny and was touched by their effort.
+- She was angry. ~O
+- She was sad about the cake. ~O
+- The movie was funny. ~N
+= She says it's the best cake she's ever had.
+@q I-01 2 | Why does Mum say it's the best cake "before she had even tasted it"?
++ The love behind it mattered more than how it tasted.
+- She already knew it would taste good. ~O
+- She did not want to eat it. ~N
+- She was being rude. ~N
+= Its value was in the children's effort.
+@q T-01 1 | What kind of text is this?
++ a narrative
+- a recipe ~P
+- an information report ~P
+- a persuasive text ~P
+= It is a story.
+
+@passage 59 | How Planes Fly | Explanation | C5
+A large passenger plane can weigh more than 400 tonnes. So how does it stay in the air?
+
+The answer is in the shape of the wings. A plane's wing is curved on top and flatter underneath. As the plane moves forward, air flows over and under the wing. The wing is angled slightly upwards, which pushes air downwards. Pushing air down creates an upward force called lift.
+
+To create enough lift, the plane must move fast. That is why planes speed along the runway before take-off. The engines provide thrust, the force that pushes the plane forward.
+
+Two other forces act on a plane. Weight, caused by gravity, pulls the plane down. Drag, caused by air resistance, slows it down.
+
+When lift is greater than weight, the plane rises. When thrust is greater than drag, it speeds up. Pilots control these four forces to take off, fly and land safely.
+
+@q L-01 1 | How much can a large passenger plane weigh?
++ more than 400 tonnes
+- 4 tonnes ~N
+- 40 tonnes ~N
+- 4000 tonnes ~N
+= "More than 400 tonnes."
+@q L-01 1 | What is the force that pushes a plane forward?
++ thrust
+- lift ~D
+- drag ~D
+- weight ~D
+= "The engines provide thrust."
+@q L-01 2 | What is drag caused by?
++ air resistance
+- gravity ~D
+- the engines ~D
+- the wings ~D
+= "Drag, caused by air resistance."
+@q I-02 2 | Why do planes speed along the runway?
++ They need speed to create enough lift.
+- to save fuel ~N
+- to test the brakes ~N
+- because pilots are late ~N
+= "To create enough lift, the plane must move fast."
+@q I-04 2 | When does a plane rise?
++ when lift is greater than weight
+- when drag is greater than thrust ~O
+- when weight is greater than lift ~O
+- when the engines stop ~N
+= The last paragraph explains this.
+@q W-01 2 | In the text, "angled" means
++ tilted
+- painted ~N
+- flat ~O
+- folded ~N
+= The wing is tilted slightly upwards.
+@q T-02 2 | How does the writer begin the explanation?
++ with a question to make readers curious
+- with a story ~P
+- with a list of planes ~N
+- with the conclusion ~D
+= "So how does it stay in the air?"
+@q I-03 2 | What is the main idea of the text?
++ Planes fly by balancing four forces, especially lift from the wings.
+- Planes are very heavy. ~D
+- Pilots are very skilled. ~D
+- Engines make planes rise straight up. ~O
+= The text explains the four forces.
+
+@passage 60 | The Exchange Student | Narrative | B5
+When Haruto arrived from Japan for a term at Riverside High, he barely spoke. His English was good, but he was quiet, and he ate lunch alone in the library.
+
+Ella noticed. She was in his maths class and had watched him solve a problem on the board that nobody else could. One lunchtime, she sat across from him.
+
+"Can you show me how you did question twelve?" she asked.
+
+He looked surprised. Then he pulled out a pencil and drew a diagram. He explained it slowly and clearly, and for the first time, Ella understood.
+
+After that, they met in the library every Tuesday. He helped her with maths. She helped him with Australian slang. He laughed so hard at "arvo" and "servo" that the librarian shushed them.
+
+On his last day, Haruto gave Ella a folded paper crane. Inside, he had written: "Thank you for sitting down."
+
+@q L-01 1 | Where did Haruto come from?
++ Japan
+- China ~N
+- Korea ~N
+- Thailand ~N
+= "Haruto arrived from Japan."
+@q L-01 2 | Where did Haruto eat lunch at first?
++ alone in the library
+- in the canteen ~N
+- with Ella ~O
+- on the oval ~N
+= "He ate lunch alone in the library."
+@q I-02 2 | Why did Ella ask Haruto about question twelve?
++ She had seen he was good at maths and wanted to connect with him.
+- The teacher made her. ~N
+- She wanted to copy his work. ~O
+- She was the class captain. ~N
+= She noticed his skill and his loneliness.
+@q W-01 2 | In the story, "slang" means
++ informal words used in everyday speech
+- maths terms ~D
+- Japanese words ~N
+- rude words ~O
+= "Arvo" and "servo" are Australian slang.
+@q I-01 3 | Why did Haruto laugh at "arvo" and "servo"?
++ He found the shortened Australian words funny.
+- He thought they were maths terms. ~N
+- He was laughing at Ella. ~O
+- He did not understand. ~O
+= Australian slang shortens words in amusing ways.
+@q I-01 3 | Why does Haruto write "Thank you for sitting down"?
++ Ella's small act of sitting with him made a big difference.
+- He was thanking her for maths help. ~O
+- He wanted her to sit more often. ~N
+- He was being sarcastic. ~O
+= Her first step changed his time there.
+@q T-03 3 | Why does the writer end with a paper crane?
++ It is a meaningful gift from Haruto's culture that shows his thanks.
+- It explains how to fold paper. ~P
+- It shows Haruto likes birds. ~G
+- It shows the maths problem. ~N
+= The gift carries his gratitude.
+@q I-03 3 | What is the main message of the story?
++ A small act of kindness can make someone feel welcome.
+- Maths is difficult. ~D
+- Libraries should be quiet. ~D
+- Exchange students should eat alone. ~O
+= Ella's gesture changed Haruto's experience.
+
+@passage 61 | The Murray-Darling Basin | Information report | B5
+The Murray-Darling Basin covers about one-seventh of Australia, stretching across parts of Queensland, New South Wales, Victoria, South Australia and the ACT. It is named after its two longest rivers, the Murray and the Darling.
+
+The Basin is sometimes called Australia's food bowl. Farms there produce around one-third of the country's food supply, including rice, cotton, fruit, wheat, dairy and meat. More than two million people live in the Basin, and over three million rely on its water.
+
+The rivers also support wetlands, forests and wildlife. Red gum forests line many riverbanks, and wetlands provide breeding grounds for birds and fish, including the Murray cod, Australia's largest freshwater fish.
+
+But the Basin faces challenges. Too much water has been taken for farming and towns, and droughts have left some rivers dry. In 2018 and 2019, mass fish deaths in the Darling River near Menindee shocked the nation.
+
+The Murray-Darling Basin Plan, introduced in 2012, aims to share water more fairly between people and the environment. It remains the subject of strong debate.
+
+@q L-01 1 | How much of Australia does the Basin cover?
++ about one-seventh
+- about half ~N
+- about one-third ~D
+- all of it ~O
+= "About one-seventh of Australia."
+@q L-01 2 | What is Australia's largest freshwater fish?
++ the Murray cod
+- the red gum ~N
+- the Darling perch ~N
+- the barramundi ~N
+= The text says this.
+@q W-02 2 | Why is the Basin called Australia's "food bowl"?
++ It produces a large share of the country's food.
+- It is shaped like a bowl. ~L
+- People eat there. ~L
+- It is full of water. ~N
+= Farms there produce about one-third of the food supply.
+@q I-02 2 | What has caused some rivers in the Basin to run dry?
++ too much water being taken and droughts
+- floods ~O
+- fish deaths ~D
+- red gum forests ~N
+= The fourth paragraph explains this.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe problems facing the Basin
+- to describe its wildlife ~D
+- to explain the Basin Plan ~D
+- to describe where it is ~D
+= "But the Basin faces challenges."
+@q I-04 3 | What does the Basin Plan aim to do?
++ share water more fairly between people and the environment
+- build more farms ~N
+- remove the fish ~N
+- stop all farming ~O
+= The last paragraph explains this.
+@q I-02 3 | Why might the fish deaths have "shocked the nation"?
++ They showed how serious the river problems had become.
+- People like fishing. ~G
+- They happened in the ocean. ~N
+- They were expected. ~O
+= Mass deaths showed the damage.
+@q I-03 2 | What is the main idea of the text?
++ The Basin is vital to Australia but faces serious water challenges.
+- The Murray cod is large. ~D
+- Rice grows in Queensland. ~D
+- Droughts never happen. ~O
+= The text covers its importance and problems.
+
+@passage 62 | First Day at the Pool | Narrative | A5
+Grace had been a lifeguard trainee for three weeks when the pool manager, Mr Abbott, put her in the high chair alone for the first time.
+
+"Twenty minutes," he said. "I'll be in the office. Shout if you need me."
+
+The pool was busy. Kids splashed in the shallow end. A man swam slow laps. Two teenage boys were dunking each other near the deep end. Grace's eyes moved constantly, just as she had been taught: scan, count, scan.
+
+On her third count, she noticed something wrong. A small boy in orange goggles was in the deep end, near the rope. He wasn't splashing. He wasn't calling out. He was just bobbing, his head tilted back, mouth at the waterline.
+
+Grace remembered her training: drowning rarely looks like drowning. She blew her whistle and jumped.
+
+Afterwards, wrapped in a towel, the boy's mother hugged him and cried. Mr Abbott came out of the office and stood next to Grace.
+
+"How did you spot him?" he asked. "He wasn't making a sound."
+
+"That's how," said Grace.
+
+@q L-01 1 | How long had Grace been a trainee?
++ three weeks
+- three days ~N
+- three months ~N
+- twenty minutes ~D
+= "A lifeguard trainee for three weeks."
+@q L-01 2 | What was the boy wearing?
++ orange goggles
+- a red cap ~N
+- a life jacket ~N
+- blue goggles ~N
+= "A small boy in orange goggles."
+@q W-01 2 | In the story, "scan" means
++ look carefully across an area
+- swim fast ~N
+- jump in ~N
+- write down ~N
+= Grace's eyes moved across the pool.
+@q I-02 3 | What made Grace realise the boy was in trouble?
++ He was quiet and bobbing with his mouth at the waterline.
+- He was shouting for help. ~O
+- He was splashing a lot. ~O
+- The other boys told her. ~N
+= He wasn't splashing or calling out.
+@q I-02 3 | What does "drowning rarely looks like drowning" mean?
++ People who are drowning often do not wave or shout as you might expect.
+- Drowning never happens in pools. ~O
+- Drowning always looks the same. ~O
+- Lifeguards cannot see drowning. ~N
+= Grace's training taught her to look for quiet signs.
+@q I-01 3 | What does Grace's reply "That's how" mean?
++ The boy's silence was the warning sign.
+- She heard him calling. ~O
+- She guessed. ~N
+- She did not know. ~N
+= His lack of sound alerted her.
+@q T-03 3 | Why does the writer describe the noisy teenage boys?
++ to show the busy pool that could distract Grace
+- because they caused the problem ~O
+- because they rescued the boy ~O
+- to show Grace knew them ~N
+= The busy scene makes her focus more impressive.
+@q I-03 3 | What is a theme of the story?
++ Careful attention and good training can save lives.
+- Pools are always dangerous. ~O
+- Lifeguards should stay in the office. ~O
+- Goggles help you swim. ~N
+= Grace's alertness saved the boy.
+
+@passage 63 | A Guide to Reading Food Labels | Procedure | A5
+Food labels can help you make healthier choices, but only if you know how to read them. Here's how.
+
+1. Check the serving size.
+Every Nutrition Information Panel gives figures "per serve" and "per 100 g". The serving size chosen by the company may be smaller than what you actually eat. To compare two products fairly, use the "per 100 g" column.
+
+2. Look at sugar.
+As a rough guide, foods with less than 10 g of sugar per 100 g are a better everyday choice. Remember that sugar can hide under other names, such as glucose, sucrose, honey and syrup.
+
+3. Check the salt.
+On labels, salt is listed as sodium. Less than 400 mg of sodium per 100 g is a good guide.
+
+4. Read the ingredients list.
+Ingredients are listed in order of weight, from most to least. If sugar is one of the first three ingredients, the food is likely to be high in sugar.
+
+5. Look for the Health Star Rating.
+This rates packaged foods from half a star to five stars. It is most useful for comparing similar foods, such as two breakfast cereals.
+
+@q L-01 1 | Which column should you use to compare two products?
++ per 100 g
+- per serve ~D
+- the price ~N
+- the star rating only ~D
+= "To compare two products fairly, use the 'per 100 g' column."
+@q L-01 2 | What is salt listed as on labels?
++ sodium
+- sucrose ~D
+- glucose ~D
+- syrup ~D
+= "Salt is listed as sodium."
+@q I-02 2 | Why might the serving size be misleading?
++ It may be smaller than what you actually eat.
+- It is always too large. ~O
+- It is written in another language. ~N
+- It is the same for every food. ~O
+= The first step explains this.
+@q W-01 3 | In the text, sugar can "hide under other names" means
++ it may be listed using different words
+- it is hidden inside the packet ~L
+- it is invisible ~L
+- it has been removed ~O
+= Glucose and syrup are types of sugar.
+@q I-04 3 | If sugar is one of the first three ingredients, what does that suggest?
++ The food is likely high in sugar.
+- The food has no sugar. ~O
+- The food is healthy. ~O
+- The food is cheap. ~N
+= Ingredients are listed from most to least.
+@q T-02 2 | Why are the steps numbered with headings?
++ to make each step easy to find and follow
+- to show which food is best ~N
+- to tell a story ~P
+- to show prices ~N
+= Headings help readers navigate.
+@q T-01 3 | What is the purpose of this text?
++ to teach readers how to read food labels
+- to sell breakfast cereals ~P
+- to tell a story about shopping ~P
+- to argue against sugar ~O
+= It gives step-by-step guidance.
+@q I-02 3 | When is the Health Star Rating most useful?
++ when comparing similar foods
+- when comparing any two foods ~O
+- when checking prices ~N
+- when cooking ~N
+= "Most useful for comparing similar foods."
+
+@passage 64 | The Scarecrow | Poem | E5
+He stands all summer in the wheat,
+his arms out wide, his straw-stuffed feet
+planted firm in dusty ground,
+his button eyes not looking round.
+
+The crows know well he cannot move.
+They perch upon his hat to prove
+that men of straw are only show,
+and land beside him, row on row.
+
+Yet still the farmer, every spring,
+dresses him in borrowed things:
+a coat too big, a battered hat,
+a scarf of red. And that is that.
+
+Perhaps he's not there for the birds.
+Perhaps, like many unsaid words,
+he stands for something on that land:
+a sign of someone's care. A hand.
+
+@q L-01 2 | What colour is the scarecrow's scarf?
++ red
+- blue ~N
+- yellow ~N
+- green ~N
+= "A scarf of red."
+@q I-02 3 | Why do the crows perch on the scarecrow's hat?
++ They know he cannot move and is not a threat.
+- They are scared of him. ~O
+- They are building a nest. ~N
+- The farmer feeds them there. ~N
+= "The crows know well he cannot move."
+@q W-02 3 | What does "men of straw are only show" mean?
++ Scarecrows only look threatening; they cannot do anything.
+- Scarecrows are in a show. ~L
+- Straw is used in theatres. ~L
+- Scarecrows are very strong. ~O
+= They are just for appearance.
+@q I-01 4 | Why might the farmer keep dressing the scarecrow?
++ It means something to the farmer beyond scaring birds.
+- It scares the crows very well. ~O
+- The farmer has spare clothes. ~G
+- The farmer forgot. ~N
+= The last stanza suggests a deeper meaning.
+@q W-02 4 | What does the poet suggest the scarecrow "stands for"?
++ the farmer's care for the land
+- the crows' victory ~O
+- a man who lived there ~N
+- the wheat harvest ~G
+= "A sign of someone's care."
+@q T-02 3 | How does the last stanza change the poem?
++ It shifts from the scarecrow's failure to a deeper meaning.
+- It describes more birds. ~O
+- It tells how to make a scarecrow. ~P
+- It ends with the scarecrow falling. ~N
+= "Perhaps he's not there for the birds."
+@q T-03 4 | What is the effect of ending with the short phrase "A hand."?
++ It leaves a strong final image of human care and presence.
+- It describes the scarecrow's glove. ~L
+- It shows the poem is unfinished. ~N
+- It asks the reader for help. ~N
+= The short phrase lingers.
+@q I-03 4 | What is the poem mainly about?
++ the meaning a simple object can hold for someone
+- how to grow wheat ~D
+- crows stealing from farms ~G
+- making clothes ~N
+= The scarecrow represents care.
+
+@passage 65 | Should Schools Ban Junk Food? | Discussion | E5
+Many Australian schools now limit the sale of unhealthy foods in their canteens. Some go further, asking families not to pack lollies, chips or soft drinks in lunchboxes. Should schools ban junk food completely?
+
+Supporters point to rising rates of childhood obesity. They argue that schools have a duty to protect students' health and that children learn better when they eat nutritious food. A ban, they say, sends a clear message about healthy habits and removes temptation.
+
+Opponents argue that food choices belong to families, not schools. They say banning foods can make them more attractive, and that children need to learn to make balanced choices themselves rather than simply following rules. Some also point out that "junk food" is hard to define: is a muesli bar junk food? What about fruit juice?
+
+Many schools take a middle path. They use traffic-light systems in canteens: "green" foods are available every day, "amber" foods should be chosen carefully, and "red" foods are rarely or never sold. They also teach students about nutrition in class.
+
+Most people agree that what children eat matters. The debate is about who should decide.
+
+@q L-01 2 | What do traffic-light systems label everyday foods as?
++ green
+- amber ~D
+- red ~D
+- blue ~N
+= "Green" foods are available every day.
+@q I-04 3 | Which argument is given FOR banning junk food?
++ Children learn better when they eat nutritious food.
+- Families should decide. ~O
+- Bans make foods more attractive. ~O
+- Junk food is hard to define. ~O
+= Supporters make this point.
+@q I-02 3 | Why might banning a food make it more attractive?
++ People often want what they are told they cannot have.
+- Banned foods taste better. ~N
+- They are cheaper. ~N
+- Schools sell them secretly. ~N
+= Opponents make this point.
+@q W-01 3 | In the text, "temptation" means
++ something that makes you want to do something you shouldn't
+- a type of food ~N
+- a school rule ~N
+- a health problem ~N
+= A ban removes the urge to eat junk food.
+@q T-03 4 | Why does the writer ask "is a muesli bar junk food?"
++ to show how hard it is to define junk food
+- to recommend muesli bars ~O
+- to start a story ~P
+- to make readers hungry ~N
+= The question shows the difficulty of a definition.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe a middle path some schools take
+- to give the supporters' view ~D
+- to give the opponents' view ~D
+- to state the issue ~D
+= It describes traffic-light systems.
+@q I-03 4 | According to the last paragraph, what is the debate really about?
++ who should decide what children eat
+- whether food matters ~O
+- how to cook healthy food ~N
+- which foods are cheapest ~N
+= "The debate is about who should decide."
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a narrative ~P
+- a recipe ~P
+- an advertisement ~P
+= It presents both sides.
+
+@passage 66 | Mapping Mars | Explanation | D5
+When scientists want to know where a rover should land on Mars, they need maps: detailed maps of craters, cliffs and ancient riverbeds on a planet millions of kilometres away.
+
+Mapping another planet is very different from mapping Earth. There are no roads, no signs and no people to ask. Instead, scientists use photographs taken by orbiting spacecraft. They study the shapes of the land, the shadows of hills and the colours of rocks. From these, they work out heights and slopes, and where water may once have flowed.
+
+The work is slow and careful. A single crater can take days to map in detail. A mistake could send a rover worth billions of dollars into a cliff.
+
+In recent decades, computers and artificial intelligence have sped up the process. But human judgement is still needed. A computer can measure a shadow; it takes a scientist to ask what made it.
+
+Today, rovers such as Perseverance travel across Martian landscapes that were first carefully mapped from photographs, many years before any machine arrived.
+
+@q L-01 3 | How do scientists map Mars?
++ using photographs from orbiting spacecraft
+- by walking across it ~O
+- by asking people there ~O
+- using road maps ~N
+= "Scientists use photographs taken by orbiting spacecraft."
+@q I-02 3 | Why must Mars maps be so careful?
++ A mistake could send an expensive rover into a cliff.
+- Mars is very small. ~N
+- The maps are sold. ~N
+- Mars changes every day. ~N
+= The text explains this risk.
+@q I-04 4 | What clues do scientists use to work out heights and slopes?
++ the shapes of the land, shadows and rock colours
+- signs and roads ~O
+- sounds ~N
+- temperature only ~N
+= The second paragraph lists these.
+@q W-01 4 | In the text, "judgement" means
++ the ability to think carefully and decide
+- a court case ~L
+- a computer program ~O
+- a type of map ~N
+= Human thinking is still needed.
+@q W-02 4 | What does "A computer can measure a shadow; it takes a scientist to ask what made it" mean?
++ Computers measure, but people interpret meaning.
+- Computers cannot see shadows. ~O
+- Scientists are better at measuring. ~O
+- Shadows are made by computers. ~L
+= It contrasts measurement with understanding.
+@q T-02 4 | How does the text end?
++ by linking today's rovers to the earlier mapping work
+- with a warning ~N
+- with instructions ~P
+- with a question ~N
+= Rovers travel across landscapes mapped years before.
+@q T-01 4 | What is the text mainly about?
++ how and why scientists map Mars
+- the life of one scientist ~P
+- how to build a rover ~D
+- the history of space travel ~N
+= It focuses on the mapping process.
+@q I-03 4 | What is the main idea?
++ Mapping Mars carefully from photos makes rover missions possible.
+- Computers have replaced scientists. ~O
+- Mars has roads. ~O
+- Rovers make their own maps. ~O
+= The text explains mapping's importance.
+
+@passage 67 | The Bus Driver | Narrative | D5
+Every school day for eleven years, Mr Kowalski drove the 7:42 bus from Hollow Creek to the high school. He knew every student's name. He knew who got carsick, who always forgot their bus pass and who needed a minute to wipe their eyes before getting off.
+
+Ruby had been catching the bus since Year 7. She was in Year 10 now, and for the past month she had not said a word to anyone on it. She sat at the back with her hood up.
+
+One morning, Mr Kowalski pulled into the school car park and didn't open the doors straight away. The other students filed out when he finally did. Ruby was last.
+
+"Ruby," he said, as she passed. "My daughter went through a hard time at your age. Took her a while to tell anyone. When she did, it helped." He handed her a small card. It had the school counsellor's name on it, and the words "Room 14, any time."
+
+Ruby didn't say anything. She took the card and got off.
+
+Three weeks later, Ruby sat near the front for the first time in months. When they reached the school, she stopped beside the driver's seat.
+
+"Room 14," she said. "You were right."
+
+Mr Kowalski nodded and said nothing. He didn't need to.
+
+@q L-01 3 | How long had Mr Kowalski driven the bus?
++ eleven years
+- three weeks ~D
+- one month ~D
+- since Year 7 ~D
+= "Every school day for eleven years."
+@q I-01 3 | What does Mr Kowalski knowing "who needed a minute to wipe their eyes" show?
++ He notices students' feelings and cares about them.
+- He is nosy. ~O
+- He has bad eyesight. ~L
+- He drives slowly. ~N
+= He pays close attention to students.
+@q I-02 4 | What signs suggested Ruby was struggling?
++ She had stopped talking and sat at the back with her hood up.
+- She forgot her bus pass. ~D
+- She got carsick. ~D
+- She was always late. ~N
+= Her behaviour had changed for a month.
+@q I-01 4 | Why did Mr Kowalski mention his daughter?
++ to show Ruby that others have struggled and that getting help works
+- to show off about his family ~O
+- to make Ruby feel guilty ~O
+- because his daughter is the counsellor ~N
+= He shares his experience to encourage her.
+@q I-02 4 | What does Ruby sitting near the front suggest?
++ She is feeling better and more open.
+- She wants to drive the bus. ~L
+- The back seats were full. ~N
+- She is angry with Mr Kowalski. ~O
+= It contrasts with hiding at the back.
+@q T-03 4 | Why does the writer end with "He didn't need to"?
++ to show his quiet kindness was understood without words
+- to show he was rude ~O
+- to show he could not speak ~L
+- to show Ruby was still upset ~O
+= Their understanding was clear without talking.
+@q T-02 4 | Why does the story start by describing Mr Kowalski's knowledge of students?
++ to set up that he is caring and observant before the main event
+- to explain bus timetables ~N
+- to describe Hollow Creek ~N
+- to show he was strict ~O
+= It establishes his character.
+@q I-03 5 | What is a theme of the story?
++ Small, caring actions can encourage someone to seek help.
+- Buses should run on time. ~D
+- Students should sit at the front. ~G
+- Adults never understand teenagers. ~O
+= Mr Kowalski's card helped Ruby.
+
+@passage 68 | Letters from the Front | Recount | F5
+In 1916, a young farmhand from Victoria named Arthur wrote home to his mother from France. His letters, kept in a biscuit tin for a hundred years and later given to a local museum, offer a glimpse into the life of an ordinary soldier in the First World War.
+
+His early letters are cheerful. He describes the voyage, the strange food and the "lovely French countryside". He jokes about learning French words and asks about the cows by name.
+
+As months pass, the tone changes. The letters become shorter. He stops describing the fighting, saying only that "things are busy here." He writes about mud: "It is everywhere, Mum. In the food, in the blankets, in your ears." Several lines are blacked out by army censors, who removed details that might help the enemy.
+
+In one letter, he asks his mother to tell his younger brother not to enlist. "Tell Jack to stay on the farm. Tell him the cows need him more than the King does."
+
+His final letter, dated November 1916, is just four lines. He says he is well, that he misses home, and that he will write again soon.
+
+He did not. Arthur was killed in action eleven days later. He was nineteen.
+
+Note: Arthur represents many young soldiers. His story is based on real letters, but his name has been changed.
+
+@q I-02 4 | Why were some lines in Arthur's letters blacked out?
++ Army censors removed details that might help the enemy.
+- Arthur made mistakes. ~N
+- His mother covered them. ~N
+- The ink faded. ~N
+= The text explains this.
+@q I-04 4 | How did the tone of Arthur's letters change?
++ from cheerful to shorter and more serious
+- from sad to happy ~O
+- it stayed the same ~O
+- from serious to funny ~O
+= Early letters are cheerful; later ones are short.
+@q W-02 5 | What does "things are busy here" suggest?
++ Arthur was avoiding describing the fighting.
+- He had lots of chores. ~L
+- He was enjoying himself. ~O
+- He was on holiday. ~O
+= He "stops describing the fighting".
+@q I-01 5 | Why did Arthur tell his mother to keep Jack on the farm?
++ He did not want his brother to experience the war.
+- The cows were sick. ~L
+- Jack was too young to farm. ~N
+- He wanted Jack to join the navy. ~N
+= His experiences changed his views on enlisting.
+@q W-02 5 | What does "the cows need him more than the King does" suggest?
++ Arthur now values home and family over fighting for the Empire.
+- Cows are more important than kings. ~L
+- The King owns the farm. ~N
+- Arthur dislikes cows. ~O
+= He is urging Jack to stay safe.
+@q T-03 5 | Why does the writer state Arthur's age at the end?
++ to emphasise how young he was and the tragedy of his death
+- to give a fact about the war ~G
+- to show he was old ~O
+- to explain why he wrote letters ~N
+= "He was nineteen" makes the loss more powerful.
+@q T-03 4 | Why is the note at the end included?
++ to explain that the name is changed but the letters are based on real ones
+- to say the story is fiction ~O
+- to give the museum's address ~N
+- to apologise ~N
+= It clarifies what is real.
+@q I-03 5 | What is the main idea of this recount?
++ Personal letters reveal the human cost of war.
+- France has nice countryside. ~D
+- Mud is dangerous. ~G
+- Soldiers enjoyed the war. ~O
+= Arthur's changing letters show war's impact.
+
+@passage 69 | Why We Should Rethink Homework | Persuasive | F5
+For generations, homework has been part of school life. But it is time to ask a hard question: is the homework we set actually working? For primary and lower secondary students, the evidence suggests that much of it is not.
+
+Research reviews have found that homework in primary school has little effect on achievement. In secondary school, the benefits are greater, but only up to a point. After a certain amount, more homework brings no improvement and may even lead to stress and loss of sleep.
+
+Homework can also widen the gap between students. Children with a quiet place to work, a computer and parents who can help have a big advantage. Those who care for younger siblings, work part-time or live in crowded homes do not. When homework counts toward grades, this inequality is built into the results.
+
+Meanwhile, time spent on repetitive worksheets is time not spent on reading for pleasure, sport, family, creative hobbies or simply rest, all of which matter for young people's wellbeing and development.
+
+This does not mean homework should vanish. Reading, practising a musical instrument or finishing an interesting project can be valuable. But homework should be short, purposeful and optional where possible.
+
+Schools should review their homework policies, listen to students and families, and set work that truly helps learning. Less, but better, is the way forward.
+
+@q I-02 4 | According to the writer, what does research show about primary school homework?
++ It has little effect on achievement.
+- It greatly improves results. ~O
+- It is the most important part of learning. ~O
+- It causes no stress. ~N
+= "Homework in primary school has little effect."
+@q I-02 4 | How can homework "widen the gap" between students?
++ Some students have better conditions at home to do it.
+- Some students are faster readers. ~N
+- Teachers give some students more. ~N
+- Some schools have longer days. ~N
+= The third paragraph explains inequality.
+@q W-01 4 | In the text, "inequality" means
++ an unfair difference between people
+- a maths symbol ~L
+- equal treatment ~O
+- a test ~N
+= Some students are disadvantaged.
+@q T-03 5 | Why does the writer say "This does not mean homework should vanish"?
++ to show a reasonable, balanced position rather than an extreme one
+- to change their mind ~O
+- to argue for more homework ~O
+- to end the argument ~N
+= It acknowledges homework can be valuable.
+@q I-04 5 | Which type of homework does the writer think can be valuable?
++ reading, practising an instrument or finishing an interesting project
+- repetitive worksheets ~O
+- tests every night ~N
+- copying from textbooks ~N
+= The fifth paragraph lists these.
+@q T-02 4 | How is the argument structured?
++ question, evidence, further reasons, concession, recommendation
+- story, then moral ~P
+- list of instructions ~P
+- two sides given equally ~O
+= The paragraphs build towards a recommendation.
+@q W-02 5 | What does "Less, but better" mean in the conclusion?
++ less homework, but of higher quality and purpose
+- less school overall ~O
+- shorter school days ~N
+- better grades with no effort ~N
+= It summarises the writer's position.
+@q T-01 4 | What is the writer's purpose?
++ to persuade schools to rethink and reduce homework
+- to describe a typical school day ~P
+- to argue for more homework ~O
+- to give homework tips ~P
+= The writer argues for change.
