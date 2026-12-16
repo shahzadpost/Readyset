@@ -1015,3 +1015,642 @@ As the number of satellites launched each year rises sharply, the problem is bec
 - Fewer satellites are being launched. ~O
 - Space junk is not important. ~O
 = Rising launches make the problem "harder to ignore".
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@link R7-P56 | C4
+
+@link R7-P57 | C4
+
+@passage 40 | The Group Assignment | Narrative | B4
+There were four people in Kai's group for the science assignment, and by week two it was obvious that only one of them was working.
+
+Josh had "forgotten" his laptop three times. Ella said she was too busy with netball. Marcus had simply stopped replying to messages. Kai had written the introduction, the method and half the results, and the deadline was Friday.
+
+On Wednesday night, Kai sat staring at the half-finished document. He could finish it alone. It would mean staying up late, but he could do it. Then everyone would get the same mark, and nobody would ever know.
+
+Instead, he wrote a message to the group. "I've done sections 1 to 3. I'm not doing 4 to 6. If they're not done by Thursday night, I'm telling Ms Hyland who did what."
+
+The replies came within minutes. Josh: "Sorry, on it." Ella: "Doing the discussion now." Marcus sent a thumbs up, and then, an hour later, a perfectly formatted results table.
+
+They handed it in on Friday. It wasn't brilliant, but it was finished, and every section had a different name at the top.
+
+Walking out, Ella said, a little awkwardly, "Thanks for not just doing it all."
+
+Kai shrugged. "I nearly did."
+
+@q L-01 1 | When was the assignment due?
++ Friday
+- Wednesday ~D
+- Thursday ~D
+- Monday ~N
+= "The deadline was Friday."
+@q L-01 1 | What reason did Ella give for not helping?
++ She was busy with netball.
+- She forgot her laptop. ~D
+- She stopped replying. ~D
+- She was sick. ~N
+= "Ella said she was too busy with netball."
+@q I-01 2 | Why is "forgotten" in inverted commas?
++ to suggest Josh did not really forget
+- because it is a quote from the teacher ~N
+- because it is a science word ~N
+- because Josh said it loudly ~N
+= The commas show doubt about Josh's excuse.
+@q I-02 2 | Why did Kai decide not to finish it alone?
++ He wanted the others to do their fair share.
+- He did not know how to finish it. ~O
+- His laptop was broken. ~N
+- Ms Hyland told him not to. ~N
+= He told the group he would not do sections 4 to 6.
+@q I-02 2 | Why did the group respond so quickly to Kai's message?
++ They did not want Ms Hyland to know they hadn't worked.
+- They had already finished. ~O
+- They were bored. ~N
+- They liked Kai's writing. ~N
+= He threatened to tell the teacher who did what.
+@q W-01 2 | In the story, "awkwardly" means
++ in an uncomfortable, embarrassed way
+- quickly ~N
+- angrily ~O
+- loudly ~N
+= Ella feels uncomfortable thanking Kai.
+@q I-01 3 | What does Kai's reply "I nearly did" reveal?
++ He was tempted to do it all himself and it was a hard decision.
+- He did all the work anyway. ~O
+- He is angry with Ella. ~N
+- He does not care about marks. ~N
+= He admits it was close.
+@q I-03 3 | What is a theme of the story?
++ Standing up for fairness can be hard but worthwhile.
+- Group work is always easy. ~O
+- Science is boring. ~N
+- Netball is more important than school. ~N
+= Kai's choice made everyone contribute.
+
+@passage 41 | How Vaccines Work | Explanation | B4
+Your immune system is your body's defence against germs such as viruses and bacteria. When a new germ enters the body, the immune system has to learn to recognise it. This takes time, and in the meantime, the germ can make you sick.
+
+Once the immune system has defeated a germ, it remembers it. Special "memory cells" stay in the body, sometimes for years. If the same germ returns, the immune system can recognise it and respond quickly, often before you feel unwell.
+
+Vaccines use this memory. A vaccine introduces something that looks like a germ to the immune system, but cannot cause the disease. It might contain a weakened or inactivated germ, a harmless piece of it, or instructions that help the body make one of its proteins. The immune system learns to recognise it and forms memory cells, without the person having to get sick first.
+
+When enough people in a community are vaccinated, it becomes hard for a disease to spread. This protects people who cannot be vaccinated, such as very young babies or people with certain medical conditions. This is called community or "herd" immunity.
+
+Vaccines have helped eliminate smallpox worldwide and greatly reduced diseases such as polio and measles.
+
+@q L-01 1 | What is the immune system?
++ the body's defence against germs
+- a type of germ ~O
+- a vaccine ~D
+- a part of the brain ~N
+= "Your body's defence against germs."
+@q L-01 2 | What are "memory cells"?
++ cells that help the body remember germs it has defeated
+- cells in the brain that store memories ~L
+- germs that stay in the body ~O
+- parts of a vaccine ~D
+= They stay in the body and recognise returning germs.
+@q I-02 2 | Why can a vaccine not cause the disease?
++ It contains a weakened, inactivated or harmless part of the germ.
+- It is taken by mouth. ~N
+- It is very small. ~N
+- It kills the immune system. ~O
+= The third paragraph explains what vaccines contain.
+@q I-02 2 | How does herd immunity protect babies?
++ If most people are vaccinated, disease cannot spread easily to them.
+- Babies are vaccinated before birth. ~N
+- Babies have stronger immune systems. ~O
+- Babies stay at home. ~N
+= It makes it hard for the disease to spread.
+@q W-01 2 | In the text, "eliminate" means
++ get rid of completely
+- spread ~O
+- study ~N
+- reduce slightly ~O
+= Smallpox has been eliminated worldwide.
+@q T-02 2 | How is the explanation organised?
++ how immunity works, how vaccines use it, then community benefits
+- as a story ~P
+- as arguments for and against ~P
+- in alphabetical order ~N
+= It builds from the immune system to vaccines to communities.
+@q T-01 3 | What is the main purpose of the text?
++ to explain how vaccines help the body fight disease
+- to persuade people to become doctors ~P
+- to tell the history of smallpox ~D
+- to describe a hospital ~N
+= It explains the science of vaccines.
+@q I-03 3 | Which statement sums up the text?
++ Vaccines train the immune system to recognise germs without causing illness.
+- Vaccines make people sick so they get stronger. ~O
+- Germs are always harmless. ~O
+- Memory cells last forever in everyone. ~O
+= This is the central idea.
+
+@passage 42 | The Inheritance | Narrative | A4
+When Great-Aunt Vera died, she left the family her house, her savings, and to Isla, who was fourteen, a cardboard box tied with string.
+
+Her cousins got cash. Isla got a box. At the funeral, her uncle said, "Vera always did have a strange sense of humour," and everyone laughed politely.
+
+Inside the box was a camera: old, heavy, black metal, with a leather strap that had cracked with age. There was also a notebook. On the first page, in Vera's spiky handwriting: "For Isla. Who notices things."
+
+The notebook was full of photographs, small black-and-white prints glued onto the pages, each with a note. A woman laughing on a tram, 1962. Rain on a shop window, 1971. A boy holding a kitten inside his jacket, 1984. Hundreds of them. Nobody in the family had known Vera took photographs at all.
+
+The last page was blank except for one line: "Your turn."
+
+Isla spent the weekend learning how the camera worked. There was still film in it. On Monday she walked to school the long way, past the markets, and stopped when she saw an old man feeding pigeons from a paper bag, the birds landing on his arms and hat.
+
+She lifted the camera. Click.
+
+@q L-01 1 | What did Isla's cousins inherit?
++ cash
+- a camera ~D
+- the house ~D
+- a notebook ~D
+= "Her cousins got cash."
+@q L-01 2 | What was written on the first page of the notebook?
++ "For Isla. Who notices things."
+- "Your turn." ~D
+- "Vera's photographs" ~N
+- "For the family" ~N
+= The first page had this note.
+@q I-01 2 | Why did the family laugh "politely" at the funeral?
++ They thought the gift to Isla was odd but did not want to be rude.
+- They found the funeral funny. ~O
+- They were happy Vera had died. ~O
+- Isla told a joke. ~N
+= The uncle's comment made the gift seem strange.
+@q I-02 3 | What surprised the family about Vera?
++ Nobody had known she took photographs.
+- She was very rich. ~N
+- She had a strange sense of humour. ~O
+- She lived in a big house. ~N
+= "Nobody in the family had known Vera took photographs at all."
+@q I-01 3 | Why did Vera choose Isla to receive the camera?
++ Isla noticed things, as Vera did.
+- Isla was the oldest cousin. ~N
+- Isla asked for it. ~N
+- Nobody else wanted it. ~O
+= "For Isla. Who notices things."
+@q W-02 3 | What does "Your turn" on the last page mean?
++ Vera wants Isla to continue taking photographs.
+- It is Isla's turn to write a will. ~L
+- Isla must return the camera. ~O
+- It is a game instruction. ~L
+= Vera passes on her hobby.
+@q T-03 4 | Why does the story end with "Click"?
++ to show Isla has begun to continue Vera's work
+- to show the camera is broken ~O
+- to show Isla is taking a selfie ~N
+- to describe the sound of the pigeons ~L
+= The single word shows her first photograph.
+@q I-03 3 | Which statement best expresses a theme of the story?
++ The most meaningful gifts may not have money value.
+- Cash is better than gifts. ~O
+- Photography is expensive. ~N
+- Funerals should be sad. ~N
+= Isla's box turns out to be the most precious inheritance.
+
+@passage 43 | Fast Fashion | Feature article | A4
+A T-shirt for five dollars. A dress worn once for a party and thrown away. Over the past twenty years, clothing has become cheaper, faster and more disposable than ever before. This is known as "fast fashion".
+
+Fast fashion brands produce new styles every few weeks, copying catwalk designs and selling them quickly at low prices. Shoppers can update their wardrobes constantly, and many do. Australians are among the world's biggest buyers of new clothing, and each year hundreds of thousands of tonnes of textiles end up in landfill.
+
+The environmental costs are high. Growing cotton uses large amounts of water. Many cheap clothes are made from polyester, a plastic that sheds microfibres when washed and takes centuries to break down. Dyeing fabric can pollute rivers near factories.
+
+There are human costs too. Much fast fashion is made in countries where wages are low and working conditions can be unsafe. In 2013, more than 1100 garment workers died when the Rana Plaza factory building collapsed in Bangladesh.
+
+The alternatives are not complicated. Buying fewer, better-made clothes, shopping second-hand, swapping with friends and repairing what you already own all reduce waste. Some brands now offer repair services or take back old clothes for recycling.
+
+Fashion doesn't have to cost the earth. But it may mean thinking twice before clicking "buy".
+
+@q L-01 1 | How often do fast fashion brands produce new styles?
++ every few weeks
+- every year ~N
+- every few months ~N
+- every day ~O
+= "New styles every few weeks."
+@q W-01 2 | In the text, "disposable" means
++ made to be thrown away after a short time
+- expensive ~O
+- very fashionable ~N
+- recycled ~O
+= Clothes worn once and thrown away.
+@q I-02 2 | Why is polyester an environmental problem?
++ It sheds microfibres and takes centuries to break down.
+- It uses too much water to grow. ~D
+- It is too expensive. ~N
+- It fades quickly. ~N
+= The third paragraph explains this.
+@q I-04 2 | Why does the writer mention Rana Plaza?
++ to show the human cost of cheap clothing
+- to show how clothes are recycled ~N
+- to describe a famous shop ~N
+- to show Bangladesh makes good clothes ~O
+= It shows unsafe working conditions.
+@q T-02 3 | What does the fifth paragraph offer?
++ practical alternatives to fast fashion
+- the history of fashion ~N
+- more problems ~D
+- statistics about landfill ~D
+= It suggests buying less, second-hand, swapping and repairing.
+@q W-02 3 | What is the double meaning of "Fashion doesn't have to cost the earth"?
++ It doesn't have to be expensive or harm the planet.
+- Fashion is free. ~L
+- Fashion is about planets. ~L
+- Clothes are made of soil. ~L
+= "Cost the earth" means very expensive, and also refers to the environment.
+@q T-03 3 | Why does the article open with short examples like "A T-shirt for five dollars"?
++ to quickly grab attention with familiar, striking images
+- to advertise cheap shirts ~O
+- to list prices ~G
+- to tell a story ~P
+= Short fragments hook the reader.
+@q I-03 3 | What is the writer's main message?
++ Fast fashion harms people and the planet, so shoppers should buy more thoughtfully.
+- Clothes should be expensive. ~O
+- Polyester should be banned. ~G
+- Australia makes too many clothes. ~O
+= The article explains costs and suggests change.
+
+@passage 44 | Before the Storm | Poem | E4
+The air goes thick and yellow,
+the birds fall out of song,
+and somewhere past the ridge-line
+the sky's been bruised too long.
+
+My mother pulls the washing in,
+my father checks the shed,
+the dog lies flat beneath the house
+with his paws across his head.
+
+And I stand on the verandah
+where the first fat raindrops fall,
+and feel the whole world holding breath,
+and love it, love it all.
+
+@q L-01 2 | Where does the dog lie?
++ beneath the house
+- in the shed ~D
+- on the verandah ~D
+- in the kitchen ~N
+= "The dog lies flat beneath the house."
+@q W-02 3 | "The sky's been bruised too long" suggests the sky is
++ dark and discoloured with storm clouds
+- injured ~L
+- blue and clear ~O
+- bright yellow ~D
+= Bruises are dark purple and grey, like storm clouds.
+@q I-02 3 | Why do the birds "fall out of song"?
++ They sense the storm and go quiet.
+- They fall from the trees. ~L
+- They are singing loudly. ~O
+- They have flown away for winter. ~N
+= Animals often go quiet before storms.
+@q I-01 3 | How do the parents react to the coming storm?
++ They make practical preparations.
+- They panic. ~O
+- They ignore it. ~O
+- They go for a walk. ~N
+= Pulling in washing and checking the shed.
+@q I-01 4 | How does the speaker's reaction differ from the dog's?
++ The speaker feels excited and thrilled, while the dog is afraid.
+- Both are afraid. ~O
+- Both are bored. ~N
+- The dog is excited and the speaker is scared. ~O
+= The dog hides; the speaker "loves it all".
+@q W-02 4 | What does "the whole world holding breath" suggest?
++ everything is still and tense, waiting for the storm
+- the speaker cannot breathe ~L
+- the air is polluted ~N
+- the world is under water ~L
+= It personifies the stillness before a storm.
+@q T-02 4 | How is the poem organised?
++ from the signs of the storm, to the family's reactions, to the speaker's feelings
+- from the storm to the clear-up afterwards ~O
+- as a list of weather facts ~P
+- as a conversation ~P
+= Each stanza has a different focus.
+@q I-03 4 | What is the main feeling expressed in the final stanza?
++ excitement and wonder at the coming storm
+- fear of the storm ~O
+- boredom ~O
+- sadness that summer is over ~N
+= "And love it, love it all."
+
+@passage 45 | Should Zoos Exist? | Discussion | E4
+Zoos have changed enormously. A century ago, animals were often kept in small, bare cages for visitors to stare at. Today, many modern zoos have large, natural-looking enclosures and describe themselves as centres for conservation and education. But should zoos exist at all?
+
+Supporters argue that zoos play a vital role in saving species. Breeding programs have helped animals such as the Tasmanian devil, the corroboree frog and the Arabian oryx, which once disappeared from the wild. Zoos also fund field research and habitat protection. And for many people, especially children in cities, seeing a living animal creates a connection that no documentary can match, which may inspire them to care about wildlife.
+
+Critics are not convinced. They argue that even the best enclosure is tiny compared with an animal's natural range. Some species, such as elephants and orcas, may suffer stress in captivity, showing repetitive behaviours like pacing or swaying. Critics also point out that most animals in zoos are not endangered at all, and that money could be spent protecting habitats directly.
+
+Some people propose a middle ground: zoos that focus only on endangered species and rescue animals, or sanctuaries where animals live in large spaces with little public contact.
+
+The debate raises a deeper question: do we keep animals for their benefit, or for ours?
+
+@q L-01 2 | Which animal is given as an example of a species helped by breeding programs?
++ the Tasmanian devil
+- the elephant ~O
+- the orca ~O
+- the koala ~N
+= The second paragraph lists it.
+@q W-01 3 | In the text, "captivity" means
++ being kept in an enclosure rather than living freely
+- being very happy ~N
+- living in the wild ~O
+- being trained ~N
+= Animals in zoos are in captivity.
+@q I-04 3 | What evidence do critics give that some animals suffer in zoos?
++ They show repetitive behaviours like pacing or swaying.
+- They have babies. ~O
+- They eat too much. ~N
+- They are visited by children. ~N
+= These behaviours suggest stress.
+@q I-02 4 | Why do critics say money could be better spent elsewhere?
++ Most zoo animals are not endangered, and habitats could be protected directly.
+- Zoos are too cheap. ~N
+- Children do not visit zoos. ~O
+- Documentaries are better. ~D
+= The third paragraph explains this.
+@q T-02 3 | What is the role of the first paragraph?
++ to show how zoos have changed and introduce the question
+- to argue that zoos should be closed ~O
+- to describe a single zoo ~N
+- to give the writer's conclusion ~D
+= It gives background and asks "should zoos exist at all?"
+@q I-02 4 | Why might seeing a real animal inspire people to care about wildlife?
++ It creates a stronger connection than a documentary.
+- It shows them animals are dangerous. ~O
+- It is cheaper than a holiday. ~N
+- They can touch every animal. ~N
+= Supporters say this connection "no documentary can match".
+@q T-03 4 | What is the effect of ending with a question?
++ It leaves readers to reflect on the purpose of zoos themselves.
+- It tells readers what to think. ~O
+- It summarises the statistics. ~N
+- It introduces a new topic. ~N
+= It prompts readers to consider whose benefit zoos serve.
+@q T-01 3 | What kind of text is this?
++ a discussion presenting different views
+- a narrative ~P
+- an advertisement for a zoo ~P
+- a set of instructions ~P
+= It sets out arguments for and against zoos.
+
+@passage 46 | The Bridge at Midnight | Narrative | D4
+The bridge was closed for repairs, but that had never stopped anyone. At midnight on the last day of Year 10, a dozen of them climbed the barrier and walked out to the middle, where the river ran black and fast thirty metres below.
+
+It was Callum's idea to climb onto the railing. He was always the one with the ideas. He stood up there, arms out, laughing, and someone filmed it on their phone.
+
+"Come on, Sam," he called. "Your turn."
+
+Sam looked at the railing. He looked at the water. Everyone was watching. He could feel the old, familiar pull: to say yes, to be the kind of person people filmed.
+
+"No," he said.
+
+There was a pause. Someone laughed. Callum jumped down, grinning. "Fair enough. More legend for me."
+
+They walked back, and the night moved on. Nobody mentioned it again.
+
+But three weeks later, Callum fell from a wall at another party and broke his back in two places. He would walk again, the doctors said, eventually.
+
+Sam visited him in hospital. They watched football with the sound off. Neither of them mentioned the bridge. As Sam got up to leave, Callum said, without looking at him, "You were right, you know. That night."
+
+Sam didn't know what to say. So he just nodded, and promised to come back on Thursday.
+
+@q L-01 3 | How far below the bridge was the river?
++ thirty metres
+- three metres ~N
+- thirteen metres ~N
+- three hundred metres ~N
+= "Thirty metres below."
+@q I-01 3 | Why does Sam feel "the old, familiar pull"?
++ He has often felt pressure to do risky things to impress others.
+- He is afraid of water. ~O
+- He is pulled by the wind. ~L
+- He wants to go home. ~N
+= He wants to be "the kind of person people filmed".
+@q I-01 4 | Why might saying "No" be hard for Sam?
++ Everyone was watching and he might be laughed at.
+- He did not hear Callum. ~N
+- He was tired. ~N
+- The railing was broken. ~N
+= Peer pressure makes refusing difficult.
+@q W-02 4 | What does Callum's comment "More legend for me" suggest about him?
++ He enjoys reputation and attention from risk-taking.
+- He is angry with Sam. ~O
+- He is scared. ~O
+- He is a famous historian. ~L
+= He sees the stunt as building his reputation.
+@q I-02 4 | Why does the writer include Callum's later accident?
++ to show the real danger of the risks he took
+- to show Sam pushed him ~N
+- to show the bridge collapsed ~N
+- to change the subject ~N
+= It shows consequences of risk-taking.
+@q I-01 5 | Why does Callum speak "without looking at him"?
++ It is difficult for him to admit he was wrong.
+- He is watching the football. ~G
+- He is angry at Sam. ~O
+- He cannot move his head. ~L
+= Admitting fault is uncomfortable.
+@q T-03 5 | Why does the story end with Sam promising to come back?
++ to show their friendship continues with understanding
+- to show Sam feels guilty ~N
+- to show Callum will recover by Thursday ~O
+- to show Sam is a doctor ~L
+= Sam's quiet support matters more than words.
+@q I-03 5 | Which theme does the story explore?
++ having the courage to resist peer pressure
+- the importance of bridges ~D
+- how to film on a phone ~D
+- football rivalries ~N
+= Sam's refusal is the key moment.
+
+@passage 47 | The Case for Rewilding | Persuasive | D4
+Across the world, people have spent centuries taming the land: draining wetlands, clearing forests, fencing paddocks, removing predators. Now a growing movement argues that some of that work should be undone. It is called rewilding, and Australia needs more of it.
+
+Rewilding means restoring natural processes and allowing ecosystems to largely run themselves. Instead of managing every detail, rewilding brings back missing species and lets nature do the work. In Australia, that might mean returning native animals to areas where they once lived, such as bettongs and quolls inside fenced sanctuaries, or letting rivers flood their natural plains again.
+
+The benefits can be remarkable. Small digging animals like bettongs turn over tonnes of soil each year, helping water soak in and seeds grow. Predators such as quolls keep other species in balance. Healthy wetlands filter water, store carbon and reduce flooding downstream.
+
+Critics worry that rewilding could harm farmers or bring back animals that cause problems. These concerns deserve to be taken seriously. But rewilding does not mean abandoning farms or letting land run wild everywhere. It means choosing suitable places, working with landholders and Traditional Owners, and building fences or corridors where needed. Many Australian projects already do this successfully.
+
+We have spent two hundred years learning how to change this continent. It is time to spend the next two hundred learning how to let parts of it heal.
+
+@q W-01 3 | In the text, "rewilding" means
++ restoring natural processes and bringing back missing species
+- building new cities ~O
+- farming more land ~O
+- keeping animals in zoos ~N
+= The second paragraph defines it.
+@q I-02 4 | How do bettongs help the land?
++ By digging, they turn over soil so water soaks in and seeds grow.
+- They eat pests. ~N
+- They plant trees. ~N
+- They clean rivers. ~N
+= "Small digging animals like bettongs turn over tonnes of soil."
+@q I-04 4 | Which benefit of healthy wetlands is mentioned?
++ They filter water, store carbon and reduce flooding.
+- They provide land for farming. ~O
+- They attract tourists. ~N
+- They keep predators away. ~N
+= The third paragraph lists these.
+@q T-03 4 | How does the writer deal with critics' concerns?
++ by acknowledging them and then explaining how rewilding can be done carefully
+- by ignoring them ~O
+- by agreeing that rewilding is a bad idea ~O
+- by attacking farmers ~N
+= "These concerns deserve to be taken seriously. But ..."
+@q T-02 4 | What is the purpose of the first paragraph?
++ to give background and state the writer's position
+- to give scientific evidence ~D
+- to answer critics ~D
+- to describe bettongs ~D
+= It ends with "Australia needs more of it."
+@q W-02 5 | What does the contrast in the final paragraph emphasise?
++ a shift from changing the land to helping it recover
+- that two hundred years is a long time ~G
+- that farming is wrong ~O
+- that people should leave Australia ~N
+= "Change" vs "heal" shows a new approach.
+@q T-01 4 | What is the writer's main purpose?
++ to persuade readers that Australia should support rewilding
+- to describe Australian farms ~P
+- to present both sides equally ~O
+- to explain how to build fences ~D
+= The text argues for rewilding.
+@q I-03 5 | Which statement best sums up the writer's argument?
++ Carefully planned rewilding can restore Australian ecosystems and benefit everyone.
+- All farms should be abandoned. ~O
+- Predators should be removed. ~O
+- Wetlands cause floods. ~O
+= The writer argues for careful, planned rewilding.
+
+@passage 48 | The Interpreter of Silence | Narrative | F4
+My brother Tomasz has not spoken since he was four. He is fifteen now. The doctors have tried words like selective and anxiety and spectrum, and my parents have tried patience and bribery and, once, shouting, which they regret.
+
+I am the one who understands him. Not because he talks to me, he doesn't, but because I learned to read the rest of him. The particular stillness of his hands when he is happy. The way he lines up his pencils when he is frightened. The small sideways glance that means yes, and the longer one, held, that means I know you're lying.
+
+At school, teachers address their questions about Tomasz to me, as if I were his ambassador. I translate. It is a strange job. Sometimes I am not sure if I am telling them what he means or what I want him to mean.
+
+Last week, a new counsellor came. She didn't ask me anything. She sat with Tomasz in silence for forty minutes, and then she slid a notebook across the table.
+
+He looked at it for a long time. Then he picked up the pen.
+
+I watched from the doorway as he wrote, and wrote, filling page after page in his small neat hand. I wanted to know what he was saying. I wanted, desperately, to be the one he was saying it to.
+
+When I asked the counsellor later what he had written, she smiled and said, "That's his to share."
+
+I walked home alone. For the first time, I was not sure that I had ever understood him at all.
+
+@q I-02 4 | How does the narrator understand Tomasz?
++ by reading his body language and small actions
+- by reading his letters ~O
+- because he talks to the narrator ~O
+- by asking the doctors ~N
+= "I learned to read the rest of him."
+@q W-02 5 | Why does the narrator describe themselves as an "ambassador"?
++ Teachers treat the narrator as Tomasz's official go-between.
+- The narrator works for the government. ~L
+- The narrator travels overseas. ~L
+- The narrator speaks many languages. ~N
+= Ambassadors speak on behalf of others.
+@q I-01 5 | What doubt does the narrator express about their role?
++ They may be telling people what they want Tomasz to mean.
+- They doubt Tomasz can hear. ~N
+- They doubt the teachers care. ~N
+- They want to stop helping. ~O
+= "Not sure if I am telling them what he means or what I want him to mean."
+@q I-02 5 | Why might the counsellor's approach have worked?
++ She gave Tomasz time and a way to communicate directly, without the narrator.
+- She shouted at him. ~O
+- She asked the narrator for help. ~O
+- She gave him a reward. ~N
+= She sat in silence and then offered a notebook.
+@q I-01 5 | Why does the narrator want "desperately, to be the one he was saying it to"?
++ They feel left out and want to remain Tomasz's closest connection.
+- They want to read his diary to tease him. ~N
+- They need the information for school. ~N
+- They are angry with the counsellor. ~O
+= The narrator's identity is tied to understanding him.
+@q T-03 5 | What does the counsellor's reply "That's his to share" suggest?
++ Tomasz has the right to decide who knows his thoughts.
+- The counsellor did not read it. ~O
+- The writing was a secret plan. ~N
+- The counsellor is being unkind. ~O
+= It respects Tomasz's privacy and voice.
+@q I-03 5 | What realisation does the narrator have at the end?
++ They may have understood Tomasz less than they believed.
+- Tomasz will never communicate. ~O
+- The counsellor is a fraud. ~O
+- They want to become a counsellor. ~N
+= "I was not sure that I had ever understood him at all."
+@q T-01 4 | What is the effect of telling the story in first person?
++ We experience the narrator's feelings and uncertainty directly.
+- We learn exactly what Tomasz wrote. ~O
+- We see the counsellor's thoughts. ~O
+- It makes the story a factual report. ~P
+= First person shows the narrator's inner conflict.
+
+@passage 49 | The Price of a Free App | Feature article | F4
+Most of the apps on your phone cost nothing to download. Games, social media, photo editors, weather forecasts: all free. But as the saying goes, if you are not paying for the product, you are the product.
+
+Free apps make money in several ways. Many show advertisements, which earn more when they are carefully targeted. To target them, apps collect data: your age, location, interests, what you click on, how long you look at certain posts, even which other apps you use. This information can be combined to build a detailed profile, which may be shared with or sold to other companies.
+
+Some apps also use design techniques intended to keep you scrolling. Infinite feeds have no natural stopping point. Notifications arrive at unpredictable times, which psychologists say makes them harder to ignore. "Streaks" reward you for opening an app every single day. None of this is accidental; the longer you stay, the more ads you see and the more data is gathered.
+
+Defenders of the model say it makes useful services available to everyone, regardless of income. Without advertising, many apps would need to charge fees that some people could not afford. And many users say they do not mind seeing ads that match their interests.
+
+Privacy regulators in Australia and overseas are paying closer attention, and some laws now give users more control over how their data is used. But much still depends on users themselves: reading privacy settings, turning off unnecessary permissions, and asking a simple question before downloading anything free: what am I really paying with?
+
+@q W-02 4 | What does "if you are not paying for the product, you are the product" mean?
++ Free services make money from users' data and attention.
+- Users are sold in shops. ~L
+- Apps are always expensive. ~O
+- Users must make their own apps. ~L
+= Your information is what the company profits from.
+@q I-02 4 | Why do apps collect detailed data about users?
++ to target advertisements more effectively
+- to fix bugs in the app ~N
+- to help users find friends ~N
+- to make the app faster ~N
+= Targeted ads earn more.
+@q I-04 5 | Why are unpredictable notifications effective at keeping users engaged?
++ Psychologists say unpredictability makes them harder to ignore.
+- They are very loud. ~N
+- They only come at night. ~N
+- They are about the weather. ~N
+= The third paragraph explains this.
+@q W-01 5 | In the text, "None of this is accidental" means
++ these features are deliberately designed
+- the features happen by chance ~O
+- there are no accidents with apps ~L
+- the apps are broken ~N
+= The designs are intentional to increase use.
+@q T-02 4 | What is the role of the fourth paragraph?
++ to present the arguments of those who defend free apps
+- to explain how ads are targeted ~D
+- to give advice to users ~D
+- to describe new laws ~D
+= It begins "Defenders of the model say ..."
+@q T-03 5 | Why does the writer end with the question "what am I really paying with?"
++ to encourage readers to think critically about the hidden costs of free apps
+- to ask for donations ~N
+- to suggest apps should be banned ~O
+- to test the reader's maths ~L
+= The question challenges readers to consider data and attention as costs.
+@q I-03 5 | What is the writer's overall view?
++ Free apps have hidden costs, and users should be aware and careful.
+- All apps should cost money. ~O
+- Advertising is always harmful. ~O
+- Privacy laws have solved the problem. ~O
+= The writer acknowledges benefits but urges caution.
+@q T-01 4 | What is the main purpose of this text?
++ to inform readers about how free apps make money and encourage caution
+- to advertise a new app ~P
+- to tell a story about a gamer ~P
+- to teach readers to code ~N
+= It explains the business model and gives advice.
