@@ -43,7 +43,9 @@ function linkErrorFromUrl(): string {
 
 function AuthGateInner({ children }: { children: (user: User) => React.ReactNode }) {
   const [user, setUser] = useState<User | null | undefined>(undefined);
-  const [mode, setMode] = useState<Mode>('signin');
+  const [mode, setMode] = useState<Mode>(() =>
+    typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('signup') ? 'signup' : 'signin',
+  );
   const [linkError] = useState(linkErrorFromUrl);
 
   useEffect(() => {
@@ -153,18 +155,30 @@ function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mod
           </span>
         </div>
       </header>
-      <main>
-        <section className="band">
-          <div className="wrap" style={{ maxWidth: 560 }}>
-            <h1>{titles[mode]}</h1>
-            {mode === 'signin' && <p>NAPLAN-style practice for Years 3, 5, 7 and 9: Numeracy, Language conventions and Reading. Parents sign in here.</p>}
-            {mode === 'signup' && (
-              <p>
-                Accounts are for parents and carers. Children don&apos;t need an email: you add them inside your account
-                with just a nickname and school year.
+      <main className="magic">
+        <section className="sky authsky">
+          <div className="wrap authgrid">
+            <div className="pitch">
+              <p className="eyebrow">NAPLAN-style practice · Years 3, 5, 7 and 9</p>
+              <h1>Find the gaps. Fill them. Feel ready.</h1>
+              <p className="lede">
+                Adaptive tests that work like the real NAPLAN online test, then practice aimed at exactly the skills your
+                child finds hard.
               </p>
-            )}
-            <form className="form card" onSubmit={submit}>
+              <Link className="btn yl trybig" href="/try">
+                Try a free 12-question test
+              </Link>
+              <p className="note">No sign-up needed. About 15 minutes.</p>
+            </div>
+            <div className="authbox">
+              <h2>{titles[mode]}</h2>
+              {mode === 'signup' && (
+                <p>
+                  Accounts are for parents and carers. Children don&apos;t need an email: you add them inside your
+                  account with just a nickname and school year.
+                </p>
+              )}
+            <form className="form" onSubmit={submit}>
               {mode !== 'recovery' && (
                 <label>
                   Email
@@ -239,16 +253,73 @@ function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mod
                 </button>
               ) : null}
             </p>
+            </div>
           </div>
         </section>
+        <Features />
       </main>
       <footer>
         <div className="wrap">
           ReadySet is NAPLAN-style practice made by an independent team. NAPLAN is run by ACARA and state and territory test
-          authorities, who have not endorsed this site. <Link href="/privacy">Privacy notice</Link>
+          authorities, who have not endorsed this site. <Link href="/privacy">Privacy notice</Link> · <Link href="/support">Help and contact</Link>
         </div>
       </footer>
     </>
+  );
+}
+
+const FEATURES: [string, string, string][] = [
+  ['adaptive', 'Adaptive tests, like the real thing', 'Questions get harder or easier as your child answers, the way the NAPLAN online test branches. Same screen, same buttons, same timer.'],
+  ['target', 'Spots weak skills', 'Every question is linked to a curriculum skill, so after each test you see which skills are strong and which need work, not just a score.'],
+  ['practice', 'Practice that targets the gaps', 'Short practice sets aim at the weakest skills first, with a hint when stuck and a worked answer after every question.'],
+  ['star', 'Rewards that keep them going', 'Children earn stars, badges and a growing companion, with extra stars for turning a weak skill into a strong one.'],
+  ['book', 'All four NAPLAN areas', 'Numeracy, Language conventions (spelling read aloud), Reading with original texts, and Writing with a self-check rubric.'],
+  ['shield', 'Made for families', 'Children use a nickname, no email. Original questions, written for each year level and checked by a teacher.'],
+];
+
+function Features() {
+  return (
+    <section className="feats">
+      <div className="wrap">
+        <h2>How ReadySet helps</h2>
+        <div className="featgrid">
+          {FEATURES.map(([icon, h, p]) => (
+            <div key={icon} className={`feat f-${icon}`}>
+              <span className="ficon" aria-hidden="true">
+                <FeatureIcon name={icon} />
+              </span>
+              <h3>{h}</h3>
+              <p>{p}</p>
+            </div>
+          ))}
+        </div>
+        <div className="featcta">
+          <Link className="btn yl" href="/try">
+            Try the free sample test
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FeatureIcon({ name }: { name: string }) {
+  const s = { fill: 'none', stroke: 'currentColor', strokeWidth: 2.4, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
+  return (
+    <svg viewBox="0 0 24 24" width="28" height="28">
+      {name === 'adaptive' && <path {...s} d="M4 18h4v-5h4V8h4V4h4M4 6l4 4" />}
+      {name === 'target' && (
+        <g {...s}>
+          <circle cx="12" cy="12" r="8" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="12" cy="12" r="0.6" />
+        </g>
+      )}
+      {name === 'practice' && <path {...s} d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z" />}
+      {name === 'star' && <path {...s} d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.8 6.6 19.6l1.1-6-4.5-4.2 6.1-.8z" />}
+      {name === 'book' && <path {...s} d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14" />}
+      {name === 'shield' && <path {...s} d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6zM9 12l2 2 4-4" />}
+    </svg>
   );
 }
 

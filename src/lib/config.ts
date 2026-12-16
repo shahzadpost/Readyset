@@ -102,6 +102,8 @@ export type SkillStatus = keyof typeof STATUS_LABEL;
 export const NOT_OFFICIAL =
   'This is an estimate from our practice test. It is not an official NAPLAN result.';
 export const PRIVACY_NOTICE_VERSION = 'v0.1-beta';
+/** Where parents write for help (shown on /support and in footers). Swap for a domain address before launch. */
+export const CONTACT_EMAIL = 'shahzadpost@gmail.com';
 
 /** Saved settings filled in with defaults, so years and options added later still have values. */
 export function withDefaults(saved?: Partial<Settings> | null): Settings {
