@@ -376,3 +376,642 @@ Since 2012, more than 20 countries, including France, the United Kingdom, Canada
 - It was too expensive for the government. ~N
 - The packets were too small. ~N
 = The industry argued it "took away its trademarks without compensation".
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# C3 reuses the Year 7 F3 passages (link items).
+
+@link R7-P44 | C3
+
+@link R7-P45 | C3
+
+@passage 30 | The Substitute | Narrative | B3
+The new relief teacher arrived on a Monday, carrying a cardboard box and an umbrella, although it was not raining.
+
+"I'm Mr Farrow," he said, writing it on the board in large, looping letters. "Mrs Grant is unwell. I'll be with you for two weeks."
+
+Year 9 exchanged looks. Two weeks with a relief teacher usually meant worksheets, videos and very little learning. Liam, at the back, put his feet on the empty chair beside him.
+
+Mr Farrow opened the box. It was full of old radios, a toaster, and a tangle of wires. "Mrs Grant tells me you're studying electricity," he said. "I've never been much good at explaining things. So you're going to explain them to me."
+
+He handed the toaster to Liam. "Find out why this doesn't work. You have until Friday."
+
+By Wednesday, Liam's group had found a broken element and a burnt wire. By Friday, the toaster worked. Liam made toast for the whole class, and Mr Farrow ate two pieces.
+
+"I'm not sure I followed all of that," Mr Farrow said, brushing crumbs off his tie. "You'd better explain it to me again."
+
+Liam realised, halfway through his second explanation, that he understood it perfectly.
+
+@q L-01 1 | Why was Mr Farrow teaching the class?
++ Mrs Grant was unwell.
+- Mrs Grant had retired. ~N
+- He was the new principal. ~N
+- The class had asked for him. ~N
+= "Mrs Grant is unwell."
+@q I-01 2 | What did the class expect from a relief teacher?
++ worksheets, videos and very little learning
+- hands-on experiments ~O
+- strict discipline ~N
+- a lot of homework ~N
+= The text tells us this is what a relief teacher "usually meant".
+@q I-01 2 | What does Liam putting his feet on a chair suggest?
++ He did not expect to work hard.
+- He was injured. ~N
+- He was very interested. ~O
+- He was tired from sport. ~N
+= It shows a relaxed, uninterested attitude.
+@q L-01 2 | What was wrong with the toaster?
++ a broken element and a burnt wire
+- it had no plug ~N
+- it was too old ~N
+- the bread was stale ~N
+= Liam's group "found a broken element and a burnt wire".
+@q I-02 3 | Why does Mr Farrow claim he is "never been much good at explaining things"?
++ to get students to work things out and explain them themselves
+- because he really cannot teach ~O
+- because he is not a science teacher ~N
+- because he is shy ~N
+= His approach makes students do the thinking.
+@q I-02 3 | Why does Mr Farrow ask Liam to explain it again?
++ so Liam would deepen and realise his own understanding
+- because he was not listening ~O
+- because Liam's first explanation was wrong ~N
+- to waste time until the bell ~N
+= Explaining it again showed Liam he truly understood.
+@q T-03 3 | Why might the writer include the umbrella "although it was not raining"?
++ to suggest Mr Farrow is unusual from the start
+- to show it was about to rain ~N
+- to show he was forgetful ~G
+- to describe the weather ~N
+= It is a quirky detail that hints at his unusual style.
+@q I-03 3 | What is a theme of the story?
++ People often learn best by explaining things to others.
+- Relief teachers are lazy. ~O
+- Toasters are dangerous. ~N
+- Electricity is hard to understand. ~N
+= Liam learns by teaching Mr Farrow.
+
+@passage 31 | The Science of Sleep | Explanation | B3
+Teenagers are often accused of being lazy for sleeping late. But research suggests their bodies are working against an early start.
+
+Sleep is controlled partly by a hormone called melatonin, which makes us feel drowsy. In most adults, melatonin levels rise in the evening, around 9 or 10 p.m. During adolescence, this timing shifts later, often by one to two hours. As a result, many teenagers do not feel sleepy until 11 p.m. or later, even if they go to bed earlier.
+
+At the same time, teenagers need more sleep than adults: around 8 to 10 hours a night. When school starts early, many simply cannot get enough. Surveys in Australia suggest that a large proportion of secondary students regularly sleep less than the recommended amount.
+
+Lack of sleep affects concentration, memory and mood. It can also slow reaction times, which is a concern for teenagers learning to drive.
+
+Some schools overseas have trialled later start times, with promising results in attendance and alertness. Meanwhile, experts suggest teenagers can help themselves by keeping regular sleep times, avoiding screens before bed and getting morning sunlight, which helps reset the body clock.
+
+@q L-01 1 | What hormone helps control sleep?
++ melatonin
+- adrenaline ~N
+- insulin ~N
+- caffeine ~N
+= "A hormone called melatonin."
+@q L-01 2 | How much sleep do teenagers need each night?
++ around 8 to 10 hours
+- around 5 to 6 hours ~N
+- around 12 hours ~N
+- the same as adults ~O
+= "Around 8 to 10 hours a night."
+@q I-02 2 | Why do many teenagers not feel sleepy until late?
++ Their melatonin rises later than adults'.
+- They drink too much coffee. ~N
+- They are lazy. ~O
+- They sleep during the day. ~N
+= The timing "shifts later, often by one to two hours".
+@q W-01 2 | In the text, "adolescence" means
++ the teenage years
+- old age ~O
+- early childhood ~N
+- a type of hormone ~N
+= Adolescence is the period between childhood and adulthood.
+@q I-04 2 | Why is lack of sleep a concern for teenagers learning to drive?
++ It can slow reaction times.
+- It makes them drive too slowly. ~N
+- They might fall asleep in class. ~D
+- It affects their eyesight permanently. ~N
+= Slower reactions can be dangerous on the road.
+@q T-01 2 | What is the main purpose of this text?
++ to explain why teenagers struggle with early starts
+- to tell teenagers off for being lazy ~O
+- to sell sleeping tablets ~P
+- to tell a story about a student ~P
+= It explains biological reasons using research.
+@q T-03 3 | Why does the writer begin with the accusation that teenagers are "lazy"?
++ to set up a common belief that the text then challenges
+- to agree that teenagers are lazy ~O
+- to insult the reader ~N
+- to describe a scientific fact ~N
+= The rest of the text explains another cause.
+@q I-03 3 | Which statement best sums up the text?
++ Teenagers' body clocks make early starts hard, but some changes can help.
+- Teenagers should sleep less. ~O
+- Schools must start at 11 a.m. ~O
+- Screens cause melatonin. ~N
+= It explains the problem and possible solutions.
+
+@passage 32 | Pass It On | Narrative | A3
+The library had a shelf by the door marked Pass It On. You could leave a book you'd finished and take one you hadn't read. Nobody checked. Nobody recorded anything.
+
+Hannah took a battered copy of a novel she had never heard of. Inside the cover, in faded blue ink, someone had written: "Read this in hospital, 1987. It got me through. Pass it on. – M."
+
+Below that, in pencil: "Read on a train across the Nullarbor, 1995. Pass it on. – Kiri."
+
+Below that, eleven more names, places and years. A night shift in a Darwin hospital. A first year at university. A long winter after a divorce. One note just said: "For Dad."
+
+Hannah read the book in two days. It was not, honestly, a very good book. The plot was slow and the ending was too neat. But she kept looking back at the inside cover, at the list of strangers who had held it before her, each at some turning point in their lives.
+
+On the third day she wrote, carefully, at the bottom of the list: "Read the week before my exams, 2026. It helped more than I expected. Pass it on. – H."
+
+Then she put it back on the shelf.
+
+@q L-01 1 | Where was the Pass It On shelf?
++ by the library door
+- in a hospital ~D
+- on a train ~D
+- in Hannah's room ~N
+= "The library had a shelf by the door."
+@q L-02 2 | Who wrote the first note in the book?
++ M, in 1987
+- Kiri ~S
+- Hannah ~S
+- a librarian ~N
+= The first note is signed "M." and dated 1987.
+@q W-01 2 | In the story, "battered" means
++ worn and damaged from use
+- covered in food ~L
+- new ~O
+- stolen ~N
+= The book was old and well used.
+@q I-01 3 | What did Hannah think of the novel itself?
++ It was not very good.
+- It was the best book she had read. ~O
+- It was too short. ~N
+- It was too difficult. ~N
+= "It was not, honestly, a very good book."
+@q I-02 3 | Why did Hannah keep looking at the inside cover?
++ She was moved by the strangers who had read it at important moments.
+- She was looking for the price. ~N
+- She wanted to find M's address. ~N
+- The cover was torn. ~N
+= The list of readers at "turning points" interested her more than the plot.
+@q T-03 4 | Why does the writer list details such as "A long winter after a divorce" and "For Dad"?
++ to show the book has been part of many people's difficult times
+- to describe the book's plot ~D
+- to show the book has travelled to many cities ~G
+- to criticise the readers ~N
+= These details suggest the book comforted people.
+@q I-03 3 | What does the story suggest gives the book its value?
++ the connection between the people who have read it
+- its exciting plot ~O
+- its age and price ~N
+- its famous author ~N
+= Hannah values the notes, not the story.
+@q T-02 2 | Why does the story end with Hannah putting the book back?
++ to show she is continuing the chain of readers
+- to show she did not like it ~O
+- because it was overdue ~N
+- because she lost interest ~O
+= She adds her note and passes it on.
+
+@passage 33 | The Rise of Electric Bikes | Feature article | A3
+Ten years ago, electric bikes were a rare sight on Australian roads. Today they are everywhere: carrying commuters to work, parents doing school drop-offs and delivery riders weaving through city traffic.
+
+An e-bike is a bicycle with a small battery-powered motor that helps the rider pedal. Most models sold in Australia are limited to 25 kilometres per hour of assistance, after which the rider must pedal unaided. This makes hills and longer trips much easier, and many riders who had given up cycling have returned.
+
+Supporters point to clear benefits. E-bikes produce no exhaust, cost a fraction of a car to run and take up far less space. They can also get people exercising who might otherwise drive: studies suggest e-bike riders often ride further and more often than people on standard bikes.
+
+But the boom has created problems. Some cheap e-bikes, especially those modified to go faster, have been involved in crashes. Lithium batteries that are damaged or poorly made can overheat and catch fire, and fire services have warned owners to use approved chargers and never charge batteries near exits.
+
+Many cities are now debating how to make room for e-bikes safely, with separated bike lanes, clearer rules and stronger safety standards for batteries.
+
+@q L-01 1 | What is the usual speed limit for motor assistance on e-bikes in Australia?
++ 25 kilometres per hour
+- 50 kilometres per hour ~N
+- 10 kilometres per hour ~N
+- there is no limit ~O
+= "Limited to 25 kilometres per hour of assistance."
+@q W-01 2 | In the text, "unaided" means
++ without help
+- very fast ~N
+- with a friend ~O
+- on a hill ~N
+= After 25 km/h, the rider pedals without the motor.
+@q I-02 2 | Why have many people returned to cycling?
++ E-bikes make hills and longer trips easier.
+- Cars have been banned. ~N
+- E-bikes are free. ~N
+- Bike lanes are everywhere. ~O
+= The motor helps with hills and distance.
+@q I-04 3 | Which is a safety concern about e-bikes mentioned in the text?
++ Damaged or poorly made batteries can catch fire.
+- E-bikes produce exhaust fumes. ~O
+- E-bikes are too slow. ~N
+- E-bikes are too heavy to ride. ~N
+= Fire services have warned about batteries.
+@q T-02 2 | What does the third paragraph mainly do?
++ outline the benefits of e-bikes
+- describe the problems with e-bikes ~D
+- explain how an e-bike works ~D
+- give advice on charging ~D
+= It begins "Supporters point to clear benefits."
+@q T-03 3 | Why does the writer use the word "boom"?
++ to stress how quickly e-bikes have become popular
+- to describe an explosion ~L
+- to criticise e-bike riders ~O
+- because e-bikes are loud ~L
+= A boom is a sudden rise in popularity.
+@q T-01 3 | Which best describes the writer's approach?
++ balanced: presenting benefits and problems
+- strongly against e-bikes ~O
+- trying to sell e-bikes ~P
+- telling a personal story ~P
+= The article covers both sides.
+@q I-03 3 | What is the main idea of the article?
++ E-bikes are increasingly popular and useful, but bring safety challenges that need managing.
+- E-bikes should be banned. ~O
+- E-bikes are only for delivery riders. ~N
+- Batteries are always dangerous. ~O
+= The article covers growth, benefits, problems and responses.
+
+@passage 34 | The Weight of Water | Poem | E3
+My grandfather carried water
+two kilometres each way,
+a bucket in each hand,
+the sun at his neck like a debt.
+
+He did it before school,
+before he knew the word for drought,
+before the dam, the pipe, the tap,
+the shining silver ease of this.
+
+I turn the handle.
+Water rushes, cold and endless,
+and I think of him
+counting every step.
+
+He is old now. He leaves taps running,
+stands at the sink and watches,
+as if he cannot quite believe
+that something once so heavy
+could pour like this, like nothing,
+into his open hands.
+
+@q L-01 2 | How far did the grandfather carry water each way?
++ two kilometres
+- two hundred metres ~N
+- ten kilometres ~N
+- one kilometre ~N
+= "Two kilometres each way."
+@q W-02 3 | The sun is "at his neck like a debt". This suggests the sun was
++ a constant, heavy burden he could not escape
+- something he owed money for ~L
+- pleasant and warm ~O
+- behind clouds ~N
+= A debt hangs over you, as the harsh sun did.
+@q I-02 3 | Why does the speaker "think of him counting every step"?
++ Turning a tap reminds the speaker how hard water once was to get.
+- The speaker wants to go for a walk. ~N
+- The grandfather taught maths. ~L
+- The speaker is counting the water. ~L
+= The easy tap contrasts with the grandfather's hard work.
+@q W-01 3 | In the poem, "drought" means
++ a long period without rain
+- a type of bucket ~N
+- a cold wind ~N
+- a flood ~O
+= He carried water before he knew the word for a dry period.
+@q I-01 4 | Why does the grandfather now leave taps running and watch?
++ He is still amazed that water flows so easily.
+- He is forgetful. ~G
+- The taps are broken. ~N
+- He is wasteful on purpose. ~O
+= He "cannot quite believe" it.
+@q T-02 3 | How is the poem structured?
++ It moves from the grandfather's past to the speaker's present to the grandfather now.
+- It describes one day in time order. ~O
+- It lists different types of water. ~N
+- It is a conversation. ~P
+= Stanzas move through time and between people.
+@q W-02 4 | What is the effect of "pour like this, like nothing"?
++ It contrasts the ease of water now with how "heavy" it once was.
+- It shows the water is invisible. ~L
+- It shows the water is dirty. ~N
+- It describes a waterfall. ~G
+= "Heavy" and "nothing" form a strong contrast.
+@q I-03 4 | What is the poem mainly about?
++ appreciating something we take for granted through a grandfather's memories
+- the dangers of drought ~G
+- how dams are built ~D
+- a walk to school ~D
+= The poem contrasts hardship with easy access.
+
+@passage 35 | Lab-Grown Meat | Discussion | E3
+In 2013, a hamburger patty was cooked and eaten in front of journalists in London. It looked and tasted much like beef. But no cow had been killed to make it. The meat had been grown from a small number of animal cells in a laboratory, and it cost about 400 000 Australian dollars.
+
+Since then, "cultivated" meat has become far cheaper, though it is still more expensive than ordinary meat. A few countries have approved it for sale, and many companies are racing to bring it to supermarkets.
+
+Supporters argue that it could transform how we eat. Raising livestock uses large amounts of land and water and produces a significant share of the world's greenhouse gases. Growing meat from cells could greatly reduce these impacts. It could also end the need to kill billions of animals each year, which matters to many people.
+
+Others are cautious. Producing cultivated meat on a large scale uses a lot of energy, and its environmental benefits depend on where that energy comes from. Some consumers say they are uneasy about eating food grown in a laboratory and would prefer more plant-based meals instead. Farmers worry about their livelihoods, particularly in countries like Australia where livestock farming is a major industry.
+
+Whether cultivated meat becomes common may depend less on science than on price, regulation and whether people are willing to try it.
+
+@q L-01 2 | How much did the first lab-grown burger cost?
++ about 400 000 Australian dollars
+- about 40 dollars ~N
+- about 4000 dollars ~N
+- it was free ~N
+= "It cost about 400 000 Australian dollars."
+@q W-01 3 | In the text, "livelihoods" means
++ ways of earning a living
+- farm animals ~N
+- lifestyles ~O
+- health ~N
+= Farmers worry about losing income.
+@q I-04 3 | Which is a benefit of cultivated meat mentioned by supporters?
++ It could reduce land and water use and greenhouse gases.
+- It is cheaper than ordinary meat. ~O
+- It uses very little energy. ~O
+- It helps farmers sell more cattle. ~O
+= Supporters cite environmental benefits.
+@q I-02 4 | Why do the environmental benefits "depend on where that energy comes from"?
++ If the energy comes from fossil fuels, emissions may still be high.
+- Labs need sunlight to grow meat. ~N
+- Energy makes the meat taste better. ~N
+- The energy comes from cows. ~L
+= Large-scale production uses lots of energy.
+@q T-02 3 | What is the purpose of the opening paragraph?
++ to engage readers with a striking real event
+- to give the writer's opinion ~D
+- to list arguments against lab meat ~D
+- to explain the science in detail ~N
+= The story of the expensive burger grabs attention.
+@q I-01 4 | Why might Australian farmers be especially worried?
++ Livestock farming is a major industry in Australia.
+- Australia has no labs. ~N
+- Australians do not eat meat. ~O
+- The government banned farming. ~N
+= The text says livestock is "a major industry".
+@q T-03 4 | What does the final sentence suggest?
++ Social and economic factors may matter more than the science.
+- Science has failed. ~O
+- Cultivated meat will definitely replace beef. ~O
+- People hate trying new foods. ~O
+= Price, rules and acceptance will decide.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a recipe ~P
+- a narrative ~P
+- a scientific report of an experiment ~P
+= It presents different viewpoints.
+
+@passage 36 | The Lighthouse Keeper's Log | Narrative | D3
+15 June 1899. Wind from the south-west, rising. Lamp lit at 4.52 p.m. All in order.
+
+Eliza Brand had kept the log for three years, ever since her husband drowned trying to reach a fishing boat in a storm much like this one. The Board of Lighthouses had wanted to send a replacement keeper. She had written them a letter, careful and polite, pointing out that she had trimmed the wick, polished the lens and wound the clockwork for seven years while Thomas did the paperwork. They had let her stay, "for the time being".
+
+At 9 p.m. she saw a light where no light should be, low on the water to the east, near the reef.
+
+She could not leave the lamp. If it went out, every ship on this coast would be blind. But the light on the water flickered, dipped and rose again. Someone was out there.
+
+Eliza did what she could. She rang the fog bell in long, hard strokes, three and then three again, the signal for danger. She swung the spare lantern from the gallery rail, back and forth, toward the safe channel.
+
+At dawn a battered fishing boat limped into the bay. Four men stood on the deck, waving.
+
+15 June 1899, she wrote later. Vessel in difficulty near reef, 9 p.m. Signalled. Vessel safe. Lamp burned all night. All in order.
+
+@q L-01 3 | How long had Eliza done the lighthouse work while Thomas did paperwork?
++ seven years
+- three years ~D
+- one year ~N
+- ten years ~N
+= "She had trimmed the wick, polished the lens and wound the clockwork for seven years."
+@q I-02 3 | Why couldn't Eliza leave to help the boat directly?
++ If the lamp went out, every ship on the coast would be in danger.
+- She was too old to row. ~N
+- The Board had forbidden it. ~N
+- She was afraid of the sea. ~O
+= "If it went out, every ship on this coast would be blind."
+@q W-02 4 | The phrase "for the time being" suggests the Board
++ did not fully trust a woman to keep the job permanently
+- gave her the job forever ~O
+- were pleased with her ~O
+- wanted her to work part-time ~N
+= It implies the arrangement was temporary.
+@q I-01 4 | What does Eliza's letter to the Board show about her?
++ She was capable and calmly stood up for herself.
+- She was angry and rude. ~O
+- She wanted to leave. ~O
+- She could not write well. ~N
+= Her letter was "careful and polite" but made a strong case.
+@q I-01 4 | Why might this storm be especially emotional for Eliza?
++ Her husband drowned in a similar storm.
+- She had never seen a storm. ~O
+- The lighthouse was damaged. ~N
+- She was alone for the first time. ~N
+= The storm was "much like" the one where Thomas died.
+@q T-03 5 | Why does the writer repeat "All in order" at the end of the final log entry?
++ to show her calm, understated way of recording a remarkable rescue
+- because nothing happened that night ~O
+- because she was copying the first entry by mistake ~N
+- to show the Board's rules ~N
+= The plain phrase contrasts with the dramatic night.
+@q T-02 4 | Why does the story begin and end with log entries?
++ to frame the dramatic events within her matter-of-fact record
+- to show the dates of two different storms ~N
+- to explain how logs are written ~N
+- to show she kept no records ~O
+= The entries bookend the story.
+@q I-03 5 | What theme does the story explore?
++ quiet competence and courage that others may underestimate
+- the danger of fishing ~G
+- how lighthouses work ~D
+- the importance of paperwork ~L
+= Eliza proves her ability despite doubts.
+
+@passage 37 | Should Voting Age Be Lowered to 16? | Persuasive | D3
+In Australia, you can work, pay tax, drive a car on L-plates and leave school at sixteen or seventeen. Yet you cannot vote until you are eighteen. It is time to lower the voting age to sixteen.
+
+The decisions governments make today will shape the future that young people inherit. Climate policy, housing affordability, education funding and the national debt will affect sixteen-year-olds for decades longer than they affect today's older voters. Those who will live longest with the consequences deserve a say.
+
+Critics argue that sixteen-year-olds are not mature enough to vote. But maturity is not tested at eighteen either. We do not ask adults to pass a quiz before casting a ballot. Research from countries that have lowered the voting age, such as Austria, suggests that sixteen- and seventeen-year-olds vote as thoughtfully as older first-time voters.
+
+There is another benefit. Voting is a habit. People who vote in their first eligible election are more likely to keep voting. At sixteen, most young people are still at school, where they can learn about the system and be encouraged to enrol. By eighteen, many have moved out or started work, and enrolment drops.
+
+Democracy is strongest when it includes those it affects. Lowering the voting age to sixteen would give young Australians a voice in decisions about their own future and build a generation of lifelong voters.
+
+@q I-04 3 | Which example does the writer give of things sixteen-year-olds can already do?
++ work and pay tax
+- vote in local elections ~O
+- buy alcohol ~N
+- join the army without permission ~N
+= "You can work, pay tax, drive a car on L-plates and leave school."
+@q I-02 4 | Why does the writer argue young people should have a say on climate and housing?
++ They will live with the consequences for the longest time.
+- They know more about these issues than adults. ~O
+- They pay the most tax. ~N
+- They are the largest group of voters. ~N
+= "Those who will live longest with the consequences deserve a say."
+@q T-03 4 | How does the writer respond to the claim that sixteen-year-olds are not mature enough?
++ by pointing out that maturity is not tested at eighteen either and citing research
+- by agreeing and changing the argument ~O
+- by ignoring it ~O
+- by attacking the critics personally ~N
+= The writer rebuts the counter-argument.
+@q I-02 4 | Why does the writer say voting at sixteen could build lifelong voters?
++ Voting is a habit, and school helps young people start it.
+- Sixteen-year-olds have more free time. ~N
+- Older people stop voting. ~O
+- Voting will become compulsory at sixteen. ~N
+= The fourth paragraph explains the habit argument.
+@q W-01 4 | In the text, "inherit" means
++ receive from those who came before
+- vote for ~N
+- buy ~N
+- reject ~O
+= Young people will receive the future shaped by today's decisions.
+@q T-02 4 | What is the job of the first paragraph?
++ to point out an inconsistency and state the writer's position
+- to give research evidence ~D
+- to answer critics ~D
+- to summarise the argument ~D
+= It contrasts what sixteen-year-olds can do and states the thesis.
+@q T-03 5 | Which persuasive technique is used in "Democracy is strongest when it includes those it affects"?
++ an appeal to a shared value
+- a statistic ~P
+- a personal anecdote ~P
+- a rhetorical question ~P
+= It appeals to the reader's belief in fair democracy.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers to support lowering the voting age
+- to explain how voting works ~P
+- to present both sides equally ~O
+- to describe Austria's history ~D
+= The text argues one side.
+
+@passage 38 | The Cartographer of Small Things | Narrative | F3
+My sister maps everything. Not countries or coastlines, but the small, overlooked geography of our lives: the cracks in the kitchen ceiling, which she named after rivers; the route our cat takes from the window to the warmest square of carpet; the places in the house where you can stand and hear the neighbours' piano.
+
+She is fifteen and has not left the house in eight months.
+
+The doctors have a name for it, a long one that my parents say carefully, as though it might break. I have a shorter name, which I don't say at all. Mostly I just call her Bea.
+
+On Saturday, while Mum and Dad were out, Bea showed me her newest map. It was of the front garden, seen from her bedroom window: the letterbox, the lemon tree, the gate with the broken latch. In the corner was a tiny figure, drawn in pencil, standing on the path.
+
+"Who's that?" I asked.
+
+She didn't answer for a long time. Then she said, "Me. One day."
+
+I didn't know what to say. So I went downstairs, out the front door, and fixed the latch on the gate. It took an hour, and I got grease on my good jeans.
+
+When I came back in, there was a new mark on the map. Next to the gate, in tiny careful letters, she had written: Fixed. Safe to pass.
+
+@q I-02 4 | What does Bea map?
++ small, everyday details of the house and garden
+- countries and coastlines ~O
+- the neighbourhood streets ~N
+- the stars ~N
+= "The small, overlooked geography of our lives."
+@q I-01 5 | What can we infer about Bea's situation?
++ She has a condition that makes leaving the house very difficult.
+- She is grounded for misbehaving. ~O
+- She is too busy drawing to go out. ~O
+- She has a broken leg. ~N
+= She "has not left the house in eight months" and the doctors have a name for it.
+@q W-02 5 | Parents say the name "as though it might break". This suggests they
++ are being very careful and worried about Bea
+- think the doctors are wrong ~N
+- cannot pronounce it ~N
+- are angry ~O
+= They handle the subject delicately.
+@q I-01 5 | Why does the narrator fix the gate?
++ to make a small step toward Bea's hope of going outside
+- because Mum asked them to ~N
+- because the gate was dangerous for the cat ~N
+- to avoid talking to Bea ~O
+= It responds to Bea's drawing of herself on the path.
+@q I-02 5 | What does "Fixed. Safe to pass." suggest?
++ Bea sees the repaired gate as making it a little easier to imagine going out.
+- The gate was dangerous before. ~G
+- Bea is now going out immediately. ~O
+- Bea is annoyed about the gate. ~O
+= The note shows her noticing the gesture and feeling a step closer.
+@q T-03 5 | Why does the narrator mention getting grease on "my good jeans"?
++ to show, in an understated way, that helping Bea mattered more
+- to complain about the job ~O
+- to describe what they were wearing ~G
+- to show they are careless ~N
+= A small sacrifice made willingly.
+@q T-01 4 | Why is the title "The Cartographer of Small Things" fitting?
++ A cartographer makes maps, and Bea maps small details of her world.
+- The narrator is a famous mapmaker. ~N
+- The story is about a small country. ~L
+- Bea collects small toys. ~N
+= The title describes Bea.
+@q I-03 5 | What is a central idea of the story?
++ Small acts of love and understanding can support someone through a hard time.
+- Maps are the best way to learn geography. ~D
+- Fixing gates is difficult. ~D
+- Siblings never understand each other. ~O
+= The narrator's quiet action supports Bea.
+
+@passage 39 | Space Junk | Information report | F3
+Since the launch of Sputnik in 1957, humans have sent thousands of objects into orbit around Earth. Many of them are still there, long after they stopped working. Today, space agencies track more than 30 000 pieces of debris larger than a softball, and estimate there are millions of smaller fragments.
+
+This "space junk" includes dead satellites, spent rocket stages, lost tools and fragments from explosions and collisions. Because objects in low orbit travel at around 28 000 kilometres per hour, even a fleck of paint can strike with enough force to damage a spacecraft. The International Space Station has had to move many times to avoid debris, and its windows have been chipped by tiny particles.
+
+Scientists are particularly concerned about a scenario called the Kessler syndrome, first described in 1978. If enough debris builds up in a particular orbit, a single collision could create thousands of new fragments, which then cause further collisions, in a chain reaction. In the worst case, some orbits could become unusable for generations, threatening the satellites we rely on for communication, navigation and weather forecasting.
+
+Several solutions are being tested. Some new satellites are designed to fall back into the atmosphere and burn up at the end of their lives. Experimental missions have tested nets, harpoons and magnets to capture debris. International guidelines now ask operators to remove satellites from busy orbits within 25 years, though critics say this is too long and not always followed.
+
+As the number of satellites launched each year rises sharply, the problem is becoming harder to ignore.
+
+@q L-01 4 | How fast do objects in low orbit travel?
++ around 28 000 kilometres per hour
+- around 2800 kilometres per hour ~N
+- around 280 kilometres per hour ~N
+- around 30 000 kilometres per hour ~D
+= "Around 28 000 kilometres per hour."
+@q I-02 4 | Why can a fleck of paint damage a spacecraft?
++ It travels at extremely high speed.
+- It is made of metal. ~N
+- It is very large. ~O
+- It is hot. ~N
+= Speed gives tiny objects great force.
+@q W-01 5 | In the text, "a chain reaction" means
++ a series of events where each one causes the next
+- a metal chain in space ~L
+- a quick reaction from scientists ~N
+- a single large explosion ~O
+= Each collision creates debris that causes more collisions.
+@q I-04 5 | Why does the Kessler syndrome threaten daily life on Earth?
++ It could make orbits unusable for satellites used for communication, navigation and weather.
+- Debris could fall on cities. ~N
+- It would stop rockets being built. ~N
+- It would change Earth's weather. ~L
+= We rely on satellites in those orbits.
+@q I-04 5 | Which solution is designed to stop new satellites becoming junk?
++ designing them to fall back and burn up at the end of their lives
+- using nets and harpoons ~D
+- moving the space station ~D
+- launching more satellites ~O
+= This prevents future debris rather than removing existing debris.
+@q T-03 5 | What does the word "though" in the fourth paragraph signal?
++ a criticism of the international guidelines
+- agreement with the guidelines ~O
+- a new topic ~N
+- an example of debris ~N
+= "Though critics say this is too long" introduces a limitation.
+@q T-02 4 | How is the text organised?
++ problem, cause and risks, then solutions
+- a story in time order ~P
+- arguments for and against ~P
+- a list of instructions ~P
+= It explains what space junk is, the dangers, then responses.
+@q I-03 5 | What is the main idea of the final sentence?
++ The problem is growing more urgent as launches increase.
+- The problem has been solved. ~O
+- Fewer satellites are being launched. ~O
+- Space junk is not important. ~O
+= Rising launches make the problem "harder to ignore".
