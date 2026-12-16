@@ -3,7 +3,7 @@
 // online accounts need no database change. Practice on skills that need work earns
 // the most stars, so the rewards push children towards their weak areas.
 import { DOMAINS } from '../config';
-import { isTest, type AppState, type Attempt, type Child, type DomainId, type PracticeAttempt, type QuestionBank } from '../types';
+import { isTest, isWriting, type AppState, type Attempt, type Child, type DomainId, type PracticeAttempt, type QuestionBank } from '../types';
 import { progressScore } from './scoring';
 import { skillMap } from './skills';
 
@@ -21,6 +21,8 @@ export const STARS = {
   full: 10,
   /** a skill that needed work is now strong (after practising it) */
   conquered: 15,
+  /** finishing a Writing task */
+  writing: 10,
 } as const;
 
 /** The companion grows as stars add up. Same cosmic theme for Years 3 to 9. */
@@ -74,6 +76,7 @@ export interface Rewards {
 export function attemptStars(a: Attempt): number {
   if (!a.done) return 0;
   if (isTest(a)) return a.type === 'full' ? STARS.full : STARS.check;
+  if (isWriting(a)) return STARS.writing;
   const p = a as PracticeAttempt;
   let s = STARS.setDone;
   for (const it of p.items) s += it.first ? STARS.first : it.state === 'right' ? STARS.hint : 0;
@@ -126,6 +129,9 @@ export function rewardsOf(
     stars += byAttempt[a.id];
   }
 
+  const tests = mine.filter(isTest);
+  const practice = mine.filter((a): a is PracticeAttempt => !isTest(a) && !isWriting(a));
+
   // Skills that needed work, were practised, and are now strong.
   const conquered: Rewards['conquered'] = [];
   const quests: Quest[] = [];
@@ -135,7 +141,7 @@ export function rewardsOf(
     if (!bank || bank.domain !== d.id) continue;
     const m = skillMap(state, bank, child);
     const practised = new Set(
-      mine.filter((a): a is PracticeAttempt => !isTest(a) && a.domain === d.id).flatMap((a) => a.skills),
+      practice.filter((a) => a.domain === d.id).flatMap((a) => a.skills),
     );
     for (const id of practised) {
       if (m[id]?.status === 'g') conquered.push({ domain: d.id, skill: id, name: bank.skills[id]?.name ?? id });
@@ -159,8 +165,6 @@ export function rewardsOf(
     return daySet.has(dayKey(d.getTime()));
   });
 
-  const tests = mine.filter(isTest);
-  const practice = mine.filter((a): a is PracticeAttempt => !isTest(a));
   const bestSet = Math.max(0, ...practice.filter((p) => p.type === 'practice').map((p) => p.items.filter((i) => i.first).length));
   const domainsTried = new Set(mine.map((a) => a.domain)).size;
   const levelledUp = ready.some((d) => {

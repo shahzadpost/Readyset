@@ -47,7 +47,7 @@ export default function DemoTest() {
       </div>
     );
 
-  const section = i < 3 ? 0 : 1;
+  const section = i < DEMO_SECTIONS[0].length ? 0 : 1;
   return (
     <PlayerView
       ids={ids}
@@ -55,7 +55,7 @@ export default function DemoTest() {
       i={i}
       max={max}
       answers={answers}
-      stageEnd={section === 0 ? 2 : 5}
+      stageEnd={section === 0 ? DEMO_SECTIONS[0].length - 1 : DEMO_QUESTIONS.length - 1}
       section={section}
       sections={2}
       loadedSections={loaded}

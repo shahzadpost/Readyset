@@ -201,7 +201,8 @@ function DataProvider({
   const value: Ctx = {
     state,
     bank,
-    domain: bank.domain,
+    // Writing has no question bank (its prompts load on the Writing pages), so keep the chosen tab.
+    domain: domain === 'writing' ? 'writing' : bank.domain,
     setDomain,
     bankOf,
     q: (id) => {

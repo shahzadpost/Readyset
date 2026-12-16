@@ -292,3 +292,67 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .dnd.long .slots{grid-template-columns:minmax(0,1fr)!important}
 .dnd.long .slot{min-height:56px}
 @media(max-width:820px){.qsplit{grid-template-columns:minmax(0,1fr)}.qsplit-text{position:static;max-height:none}}
+
+/* Writing */
+.writer .wbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:8px max(12px,2vw);background:#0b5d5c;color:#fff;min-height:64px}
+.writer .wbar .l,.writer .wbar .r{display:flex;gap:8px;align-items:center}
+.writer .wbar .r{justify-content:flex-end}
+.writer .timer{font:600 26px/1 ui-monospace,Menlo,Consolas,monospace;min-width:84px}
+.writer .timer.low{color:var(--yl)}
+.wtitle{font:700 18px var(--hd)}
+.wtabs{display:none}
+.wmain{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);min-height:0}
+.wprompt{overflow:auto;padding:24px max(16px,2.5vw);border-right:1px solid rgba(0,0,0,.12)}
+.wedit{display:flex;flex-direction:column;gap:10px;padding:18px max(16px,2.5vw);min-height:0;overflow:auto}
+.pcard h1{font-size:clamp(26px,3vw,34px);color:#0b5d5c}
+.pcard ul{margin:4px 0 12px;padding-left:22px}
+.ptask{font-weight:700;font-size:1.08em;background:#fdf1c8;border-radius:12px;padding:10px 14px}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0}
+.ideas>div{border:2px dashed #9bb7b5;border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.7)}
+.wplan{border:1px solid #c9d8d6;border-radius:14px;padding:8px 14px;background:rgba(255,255,255,.75)}
+.wplan summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center;gap:6px}
+.plan-tips{margin:4px 0 8px;padding-left:20px;font-size:15px}
+.writer textarea{width:100%;font:18px/1.6 var(--bd);color:#111;background:#fff;border:2px solid #9bb7b5;border-radius:12px;padding:12px 14px;resize:vertical}
+.writer textarea:focus{border-color:#0b7472;outline:none;box-shadow:0 0 0 3px rgba(11,116,114,.2)}
+.wlabel{font:700 17px var(--hd);color:#0b5d5c}
+.wtext{flex:1;min-height:320px}
+.wfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#3d5654}
+@media (max-width:820px){
+  .wtabs{display:flex;background:#e8f1f0}
+  .wtabs button{flex:1;min-height:48px;border:0;background:transparent;font-weight:700;color:#0b5d5c}
+  .wtabs button[aria-selected=true]{background:#fff;box-shadow:inset 0 -3px 0 #0b5d5c}
+  .wmain{grid-template-columns:1fr}
+  .wmain[data-tab=prompt] .wedit,.wmain[data-tab=write] .wprompt{display:none}
+  .wprompt{border-right:0}
+  .wtitle{display:none}
+  .writer .wbar{display:flex;justify-content:space-between}
+  .writer .pb{white-space:nowrap;padding:4px 10px}
+  .writer .timer{font-size:22px;min-width:0}
+}
+.wout{white-space:pre-wrap;line-height:1.65;background:var(--soft);border-radius:12px;padding:14px 16px;max-height:520px;overflow:auto}
+.wout.small{font-size:15px;max-height:240px}
+.tips{list-style:none;margin:0;padding:0}
+.tips li{border-top:1px solid var(--line);padding:10px 0 10px 30px;position:relative}
+.tips li:first-child{border-top:0}
+.tips li::before{position:absolute;left:0;top:12px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px}
+.tips li.ok::before{content:"✓";background:var(--okbg);color:var(--ok)}
+.tips li.no::before{content:"!";background:var(--warnbg);color:var(--warn)}
+.rubric{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.rubric fieldset{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0}
+.rubric legend{padding:0 6px}
+.rubric .lv{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-radius:10px;cursor:pointer;font-size:15px}
+.rubric .lv:has(input:checked){background:var(--yl2)}
+.rubric .lv input{width:20px;height:20px;margin-top:2px;accent-color:var(--tl);flex:none}
+.rubric .lv .n{flex:none;width:22px;font-weight:700;color:var(--tl2)}
+.aiscore{display:block;font-size:14px;color:var(--tl2);margin-top:4px}
+/* "pick" questions: tap a word or the gap between words */
+.ln.pick{line-height:3.2;font-size:1.15em;padding-bottom:20px}
+.pkw{white-space:nowrap}
+.pkword{position:relative;display:inline-block;line-height:1.25}
+.pkgap{display:inline-block;position:relative;width:16px;height:1.25em;vertical-align:text-bottom}
+.pkword .pk,.pkgap .pk{position:absolute;left:50%;top:100%;transform:translate(-50%,6px)}
+.pkgap .pk{width:18px;height:18px}
+.pk{width:22px;height:22px;border-radius:50%;border:2px solid #557;background:#fff;padding:0;cursor:pointer}
+.pk.on{border:7px solid #0b7472}
+.pk.right{border-color:#1d7a3d;background:#bfe8cc}.pk.wrong{border-color:#b0322b;background:#f6c9c5}
+.pk:focus-visible{outline:3px solid #d9a400;outline-offset:2px}

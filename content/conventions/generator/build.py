@@ -105,6 +105,11 @@ def spelling_items(y):
     return out
 
 
+def cap(sent, word):
+    """A word at the start of the sentence gets a capital letter."""
+    return word[:1].upper() + word[1:] if sent.startswith("_") else word
+
+
 def spell_q(y, it, kind):
     w, sent, sk = it["w"], it["sent"], it["sk"]
     lab = LABELS.get(sk, "spelling pattern not known yet")
@@ -115,9 +120,29 @@ def spell_q(y, it, kind):
         q.update(fmt="text", t="Listen to the word, then type it in the box.", ln=blank,
                  say=f"{w}. {full} {w}.", ex=f'The word is spelt "{w}". {HINTS[sk]}', th="Spelling: write")
     elif kind == "proof":
-        q.update(fmt="text", t="The highlighted word is spelt incorrectly. Type the correct spelling.",
-                 ln=sent.replace("_", f"**{it['miss']}**"),
+        # NAPLAN paper and online style: the misspelt word is circled (here: highlighted)
+        q.update(fmt="text", t="The spelling mistake in this sentence has been highlighted. Type the correct spelling.",
+                 ln=sent.replace("_", f"**{cap(sent, it['miss'])}**"),
                  ex=f'"{it["miss"]}" should be spelt "{w}". {HINTS[sk]}', th="Spelling: proofread")
+    elif kind == "find":
+        # the mistake is not marked: the child has to find it, then fix it
+        q.update(fmt="text", t="There is one spelling mistake in this sentence. Type the correct spelling of the word.",
+                 ln=sent.replace("_", cap(sent, it["miss"])),
+                 ex=f'"{it["miss"]}" should be spelt "{w}". {HINTS[sk]}', th="Spelling: find and fix")
+    elif kind == "spot":
+        # "Shade the bubble under the spelling mistake": tap the misspelt word
+        toks = sent.replace("_", "\x00").split()
+        at = next(i for i, t in enumerate(toks) if "\x00" in t)
+        toks = [t.replace("\x00", cap(sent, it["miss"])) for t in toks]
+        cands = [i for i, t in enumerate(toks) if i != at and len(re.sub(r"[^A-Za-z]", "", t)) >= 3]
+        if len(cands) < 3:
+            cands = [i for i in range(len(toks)) if i != at]
+        R.shuffle(cands)
+        keys = sorted(cands[:3] + [at])
+        q.update(fmt="pick", t="There is one spelling mistake in this sentence. Tap the bubble under the spelling mistake.",
+                 ln=" ".join(toks), o=[[f"w{i}", "" if i == at else "picked a word that is spelt correctly"] for i in keys],
+                 a=f"w{at}", tw=[], ex=f'"{it["miss"]}" is the mistake. It should be spelt "{w}". {HINTS[sk]}',
+                 th="Spelling: find")
     else:
         ms = [m for m in misspellings(w.lower()) if m != it["miss"].lower()]
         npat = len(misspellings.last_prim) if hasattr(misspellings, "last_prim") else len(ms)
@@ -160,23 +185,77 @@ def gp_items(y):
     return out
 
 
+def pick_items(y):
+    """"Tap the place" questions: tap the word that needs fixing or the gap where a mark goes."""
+    out = []
+    for n, s in lines(os.path.join(SRC, f"pick-y{y}.txt")):
+        p = [x.strip() for x in s.split("|")]
+        if len(p) != 5:
+            raise SystemExit(f"pick-y{y}.txt line {n}: expected 5 fields, got {len(p)}")
+        sk, d, t, marked, ex = p
+        sk = f"C{y}-{sk}"
+        if sk not in SKILLS:
+            raise SystemExit(f"pick-y{y}.txt line {n}: unknown skill {sk}")
+        toks, opts, ans = [], [], None
+        for i, tok in enumerate(marked.split()):
+            key = None
+            if tok[0] in "*+":
+                key, right, tok = f"w{i}", tok[0] == "*", tok[1:]
+            elif tok[-1] in "^~":
+                key, right, tok = f"g{i}", tok[-1] == "^", tok[:-1]
+            toks.append(tok)
+            if key:
+                opts.append([key, "" if right else LABELS[sk]])
+                if right:
+                    if ans:
+                        raise SystemExit(f"pick-y{y}.txt line {n}: more than one right answer")
+                    ans = key
+        if not ans or len(opts) != 4:
+            raise SystemExit(f"pick-y{y}.txt line {n}: needs one right place and four bubbles, got {len(opts)}")
+        th = "Punctuation" if "-P-" in sk else "Grammar"
+        out.append(dict(y=int(y), sk=sk, d=int(d), fmt="pick", t=t, ln=" ".join(toks), dg="", o=opts, a=ans, tw=[],
+                        ex=ex, h=HINTS[sk], th=th, line=n))
+    return out
+
+
+def gp_kind(q):
+    """Question type, for keeping the paper mix in each test set."""
+    t = q["t"].lower()
+    if q["fmt"] == "pick":
+        return "Gp"
+    if re.search(r"complete|fill|joins? the|best completes|replace", t) and "complete sentence" not in t:
+        return "Gw"
+    if re.search(r"^which (sentence|of these|option|is a|one of these|pair)", t) and not re.search(
+            r"\b(noun|verb|adjective|adverb|command|question|compound|complex|voice|certain|formal|modifier|parallel|main clause|in which)", t):
+        return "Gs"
+    return "Gx"
+
+
 def main(out_json, out_xlsx):
     questions, sets = [], {}
     for y in YEARS:
         sp = spelling_items(y)
-        gp = gp_items(y)
+        gp = gp_items(y) + pick_items(y)
         if not sp and not gp:
             continue
-        kinds = ["dictate", "proof", "choose", "dictate", "proof"]
+        # Format mix from the 2008-2016 papers (circled mistake, unmarked mistake and, in Years 3 and 5,
+        # "shade the bubble under the mistake") plus the online test's audio dictation.
+        if y in ("3", "5"):
+            kinds = ["proof", "find", "dictate", "proof", "spot", "find", "dictate", "proof", "find", "dictate"]
+        else:
+            kinds = ["proof", "find", "dictate"]
         sq = []
         for i, it in enumerate(sp):
             q = spell_q(y, it, kinds[i % len(kinds)])
             q["_kind"] = "S"
             sq.append(q)
         for q in gp:
-            q["_kind"] = "G"
+            q["_kind"] = gp_kind(q)
+        # Mix from the 2008-2016 papers: about half spelling; in grammar and punctuation about a third
+        # "which word/words complete the sentence", a third "which sentence is correct / punctuated
+        # correctly", a fifth about word types and sentence parts, and a few "where does the mark go".
         test, practice, ysets = assemble(sq + gp, y, SET_SIZE[y], VERSIONS, R, prefix=f"C{y}",
-                                         split={"S": 0.5, "G": 0.5})
+                                         split={"S": 0.5, "Gw": 0.16, "Gs": 0.18, "Gx": 0.11, "Gp": 0.05})
         questions += test + practice
         sets[y] = ysets
         print(f"Year {y}: {len(sp)} spelling + {len(gp)} grammar/punctuation -> {len(test)} test, {len(practice)} practice")

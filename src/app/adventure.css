@@ -1,0 +1,68 @@
+/* ==== Adventure look (chosen 17 Dec 2026) for the home, course, rewards and celebration pages ====
+   Applied as <html data-look="adventure"> over the base styles in magic.css.
+   Tests never use these styles. */
+
+/* ---------- light sky text and cards ---------- */
+:root[data-look=adventure] .sky{color:var(--lk-ink)}
+:root[data-look=adventure] .sky h1{color:var(--lk-ink)}
+:root[data-look=adventure] .sky .note,
+:root[data-look=adventure] .lede,
+:root[data-look=adventure] .compcard small,
+:root[data-look=adventure] .dmeta{color:var(--lk-mute)}
+:root[data-look=adventure] .eyebrow{color:var(--lk-accent)}
+:root[data-look=adventure] .back,
+:root[data-look=adventure] .sky .link{color:var(--lk-accent)}
+:root[data-look=adventure] .compcard{color:var(--lk-ink);background:var(--lk-card);border:var(--lk-card-line);box-shadow:var(--lk-shadow)}
+:root[data-look=adventure] .sky .meter{background:var(--lk-track)}
+:root[data-look=adventure] .dtile>a,
+:root[data-look=adventure] .dtile>button{color:var(--lk-ink);background:var(--lk-card);border:var(--lk-card-line);box-shadow:var(--lk-shadow)}
+:root[data-look=adventure] .dicon{color:#fff}
+:root[data-look=adventure] .ring{background:radial-gradient(closest-side,var(--lk-hole) 78%,transparent 80% 100%),conic-gradient(var(--lk-ring) calc(var(--p)*360deg),var(--lk-track) 0)}
+:root[data-look=adventure] .ranks li{background:var(--lk-card);border:var(--lk-card-line);color:var(--lk-ink)}
+:root[data-look=adventure] .sky.done .big{color:var(--lk-ink)}
+:root[data-look=adventure] .sky.done .big small{color:var(--lk-mute)}
+:root[data-look=adventure] .sky.done .btn.alt{color:var(--lk-accent);border-color:var(--lk-accent)}
+:root[data-look=adventure] .sky.done .btn:not(.alt):not(.yl){background:var(--lk-accent);border-color:var(--lk-accent);color:#fff}
+:root[data-look=adventure] .earned{color:#f59e0b;text-shadow:none}
+:root[data-look=adventure] .earned small{color:var(--lk-ink)}
+:root[data-look=adventure] .rankup,
+:root[data-look=adventure] .newb .badge{background:var(--lk-card);border:var(--lk-card-line);color:var(--lk-ink)}
+:root[data-look=adventure] .bigcomp{background:radial-gradient(closest-side,rgba(255,200,61,.3),transparent)}
+
+/* ---------- sunny sky, clouds, hills, chunky game buttons ---------- */
+:root[data-look=adventure]{--tl:light-dark(#178a4c,#5fd68f);--tl2:light-dark(#0f6b3a,#8be3ad);--lk-ink:#173a2a;--lk-mute:#3f6152;--lk-accent:#0b7a4b;--lk-card:#fff;--lk-card-line:3px solid #173a2a;--lk-track:#dfeee5;--lk-hole:#fff;--lk-ring:#22b35e;
+  --lk-shadow:0 7px 0 #173a2a}
+:root[data-look=adventure] header.top{background:#1f9d5c;border-bottom:4px solid #173a2a}
+:root[data-look=adventure] .sky{background:
+    radial-gradient(54px 22px at 4% 10%,#fff 98%,transparent),radial-gradient(38px 18px at 7% 6%,#fff 98%,transparent),
+    radial-gradient(64px 26px at 94% 8%,#fff 98%,transparent),radial-gradient(44px 20px at 97% 4%,#fff 98%,transparent),
+    linear-gradient(180deg,#7fd0ff 0%,#bfe9ff 60%,#e7f8ff 100%);padding-bottom:110px}
+:root[data-look=adventure] .sky::before{width:140vw;height:220px;left:-20vw;top:auto;bottom:-140px;border-radius:50%;opacity:1;background:#6fd08c}
+:root[data-look=adventure] .sky::after{width:90vw;height:200px;right:-25vw;bottom:-120px;border-radius:50%;opacity:1;background:#3fb46a}
+:root[data-look=adventure] .sky h1{text-shadow:0 3px 0 #fff}
+:root[data-look=adventure] .ytile>a,:root[data-look=adventure] .ytile>button{border:3px solid #173a2a;border-radius:26px;background:var(--yg);color:#fff;
+  box-shadow:0 9px 0 #173a2a,inset 0 -10px 0 rgba(0,0,0,.12)}
+:root[data-look=adventure] .ytile.y3{--yg:#ff8a3d}
+:root[data-look=adventure] .ytile.y5{--yg:#22b35e}
+:root[data-look=adventure] .ytile.y7{--yg:#2f80ed}
+:root[data-look=adventure] .ytile.y9{--yg:#8b5cf6}
+:root[data-look=adventure] .ynum{text-shadow:0 5px 0 #173a2a}
+:root[data-look=adventure] .ynum small{text-shadow:none}
+:root[data-look=adventure] .ytile:not(.mine)>*{filter:saturate(.7)}
+:root[data-look=adventure] .ytile.mine>a{outline:4px dashed #ffd166;outline-offset:6px}
+:root[data-look=adventure] .ytag{background:#fff;color:#173a2a;border:2px solid #173a2a}
+:root[data-look=adventure] .mine .ytag{background:#ffd166}
+:root[data-look=adventure] .orb{background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(255,255,255,.25) 45%,transparent 70%)}
+:root[data-look=adventure] .dicon{border:3px solid #173a2a;box-shadow:0 4px 0 #173a2a}
+:root[data-look=adventure] .quest,:root[data-look=adventure] .streak,:root[data-look=adventure] .badge,:root[data-look=adventure] .earn div{border:3px solid #173a2a;box-shadow:0 6px 0 #173a2a;background:#fff}
+:root[data-look=adventure] .btn.yl{border:3px solid #173a2a;box-shadow:0 4px 0 #173a2a}
+:root[data-look=adventure] main.magic{background:#f3fbf5}
+
+
+/* folded sections (Writing prompts, marking guide) */
+details.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary>*{margin:0}
+details.fold>summary::after{content:"Show";font-size:14px;font-weight:700;color:var(--tl)}
+details.fold[open]>summary::after{content:"Hide"}
+details.fold[open]>summary{margin-bottom:12px}

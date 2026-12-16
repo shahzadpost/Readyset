@@ -1,0 +1,17 @@
+# Year 3 "tap the place" questions (original, written for ReadySet), like NAPLAN's
+# "Where should the missing ... go?" and "Which word needs a capital letter?" items.
+# skill | difficulty | question | sentence | explanation
+# In the sentence: word^ = the right gap (after that word), word~ = a wrong gap,
+# *word = the right word, +word = a wrong word. Every question has four bubbles.
+P-01|1|Where should the missing capital letter go in this sentence?|On +the way to school, +we saw *tom and his +dog.|"Tom" is a person's name, so it needs a capital letter.
+P-01|2|Which word needs a capital letter?|We are going +camping in *queensland in the +school +holidays.|"Queensland" is the name of a place, so it needs a capital letter.
+P-01|2|Which word needs a capital letter?|My +cousin's birthday +party is on *saturday +afternoon.|Days of the week, like "Saturday", need a capital letter.
+P-01|3|Which word needs a capital letter?|Every +morning my +brother and *i walk the +dog.|The word "I" is always a capital letter.
+P-02|1|Where should the missing full stop go?|The bus~ was late^ we walked~ to school~ instead.|"The bus was late" is a complete sentence, so the full stop goes after "late".
+P-02|2|Where should the missing full stop go?|I fed~ the chickens^ then I~ collected the~ eggs.|"I fed the chickens" is a complete sentence. "Then" starts the next one.
+P-02|3|Where should the missing question mark go?|Did you~ remember your hat^ Mum~ asked as~ we left.|Mum's question is "Did you remember your hat", so the question mark goes after "hat".
+P-03|1|Where should the missing comma go?|At the zoo~ we saw~ lions^ tigers and~ monkeys.|A comma goes between items in a list: lions, tigers and monkeys.
+P-03|2|Where should the missing comma go?|For lunch~ I had~ an apple^ a sandwich and~ some water.|A comma goes between the first two items in the list.
+P-03|3|One comma is missing from this sentence. Where should it go?|We need~ eggs, milk^ flour and~ butter~ for the cake.|The items in the list are eggs, milk, flour and butter. The comma is missing after "milk".
+P-05|2|Which word needs an apostrophe?|I *cant find my +shoes or my +socks +anywhere.|"Cant" should be "can't". The apostrophe stands for the missing letter o in "can not".
+P-04|3|Where should the missing speech mark go?|"Come~ and look,^ said~ Grandpa. "There's~ a rainbow!"|Grandpa's words are "Come and look", so the closing speech mark goes after "look".

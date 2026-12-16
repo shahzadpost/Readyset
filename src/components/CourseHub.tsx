@@ -88,12 +88,16 @@ export function CourseHub() {
                   <span className="dname">{d.name}</span>
                   {d.ready ? (
                     <span className="dmeta">
-                      {last ? `Last test ${last.score} / ${last.total}` : 'Start with a quick check-up'}
+                      {!ok
+                        ? 'Plan, write and check a piece'
+                        : last
+                          ? `Last test ${last.score} / ${last.total}`
+                          : 'Start with a quick check-up'}
                     </span>
                   ) : (
                     <span className="dmeta">Coming {d.when?.toLowerCase() ?? 'soon'}</span>
                   )}
-                  {d.ready && (
+                  {ok && total > 0 && (
                     <span className="ring" style={{ ['--p' as string]: pct }} aria-label={`${strong} of ${total} skills strong`}>
                       <b>{strong}</b>
                       <small>of {total} strong</small>

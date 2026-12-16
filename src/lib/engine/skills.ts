@@ -20,7 +20,7 @@ export function responses(state: AppState, bank: QuestionBank, childId: string):
         const v = a.answers[id]?.v;
         out.push({ q: byId[id], v, x: isRight(byId[id], v) ? 1 : 0, t: a.end });
       }
-    } else {
+    } else if ('items' in a) {
       for (const it of a.items) out.push({ q: byId[it.id], v: it.v1, x: it.first ? 1 : 0, t: a.end });
     }
   }

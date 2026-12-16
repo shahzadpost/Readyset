@@ -1,0 +1,11 @@
+# Year 5 "tap the place" questions (original, written for ReadySet). Format as in pick-y3.txt.
+P-01|1|Which word needs a capital letter?|Our +class is +visiting *canberra next +month.|"Canberra" is the name of a city, so it needs a capital letter.
+P-01|3|Which word needs a capital letter?|My +favourite +book is *charlotte's +Web by E.B. White.|"Charlotte's Web" is a title, so its important words need capitals.
+P-02|2|Which word needs an apostrophe?|We found the *dogs bone +under the +old +couch.|The bone belongs to the dog, so we write "dog's".
+P-02|4|Where should the missing apostrophe go?|The three~ teachers^ cars were~ parked in~ a row.|The cars belong to more than one teacher, so the apostrophe goes after the s: teachers'.
+P-03|3|Where should the missing speech mark go?|"Pack~ your bag,^ said~ Dad, "and~ wait by the door."|Dad's first words are "Pack your bag,". The speech mark closes after them.
+P-04|2|Where should the missing comma go?|After the~ game^ we~ went out~ for pizza.|A comma goes after the opening phrase "After the game".
+P-04|3|Where should the missing comma go?|My~ sister^ who~ loves horses, rides~ every weekend.|"Who loves horses" is extra information, so it needs a comma on each side. The first comma is missing.
+P-04|4|Where should the missing comma go?|If it~ rains^ the~ excursion will~ be cancelled.|A comma goes after the opening clause "If it rains".
+P-05|3|Where should the missing full stop go?|The storm~ knocked out~ the power^ we~ used torches all night.|"The storm knocked out the power" is a complete sentence. "We used torches all night" is another.
+P-05|4|Where should the missing question mark go?|Should we~ take the train^ asked~ Jess, looking~ at the map.|Jess asks "Should we take the train", so the question mark goes after "train".

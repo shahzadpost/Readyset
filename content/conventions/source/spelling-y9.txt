@@ -3,120 +3,120 @@
 # S-01 complex suffixes, S-02 Greek patterns, S-03 double consonants, S-04 assimilated prefixes,
 # S-05 unstressed vowels and silent letters, S-06 commonly confused, S-07 borrowed words
 # --- difficulty 1
-obvious|1|S-01|obvius|The answer seemed _ once she explained it.
-graphic|1|S-02|grafic|The poster used a bold _.
-address|1|S-03|adress|Write your _ on the envelope.
-impossible|1|S-04|imposible|Lifting the car by hand is _.
-answer|1|S-05|anser|She gave a clever _.
-accept|1|S-06|except|Please _ this small gift.
-ballet|1|S-07|ballay|My cousin takes _ lessons.
-dependent|1|S-01|dependant|Plants are _ on sunlight.
-symbol|1|S-02|simbol|A dove is a _ of peace.
-tomorrow|1|S-03|tommorow|The test is _ morning.
-interesting|1|S-05|intresting|The documentary was _.
-lose|1|S-06|loose|Don't _ your ticket.
+obvious|1|S-01|obvius|Once the scientist explained the experiment, the cause of the reaction seemed _.
+graphic|1|S-02|grafic|The report included a _ showing how rainfall had changed over fifty years.
+address|1|S-03|adress|The Prime Minister will _ the nation on television tonight.
+impossible|1|S-04|imposible|Without a reliable water supply, it was _ for the settlers to grow crops.
+answer|1|S-05|anser|She gave a thoughtful _ to the interviewer's difficult question.
+accept|1|S-06|except|The council voted to _ the proposal for a new community garden.
+ballet|1|S-07|ballay|The _ company toured regional towns to perform for students.
+dependent|1|S-01|dependant|Many small towns are _ on tourism during the summer months.
+symbol|1|S-02|simbol|In the poem, the storm is a _ of the character's anger.
+tomorrow|1|S-03|tommorow|Applications for the leadership program close at midnight _.
+interesting|1|S-05|intresting|The documentary offered an _ perspective on climate change.
+lose|1|S-06|loose|Athletes can _ a lot of fluid when they train in hot weather.
 # --- difficulty 2
-generous|2|S-01|generus|Thank you for your _ donation.
-chorus|2|S-02|corus|Everyone sang the _ together.
-committee|2|S-03|comittee|The student _ meets on Thursdays.
-irregular|2|S-04|iregular|The heartbeat was _.
-foreign|2|S-05|foriegn|She speaks two _ languages.
-effect|2|S-06|affect|The medicine had a quick _.
-cafe|2|S-07|caffay|We met at the _ on the corner.
-relevant|2|S-01|relevent|Only include _ details in your report.
-physical|2|S-02|fisical|The job needs a lot of _ strength.
-occasion|2|S-03|ocassion|A wedding is a special _.
-illogical|2|S-04|ilogical|His argument was _.
-column|2|S-05|colum|Add up each _ of numbers.
-than|2|S-06|then|She is taller _ her brother.
-plateau|2|S-07|platoe|The road climbed onto a high _.
-temporary|2|S-01|temporery|This is only a _ classroom.
+generous|2|S-01|generus|A _ donation from a local business paid for the new scoreboard.
+chorus|2|S-02|corus|The audience joined in when the band reached the _ of the song.
+committee|2|S-03|comittee|The organising _ met every week to plan the regional festival.
+irregular|2|S-04|iregular|An _ heartbeat can be a sign of a serious medical condition.
+foreign|2|S-05|foriegn|Learning a _ language can improve your memory and problem-solving.
+effect|2|S-06|affect|The new law had an immediate _ on the number of road accidents.
+cafe|2|S-07|caffay|The students ran a pop-up _ to raise money for the drought appeal.
+relevant|2|S-01|relevent|Only include evidence that is _ to your argument in the essay.
+physical|2|S-02|fisical|The role of a firefighter demands a high level of _ fitness.
+occasion|2|S-03|ocassion|The opening of the new bridge was a special _ for the whole town.
+illogical|2|S-04|ilogical|The detective pointed out that the suspect's story was completely _.
+column|2|S-05|colum|Add the figures in each _ of the table to find the total.
+than|2|S-06|then|The population of Melbourne is now larger _ it was ten years ago.
+plateau|2|S-07|platoe|The ancient volcano left behind a high, flat _ covered in grassland.
+temporary|2|S-01|temporery|The students moved into _ classrooms while the new building was finished.
 # --- difficulty 3
-maintenance|3|S-01|maintainance|The lift is closed for _.
-hesitant|3|S-01|hesitent|He was _ to jump off the high board.
-psychology|3|S-02|sychology|She wants to study _ at university.
-hierarchy|3|S-02|hierarky|The company has a strict _.
-embarrass|3|S-03|embarass|Please don't _ me in front of my friends.
-accommodate|3|S-03|accomodate|The hall can _ two hundred people.
-immature|3|S-04|imature|The joke was rather _.
-accompany|3|S-04|acompany|Will you _ me to the shop?
-definite|3|S-05|definate|We need a _ answer by Friday.
-government|3|S-05|goverment|The _ released a new report.
-principle|3|S-06|principal|Honesty is an important _.
-complimentary|3|S-06|complementary|The hotel offered _ breakfast.
-bizarre|3|S-07|bizzare|What a _ dream I had last night!
-genre|3|S-07|jonra|Science fiction is my favourite _.
-privilege|3|S-05|priviledge|Voting is a _ and a duty.
-appearance|3|S-01|apperance|The singer made a surprise _.
-rhythm|3|S-02|rythm|The drummer kept a steady _.
-millennium|3|S-03|millenium|The new _ began in the year 2001.
-irresponsible|3|S-04|irresponsable|Leaving the gate open was _.
-argument|3|S-05|arguement|The _ was settled calmly.
-stationary|3|S-06|stationery|The car remained _ at the lights.
+maintenance|3|S-01|maintainance|The pool will be closed next week for routine _.
+hesitant|3|S-01|hesitent|The witness was _ to answer questions about what she had seen.
+psychology|3|S-02|sychology|She plans to study _ at university because she is interested in behaviour.
+hierarchy|3|S-02|hierarky|In a medieval kingdom, the king sat at the top of a strict social _.
+embarrass|3|S-03|embarass|The comedian promised not to _ anyone in the front row.
+accommodate|3|S-03|accomodate|The new stadium can _ more than forty thousand spectators.
+immature|3|S-04|imature|The judge described the vandalism as _ and thoughtless.
+accompany|3|S-04|acompany|An adult must _ students under fifteen on the excursion.
+definite|3|S-05|definate|The scientists have no _ explanation for the strange signal yet.
+government|3|S-05|goverment|The federal _ introduced new laws to protect endangered species.
+principle|3|S-06|principal|Freedom of speech is an important _ in a democratic society.
+complimentary|3|S-06|complementary|Every guest at the conference received a _ notebook and pen.
+bizarre|3|S-07|bizzare|The museum displayed a _ collection of ancient medical instruments.
+genre|3|S-07|jonra|Dystopian fiction is a popular _ among teenage readers.
+privilege|3|S-05|priviledge|Voting is both a right and a _ for Australian citizens.
+appearance|3|S-01|apperance|The sudden _ of the comet surprised astronomers around the world.
+rhythm|3|S-02|rythm|The poet used a strong, regular _ to create a sense of urgency.
+millennium|3|S-03|millenium|The new _ began with fireworks displays in cities across the globe.
+irresponsible|3|S-04|irresponsable|Leaving a campfire burning overnight is dangerous and _.
+argument|3|S-05|arguement|The writer's main _ is that cities need more green spaces.
+stationary|3|S-06|stationery|The car was _ at the traffic lights when the truck hit it.
 # --- difficulty 4
-conscientious|4|S-01|conscientous|She is a _ student who never misses a deadline.
-negligible|4|S-01|negligable|The difference in price was _.
-pharmaceutical|4|S-02|farmaceutical|A _ company developed the medicine.
-chrysalis|4|S-02|crysalis|The butterfly emerged from its _.
-necessary|4|S-03|neccesary|Is all this equipment _?
-harass|4|S-03|harrass|Do not _ the wildlife.
-illegible|4|S-04|ilegible|His handwriting was almost _.
-approximate|4|S-04|aproximate|Give an _ answer to the nearest ten.
-separate|4|S-05|seperate|Keep raw and cooked food _.
-mathematics|4|S-05|mathmatics|She excels at _.
-precede|4|S-06|preceed|A short film will _ the main feature.
-elicit|4|S-06|illicit|The question was designed to _ a response.
-silhouette|4|S-07|silouette|A _ of the mountains appeared at dusk.
-entrepreneur|4|S-07|entrepeneur|The young _ started her own business.
-resilience|4|S-01|resiliance|The community showed great _ after the fire.
-phenomenon|4|S-02|phenomenom|The northern lights are a natural _.
-occurrence|4|S-03|occurence|Flooding is a common _ in this area.
-irrelevant|4|S-04|irrelevent|That comment was _ to the discussion.
-vegetable|4|S-05|vegtable|Every meal included a fresh _.
-council|4|S-06|counsel|The local _ approved the skate park.
-facade|4|S-07|fasade|The building's _ was made of sandstone.
+conscientious|4|S-01|conscientous|A _ student checks every answer carefully before submitting a test.
+negligible|4|S-01|negligable|The difference in results between the two groups was _.
+pharmaceutical|4|S-02|farmaceutical|The _ company spent ten years developing the new vaccine.
+chrysalis|4|S-02|crysalis|The caterpillar spun a _ and hung beneath the leaf for two weeks.
+necessary|4|S-03|neccesary|It may be _ to evacuate the coastal towns if the cyclone strengthens.
+harass|4|S-03|harrass|It is against the law to _ or threaten other people online.
+illegible|4|S-04|ilegible|The handwriting on the old letter was faded and almost _.
+approximate|4|S-04|aproximate|The _ distance from Earth to the Moon is 384,000 kilometres.
+separate|4|S-05|seperate|The scientist kept the two samples in _ containers to avoid contamination.
+mathematics|4|S-05|mathmatics|Engineers use advanced _ to design bridges that can withstand earthquakes.
+precede|4|S-06|preceed|A short documentary will _ the main feature at the film festival.
+elicit|4|S-06|illicit|The teacher's questions were designed to _ thoughtful responses from the class.
+silhouette|4|S-07|silouette|The _ of the lighthouse was clearly visible against the evening sky.
+entrepreneur|4|S-07|entrepeneur|The young _ started her recycling business from her parents' garage.
+resilience|4|S-01|resiliance|The community showed great _ in rebuilding after the floods.
+phenomenon|4|S-02|phenomenom|The aurora australis is a natural _ that lights up the southern sky.
+occurrence|4|S-03|occurence|Heatwaves have become a more frequent _ in southern Australia.
+irrelevant|4|S-04|irrelevent|The judge ruled that the witness's comments were _ to the case.
+vegetable|4|S-05|vegtable|The school's _ garden supplies the canteen with fresh produce.
+council|4|S-06|counsel|The local _ approved plans for a new library and community hall.
+facade|4|S-07|fasade|Workers restored the sandstone _ of the historic post office.
 # --- difficulty 5
-indispensable|5|S-01|indispensible|A good dictionary is _ to a writer.
-pseudonym|5|S-02|sudonym|The author wrote under a _.
-onomatopoeia|5|S-02|onomatopeia|"Buzz" is an example of _.
-acquaintance|5|S-03|aquaintance|He is an old _ of my father.
-questionnaire|5|S-03|questionaire|Please complete the _.
-irreparable|5|S-04|irrepairable|The storm caused _ damage to the pier.
-accessible|5|S-04|accessable|The building is _ to wheelchairs.
-lieutenant|5|S-05|leutenant|The _ gave the order to advance.
-parliament|5|S-05|parliment|The bill was debated in _.
-discreet|5|S-06|discrete|Please be _ about the surprise party.
-allusion|5|S-06|illusion|The poem makes an _ to an ancient myth.
-reconnaissance|5|S-07|reconnaisance|The team carried out _ before the climb.
-connoisseur|5|S-07|connoiseur|He is a _ of fine coffee.
-liaison|5|S-07|liason|She acts as a _ between the school and parents.
-perseverance|5|S-01|perseverence|Her _ finally paid off.
-mnemonic|5|S-02|nemonic|Use a _ to remember the planets.
-unnecessary|5|S-03|unecessary|That extra step is _.
-miscellaneous|5|S-04|miscelaneous|The drawer was full of _ items.
-conscience|5|S-05|concience|My _ told me to return the wallet.
-precedent|5|S-06|president|The court's ruling set a _ for future cases.
-rendezvous|5|S-07|rondayvoo|We agreed on a _ point near the gate.
+indispensable|5|S-01|indispensible|A good dictionary is an _ tool for anyone learning a new language.
+unanimous|5|S-02|unanimus|The decision to extend the school library was _.
+sufficient|4|S-01|sufficent|Without _ rainfall, the crops failed for the third year in a row.
+acquaintance|5|S-03|aquaintance|He recognised the man at the station as an old _ of his father.
+questionnaire|5|S-03|questionaire|Every student completed a _ about their use of social media.
+irreparable|5|S-04|irrepairable|The fire caused _ damage to the heritage-listed building.
+accessible|5|S-04|accessable|The new train stations are fully _ for people using wheelchairs.
+colleague|5|S-05|collegue|The scientist thanked her _ for helping to analyse the data.
+parliament|5|S-05|parliment|The new law must be passed by both houses of _.
+discreet|5|S-06|discrete|The doctor was _ and never discussed her patients with others.
+allusion|5|S-06|illusion|The poem's title is an _ to a famous Greek myth.
+camouflage|4|S-07|camoflage|The leafy sea dragon's _ makes it almost invisible among the seaweed.
+bureaucracy|5|S-07|beaurocracy|Some business owners complain that too much _ slows down new projects.
+liaison|5|S-07|liason|The teacher acts as a _ between the school and the local council.
+perseverance|5|S-01|perseverence|Her _ paid off when she finally qualified for the national team.
+hypothesis|4|S-02|hypothosis|The students designed an experiment to test their _ about plant growth.
+unnecessary|5|S-03|unecessary|Printing every email is _ and wastes paper.
+miscellaneous|5|S-04|miscelaneous|The last box was labelled "_ items" and contained cables and old photos.
+conscience|5|S-05|concience|His _ would not let him keep the money he found on the bus.
+precedent|5|S-06|president|The court's decision set a _ for similar cases in the future.
+manoeuvre|5|S-07|manouver|The pilot performed a difficult _ to avoid the flock of birds.
 # --- extra
-achievement|2|S-01|acheivement|Finishing the marathon was a huge _.
-technique|3|S-02|tecnique|She practised her diving _.
-beginning|2|S-03|begining|Start again from the _.
-illuminate|3|S-04|iluminate|Lanterns _ the path at night.
-library|2|S-05|libary|The _ closes at five.
-affect|3|S-06|effect|Will the rain _ the game?
-chauffeur|4|S-07|chauffer|The _ opened the car door for the guests.
-deterrent|4|S-03|deterent|The fence acts as a _ to intruders.
-amateur|3|S-07|amature|He is an _ photographer.
-deciduous|4|S-01|decidous|_ trees lose their leaves in autumn.
-symmetry|3|S-02|symetry|A butterfly's wings show _.
-procedure|3|S-01|proceedure|Follow the safety _ carefully.
-apparent|3|S-04|apparant|It soon became _ that we were lost.
-vulnerable|3|S-05|vunerable|Young animals are _ to predators.
-whether|1|S-06|weather|I don't know _ to laugh or cry.
-cylinder|2|S-02|cilinder|The tank is shaped like a _.
-recommend|3|S-03|reccommend|I _ the fish and chips.
-correspondence|4|S-04|corespondence|The office receives a lot of _.
-environment|2|S-05|enviroment|Litter damages the _.
-quay|4|S-07|key|The ferry docked at the _.
-privileged|4|S-05|priviledged|We were _ to see the eclipse.
-inoculate|5|S-03|innoculate|Vets _ puppies against disease.
+achievement|2|S-01|acheivement|Climbing Mount Kosciuszko was a great _ for the whole group.
+technique|3|S-02|tecnique|The coach showed us a new _ for improving our tumble turns.
+beginning|2|S-03|begining|The _ of the novel introduces the main character and her problem.
+illuminate|3|S-04|iluminate|Solar lights _ the walking track after sunset.
+library|2|S-05|libary|The state _ holds thousands of historical maps and newspapers.
+affect|3|S-06|effect|Changes in ocean temperature can _ the health of coral reefs.
+chauffeur|4|S-07|chauffer|The _ drove the visiting diplomats from the airport to Parliament House.
+deterrent|4|S-03|deterent|Security cameras act as a _ to people thinking of vandalising the park.
+amateur|3|S-07|amature|The _ astronomer discovered a new comet using a backyard telescope.
+deciduous|4|S-01|decidous|Most _ trees lose their leaves in autumn and grow new ones in spring.
+symmetry|3|S-02|symetry|Many flowers and insects show near-perfect _.
+procedure|3|S-01|proceedure|Follow the safety _ exactly when using chemicals in the laboratory.
+apparent|3|S-04|apparant|It soon became _ that the hikers had taken the wrong track.
+vulnerable|3|S-05|vunerable|Small islands are especially _ to rising sea levels.
+whether|1|S-06|weather|The committee has not decided _ to hold the concert indoors or outdoors.
+cylinder|2|S-02|cilinder|The engine has a single _ and is very fuel-efficient.
+recommend|3|S-03|reccommend|Doctors _ at least nine hours of sleep for teenagers.
+correspondence|4|S-04|corespondence|The museum displays the soldier's _ with his family during the war.
+environment|2|S-05|enviroment|Plastic pollution is one of the biggest threats to the marine _.
+fluorescent|5|S-05|florescent|Cyclists should wear _ vests so that drivers can see them.
+privileged|4|S-05|priviledged|We felt _ to hear the elder share stories about her Country.
+inoculate|5|S-03|innoculate|Vets _ puppies against several serious diseases.

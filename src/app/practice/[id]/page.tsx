@@ -1,4 +1,5 @@
 'use client';
+import { PickSentence } from '@/components/PickSentence';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -122,7 +123,9 @@ export default function Practice() {
           {calcOk && qq.calc === 'nc' && <p className="ncnote">Try this one without a calculator.</p>}
           <p className="qt">{qq.t}</p>
           <QuestionFigure q={qq} />
-          {qq.o.length ? (
+          {qq.fmt === 'pick' ? (
+            <PickSentence q={qq} v={cur.v} onChange={(k) => !lock && answer(k)} locked={lock} reveal={lock} />
+          ) : qq.o.length ? (
             <div className="opts">
               {qq.o.map((o) => (
                 <button

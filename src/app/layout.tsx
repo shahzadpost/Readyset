@@ -3,7 +3,7 @@ import { Lexend } from 'next/font/google';
 import { AppProvider } from '@/components/AppProvider';
 import './globals.css';
 import './magic.css';
-import './looks.css';
+import './adventure.css';
 
 const lexend = Lexend({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-lexend' });
 
@@ -16,7 +16,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-AU" className={lexend.variable}>
+    <html lang="en-AU" className={lexend.variable} data-look="adventure">
       <body>
         <a className="skip" href="#qmain">
           Skip to question

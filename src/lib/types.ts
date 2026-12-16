@@ -1,3 +1,5 @@
+import type { WritingAttempt } from './writing';
+
 // Shared types for ReadySet. Field names in Question match the question bank JSON
 // (built from the spreadsheets and source files in content/), so keep them short.
 
@@ -17,9 +19,10 @@ export interface Question {
    * grid = one tick per table row (answer = column number per row, "0|2|1"),
    * order = drag cards into slots (answer = cards in order, "a|b|c"),
    * match = drag a right-hand card next to each left item (answer = card per row, "a|b|c"),
-   * text = type a word (spelling, reading); compared without case or end punctuation.
+   * text = type a word (spelling, reading); compared without case or end punctuation,
+   * pick = tap a word or a gap in the sentence q.ln (answer "w3" = word 3, "g3" = gap after word 3).
    */
-  fmt: 'mc' | 'typed' | 'multi' | 'grid' | 'order' | 'match' | string;
+  fmt: 'mc' | 'typed' | 'multi' | 'grid' | 'order' | 'match' | 'pick' | string;
   t: string; // question text
   dg: string; // picture description
   svg?: string; // drawn picture (built by content/numeracy/generator/diagrams.py)
@@ -150,7 +153,9 @@ export interface PracticeAttempt {
   th?: undefined;
 }
 
-export type Attempt = TestAttempt | PracticeAttempt;
+export type Attempt = TestAttempt | PracticeAttempt | WritingAttempt;
+
+export const isWriting = (a: Attempt): a is WritingAttempt => a.type === 'writing';
 
 export const isTest = (a: Attempt): a is TestAttempt => a.type === 'full' || a.type === 'check';
 

@@ -11,6 +11,7 @@ import { fmtDate } from '@/lib/util';
 import { useApp } from './AppProvider';
 import { Overlay, Shell } from './Shell';
 import { usePractice } from './usePractice';
+import { WritingHome } from './writing/WritingHome';
 
 export function Dashboard({ attemptId }: { attemptId?: string }) {
   const app = useApp();
@@ -233,6 +234,14 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
           ))}
         </div>
       </div>
+      {domain === 'writing' ? (
+        <section className="band">
+          <div className="wrap">
+            <WritingHome />
+          </div>
+        </section>
+      ) : (
+      <>
       <section className="band">
         <div className="wrap">
           {last && (
@@ -311,6 +320,8 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
           {view === 'overview' && set.pricing.show && <Pricing />}
         </div>
       </section>
+      </>
+      )}
       {dom && (
         <Overlay>
           <h2>{dom.name}</h2>
