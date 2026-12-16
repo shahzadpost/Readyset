@@ -1037,3 +1037,592 @@ One of the most famous examples, in Sydney's inner city, has more than 30 000 pl
 - Plants cannot grow in cities. ~O
 - Green walls are cheap and easy. ~O
 = The text describes both benefits and challenges.
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@link R3-P60 | C4
+@q T-02 2 | Why is the last sentence set apart from the rest of the story?
++ It states the lesson of the fable.
+- It is something the geese say. ~N
+- It is the title. ~D
+- It begins a new story. ~N
+= The moral of a fable is often given on its own at the end.
+
+@link R3-P61 | C4
+@q W-01 2 | In the text, "patience" means
++ being able to wait calmly
+- spending money quickly ~O
+- being very clever ~N
+- being kind to others ~N
+= Saving for something takes patience.
+
+@passage 42 | The Swimming Carnival | Narrative | B4
+Lucy hated swimming. She was the slowest in her class, and the swimming carnival was on Friday.
+
+"You don't have to win," said her coach, Mr Tan. "Just finish."
+
+On the day, Lucy stood on the block with her knees shaking. The whistle blew. Everyone dived in. Lucy dived in too.
+
+By the time she reached the halfway mark, the others were already touching the wall. Lucy kept going. Her arms burned. She swallowed water. She kept going.
+
+When she finally touched the wall, she looked up. The whole of her house team was standing at the edge of the pool, cheering louder than they had cheered for anyone all day.
+
+Lucy came last. But as she climbed out, Mr Tan handed her a towel and said, "That was the bravest swim I've seen today."
+
+@q L-01 1 | When was the swimming carnival?
++ Friday
+- Monday ~N
+- Saturday ~N
+- Wednesday ~N
+= "The swimming carnival was on Friday."
+@q L-01 1 | What was Mr Tan's job?
++ coach
+- principal ~N
+- lifeguard ~N
+- Lucy's father ~N
+= "Her coach, Mr Tan."
+@q I-01 2 | Why were Lucy's knees shaking?
++ She was nervous.
+- The water was cold. ~L
+- She had hurt them. ~N
+- She was excited to win. ~O
+= She hated swimming and was the slowest.
+@q W-02 2 | "Her arms burned" means
++ her arms were very tired and sore
+- her arms were on fire ~L
+- she had sunburn ~L
+- her arms were cold ~O
+= Hard exercise makes muscles feel like they burn.
+@q I-02 2 | Why did the team cheer so loudly for Lucy?
++ They admired her for not giving up.
+- She won the race. ~O
+- They were laughing at her. ~O
+- Mr Tan told them to. ~N
+= They cheered because she kept going.
+@q I-01 3 | Why did Mr Tan call it "the bravest swim"?
++ Lucy finished even though it was very hard for her.
+- Lucy swam the fastest. ~O
+- Lucy saved someone. ~N
+- The pool was very deep. ~N
+= Bravery meant finishing despite fear and difficulty.
+@q I-03 3 | What is the main message of the story?
++ Finishing something hard can matter more than winning.
+- Swimming is dangerous. ~N
+- Only fast swimmers should race. ~O
+- Coaches are always right. ~G
+= Lucy came last but was praised for her courage.
+
+@passage 43 | Termite Towers | Information report | B4
+In northern Australia, tall mounds of red earth rise from the ground like pointed castles. Some are more than five metres high. These are termite mounds, built by insects smaller than a grain of rice.
+
+Termites build their mounds by mixing soil with their saliva. The mounds are full of tunnels and chambers. Millions of termites can live in a single mound.
+
+Some termites build "magnetic" mounds. These are thin and flat, like gravestones, and they always face north to south. This means the broad sides catch the gentle morning and evening sun, while only the narrow edge faces the hot midday sun. The termites stay at a comfortable temperature.
+
+Termites are important to the environment. They break down dead wood and grass, returning nutrients to the soil. Their old mounds also give shelter to lizards, snakes and birds.
+
+@q L-01 1 | How tall can some termite mounds be?
++ more than five metres
+- about one metre ~N
+- fifty metres ~N
+- as small as a grain of rice ~D
+= "Some are more than five metres high."
+@q L-01 2 | What do termites mix with soil to build mounds?
++ saliva
+- water from rivers ~N
+- sand ~N
+- leaves ~N
+= "Mixing soil with their saliva."
+@q W-01 2 | In the text, "chambers" means
++ rooms or spaces
+- tall towers ~N
+- types of insects ~N
+- doors ~N
+= The mounds have tunnels and chambers inside.
+@q I-02 2 | Why do magnetic mounds face north to south?
++ to keep the termites at a comfortable temperature
+- so the termites can find their way ~N
+- because the wind blows that way ~N
+- to catch rain ~N
+= Only the narrow edge faces the hot midday sun.
+@q W-02 2 | Why does the writer compare the mounds to "pointed castles"?
++ to help readers picture their tall, pointed shape
+- because people live in them ~L
+- because kings built them ~L
+- because they are made of stone ~L
+= The comparison creates an image.
+@q I-04 3 | How do termites help the environment?
++ They break down dead wood and grass, returning nutrients to the soil.
+- They eat other insects. ~N
+- They build homes for people. ~N
+- They plant trees. ~N
+= The last paragraph explains this.
+@q T-02 3 | What is the purpose of the last paragraph?
++ to explain why termites are important
+- to describe how mounds are built ~D
+- to explain magnetic mounds ~D
+- to warn readers about termites ~O
+= It begins "Termites are important to the environment."
+
+@passage 44 | The Stray | Narrative | A4
+The dog appeared at the school gate on Monday. It was thin, with one ear that stood up and one that flopped down. It had no collar.
+
+Every day that week, the dog waited by the gate at lunchtime. Some children threw bits of their sandwiches. Others were scared and walked the long way around.
+
+Jack watched it from the bench. He did not throw food. Instead, he asked the office to call the council ranger.
+
+"You're dobbing on it?" said his friend Ollie. "They'll take it away!"
+
+"That's the point," said Jack. "It needs a proper home, not sandwich crusts."
+
+The ranger came on Friday. She scanned the dog for a microchip and found one. The dog's name was Pepper, and she had been missing for three weeks from a farm twenty kilometres away.
+
+On Monday, a ute pulled up at the school gate. A girl about Jack's age jumped out and ran to the office with a box of chocolates. On the card it said: "To the boy who called."
+
+@q L-01 2 | What did the dog look like?
++ thin, with one ear up and one flopped down
+- fat, with a red collar ~O
+- small and white ~N
+- big with long hair ~N
+= The first paragraph describes the dog.
+@q L-02 2 | What did Jack do after watching the dog?
++ asked the office to call the council ranger
+- threw it some food ~O
+- took it home ~N
+- walked the long way around ~D
+= "He asked the office to call the council ranger."
+@q I-01 3 | Why did Ollie think Jack was "dobbing" on the dog?
++ He thought calling the ranger would get the dog in trouble.
+- He wanted the dog for himself. ~N
+- He thought Jack was lying. ~N
+- He was scared of the dog. ~D
+= He worried "They'll take it away!"
+@q I-02 3 | How did the ranger find out where the dog came from?
++ She scanned it for a microchip.
+- She asked the children. ~N
+- She read its collar. ~O
+- She put up posters. ~N
+= She "scanned the dog for a microchip".
+@q I-02 4 | Who was the girl in the ute?
++ Pepper's owner
+- Jack's sister ~N
+- the ranger ~N
+- a teacher ~N
+= She brought chocolates "To the boy who called" after Pepper was found.
+@q I-01 4 | What does Jack's choice show about him?
++ He thinks about what is truly best for the dog.
+- He doesn't like dogs. ~O
+- He wants to get Ollie in trouble. ~N
+- He wants chocolates. ~N
+= "It needs a proper home, not sandwich crusts."
+@q T-03 3 | Why does the writer end with the card "To the boy who called"?
++ to show Jack's action was the one that got Pepper home
+- to show the girl did not know Jack's name and was rude ~O
+- to start a new story ~N
+- to show Ollie was right ~O
+= The card confirms Jack's call made the difference.
+
+@passage 45 | Native Bees | Information report | A4
+When most people think of bees, they picture the honeybee. But the honeybee was brought to Australia from Europe in 1822. Australia has more than 1600 kinds of its own native bees.
+
+Native bees come in many shapes and colours. The blue-banded bee has bright blue stripes on its black body. The teddy bear bee is round, fuzzy and golden-brown. Some native bees are so tiny that they are hard to see.
+
+Most native bees do not live in hives. They live alone and make nests in hollow stems, holes in wood or tunnels in the ground. Only a few kinds, such as the stingless bee, live together in colonies and make small amounts of honey.
+
+Native bees are very important pollinators. The blue-banded bee does something honeybees cannot do. It holds onto a flower and vibrates its body very fast, shaking pollen loose. This is called "buzz pollination", and it helps plants like tomatoes grow.
+
+You can help native bees by planting native flowers and leaving some bare ground in your garden for them to nest in.
+
+@q L-01 2 | When was the honeybee brought to Australia?
++ 1822
+- 1600 ~D
+- 1922 ~N
+- it has always been here ~O
+= "Brought to Australia from Europe in 1822."
+@q L-01 2 | Which bee is round, fuzzy and golden-brown?
++ the teddy bear bee
+- the blue-banded bee ~D
+- the honeybee ~D
+- the stingless bee ~D
+= The text describes the teddy bear bee this way.
+@q I-04 3 | Where do most native bees live?
++ alone, in nests in stems, wood or the ground
+- in large hives ~O
+- in beekeepers' boxes ~N
+- inside flowers ~N
+= "Most native bees do not live in hives."
+@q W-01 3 | In the text, "pollinators" are
++ animals that carry pollen between flowers
+- people who plant flowers ~N
+- bees that make honey ~O
+- flowers that need sun ~N
+= Bees move pollen, helping plants make fruit and seeds.
+@q I-02 3 | What makes the blue-banded bee special?
++ It can shake pollen loose by vibrating.
+- It makes lots of honey. ~O
+- It lives in a hive. ~O
+- It is the biggest bee. ~N
+= It does "buzz pollination".
+@q T-01 3 | What is the main purpose of this text?
++ to inform readers about Australia's native bees
+- to tell a story about a bee ~P
+- to sell honey ~P
+- to warn people about bee stings ~P
+= It gives facts about native bees.
+@q I-04 4 | Why does the writer suggest leaving bare ground in your garden?
++ Some native bees nest in tunnels in the ground.
+- Bees like to sunbake. ~N
+- It saves water. ~N
+- Flowers grow better. ~N
+= Some bees nest in the ground.
+
+@passage 46 | Night Walk | Narrative | E4
+Dad said it was a "night walk", but to Noah it felt like an expedition. They left the campsite at eight, torches pointed at their feet, and followed the narrow track into the bush.
+
+At first all Noah could hear was his own breathing and the crunch of leaves. Then Dad stopped and switched off his torch. "Listen," he whispered.
+
+Noah turned his torch off too. The dark closed around them like a blanket. And slowly, the bush came alive. A frog croaked somewhere to the left. Something scuttled through the leaves. High above, a mournful "mopoke, mopoke" called out again and again.
+
+"An owl," Dad whispered. "A boobook."
+
+Noah tipped his head back. Through a gap in the trees, the stars were thicker than he had ever seen them, spilled across the sky like sugar.
+
+On the way back, Noah kept his torch off. He didn't need it. He had learned that the dark wasn't empty at all.
+
+@q L-01 2 | What time did they leave the campsite?
++ eight
+- six ~N
+- ten ~N
+- midnight ~N
+= "They left the campsite at eight."
+@q I-02 3 | Why did Dad switch off his torch?
++ so they could hear and notice the bush at night
+- because the battery was flat ~N
+- to scare Noah ~O
+- because they were lost ~N
+= He said "Listen", and the bush "came alive".
+@q W-02 3 | "The dark closed around them like a blanket" suggests the dark felt
++ thick and all around them
+- cold and wet ~L
+- frightening and dangerous ~O
+- light and thin ~O
+= A blanket wraps around you completely.
+@q W-02 4 | The stars were "spilled across the sky like sugar". This means
++ there were many tiny, bright stars scattered everywhere
+- the sky was white ~L
+- the stars were falling ~L
+- the stars tasted sweet ~L
+= Spilled sugar is lots of tiny scattered grains.
+@q I-04 3 | Which sound came from an owl?
++ "mopoke, mopoke"
+- a croak ~D
+- a scuttle in the leaves ~D
+- the crunch of leaves ~D
+= Dad says it is "a boobook" owl.
+@q I-01 4 | Why did Noah keep his torch off on the way back?
++ He was no longer afraid and wanted to notice the bush.
+- His torch was broken. ~N
+- Dad told him to. ~N
+- It was daytime. ~O
+= "He had learned that the dark wasn't empty at all."
+@q I-03 4 | What is the main idea of the story?
++ The night bush is full of life when you stop and pay attention.
+- Owls are dangerous. ~N
+- Camping is boring. ~O
+- Always carry a torch. ~O
+= Noah discovers the bush is alive at night.
+
+@passage 47 | Dear Editor: Save Our Skate Park | Persuasive letter | E4
+Dear Editor,
+
+I am writing about the council's plan to close the Riverside Skate Park and turn it into a car park.
+
+The skate park is one of the only free places in our town where young people can spend time outdoors. Every afternoon, dozens of children and teenagers use it to skate, scoot and ride. It keeps us active and gives us somewhere safe to meet our friends.
+
+The council says the skate park is "underused". This is not true. Last week, my friends and I counted the users for five afternoons. We counted an average of 38 people each day.
+
+The council also says the town needs more parking. But the shopping centre car park is never full, even on Saturdays. Building another one would waste money.
+
+If the skate park closes, where will young people go? Some might hang around the shops with nothing to do. Others might stay inside on screens.
+
+I urge the council to keep the skate park open, and to fix its broken lights so it can be used safely in winter.
+
+Yours sincerely,
+Ava Morrison, aged 11
+
+@q L-01 2 | What does the council want to turn the skate park into?
++ a car park
+- a shopping centre ~D
+- a playground ~N
+- a library ~N
+= "Turn it into a car park."
+@q W-01 3 | In the letter, "underused" means
++ not used very much
+- used too much ~O
+- used underground ~L
+- broken ~N
+= The council claims not many people use it.
+@q I-04 3 | What evidence does Ava give that the skate park is used?
++ She counted an average of 38 users each day.
+- She said it is always full. ~N
+- She read a newspaper article. ~N
+- She asked the council. ~N
+= She and her friends counted users for five afternoons.
+@q I-02 4 | Why does Ava mention the shopping centre car park?
++ to show more parking is not really needed
+- to say it should be closed ~O
+- because she shops there ~N
+- to suggest a new skate park there ~N
+= It is "never full, even on Saturdays".
+@q T-03 4 | Why does Ava ask "where will young people go?"
++ to make readers think about the effects of closing it
+- because she does not know the town ~N
+- to ask the editor for directions ~L
+- to change the topic ~N
+= The question encourages readers to consider the consequences.
+@q T-01 3 | What is Ava's main purpose?
++ to persuade the council to keep the skate park open
+- to complain about the shops ~N
+- to describe how to skate ~P
+- to tell a story about her friends ~P
+= She urges the council to keep it open.
+@q I-01 4 | Why might Ava include "aged 11" after her name?
++ to show a young person who uses the park is speaking up
+- because the editor asked ~N
+- to show she is too young to write letters ~O
+- because it is her address ~N
+= It shows the letter comes from the people affected.
+
+@passage 48 | The Weaver's Gift | Narrative | D4
+In a village beside the mountains lived an old weaver named Mira. Her rugs were famous. Merchants came from far cities to buy them, and every rug told a story in its patterns: rivers, birds, the shapes of the hills.
+
+When Mira's hands became stiff with age, the village worried. Who would weave the stories now?
+
+Mira chose a girl named Seren to learn. Seren was clumsy at first. Her threads tangled, and her patterns came out crooked. The other children laughed. Seren cried and wanted to give up.
+
+"Weave the crooked rows anyway," Mira said. "Every weaver begins with crooked rows."
+
+Seren kept going. Each day her rows grew a little straighter. After two years, she wove her first full rug. In one corner, Mira noticed a small crooked line among the perfect patterns.
+
+"You missed a mistake," Mira said.
+
+"I left it there on purpose," said Seren. "So I remember where I started."
+
+Mira smiled. "Then," she said, "you are a weaver."
+
+@q L-01 3 | Why did the village worry?
++ Mira's hands had become stiff with age.
+- Merchants stopped coming. ~N
+- Seren was clumsy. ~D
+- The rugs were too expensive. ~N
+= Mira could no longer weave well.
+@q I-02 3 | What did each of Mira's rugs show?
++ a story in its patterns
+- the name of the buyer ~N
+- the price ~N
+- the weaver's face ~N
+= "Every rug told a story in its patterns."
+@q I-01 4 | Why did Mira say "Weave the crooked rows anyway"?
++ She wanted Seren to keep practising instead of giving up.
+- She liked crooked rugs best. ~O
+- She could not see the mistakes. ~N
+- She wanted to sell crooked rugs. ~N
+= She explains all weavers begin that way.
+@q W-01 4 | In the story, "clumsy" means
++ awkward and likely to make mistakes
+- very careful ~O
+- lazy ~N
+- clever ~O
+= Seren's threads tangled and her patterns were crooked.
+@q I-02 4 | Why did Seren leave a crooked line in her rug?
++ to remind herself where she began
+- because she missed it ~O
+- because Mira asked her to ~N
+- to make the rug cheaper ~N
+= "So I remember where I started."
+@q I-01 5 | Why does Mira say "Then you are a weaver" at the end?
++ Seren understands that learning and her story matter, not just perfection.
+- Seren has finished her lessons early. ~N
+- Seren has made a perfect rug. ~O
+- Seren is now older than Mira. ~N
+= Seren's choice shows wisdom about her craft.
+@q I-03 5 | Which is a theme of the story?
++ Mistakes are part of learning and worth remembering.
+- Rugs should always be perfect. ~O
+- Old people should stop working. ~N
+- Laughing at others is fun. ~O
+= The crooked line celebrates Seren's growth.
+
+@passage 49 | Space Food | Explanation | D4
+Eating in space is not as simple as eating at home. On the International Space Station, astronauts float in microgravity, and so does their food.
+
+Crumbs are a serious problem. In space, crumbs do not fall to the floor. They drift around and can get into astronauts' eyes or clog delicate equipment. That is why astronauts eat tortillas instead of bread. Tortillas make far fewer crumbs.
+
+Liquids behave strangely too. Spilled water does not form a puddle; it floats in wobbly blobs. Drinks are sipped through straws from sealed pouches.
+
+Taste is another surprise. In microgravity, fluids in the body shift towards the head, making astronauts feel as if they have a blocked nose. Food can taste bland, so many astronauts add extra hot sauce or spices.
+
+Most space food is prepared on Earth. It may be dried, canned or packaged to last a long time without a fridge. To eat dried food, astronauts add water from a special dispenser.
+
+Scientists are now experimenting with growing lettuce and other plants in space. This could be important for long journeys to Mars, where fresh supplies could not easily be sent.
+
+@q L-01 3 | Why do astronauts eat tortillas instead of bread?
++ Tortillas make far fewer crumbs.
+- Tortillas taste better in space. ~N
+- Bread is too heavy. ~N
+- Bread cannot be dried. ~N
+= "Tortillas make far fewer crumbs."
+@q I-02 3 | Why are crumbs a problem in space?
++ They float around and can get in eyes or equipment.
+- They make the floor dirty. ~O
+- They attract insects. ~N
+- They are hard to cook. ~N
+= Crumbs "drift around".
+@q W-01 4 | In the text, "bland" means
++ having little flavour
+- very spicy ~O
+- crunchy ~N
+- cold ~N
+= Astronauts add hot sauce because food tastes bland.
+@q I-04 4 | Why does food taste different in space?
++ Fluids move towards the head, making it feel like a blocked nose.
+- Space food is always cold. ~N
+- Astronauts eat too fast. ~N
+- Food floats away before it can be tasted. ~O
+= The fourth paragraph explains this.
+@q T-02 4 | How is most of the text organised?
++ Each paragraph explains a different challenge of eating in space.
+- in time order across one day ~P
+- as a list of recipes ~P
+- as arguments for and against ~P
+= Crumbs, liquids, taste, storage and growing food.
+@q I-02 5 | Why might growing plants in space be important for trips to Mars?
++ Fresh food could not easily be sent so far.
+- Mars has too many plants. ~O
+- Lettuce grows faster on Mars. ~N
+- Astronauts do not like dried food. ~G
+= Long journeys make resupply difficult.
+@q I-03 4 | What is the main idea of this text?
++ Microgravity makes eating in space challenging, so astronauts adapt.
+- Astronauts only eat lettuce. ~O
+- Space food is delicious. ~O
+- Tortillas were invented in space. ~N
+= The text explains challenges and solutions.
+
+@passage 50 | The Clockmaker's Apprentice | Narrative | F4
+Old Mr Vos had repaired clocks in the same narrow shop for fifty years. When Ines started working there after school, he gave her a broom.
+
+"When do I learn to fix clocks?" she asked after a month.
+
+"When you can hear them," he said.
+
+Ines thought this was nonsense. Clocks ticked. What else was there to hear?
+
+But as the weeks passed, sweeping between the tall cases and the cluttered benches, she began to notice. The grandfather clock by the window ticked slightly slower than the others. A carriage clock on the top shelf had a faint, uneven catch in its rhythm, like someone limping. When she mentioned it, Mr Vos only raised his eyebrows.
+
+One afternoon, a woman brought in a gold pocket watch. "It was my father's," she said. "It stopped the day he died, and no one can fix it."
+
+Mr Vos opened the case and handed it to Ines without a word.
+
+She held it to her ear. Nothing. She opened the back, and looked, and listened with her eyes, the way she had learned to listen with her ears. There: a hair-thin spring, bent out of place.
+
+It took her two hours. When she finished, the watch began to tick, steady and soft.
+
+The woman cried. Mr Vos put the broom away.
+
+@q I-02 4 | Why did Mr Vos give Ines a broom at first?
++ He wanted her to spend time listening to the clocks before fixing them.
+- The shop was very dirty. ~O
+- He did not want her to work there. ~O
+- She asked to sweep. ~N
+= Sweeping among the clocks taught her to hear them.
+@q I-01 4 | What did Ines think of Mr Vos's answer at first?
++ She thought it was nonsense.
+- She thought it was wise. ~O
+- She found it funny. ~N
+- She did not hear it. ~N
+= "Ines thought this was nonsense."
+@q W-02 5 | The carriage clock's rhythm was "like someone limping". This means
++ its ticking was uneven
+- it was broken in half ~L
+- it was walking ~L
+- it was very loud ~N
+= A limp is an uneven walk.
+@q W-02 5 | What does "listened with her eyes" mean?
++ She looked as closely and carefully as she had learned to listen.
+- She put the watch on her eyes. ~L
+- She could not hear any more. ~O
+- She closed her eyes. ~N
+= She paid close attention by looking.
+@q I-01 5 | Why did the woman cry?
++ Her father's watch worked again, which meant a lot to her.
+- The repair was too expensive. ~N
+- The watch was still broken. ~O
+- Ines had damaged it. ~O
+= The watch "stopped the day he died".
+@q T-03 5 | What does "Mr Vos put the broom away" show?
++ Ines no longer needs to sweep; she is now a real clockmaker.
+- The shop was finally clean. ~L
+- Mr Vos was angry. ~O
+- Mr Vos wanted to sweep himself. ~N
+= Her training stage is over.
+@q I-03 5 | Which statement best describes a theme?
++ Real skill comes from patient attention.
+- Sweeping is the most important job. ~L
+- Old watches cannot be fixed. ~O
+- Clockmakers are unfriendly. ~O
+= Ines learned by noticing carefully over time.
+
+@passage 51 | Should We Have a Four-Day School Week? | Discussion | F4
+In some parts of the world, schools have moved to a four-day week. Students attend for longer each day and have a three-day weekend. Should Australian schools do the same?
+
+Supporters say a four-day week gives students more time to rest, play sport, spend time with family or work on their own interests. Some schools that have tried it report better attendance, because students make medical and other appointments on the free day. Teachers may also be happier, which can help schools keep good staff. In country areas, it can save on bus travel.
+
+Opponents raise serious concerns. Longer school days can be tiring, especially for younger students, who may find it hard to concentrate in the afternoon. Many parents work five days a week and would need to find and pay for childcare on the extra day off. Some studies have found students in four-day schools learn slightly less over time, although results vary.
+
+There may be compromises. Some schools use the fifth day for optional activities, such as tutoring, sport or excursions. Others try a four-day week only for older students.
+
+Any change would affect families, teachers and communities. Before deciding, schools would need to listen carefully to all of them.
+
+@q W-01 4 | In the text, "opponents" are people who
++ are against the idea
+- support the idea ~O
+- run the schools ~N
+- are students ~N
+= Opponents raise concerns against it.
+@q I-04 4 | Which is a reason given FOR a four-day week?
++ better attendance, as appointments are made on the free day
+- longer days are tiring ~O
+- parents need childcare ~O
+- students may learn less ~O
+= Supporters report better attendance.
+@q I-02 5 | Why might a four-day week be hard for working parents?
++ They might have to find and pay for childcare on the extra day.
+- They would have to drive further. ~N
+- They would have to teach their children. ~N
+- They work four days a week. ~O
+= Many parents work five days.
+@q T-02 4 | What is the job of the fourth paragraph?
++ to suggest middle-ground options
+- to argue strongly for the idea ~O
+- to argue strongly against the idea ~O
+- to introduce the topic ~D
+= It describes possible compromises.
+@q T-03 5 | Why does the writer say results "vary"?
++ to show the evidence is not certain either way
+- to argue the idea is wrong ~O
+- to make the text longer ~N
+- because the writer did not read the studies ~N
+= It signals that research is mixed.
+@q T-01 5 | What is the writer's position?
++ The writer is balanced and suggests listening to everyone before deciding.
+- The writer strongly supports a four-day week. ~O
+- The writer is strongly against it. ~O
+- The writer thinks students should go to school every day. ~O
+= The conclusion recommends listening to all groups.
+@q I-03 5 | What is the main issue in this text?
++ whether Australian schools should change to a four-day week
+- how to get to school by bus ~D
+- why sport is important ~N
+- how to find childcare ~D
+= The opening question states the issue.
