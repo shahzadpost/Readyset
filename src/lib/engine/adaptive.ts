@@ -1,5 +1,5 @@
 // Multistage adaptive test, modelled on NAPLAN Online: 3 stages, nodes A-F,
-// each node has 3 versions (A1..A3). Branching rules live in Settings.
+// each node has several versions (A1, A2, ... A6). Branching rules live in Settings.
 import type { Attempt, Child, QuestionBank, Settings, TestAttempt } from '../types';
 import { testMinutes } from '../config';
 import { pick, uid, type Rng } from '../util';
@@ -36,7 +36,7 @@ export function chooseSet(
       .filter((a) => a.childId === childId && a.domain === bank.domain && 'stages' in a)
       .flatMap((a) => (a as TestAttempt).stages.map((s) => s.set)),
   );
-  const all = [1, 2, 3].map((v) => node + v).filter((s) => bank.sets[year]?.[s]);
+  const all = Object.keys(bank.sets[year] ?? {}).filter((s) => s[0] === node && /^\d+$/.test(s.slice(1)));
   const fresh = all.filter((s) => !seen.has(s));
   return pick(fresh.length ? fresh : all, rnd);
 }

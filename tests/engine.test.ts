@@ -21,10 +21,10 @@ const fresh = (): AppState => ({
 });
 
 describe('question bank', () => {
-  it('has 18 test sets per year of the right size', () => {
+  it('has 36 test sets per year (A1..F6) of the right size', () => {
     for (const [y, n] of [['3', 12], ['5', 14], ['7', 16], ['9', 16]] as const) {
       const sets = bank.sets[y];
-      expect(Object.keys(sets)).toHaveLength(18);
+      expect(Object.keys(sets)).toHaveLength(36);
       for (const ids of Object.values(sets)) expect(ids).toHaveLength(n);
     }
   });
