@@ -549,3 +549,593 @@ Mr Patel said the class will vote on Friday. Whatever they decide, he said, they
 - Yes, the writer says they should not. ~P
 - Yes, the writer wants a cat instead. ~N
 = The text shows both sides and leaves the choice to the class.
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+
+@passage 38 | Benny's Bucket | Narrative | C3
+Benny had a yellow bucket. He took it to the beach every Saturday.
+
+One day Benny filled his bucket with sand. He tipped it over and made a castle. Then he made another one, and another one.
+
+"You have made a whole town!" said Dad.
+
+Benny found a feather and put it on top of the biggest castle. "That is the flag," he said.
+
+Then a big wave came. It washed over the town. Benny looked at the flat, wet sand.
+
+"Never mind," said Dad. "Tomorrow you can build a city."
+
+@q L-01 1 | What colour was Benny's bucket?
++ yellow
+- red ~N
+- blue ~N
+- green ~N
+= The first sentence says Benny had "a yellow bucket".
+@q L-01 1 | When did Benny take his bucket to the beach?
++ every Saturday
+- every Sunday ~N
+- after school ~N
+- on his birthday ~N
+= "He took it to the beach every Saturday."
+@q L-02 1 | What did Benny use as a flag?
++ a feather
+- a shell ~N
+- a stick ~N
+- a leaf ~N
+= Benny put a feather on the biggest castle and said, "That is the flag."
+@q I-02 2 | Why was the sand flat at the end?
++ A wave washed the castles away.
+- Dad stood on the castles. ~N
+- Benny knocked them down. ~N
+- The wind blew them away. ~N
+= "A big wave came. It washed over the town."
+@q W-01 2 | In the story, "tipped" means
++ turned upside down
+- filled up ~O
+- threw away ~N
+- carried ~N
+= Benny tipped the bucket over to make a castle shape.
+@q I-01 2 | How does Dad feel at the end?
++ cheerful and kind
+- angry ~O
+- bored ~N
+- scared ~N
+= He says "Never mind" and suggests building a city tomorrow.
+
+@passage 39 | Make a Paper Boat Race | Procedure | C3
+You will need:
+- two pieces of paper
+- a long tub of water
+- a friend
+
+What to do:
+1. Fold each piece of paper into a boat.
+2. Put both boats at one end of the tub.
+3. Count to three.
+4. Each person blows on their own boat.
+5. The first boat to reach the other end wins.
+
+Tip: Do not blow too hard or your boat may tip over!
+
+@q L-01 1 | How many pieces of paper do you need?
++ two
+- one ~N
+- three ~N
+- four ~N
+= The list says "two pieces of paper".
+@q L-02 1 | What do you do after you count to three?
++ blow on your boat
+- fold the paper ~S
+- fill the tub ~N
+- put the boats in the tub ~S
+= Step 4 comes after step 3: blow on your boat.
+@q L-01 1 | Who wins the race?
++ the first boat to reach the other end
+- the biggest boat ~N
+- the person who blows hardest ~O
+- the last boat ~O
+= Step 5 says the first boat to reach the other end wins.
+@q T-01 2 | What is this text mainly for?
++ to tell you how to do something
+- to tell a story ~P
+- to give facts about boats ~P
+- to tell you to buy something ~P
+= It has a list of things you need and steps to follow.
+@q I-02 2 | Why should you not blow too hard?
++ Your boat may tip over.
+- You will get tired. ~N
+- The water will spill. ~N
+- Your friend will win. ~N
+= The tip says "your boat may tip over".
+@q T-02 2 | Why are the steps numbered?
++ to show the order to do them in
+- to count the boats ~N
+- to show how many people play ~N
+- to make the page look nice ~N
+= Numbers tell you what to do first, second and so on.
+
+@passage 40 | The Shy Seahorse | Narrative | B3
+Sally the seahorse lived in the seagrass. She was very shy. When other fish swam past, she wrapped her tail around a stem of grass and hid.
+
+One day a little crab got stuck in a net. "Help!" he cried. The big fish swam away. They were too scared to go near the net.
+
+Sally was scared too. But she swam over, very slowly. She used her small, thin snout to push the knot loose. The crab wriggled free.
+
+"Thank you!" said the crab. "You are very brave."
+
+Sally's cheeks went pink. But she did not hide that afternoon. She swam with the crab all the way to the rocks.
+
+@q L-01 1 | Where did Sally live?
++ in the seagrass
+- in a cave ~N
+- under a rock ~N
+- in a net ~D
+= "Sally the seahorse lived in the seagrass."
+@q L-01 2 | What did Sally use to loosen the knot?
++ her snout
+- her tail ~D
+- her fins ~N
+- a shell ~N
+= "She used her small, thin snout to push the knot loose."
+@q I-02 2 | Why did the big fish swim away?
++ They were scared to go near the net.
+- They did not hear the crab. ~O
+- They were hungry. ~N
+- They did not like crabs. ~N
+= "They were too scared to go near the net."
+@q W-02 2 | "Sally's cheeks went pink." This shows she felt
++ a bit embarrassed but pleased
+- angry ~N
+- sick ~L
+- cold ~L
+= Pink cheeks show she was shy about being praised.
+@q I-01 3 | How did Sally change in the story?
++ She became braver.
+- She became more shy. ~O
+- She became bigger. ~L
+- She became unkind. ~N
+= At the start she hid; at the end she did not hide.
+@q I-03 3 | What is the main message of the story?
++ You can be brave even when you feel scared.
+- Crabs should stay away from nets. ~G
+- Big fish are always helpful. ~O
+- Seahorses are the best swimmers. ~N
+= Sally was scared but helped anyway.
+
+@passage 41 | Lighthouses | Information report | B3
+A lighthouse is a tall tower near the sea. At the top there is a very bright light.
+
+At night the light turns around and around. Ships far away can see it flash. The light tells sailors that there are rocks or land close by. This helps them stay safe.
+
+Long ago, a lighthouse keeper lived in a small house next to each tower. The keeper cleaned the glass and kept the light burning all night.
+
+Today most lighthouses work by themselves. Computers turn the lights on when it gets dark.
+
+@q L-01 1 | Where is a lighthouse?
++ near the sea
+- in the middle of a city ~N
+- on a ship ~D
+- in a forest ~N
+= "A lighthouse is a tall tower near the sea."
+@q L-01 2 | What did a lighthouse keeper do?
++ cleaned the glass and kept the light burning
+- sailed the ships ~N
+- built the tower ~N
+- caught fish ~N
+= "The keeper cleaned the glass and kept the light burning all night."
+@q I-02 2 | Why do sailors need a lighthouse?
++ to know when rocks or land are close
+- to find fish ~N
+- to see the stars ~N
+- to tell the time ~N
+= The light warns sailors that rocks or land are close.
+@q I-02 3 | Why don't most lighthouses need a keeper today?
++ Computers turn the lights on.
+- There are no more ships. ~N
+- The lights are not bright. ~N
+- Keepers live on the ships. ~N
+= "Computers turn the lights on when it gets dark."
+@q T-01 2 | What kind of text is this?
++ an information report
+- a story ~P
+- a poem ~P
+- a letter ~P
+= It gives facts about lighthouses.
+@q W-01 3 | In the text, "flash" means
++ shine brightly for a moment
+- move fast like a car ~L
+- stay dark ~O
+- make a loud noise ~N
+= The turning light shines, then disappears, then shines again.
+
+@passage 42 | Grandpa's Garden Gnome | Narrative | A3
+Grandpa had a garden gnome called Gus. Gus had a red hat and a white beard, and he stood by the tomatoes.
+
+One morning Gus was gone. Grandpa looked behind the shed. Mia looked under the hedge. No Gus.
+
+The next day a postcard arrived. It had a picture of a beach. On the back it said: "Having a lovely holiday. Back soon. Love, Gus."
+
+Mia laughed. "Gnomes can't write!"
+
+A week later, Gus was back by the tomatoes. He was wearing tiny sunglasses. Grandpa's neighbour, Mrs Lee, waved over the fence. She had a suntan, and she was smiling a very big smile.
+
+@q L-01 1 | Where did Gus usually stand?
++ by the tomatoes
+- behind the shed ~D
+- under the hedge ~D
+- at the beach ~D
+= "He stood by the tomatoes."
+@q L-02 2 | What happened after Gus went missing?
++ A postcard arrived.
+- Gus came back with sunglasses. ~S
+- Mrs Lee planted tomatoes. ~N
+- Mia went on holiday. ~N
+= The next day a postcard arrived.
+@q W-01 2 | In the story, "suntan" means
++ skin made darker by the sun
+- a sunhat ~N
+- a sunburn that hurts ~O
+- a beach towel ~N
+= Mrs Lee had been in the sun, so her skin was darker.
+@q I-01 3 | Why does Mia laugh at the postcard?
++ She knows a gnome could not really write it.
+- She thinks the picture is funny. ~N
+- She does not like Gus. ~N
+- She cannot read. ~N
+= She says, "Gnomes can't write!"
+@q I-02 4 | Who most likely took Gus on holiday?
++ Mrs Lee
+- Grandpa ~O
+- Mia ~O
+- the postman ~N
+= Mrs Lee has a suntan and a very big smile, so she is a clue.
+@q T-03 3 | Why does the writer give Gus tiny sunglasses?
++ to make the story funny and show he had been on holiday
+- because the sun is too bright in the garden ~L
+- because gnomes need glasses to see ~N
+- to show Gus is sad ~N
+= The sunglasses are a funny clue about the beach holiday.
+
+@passage 43 | Why Do Cats Purr? | Explanation | A3
+Most cats purr. The sound is a soft, rumbling hum that comes from the cat's throat.
+
+Cats often purr when they are happy, such as when they are being patted. A mother cat purrs to her kittens, and the kittens purr back. This helps them stay close.
+
+But cats also purr when they are hurt or scared. Scientists think purring may help cats calm down. Some scientists even think the low sound helps their bones and muscles heal.
+
+So a purr does not always mean a cat is happy. To know how a cat feels, you need to look at its ears, its tail and its eyes as well.
+
+@q L-01 1 | Where does the purring sound come from?
++ the cat's throat
+- the cat's nose ~N
+- the cat's tail ~N
+- the cat's paws ~N
+= The sound "comes from the cat's throat".
+@q L-01 2 | Why does a mother cat purr to her kittens?
++ It helps them stay close.
+- It helps them sleep. ~N
+- It tells them to eat. ~N
+- It scares other cats away. ~N
+= Purring between mother and kittens "helps them stay close".
+@q W-01 2 | In the text, "rumbling" means
++ a low, deep sound
+- a high squeak ~O
+- a loud bark ~N
+- a fast run ~N
+= The purr is a "soft, rumbling hum", a low sound.
+@q I-02 3 | Why might a hurt cat purr?
++ Purring may help it calm down and heal.
+- It is happy to be hurt. ~O
+- It wants a pat. ~N
+- It is calling its kittens. ~D
+= Scientists think purring may calm cats and help them heal.
+@q I-04 4 | What is the most important idea in the last paragraph?
++ A purr alone does not tell you how a cat feels.
+- Cats have ears and tails. ~D
+- Cats always purr when they are happy. ~O
+- Scientists study cats' bones. ~D
+= You need to look at the ears, tail and eyes as well.
+@q T-01 3 | What is the writer mainly trying to do?
++ explain the reasons cats purr
+- tell a story about a cat ~P
+- tell you to buy a cat ~P
+- teach you how to pat a cat ~P
+= The title asks "Why?" and the text gives reasons.
+
+@passage 44 | The Night Garden | Poem | E3
+When the sun goes down and the sky turns blue,
+the garden wakes up, the whole night through.
+
+The possum creeps along the fence,
+his eyes so round, his ears so tense.
+
+The moths come dancing to the light,
+like paper scraps in silver flight.
+
+The frogs begin their croaking song,
+they sing in chorus all night long.
+
+And when the morning sun comes near,
+they all go quiet. They disappear.
+
+@q L-01 2 | Which animal creeps along the fence?
++ the possum
+- the frog ~D
+- the moth ~D
+- the owl ~N
+= "The possum creeps along the fence."
+@q W-02 3 | The moths are "like paper scraps in silver flight". This means they
++ look small, light and pale as they fly
+- are made of paper ~L
+- are very heavy ~O
+- are cut up ~L
+= The poet compares the moths to light bits of paper.
+@q W-01 3 | In the poem, "chorus" means
++ singing all together
+- sleeping ~N
+- one by one ~O
+- very quietly ~N
+= The frogs sing at the same time, like a choir.
+@q I-02 4 | Why do the animals "disappear" in the morning?
++ They are night animals that rest in the day.
+- The sun scares them away forever. ~O
+- Someone catches them. ~N
+- The garden is destroyed. ~N
+= The poem is about animals that are awake at night.
+@q T-02 4 | How is the poem organised?
++ It follows the garden from evening to morning.
+- It is a list of plant names. ~N
+- It goes from morning to night. ~O
+- It tells a story about one frog. ~G
+= It starts as the sun goes down and ends as the sun comes up.
+@q T-03 4 | What do the pairs of lines in each verse have in common?
++ They rhyme.
+- They start with the same word. ~N
+- They are questions. ~N
+- They are all about frogs. ~D
+= blue/through, fence/tense, light/flight, song/long, near/disappear.
+
+@passage 45 | Lost Property | Narrative | E3
+Every Friday, Mr Nolan tipped out the lost property box. Jumpers, hats, drink bottles and one lonely shoe spilled onto the floor.
+
+"Whose is this?" he called, holding up a purple jumper. Nobody moved.
+
+Then Ava saw it. Her own green lunchbox, the one with the cracked lid. She had told Mum it was stolen. That was easier than saying she had left it on the oval again.
+
+Ava's face felt hot. Slowly she put up her hand.
+
+"Mine," she said. "And I think I owe Mum an apology."
+
+Mr Nolan smiled and handed it over. "Honesty," he said, "is the best thing anyone has found in this box all year."
+
+@q L-01 2 | What colour was Ava's lunchbox?
++ green
+- purple ~D
+- red ~N
+- blue ~N
+= "Her own green lunchbox, the one with the cracked lid."
+@q I-01 3 | Why did Ava's face feel hot?
++ She was embarrassed about not telling the truth.
+- The room was too warm. ~L
+- She was sick. ~N
+- She was angry with Mr Nolan. ~N
+= She had told Mum the lunchbox was stolen.
+@q I-02 3 | Why had Ava told Mum the lunchbox was stolen?
++ It was easier than saying she had left it on the oval again.
+- Someone really did steal it. ~O
+- Mr Nolan told her to. ~N
+- She wanted a new one. ~N
+= The story says "That was easier than saying she had left it on the oval again."
+@q W-01 3 | Why is the shoe called "lonely"?
++ It is on its own, without its pair.
+- It is sad. ~L
+- Nobody likes it. ~N
+- It is very old. ~N
+= Shoes come in pairs, and this one has no partner.
+@q I-03 4 | What does Mr Nolan mean at the end?
++ Ava's honesty is more valuable than anything lost.
+- He found a box called Honesty. ~L
+- Ava should look after her lunchbox. ~G
+- Nobody tells the truth. ~O
+= He is praising Ava for owning up.
+@q I-01 4 | What will Ava most likely do next?
++ tell Mum the truth
+- throw away the lunchbox ~N
+- hide the lunchbox ~O
+- ask for a new lunchbox ~N
+= She says, "I think I owe Mum an apology."
+
+@passage 46 | Saving the Bilby | Information report | D3
+The bilby is a small Australian animal with long, rabbit-like ears and a pointed nose. It lives in dry, sandy places and comes out at night.
+
+Bilbies dig deep, curling burrows. They can have up to twelve burrows each, and they move between them to stay safe. In the day they sleep underground, away from the heat.
+
+Long ago, bilbies lived across most of Australia. Now they are found in only a few places. Foxes and feral cats hunt them, and rabbits eat the plants they need.
+
+To help bilbies, people have built large fenced areas where foxes and cats cannot get in. Inside these areas, bilby numbers are slowly growing.
+
+@q L-01 3 | Where do bilbies sleep during the day?
++ in burrows underground
+- in trees ~N
+- in caves ~N
+- under bushes ~N
+= "In the day they sleep underground."
+@q W-01 3 | In the text, "feral" cats are cats that
++ live wild, not as pets
+- are very small ~N
+- are kept indoors ~O
+- have long ears ~D
+= Feral cats live wild and hunt animals like bilbies.
+@q I-02 4 | Why do bilbies have many burrows?
++ Moving between them helps keep them safe.
+- They forget where they live. ~N
+- Each burrow is for a different meal. ~N
+- They share them with rabbits. ~O
+= "They move between them to stay safe."
+@q I-04 4 | How do rabbits harm bilbies?
++ They eat the plants bilbies need.
+- They hunt bilbies. ~O
+- They take over the fenced areas. ~N
+- They fill in the burrows. ~N
+= "Rabbits eat the plants they need."
+@q I-04 5 | Why are bilby numbers growing inside the fences?
++ Foxes and cats cannot get in to hunt them.
+- There is more rain inside. ~N
+- People feed them every day. ~N
+- Rabbits help them dig. ~N
+= The fences keep out the animals that hunt bilbies.
+@q I-03 5 | What is the main idea of the last two paragraphs?
++ Bilbies are in danger, but people are working to help them.
+- Bilbies look like rabbits. ~D
+- Foxes are good hunters. ~D
+- Bilbies like hot weather. ~O
+= They explain the threats and what is being done.
+
+@passage 47 | A Letter to the Council | Letter | D3
+Dear Mayor Patel,
+
+My name is Ruby and I am in Year 3 at Hilltop School. I am writing about the crossing on Banksia Road.
+
+Every morning, lots of children cross Banksia Road to get to school. The cars go very fast. Last week my friend Leo nearly got hit by a ute. He was very lucky.
+
+I think we need a lollipop person at the crossing before and after school. A lollipop person holds up a stop sign so the cars must stop.
+
+My class did a survey. Twenty-three out of twenty-five children said they felt scared crossing Banksia Road.
+
+Please help keep us safe.
+
+Yours sincerely,
+Ruby Chen
+
+@q L-01 3 | What does Ruby want the council to do?
++ put a lollipop person at the crossing
+- close Banksia Road ~O
+- build a new school ~N
+- make the speed limit faster ~O
+= "I think we need a lollipop person at the crossing."
+@q I-02 3 | Why does Ruby mention Leo?
++ to show the crossing is dangerous
+- because Leo is her brother ~N
+- because Leo drives a ute ~L
+- to say Leo is lucky at games ~L
+= Leo nearly got hit, which shows the danger.
+@q T-01 4 | What is Ruby's main purpose in writing?
++ to persuade the mayor to make the crossing safer
+- to tell a story about her class ~P
+- to complain about Leo ~N
+- to explain how cars work ~P
+= She gives reasons and asks for help.
+@q I-04 4 | What does the survey show?
++ Most children in her class feel scared crossing the road.
+- All children like the crossing. ~O
+- Twenty-five cars use the road. ~L
+- Two children were hit. ~N
+= 23 out of 25 children said they felt scared.
+@q T-03 5 | Why does Ruby explain what a lollipop person does?
++ so the mayor understands how it would help
+- because she wants the job ~N
+- because lollipops are sweet ~L
+- to make the letter longer ~N
+= It shows how cars would be made to stop.
+@q T-02 5 | Why does Ruby put the survey near the end?
++ to give strong evidence just before she asks for help
+- because she forgot it earlier ~N
+- to start a new story ~P
+- because surveys always go last ~N
+= Her strongest proof comes right before "Please help keep us safe."
+
+@passage 48 | The Clever Crow | Fable | F3
+A crow was very thirsty. It had not rained for weeks, and the creek was dry.
+
+At last the crow found a tall jug with a little water at the bottom. The crow pushed its beak into the jug, but it could not reach the water. It tried to tip the jug over, but the jug was too heavy.
+
+The crow did not give up. It looked around and saw some small pebbles. One by one, it dropped the pebbles into the jug. Plop. Plop. Plop. Slowly the water rose higher and higher.
+
+At last the water was near the top. The crow drank and drank.
+
+Little by little does the trick.
+
+@q I-02 4 | Why couldn't the crow drink at first?
++ The water was too low for its beak to reach.
+- The jug was empty. ~O
+- The water was dirty. ~N
+- Another bird was in the way. ~N
+= Its beak could not reach the water at the bottom.
+@q I-02 4 | Why did the water rise?
++ The pebbles took up space at the bottom.
+- It started to rain. ~O
+- The crow added more water. ~N
+- The jug got smaller. ~N
+= Each pebble pushed the water higher.
+@q W-02 4 | Why does the writer use "Plop. Plop. Plop."?
++ to help us hear the pebbles dropping one at a time
+- to show the crow is talking ~N
+- to show the jug broke ~N
+- to name the pebbles ~L
+= The sound words show each pebble falling.
+@q I-01 5 | Which word best describes the crow?
++ patient
+- lazy ~O
+- greedy ~N
+- careless ~N
+= It kept dropping pebbles one by one until it could drink.
+@q I-03 5 | What does "Little by little does the trick" mean?
++ Small steps, kept up, can solve a big problem.
+- Drink a little water at a time. ~L
+- Small birds are clever. ~G
+- Only use little pebbles. ~L
+= The crow solved the problem by adding one pebble at a time.
+@q T-01 5 | This text is a fable. How can you tell?
++ It is a short animal story that ends with a lesson.
+- It gives facts about crows. ~P
+- It tells you how to fill a jug. ~P
+- It is written in rhyme. ~N
+= Fables are short stories, often about animals, with a moral.
+
+@passage 49 | Should Our Class Have a Quiet Corner? | Persuasive | F3
+Our classroom gets very noisy. I think we should have a quiet corner, and here is why.
+
+First, some children find it hard to think when it is loud. A quiet corner with cushions and books would give them a calm place to read or finish work.
+
+Second, everyone feels upset sometimes. If you are sad or cross, a quiet corner is a place to take a few deep breaths before you join in again. This is better than getting into an argument.
+
+Some people say a quiet corner would take up too much room. But we could use the space next to the bookshelf, which is hardly used.
+
+A quiet corner would help everyone learn better and get along. Let's make one this term!
+
+@q L-01 4 | Where does the writer suggest putting the quiet corner?
++ next to the bookshelf
+- in the playground ~N
+- near the teacher's desk ~N
+- in the library ~N
+= "We could use the space next to the bookshelf."
+@q I-04 4 | Which TWO reasons does the writer give for a quiet corner?
++ It helps children think and gives a place to calm down.
+- It is fun and has toys. ~N
+- The teacher wants one and it is cheap. ~N
+- It takes up room and is noisy. ~O
+= The first and second paragraphs give these reasons.
+@q T-03 5 | Why does the writer mention that some people say it takes too much room?
++ to answer an argument against the idea
+- because the writer agrees ~O
+- to make the classroom bigger ~N
+- to change the topic ~N
+= The writer gives the objection, then answers it.
+@q T-02 5 | Why does the writer use "First" and "Second"?
++ to show where each new reason begins
+- to number the cushions ~L
+- to tell the order of a story ~P
+- to show which child is first in line ~L
+= These words introduce each reason.
+@q W-01 4 | In the text, "cross" means
++ angry
+- a shape like an X ~L
+- to go over a road ~L
+- tired ~N
+= "If you are sad or cross" means sad or angry.
+@q T-01 5 | What does the last sentence try to do?
++ get readers to act on the idea now
+- tell a joke ~N
+- give a new fact ~P
+- ask a question ~N
+= "Let's make one this term!" urges action.
