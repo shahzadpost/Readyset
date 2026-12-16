@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { DOMAINS } from '@/lib/config';
-import { RANKS, STARS } from '@/lib/engine/rewards';
+import { RANKS } from '@/lib/engine/rewards';
 import { skillMap } from '@/lib/engine/skills';
 import { isTest, type TestAttempt } from '@/lib/types';
 import { useApp } from './AppProvider';
@@ -47,7 +47,6 @@ export function CourseHub() {
                 Year {c.year} · {look.title}
               </p>
               <h1>{c.name}&apos;s course</h1>
-              <p className="lede">Pick a test area. Practise the skills that need work to earn the most stars.</p>
             </div>
             <Link className="compcard" href="/rewards">
               <Companion rank={rw.rank} size={96} face={c.year <= 5} />
@@ -120,10 +119,7 @@ export function CourseHub() {
         <div className="quests">
           <div className="qhead">
             <h2>Power-up quests</h2>
-            <p className="note">
-              Each one is the skill that needs the most work in that area. Every right answer earns {STARS.first} stars,
-              and turning it into a strong skill earns {STARS.conquered} more.
-            </p>
+            <p className="note">Practise these for the most stars.</p>
           </div>
           {rw.quests.length ? (
             <div className="qgrid">

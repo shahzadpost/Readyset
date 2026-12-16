@@ -18,6 +18,8 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
   const router = useRouter();
   const startPractice = usePractice();
   const [soon, setSoon] = useState<string | null>(null);
+  // Results first; skill detail and history sit in their own tabs to keep the page simple.
+  const [view, setView] = useState<'overview' | 'skills' | 'history'>('overview');
   // A results link opens the dashboard on that test's own area (Numeracy, Reading ...).
   const linked = attemptId ? state.attempts.find((a) => a.id === attemptId) : undefined;
   useEffect(() => {
@@ -71,127 +73,142 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
     const weak = inTest.filter((s) => s.p < 0.75).sort((a, b) => a.p - b.p || b.n - a.n).slice(0, 3);
     const mist = topMistake(state, bank, c);
     const path = last.pathway ?? '';
-    lastCard = (
-      <div className="grid2">
-        <div className="card">
-          <p className="note">
-            {fmtDate(last.end)} · {last.type === 'full' ? 'Full practice test' : 'Quick check-up'} · Year {last.year}{' '}
-            {domName}
-          </p>
-          <div className="score">
-            <div className="big">
-              {last.score}
-              <small> out of {last.total}</small>
-            </div>
-            <div>
-              <b>Progress score {progressScore(last.th!)}</b>
-              <br />
-              <span className="note">
-                Path {path.split('').join(' → ')}, {/[DF]/.test(path) ? 'harder' : 'easier'} questions after the first
-                section
-              </span>
-            </div>
+    const scoreCard = (
+      <div className="card">
+        <p className="note">
+          {fmtDate(last.end)} · {last.type === 'full' ? 'Full practice test' : 'Quick check-up'} · Year {last.year}{' '}
+          {domName}
+        </p>
+        <div className="score">
+          <div className="big">
+            {last.score}
+            <small> out of {last.total}</small>
           </div>
-          {lv ? (
-            <div className="lvl">
-              <span className="note">Estimated level</span>
-              <br />
-              <b>
-                {lv.lo === lv.hi ? '' : 'Likely '}
-                {lv.text}
-              </b>
-              <p style={{ margin: '6px 0 0' }}>
-                {lv.lo === lv.hi
-                  ? `Based on this practice test, ${c.name} is working at about the level NAPLAN describes as ${lv.text} for Year ${last.year} ${domName.toLowerCase()}.`
-                  : `${c.name} is close to the ${LEVELS[lv.hi]} boundary. A few more correct answers on harder questions would move them up.`}
-              </p>
-              <p className="note" style={{ margin: '8px 0 0' }}>
-                {NOT_OFFICIAL}
-              </p>
-            </div>
-          ) : (
-            <div className="lvl">
-              <span className="note">Estimated level</span>
-              <p style={{ margin: '4px 0 0' }}>
-                {last.type === 'full'
-                  ? 'Not enough answers yet to estimate a level. Finish a full practice test to see one.'
-                  : 'The quick check-up shows skills only. Take a full practice test to see an estimated level.'}
-              </p>
-            </div>
-          )}
-          <div className="cols">
-            <div>
-              <h3>Going well</h3>
-              {strong.length ? (
-                strong.map((s) => <SkillRow key={s.id} s={s} weak={false} />)
-              ) : (
-                <p className="note">Not enough answers yet.</p>
-              )}
-            </div>
-            <div>
-              <h3>To work on</h3>
-              {weak.length ? (
-                weak.map((s) => <SkillRow key={s.id} s={s} weak />)
-              ) : (
-                <p className="note">Nothing stands out yet.</p>
-              )}
-            </div>
-          </div>
-          {mist && (
-            <p className="note" style={{ marginTop: 12 }}>
-              Pattern we noticed: often <b>{mist[0]}</b> ({mist[1]} times).
-            </p>
-          )}
-          <div className="actions">
-            <button className="btn yl" onClick={() => startPractice()}>
-              Practise these skills
-            </button>
-            <Link className="btn alt" href={`/review/${last.id}`}>
-              See every question
-            </Link>
+          <div>
+            <b>Progress score {progressScore(last.th!)}</b>
+            <br />
+            <span className="note">
+              Path {path.split('').join(' → ')}, {/[DF]/.test(path) ? 'harder' : 'easier'} questions after the first
+              section
+            </span>
           </div>
         </div>
-        <div className="card">
-          <h3>Progress over time</h3>
-          {tests.length > 1 ? (
-            <>
-              <Chart tests={tests} />
-              <p className="note">Progress score (0 to 1,000) after each test. Full tests and check-ups use the same scale.</p>
-            </>
-          ) : (
-            <p className="note">Take another test to see a progress line.</p>
-          )}
-          <h3 style={{ marginTop: 14 }}>Start something</h3>
-          <div className="actions" style={{ marginTop: 6 }}>
-            <Link className="btn" href="/test/full">
-              Full practice test
-            </Link>
-            <Link className="btn alt" href="/test/check">
-              Quick check-up
-            </Link>
+        {lv ? (
+          <div className="lvl">
+            <span className="note">Estimated level</span>
+            <br />
+            <b>
+              {lv.lo === lv.hi ? '' : 'Likely '}
+              {lv.text}
+            </b>
+            <p style={{ margin: '6px 0 0' }}>
+              {lv.lo === lv.hi
+                ? `Based on this practice test, ${c.name} is working at about the level NAPLAN describes as ${lv.text} for Year ${last.year} ${domName.toLowerCase()}.`
+                : `${c.name} is close to the ${LEVELS[lv.hi]} boundary. A few more correct answers on harder questions would move them up.`}
+            </p>
+            <p className="note" style={{ margin: '8px 0 0' }}>
+              {NOT_OFFICIAL}
+            </p>
           </div>
-          <h3 style={{ marginTop: 18 }}>Earlier tests</h3>
-          {tests
-            .slice()
-            .reverse()
-            .map((a) => (
-              <div className="sk" key={a.id}>
-                <span>
-                  {fmtDate(a.end)} · {a.type === 'full' ? 'Full test' : 'Check-up'}
-                </span>
-                <span>
-                  <b>
-                    {a.score}/{a.total}
-                  </b>{' '}
-                  <Link className="link" href={`/results/${a.id}`}>
-                    Open
-                  </Link>
-                </span>
-              </div>
-            ))}
+        ) : (
+          <div className="lvl">
+            <span className="note">Estimated level</span>
+            <p style={{ margin: '4px 0 0' }}>
+              {last.type === 'full'
+                ? 'Not enough answers yet to estimate a level. Finish a full practice test to see one.'
+                : 'The quick check-up shows skills only. Take a full practice test to see an estimated level.'}
+            </p>
+          </div>
+        )}
+        <div className="actions">
+          <button className="btn yl" onClick={() => startPractice()}>
+            Practise what needs work
+          </button>
+          <Link className="btn alt" href={`/review/${last.id}`}>
+            See every question
+          </Link>
         </div>
       </div>
     );
+    const startCard = (
+      <div className="card">
+        <h3>Start something</h3>
+        <div className="actions" style={{ marginTop: 6 }}>
+          <Link className="btn" href="/test/full">
+            Full practice test
+          </Link>
+          <Link className="btn alt" href="/test/check">
+            Quick check-up
+          </Link>
+        </div>
+      </div>
+    );
+    const skillsCard = (
+      <div className="card">
+        <div className="cols">
+          <div>
+            <h3>Going well</h3>
+            {strong.length ? (
+              strong.map((s) => <SkillRow key={s.id} s={s} weak={false} />)
+            ) : (
+              <p className="note">Not enough answers yet.</p>
+            )}
+          </div>
+          <div>
+            <h3>To work on</h3>
+            {weak.length ? weak.map((s) => <SkillRow key={s.id} s={s} weak />) : <p className="note">Nothing stands out yet.</p>}
+          </div>
+        </div>
+        {mist && (
+          <p className="note" style={{ marginTop: 12 }}>
+            Pattern we noticed: often <b>{mist[0]}</b> ({mist[1]} times).
+          </p>
+        )}
+      </div>
+    );
+    const historyCard = (
+      <div className="card">
+        <h3>Progress over time</h3>
+        {tests.length > 1 ? (
+          <>
+            <Chart tests={tests} />
+            <p className="note">Progress score (0 to 1,000) after each test. Full tests and check-ups use the same scale.</p>
+          </>
+        ) : (
+          <p className="note">Take another test to see a progress line.</p>
+        )}
+        <h3 style={{ marginTop: 18 }}>Earlier tests</h3>
+        {tests
+          .slice()
+          .reverse()
+          .map((a) => (
+            <div className="sk" key={a.id}>
+              <span>
+                {fmtDate(a.end)} · {a.type === 'full' ? 'Full test' : 'Check-up'}
+              </span>
+              <span>
+                <b>
+                  {a.score}/{a.total}
+                </b>{' '}
+                <Link className="link" href={`/results/${a.id}`}>
+                  Open
+                </Link>
+              </span>
+            </div>
+          ))}
+      </div>
+    );
+    lastCard =
+      view === 'skills' ? (
+        <div className="stack">{skillsCard}</div>
+      ) : view === 'history' ? (
+        historyCard
+      ) : (
+        <div className="grid2">
+          {scoreCard}
+          {startCard}
+        </div>
+      );
   }
 
   return (
@@ -218,6 +235,21 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
       </div>
       <section className="band">
         <div className="wrap">
+          {last && (
+            <div className="seg" role="tablist" aria-label="What to show">
+              {(
+                [
+                  ['overview', 'Results'],
+                  ['skills', 'Skills'],
+                  ['history', 'History'],
+                ] as const
+              ).map(([id, name]) => (
+                <button key={id} role="tab" aria-selected={view === id} onClick={() => setView(id)}>
+                  {name}
+                </button>
+              ))}
+            </div>
+          )}
           {paused && (
             <div
               className="card"
@@ -238,50 +270,45 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
             </div>
           )}
           {lastCard}
-        </div>
-      </section>
-      <section className="wrap" style={{ paddingTop: 28 }}>
-        <h2>Skill map</h2>
-        <p className="note">
-          Every answer from tests and practice counts. A skill gets a colour only after at least {set.skill.min} answers,
-          so one slip never marks a weakness.
-        </p>
-        {(bank.strands ?? STRANDS).map((st) => {
-          const ids = Object.keys(bank.skills).filter((id) => skillYear(id) === String(c.year) && bank.skills[id].strand === st);
-          if (!ids.length) return null;
-          return (
-            <div key={st}>
-              <div className="strand">{st}</div>
-              <div className="skgrid">
-                {ids.map((id) => {
-                  const s = m[id] || { status: 'n' as const };
-                  return (
-                    <div className="skc" key={id}>
-                      <span>{bank.skills[id].name}</span>
-                      <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
-                        <span className={`tag ${s.status}`}>{STATUS_LABEL[s.status]}</span>
-                        {(s.status === 'r' || s.status === 'a') && (
-                          <button className="link" style={{ minHeight: 32, padding: 0 }} onClick={() => startPractice(id)}>
-                            Practise
-                          </button>
-                        )}
-                      </span>
+          {view === 'skills' && (
+            <div className="card" style={{ marginTop: 16 }}>
+              <h2>Skill map</h2>
+              <p className="note">
+                Every answer from tests and practice counts. A skill gets a colour only after at least {set.skill.min}{' '}
+                answers, so one slip never marks a weakness.
+              </p>
+              {(bank.strands ?? STRANDS).map((st) => {
+                const ids = Object.keys(bank.skills).filter(
+                  (id) => skillYear(id) === String(c.year) && bank.skills[id].strand === st,
+                );
+                if (!ids.length) return null;
+                return (
+                  <div key={st}>
+                    <div className="strand">{st}</div>
+                    <div className="skgrid">
+                      {ids.map((id) => {
+                        const s = m[id] || { status: 'n' as const };
+                        return (
+                          <div className="skc" key={id}>
+                            <span>{bank.skills[id].name}</span>
+                            <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
+                              <span className={`tag ${s.status}`}>{STATUS_LABEL[s.status]}</span>
+                              {(s.status === 'r' || s.status === 'a') && (
+                                <button className="link" style={{ minHeight: 32, padding: 0 }} onClick={() => startPractice(id)}>
+                                  Practise
+                                </button>
+                              )}
+                            </span>
+                          </div>
+                        );
+                      })}
                     </div>
-                  );
-                })}
-              </div>
+                  </div>
+                );
+              })}
             </div>
-          );
-        })}
-        {set.pricing.show && <Pricing />}
-        <h2 style={{ marginTop: 36 }}>More tests are on the way</h2>
-        <div className="soon">
-          {DOMAINS.filter((d) => !d.ready).map((d) => (
-            <div className="card" key={d.id}>
-              <h3>{d.name}</h3>
-              <p className="note">{d.when}. Same test player and dashboard.</p>
-            </div>
-          ))}
+          )}
+          {view === 'overview' && set.pricing.show && <Pricing />}
         </div>
       </section>
       {dom && (

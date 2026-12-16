@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
 import { useApp } from './AppProvider';
 import { StarIcon } from './magic/Icons';
+import { LookSwitcher } from './magic/LookSwitcher';
 import { useRewards } from './magic/useRewards';
 
 /** Page frame. magic = the starry look used on the home, course and rewards pages (never in tests). */
@@ -70,6 +71,7 @@ export function Shell({ children, magic }: { children: React.ReactNode; magic?: 
         </div>
       )}
       <main className={magic ? 'magic' : undefined}>{children}</main>
+      {magic && <LookSwitcher />}
       <footer>
         <div className="wrap">
           ReadySet is NAPLAN-style practice made by an independent team. Our questions are our own. NAPLAN is run by
