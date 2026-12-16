@@ -45,7 +45,9 @@ export function newPractice(
   };
 }
 
-/** Weakest skill first, start one level below the child, no repeats within 30 days where possible. */
+/** Weakest skill first, start one level below the child, no repeats within 30 days where possible.
+ * Reading: stay on the same passage while it still has questions on the skills being practised,
+ * and start a new passage that has plenty of them, so the child reads one text for several questions. */
 export function nextPracticeQ(
   state: AppState,
   bank: QuestionBank,
@@ -63,15 +65,36 @@ export function nextPracticeQ(
       .flatMap((a) => (a as PracticeAttempt).items.map((i) => i.id)),
   );
   const all = practicePool(bank, p.year);
-  let pool = all.filter((q) => q.sk === sk && !used.has(q.id));
-  const fresh = pool.filter((q) => !seen.has(q.id));
-  if (fresh.length) pool = fresh;
+  const freshFirst = (qs: typeof all) => {
+    const f = qs.filter((q) => !seen.has(q.id));
+    return f.length ? f : qs;
+  };
+  let pool = freshFirst(all.filter((q) => q.sk === sk && !used.has(q.id)));
   if (!pool.length) pool = all.filter((q) => !used.has(q.id));
+  const lastId = p.items[p.items.length - 1]?.id;
+  const lastP = lastId ? indexBank(bank)[lastId]?.p : undefined;
+  if (lastP) {
+    // keep reading the same text: this skill first, then any skill being practised
+    const same = pool.filter((q) => q.p === lastP);
+    const sameAny = all.filter((q) => q.p === lastP && !used.has(q.id) && p.skills.includes(q.sk));
+    if (same.length) pool = same;
+    else if (sameAny.length) pool = sameAny;
+  }
   const best = Math.min(...pool.map((q) => Math.abs(q.d - p.lvl)));
-  return pick(
-    pool.filter((q) => Math.abs(q.d - p.lvl) === best),
-    rnd,
-  ).id;
+  let near = pool.filter((q) => Math.abs(q.d - p.lvl) === best);
+  if (!lastP || !near.some((q) => q.p === lastP)) {
+    // a new passage: prefer one with the most unused questions on the skills being practised
+    const rich = (pid?: string) =>
+      pid ? all.filter((q) => q.p === pid && !used.has(q.id) && p.skills.includes(q.sk)).length : 0;
+    const withP = pool.filter((q) => q.p && Math.abs(q.d - p.lvl) <= best + 1);
+    if (withP.length) {
+      const top = Math.max(...withP.map((q) => rich(q.p)));
+      near = withP.filter((q) => rich(q.p) === top);
+      const b2 = Math.min(...near.map((q) => Math.abs(q.d - p.lvl)));
+      near = near.filter((q) => Math.abs(q.d - p.lvl) === b2);
+    }
+  }
+  return pick(near, rnd).id;
 }
 
 /** Record an answer: first miss gives a hint, second try shows the answer. Steps level up/down after 2 in a row. */

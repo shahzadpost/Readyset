@@ -31,8 +31,8 @@ SET_SIZE = {"3": 12, "5": 14, "7": 16, "9": 16}
 R = random.Random(2027)
 
 
-def parse(y):
-    path = os.path.join(SRC, f"reading-y{y}.txt")
+def parse(y, part=""):
+    path = os.path.join(SRC, f"reading-y{y}{part}.txt")
     if not os.path.exists(path):
         return []
     blocks, cur, q = [], None, None
@@ -40,7 +40,7 @@ def parse(y):
         s = raw.rstrip("\n")
         if s.startswith("#") and not s.startswith("## "):
             continue
-        where = f"reading-y{y}.txt line {n}"
+        where = f"reading-y{y}{part}.txt line {n}"
         if s.startswith("@passage") or s.startswith("@link"):
             kind = "passage" if s.startswith("@passage") else "link"
             head = [x.strip() for x in s.split(None, 1)[1].split("|")]
@@ -101,7 +101,7 @@ def label(code, sk):
     return CODES.get(code, code)
 
 
-def make_q(y, raw, pid):
+def make_q(y, raw, pid, R=R):
     sk = f"R{y}-{raw['sk']}"
     if sk not in SKILLS:
         raise SystemExit(f"{raw['where']}: unknown skill {sk}")
@@ -149,13 +149,16 @@ def main(out_json, out_xlsx):
     passages, questions, sets = {}, [], {}
     by_pid = {}  # passage id -> its questions (for links)
     for y in YEARS:
-        blocks = parse(y)
+        # batch 1 (reading-y3.txt ...) keeps its own random order, so its ids and options never change;
+        # batch 2 (reading-y3-b.txt ...) adds sets A3..F6 and more practice passages.
+        R2 = random.Random(4000 + int(y))
+        blocks = [(b, R) for b in parse(y)] + [(b, R2) for b in parse(y, "-b")]
         if not blocks:
             continue
         per = SET_SIZE[y] // 2
         ysets = collections.defaultdict(list)
         practice = []
-        for b in blocks:
+        for b, rng in blocks:
             if b["kind"] == "passage":
                 if len(b["head"]) != 4:
                     raise SystemExit(f"{b['where']}: @passage needs 4 parts")
@@ -164,7 +167,7 @@ def main(out_json, out_xlsx):
                 if pid in passages:
                     raise SystemExit(f"{b['where']}: duplicate passage {pid}")
                 passages[pid] = dict(id=pid, y=int(y), title=title, kind=kind, body=body_text(b["body"], "poem" in kind.lower()))
-                qs = [make_q(y, r, pid) for r in b["qs"]]
+                qs = [make_q(y, r, pid, rng) for r in b["qs"]]
                 by_pid[pid] = qs
             else:
                 src, setid = b["head"]
@@ -180,7 +183,7 @@ def main(out_json, out_xlsx):
                     q["d"] = max(1, old["d"] - 3)
                     q["link"] = old["sk"]
                     qs.append(q)
-                qs += [make_q(y, r, pid) for r in b["qs"]]
+                qs += [make_q(y, r, pid, rng) for r in b["qs"]]
             if setid != "P" and len(qs) != per:
                 raise SystemExit(f"{b['where']}: {len(qs)} questions, a Year {y} test passage needs {per}")
             if setid == "P":
@@ -189,8 +192,9 @@ def main(out_json, out_xlsx):
                 ysets[setid].append(qs)
         n = 0
         out_sets = {}
-        for node in "ABCDEF":
-            for v in (1, 2, 3):
+        for vs in ((1, 2), (3, 4), (5, 6)):  # versions 1-2 first, so their ids never change
+          for node in "ABCDEF":
+            for v in vs:
                 sid = f"{node}{v}"
                 if sid not in ysets:
                     continue
@@ -205,6 +209,7 @@ def main(out_json, out_xlsx):
                         ids.append(q["id"])
                         questions.append(q)
                 out_sets[sid] = ids
+        out_sets = dict(sorted(out_sets.items(), key=lambda kv: (kv[0][0], int(kv[0][1:]))))
         for i, q in enumerate(practice, 1):
             q["id"] = f"R{y}-Q-{i:04d}"
             q["pool"] = "practice"

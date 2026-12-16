@@ -1,0 +1,551 @@
+# Year 3 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool (extra practice for the skills children find hardest:
+# inferring, main idea, word meaning, figurative language and the writer's purpose).
+
+@passage 28 | Milo and the Muddy Boots | Narrative | P
+Milo had new yellow gumboots. He wore them to school, to the shops and even to bed, until Mum said no.
+
+On Saturday it rained all morning. "Puddle day!" shouted Milo. He ran outside and jumped into the biggest puddle in the yard. Splat! Mud flew everywhere. It landed on the fence, on the cat and on Dad, who was hanging out the washing.
+
+Dad looked at the brown spots on the clean sheets. He did not say anything for a long time. Milo held his breath.
+
+Then Dad took off his shoes and socks, rolled up his trousers and jumped into the puddle too.
+
+"Your turn to wash the sheets," Dad said, laughing.
+
+@q L-01 1 | What colour were Milo's new gumboots?
++ yellow
+- brown ~D
+- red ~N
+- green ~N
+= The first sentence says Milo had "new yellow gumboots".
+@q I-01 2 | Why did Milo hold his breath?
++ He was worried Dad would be cross.
+- He was about to jump in the water. ~N
+- The mud smelt bad. ~N
+- He was playing a game with Dad. ~O
+= Dad looked at the dirty sheets and said nothing, so Milo was waiting to see if he was in trouble.
+@q I-01 3 | How did Dad feel at the end of the story?
++ happy and playful
+- angry ~O
+- tired ~N
+- worried ~N
+= Dad jumped into the puddle and was laughing, so he was having fun.
+@q W-01 2 | In the story, "Splat!" is a word that
++ sounds like the noise the mud made
+- tells us Milo's name ~N
+- means Milo fell over ~L
+- tells us it stopped raining ~N
+= "Splat" copies the sound of mud hitting things.
+@q I-02 3 | Why did Dad say "Your turn to wash the sheets"?
++ because Milo's jump made the sheets muddy
+- because Milo liked washing ~N
+- because Dad was going out ~N
+- because the sheets were already clean ~O
+= Milo's splash put mud on the clean sheets, so Dad jokes that Milo should wash them.
+@q I-03 3 | What is the story mostly about?
++ a muddy puddle that turns into fun for Milo and Dad
+- how to wash sheets ~D
+- why gumboots are yellow ~D
+- a cat that gets lost ~N
+= Most of the story is about Milo's big jump and how Dad joins in.
+@q T-01 2 | The writer most likely wrote this story to
++ entertain the reader
+- teach how to make gumboots ~P
+- persuade people to buy gumboots ~P
+- give facts about rain ~P
+= It is a funny made-up story, so it was written to entertain.
+
+@passage 29 | Penguins of Phillip Island | Information report | P
+Every evening on Phillip Island in Victoria, hundreds of little penguins come home from the sea. They are the smallest kind of penguin in the world. An adult is only about 33 centimetres tall.
+
+Little penguins spend the day swimming and catching small fish. When the sun goes down, they ride the waves to the beach. They wait in groups at the edge of the water. When they feel safe, they waddle quickly up the sand to their burrows in the sand dunes.
+
+People can watch the penguins from special stands. Visitors must be quiet and are not allowed to take photos. Bright lights and noise can frighten the birds.
+
+## Fast facts
+- Colour: dark blue on top, white underneath
+- Food: small fish and squid
+- Home: burrows in sand dunes
+
+@q L-01 1 | Where do little penguins spend the day?
++ swimming in the sea
+- in their burrows ~O
+- on the viewing stands ~N
+- on the road ~N
+= The text says they spend the day "swimming and catching small fish".
+@q L-02 2 | What do the penguins do just before they waddle up the sand?
++ wait in groups at the edge of the water
+- catch fish ~S
+- go to sleep in their burrows ~S
+- swim out to sea ~S
+= They wait in groups, then waddle up when they feel safe.
+@q I-02 3 | Why are visitors not allowed to take photos?
++ The flash and noise could frighten the penguins.
+- The penguins are too small to see. ~N
+- It is too dark to take photos. ~D
+- Photos cost money. ~N
+= The text says bright lights and noise can frighten the birds.
+@q W-01 2 | The penguins "waddle" up the sand. This means they
++ walk with short steps, rocking from side to side
+- fly very fast ~N
+- slide on their tummies ~N
+- swim through the sand ~L
+= To waddle is to walk with short, rocking steps, like a duck or penguin.
+@q T-02 2 | What is the "Fast facts" part of the text for?
++ to give quick, important facts in a list
+- to tell the story of one penguin ~P
+- to give the reader instructions ~P
+- to show what visitors said ~P
+= Lists of short facts help readers find information quickly.
+@q I-03 3 | What is the main idea of the text?
++ Little penguins come home to Phillip Island each evening, and people can watch them.
+- Penguins eat fish and squid. ~G
+- Visitors must be quiet. ~G
+- Penguins are dark blue. ~G
+= The whole text is about the penguins coming home and how people watch them.
+@q T-01 3 | What kind of text is this?
++ an information report
+- a story ~P
+- a letter ~P
+- a recipe ~P
+= It gives facts about a real animal, so it is an information report.
+
+@passage 30 | The Worst Sandwich | Narrative | P
+Ruby's big brother Sam made her lunch on Monday because Mum was at work early.
+
+At lunchtime Ruby opened her lunch box. Inside was a sandwich with peanut butter, a slice of cheese, three pickles and a spoonful of jam. It was squashed flat like a pancake.
+
+Ruby's friend Ana peeked over. "What is THAT?"
+
+Ruby took a tiny bite. It was sweet, sour, salty and sticky all at once. Her face scrunched up like a sultana.
+
+Ana giggled so much she nearly fell off the bench. Then Ruby started laughing too.
+
+That afternoon, Ruby made a list on the fridge: "Sam's Rules for Sandwiches. Rule 1: No pickles with jam. EVER."
+
+Sam read it and grinned. "Fair enough," he said.
+
+@q L-01 1 | Who made Ruby's lunch on Monday?
++ her brother Sam
+- her mum ~D
+- Ruby ~N
+- Ana ~D
+= "Ruby's big brother Sam made her lunch on Monday."
+@q I-02 2 | Why did Sam make the lunch?
++ Mum was at work early.
+- Ruby asked him to. ~N
+- Sam liked cooking. ~N
+- Ruby was sick. ~N
+= The first sentence says Mum was at work early.
+@q W-02 3 | "Her face scrunched up like a sultana" means Ruby's face
++ went small and wrinkly because of the taste
+- turned brown ~L
+- became very still ~N
+- looked happy ~O
+= A sultana is small and wrinkled; Ruby pulled a face because the taste was strange.
+@q I-01 2 | How did Ana feel when she saw the sandwich?
++ amused
+- jealous ~N
+- angry ~N
+- scared ~N
+= Ana giggled so much she nearly fell off the bench.
+@q I-04 3 | What does Ruby's list tell us?
++ She wants Sam to make better sandwiches next time.
+- She wants to make all her own lunches. ~N
+- She loved the sandwich. ~O
+- She is angry with Ana. ~N
+= The rules are for Sam, so he won't put pickles and jam together again.
+@q W-01 3 | When Sam says "Fair enough", he means
++ he agrees with Ruby's rule
+- he thinks the rule is unfair ~O
+- he wants to play a game ~N
+- he is very tired ~N
+= "Fair enough" is a way of saying "I accept that".
+@q I-03 4 | Which sentence best sums up the story?
++ A strange lunch made Ruby and her friend laugh, and Ruby made a rule for next time.
+- Ruby ate pickles every day. ~N
+- Ana fell off the bench. ~G
+- Mum went to work early on Monday. ~G
+= This covers the whole story, not just one part.
+
+@passage 31 | How to Make a Bird Feeder | Procedure | P
+You will need:
+- one large pine cone
+- a piece of string
+- peanut butter or vegetable fat
+- birdseed
+- a plate
+
+Steps
+1. Tie the string tightly around the top of the pine cone.
+2. Spread peanut butter all over the pine cone with a blunt knife.
+3. Pour the birdseed onto the plate.
+4. Roll the sticky pine cone in the seed until it is covered.
+5. Hang your feeder on a tree branch where you can see it from a window.
+
+Tip: Hang the feeder high so cats cannot reach the birds.
+
+@q L-02 1 | What is the first step?
++ Tie the string around the pine cone.
+- Roll the pine cone in seed. ~S
+- Hang the feeder on a branch. ~S
+- Pour the seed onto the plate. ~S
+= Step 1 is to tie the string around the top of the pine cone.
+@q L-02 2 | What do you do just after spreading the peanut butter?
++ Pour the birdseed onto the plate.
+- Tie the string. ~S
+- Hang the feeder. ~S
+- Find a pine cone. ~S
+= Step 2 is spreading the peanut butter, and step 3 is pouring the seed.
+@q I-02 3 | Why do you spread peanut butter on the pine cone?
++ so the seeds will stick to it
+- so the birds will see it ~N
+- so it will smell nice ~N
+- so it will float ~N
+= The peanut butter is sticky, so the seed stays on the cone.
+@q T-02 2 | Why are the steps numbered?
++ to show the order to do them in
+- to show how many birds will come ~N
+- to make the text longer ~P
+- to show which step is hardest ~N
+= Numbers tell you what to do first, second and so on.
+@q I-02 4 | Why should the feeder be hung high?
++ to keep birds safe from cats
+- so it gets more sun ~N
+- so people can't take it ~N
+- so the string doesn't break ~N
+= The tip says to hang it high so cats cannot reach the birds.
+@q T-01 2 | What is the purpose of this text?
++ to tell you how to make something
+- to tell a story about birds ~P
+- to describe a forest ~P
+- to persuade you to buy birdseed ~P
+= It is a procedure: a list of things you need and steps to follow.
+
+@passage 32 | The Quiet Boy | Narrative | P
+On the first day of term, a new boy called Hamid sat at the back of the class. He did not talk to anyone. At recess he stood by the bubblers and watched the others play handball.
+
+Leila noticed him. She remembered her own first day at this school, when nobody knew her name and her stomach felt like it was full of butterflies.
+
+At lunch she walked over. "Do you want to play?" she asked. "We need one more."
+
+Hamid shrugged, but he followed her. He was not very good at handball. He missed the ball twice and went red. But on his third turn, he hit the ball so hard it flew over the fence.
+
+Everyone groaned, then cheered. "New rule," said Leila. "Hamid has to get it!"
+
+Hamid ran to fetch the ball. For the first time that day, he was smiling.
+
+@q I-01 2 | How did Hamid feel at the start of the story?
++ shy and left out
+- excited and noisy ~O
+- angry with Leila ~N
+- bored with school ~N
+= He sat at the back, talked to no one and only watched the others play.
+@q I-02 3 | Why did Leila go over to Hamid?
++ She remembered how hard her own first day was.
+- The teacher told her to. ~N
+- She wanted his lunch. ~N
+- He asked her to play. ~O
+= She remembered feeling nervous on her first day, so she understood how he felt.
+@q W-02 3 | "Her stomach felt like it was full of butterflies" means Leila
++ felt nervous
+- was hungry ~L
+- had eaten butterflies ~L
+- felt sick from food ~N
+= "Butterflies in your stomach" is a way to describe a nervous, fluttery feeling.
+@q I-01 3 | Why did Hamid go red?
++ He was embarrassed about missing the ball.
+- He was too hot. ~L
+- He was angry with Leila. ~N
+- He was very happy. ~O
+= He missed the ball twice, which made him feel embarrassed.
+@q I-04 4 | How has Hamid changed by the end of the story?
++ He feels happier and more part of the group.
+- He is now the best handball player. ~N
+- He wants to go back to his old school. ~O
+- He is still alone at the bubblers. ~O
+= At the start he was alone; at the end he is playing and smiling.
+@q I-03 4 | What is the message of the story?
++ A small act of kindness can help someone feel welcome.
+- Handball is the best game. ~D
+- New students should play by themselves. ~O
+- Balls should not go over fences. ~D
+= Leila's kindness helps Hamid go from alone to smiling.
+@q T-03 3 | How does the writer want us to feel about Leila?
++ that she is kind and thoughtful
+- that she is bossy ~O
+- that she is unfair ~O
+- that she is lazy ~N
+= Leila notices Hamid and invites him to play, which shows kindness.
+
+@passage 33 | Keep Our Beach Clean | Persuasive | P
+Our beach is one of the most beautiful places in our town. But every weekend, people leave rubbish on the sand. I think everyone should take their rubbish home.
+
+Firstly, rubbish hurts animals. Seabirds can get tangled in plastic bags, and turtles may eat plastic because it looks like jellyfish.
+
+Secondly, rubbish makes the beach ugly. Nobody wants to build a sandcastle next to a smelly chip packet.
+
+Finally, it is easy to help. Bring a bag with you and take your rubbish home. If you see other rubbish, pick it up too.
+
+If we all do a little, our beach will stay beautiful for everyone. Please do your part!
+
+By Kai, Year 3
+
+@q T-01 2 | Why did Kai write this text?
++ to persuade people to look after the beach
+- to tell a made-up story ~P
+- to explain how to build a sandcastle ~P
+- to describe a holiday ~P
+= Kai gives reasons and asks people to take their rubbish home.
+@q L-01 1 | What might turtles eat by mistake?
++ plastic
+- sand ~N
+- chips ~D
+- seaweed ~N
+= Turtles may eat plastic because it looks like jellyfish.
+@q I-02 3 | Why might a turtle eat a plastic bag?
++ It looks like a jellyfish.
+- It smells like fish. ~N
+- The turtle is very hungry. ~N
+- It is the same colour as sand. ~N
+= The text says plastic can look like jellyfish, which turtles eat.
+@q T-02 3 | Why does Kai use the words "Firstly", "Secondly" and "Finally"?
++ to show each of his reasons in order
+- to tell the time ~N
+- to count the turtles ~N
+- to show the steps of a recipe ~P
+= These words introduce Kai's three reasons one by one.
+@q T-03 3 | Which sentence shows Kai's opinion most clearly?
++ I think everyone should take their rubbish home.
+- Our beach is in our town. ~D
+- Turtles eat jellyfish. ~D
+- Bring a bag with you. ~G
+= "I think everyone should..." tells us Kai's opinion.
+@q W-01 2 | In the text, "tangled" means
++ caught and twisted up
+- cleaned ~N
+- fed ~N
+- lost at sea ~N
+= Birds get caught in plastic bags and can't get free.
+@q I-03 4 | What is the main idea of Kai's text?
++ People should take their rubbish home to keep the beach clean and safe.
+- Sandcastles are fun to build. ~D
+- Seabirds live at the beach. ~G
+- Kai is in Year 3. ~D
+= All of Kai's reasons support the idea of taking rubbish home.
+
+@passage 34 | The Fox and the Grapes Machine | Narrative | P
+Fenn the fox loved grapes. One summer he found a vine with the juiciest purple grapes he had ever seen. But they hung high on a fence, far above his nose.
+
+Fenn jumped. He missed. He jumped again. He missed again.
+
+So Fenn built a machine. He used a box, a spring and an old umbrella. He stood on the box and pressed the spring. Boing! He shot into the air, grabbed a bunch of grapes and landed in a heap.
+
+The grapes were sour. Very, very sour.
+
+Fenn sat in the dirt and laughed. "Well," he said, "at least I know my machine works."
+
+The next day he used it to rescue a kite stuck in a tree for the rabbit children. They thought it was the best machine in the world.
+
+@q L-01 1 | Where were the grapes?
++ high on a fence
+- on the ground ~O
+- in a box ~D
+- in a tree ~D
+= The grapes "hung high on a fence".
+@q L-02 2 | What did Fenn do before he built the machine?
++ He jumped for the grapes and missed.
+- He rescued a kite. ~S
+- He ate the grapes. ~S
+- He laughed in the dirt. ~S
+= He tried jumping twice first, then built the machine.
+@q W-01 3 | The word "Boing!" helps the reader
++ hear the sound of the spring
+- know Fenn's name ~N
+- see the colour of the grapes ~N
+- feel how sour the grapes were ~N
+= "Boing" sounds like a spring bouncing.
+@q I-01 3 | Fenn laughed when the grapes were sour. This shows he
++ could see the funny side of things
+- was angry ~O
+- did not care about grapes ~N
+- was scared ~N
+= Instead of being upset, he laughed and was pleased his machine worked.
+@q I-04 4 | How did the machine turn out to be useful?
++ Fenn used it to get a kite down for the rabbit children.
+- It made the grapes sweet. ~N
+- It helped Fenn build a fence. ~N
+- It caught a rabbit. ~N
+= The next day he rescued a kite with it.
+@q I-03 4 | What is a lesson in this story?
++ Something that fails at first can still be useful.
+- Grapes are always sour. ~L
+- Foxes should not eat grapes. ~N
+- Never build machines. ~O
+= The machine didn't get good grapes, but it helped the rabbits.
+@q T-03 4 | How does the writer make the story funny?
++ by showing Fenn's silly machine and his happy reaction to sour grapes
+- by giving lots of facts about foxes ~P
+- by telling the reader what to do ~P
+- by using a sad ending ~O
+= The silly machine, the "Boing!" and Fenn laughing make it funny.
+
+@passage 35 | My Grandma's Garden | Recount | P
+Last school holidays I stayed with my grandma for a week. She lives in the country and has an enormous garden.
+
+On the first morning we picked tomatoes, beans and strawberries. Grandma showed me how to tell if a strawberry is ready: it must be red all over and come off the plant easily.
+
+On Wednesday it was too hot to work outside, so we made strawberry jam in the kitchen. The whole house smelt sweet.
+
+On Friday we planted pumpkin seeds. Grandma said they would be ready by Easter. She promised to save the biggest one for me.
+
+I was sad to go home on Sunday, but I took a jar of jam with me. Every time I eat it, I think of Grandma's garden.
+
+@q L-02 1 | What did they do on Wednesday?
++ made strawberry jam
+- picked tomatoes ~S
+- planted pumpkin seeds ~S
+- went home ~S
+= On Wednesday it was too hot, so they made jam.
+@q L-01 2 | How can you tell a strawberry is ready to pick?
++ It is red all over and comes off easily.
+- It is green and hard. ~O
+- It smells like jam. ~N
+- It is bigger than a pumpkin. ~N
+= Grandma said it must be red all over and come off the plant easily.
+@q W-01 2 | "Enormous" means
++ very big
+- very small ~O
+- very old ~N
+- very tidy ~N
+= An enormous garden is a very big garden.
+@q I-01 3 | How did the writer feel about going home?
++ sad
+- excited ~O
+- angry ~N
+- scared ~N
+= The writer says, "I was sad to go home."
+@q I-02 3 | Why did they make jam on Wednesday instead of working in the garden?
++ It was too hot outside.
+- They had no strawberries. ~O
+- Grandma was sick. ~N
+- It was raining. ~N
+= "On Wednesday it was too hot to work outside."
+@q T-01 3 | This text is a recount. A recount
++ tells about things that happened, in order
+- gives instructions ~P
+- tries to persuade the reader ~P
+- is a poem ~P
+= The writer tells what happened during the week, day by day.
+@q I-04 4 | Why does the jam make the writer think of Grandma's garden?
++ The jam was made from strawberries they picked together there.
+- The jar has a picture of a garden. ~N
+- Grandma sent it in the mail. ~N
+- The writer does not like jam. ~O
+= They picked the strawberries and made the jam together.
+
+@passage 36 | The Moon Has a Job | Poem | P
+The moon has a job
+when the sun goes to bed:
+she switches on silver
+and hangs overhead.
+
+She pulls on the ocean,
+she tugs at the sea,
+she follows the car
+of my family and me.
+
+She's thin as a fingernail,
+round as a plate,
+and she never once
+turns up to work late.
+
+@q W-02 3 | "She switches on silver" means the moon
++ starts to shine
+- turns on a lamp ~L
+- changes the sea to silver ~L
+- goes to sleep ~O
+= The poet imagines the moon turning on its silvery light.
+@q W-02 3 | The poet says the moon is "thin as a fingernail". This describes
++ the moon when only a small curve can be seen
+- the moon's long fingers ~L
+- a very bright moon ~N
+- the full moon ~O
+= A thin curved moon looks like the edge of a fingernail.
+@q T-01 2 | What kind of text is this?
++ a poem
+- a report ~P
+- a letter ~P
+- a recipe ~P
+= It has short lines, rhyme and verses, so it is a poem.
+@q I-04 4 | Which two lines show the moon looks different on different nights?
++ "She's thin as a fingernail, / round as a plate"
+- "The moon has a job / when the sun goes to bed" ~G
+- "She pulls on the ocean, / she tugs at the sea" ~G
+- "and she never once / turns up to work late" ~G
+= Sometimes the moon is thin and sometimes it is round.
+@q I-01 3 | Why does the poet say the moon "follows the car"?
++ When you drive at night, the moon seems to move with you.
+- The moon is chasing the family. ~L
+- The car has a picture of the moon. ~N
+- The moon is lost. ~N
+= From a moving car, the moon seems to stay beside you.
+@q T-03 4 | How does the poet want us to think of the moon?
++ like a friendly, hard-working person
+- like a scary monster ~O
+- like a cold, empty rock ~N
+- like a broken light ~N
+= The moon "has a job" and is never late, like a reliable worker.
+
+@passage 37 | Should Our Class Have a Fish Tank? | Discussion | P
+Room 4 is voting on whether to have a fish tank in the classroom.
+
+Some students say yes. They think fish are calm and fun to watch. Looking after the fish would teach everyone to be responsible. A fish tank could also help the class learn about water animals.
+
+Other students say no. Fish need to be fed every day, even on weekends and in the holidays. The tank must be cleaned, which can be messy. If something goes wrong, the fish could die, and that would be sad.
+
+Mr Patel said the class will vote on Friday. Whatever they decide, he said, they must decide together and agree to share the jobs.
+
+@q T-01 3 | What is the purpose of this text?
++ to give reasons for and against having a fish tank
+- to tell a story about one fish ~P
+- to explain how to clean a tank ~P
+- to persuade you to buy fish ~P
+= It shows both sides: reasons for and reasons against.
+@q L-01 2 | When will the class vote?
++ on Friday
+- on the weekend ~N
+- in the holidays ~D
+- today ~N
+= "Mr Patel said the class will vote on Friday."
+@q I-02 3 | Why might a fish tank be hard to look after in the holidays?
++ Someone would still need to feed the fish every day.
+- The fish would be too noisy. ~N
+- The tank would get too cold. ~N
+- Students would forget the fish's names. ~N
+= Fish need feeding every day, even when school is closed.
+@q T-02 3 | How is this text organised?
++ reasons for in one paragraph, reasons against in another
+- as a list of steps ~P
+- as a poem ~P
+- as questions and answers ~P
+= One paragraph gives "yes" reasons, the next gives "no" reasons.
+@q W-01 3 | In the text, "responsible" means
++ able to be trusted to do your jobs
+- very noisy ~N
+- good at swimming ~N
+- scared of animals ~N
+= Looking after fish would teach students to do their jobs properly.
+@q I-03 4 | What does Mr Patel think is most important?
++ that the class decides together and shares the jobs
+- that the class gets a fish tank ~N
+- that the class does not get a fish tank ~N
+- that only he looks after the fish ~O
+= He says "they must decide together and agree to share the jobs".
+@q T-03 4 | Does the writer say whether the class should get a fish tank?
++ No, the writer gives both sides without choosing.
+- Yes, the writer says they should. ~P
+- Yes, the writer says they should not. ~P
+- Yes, the writer wants a cat instead. ~N
+= The text shows both sides and leaves the choice to the class.
