@@ -3,123 +3,123 @@
 # S-01 vowel patterns, S-02 suffixes, S-03 prefixes, S-04 silent letters, S-05 plurals,
 # S-06 homophones, S-07 longer words
 # --- difficulty 1
-cloud|1|S-01|clowd|A dark _ covered the sun.
-paint|1|S-01|paynt|We used blue _ for the sky.
-shout|1|S-01|showt|Please don't _ in the library.
-helpful|1|S-02|helpfull|Thank you for being so _.
-unpack|1|S-03|unpak|Let's _ the car when we get home.
-boxes|1|S-05|boxs|The _ were full of old toys.
-sharpen|1|S-02|sharpin|I need to _ my pencil.
-crawl|1|S-01|crall|The baby is learning to _.
-reread|1|S-03|rered|I like to _ my favourite books.
-kindness|1|S-02|kindniss|Her _ made everyone smile.
-brushes|1|S-05|brushs|Wash the paint _ in the sink.
-round|1|S-01|rownd|The table in the hall is _.
-toast|1|S-01|tost|I had _ with honey.
-playful|1|S-02|plaiful|The kitten was very _.
+cloud|1|S-01|clowd|A dark grey _ drifted across the sun and the air turned cold.
+paint|1|S-01|paynt|We mixed red and yellow _ to make orange for the sunset.
+shout|1|S-01|showt|The coach had to _ so the players could hear her over the wind.
+helpful|1|S-02|helpfull|The map at the entrance was very _ when we got lost.
+unpack|1|S-03|unpak|After the long drive, we helped Mum _ the car.
+boxes|1|S-05|boxs|The removalists carried twenty heavy _ into our new house.
+sharpen|1|S-02|sharpin|I need to _ my pencil before the spelling test starts.
+crawl|1|S-01|crall|The baby likes to _ under the table to find her toys.
+reread|1|S-03|rered|If a question is tricky, _ it slowly before you answer.
+kindness|1|S-02|kindniss|Our teacher thanked us for our _ to the new student.
+brushes|1|S-05|brushs|Please wash the paint _ in the sink after art.
+round|1|S-01|rownd|The old clock on the kitchen wall has a _ face.
+toast|1|S-01|tost|On Sunday mornings Dad makes _ with honey for everyone.
+playful|1|S-02|plaiful|The _ puppy chased its tail around the backyard.
 # --- difficulty 2
-autumn|2|S-04|autum|Leaves fall from the trees in _.
-knock|2|S-04|nock|Please _ before you come in.
-wrong|2|S-04|rong|I got one answer _.
-lamb|2|S-04|lam|The _ followed its mother.
-copies|2|S-05|copys|Print three _ of the poster.
-leaves|2|S-05|leafs|Yellow _ covered the path.
-dishes|2|S-05|dishs|It is my turn to wash the _.
-hurried|2|S-02|hurryed|We _ to catch the train.
-quietly|2|S-02|quitely|The cat crept _ past the dog.
-disagree|2|S-03|disagre|I _ with that idea.
-replay|2|S-03|replai|Can we _ the last part of the game?
-weight|2|S-01|wait|The _ of the parcel is two kilograms.
-thief|2|S-01|theif|The _ ran off with the bag.
-pour|2|S-06|poor|Please _ the water slowly.
-whole|2|S-06|hole|I ate the _ pizza by myself.
-picture|2|S-07|picher|Draw a _ of your pet.
-middle|2|S-07|middel|Put the vase in the _ of the table.
+autumn|2|S-04|autum|In _ the leaves on the maple tree turn red and gold.
+knock|2|S-04|nock|Please _ on the door before you come into the staff room.
+wrong|2|S-04|rong|I added the numbers again because my first answer was _.
+lamb|2|S-04|lam|The newborn _ stayed close to its mother in the paddock.
+copies|2|S-05|copys|The teacher printed thirty _ of the excursion note.
+leaves|2|S-05|leafs|We raked up the dry _ that covered the netball court.
+dishes|2|S-05|dishs|It is my brother's turn to wash the _ tonight.
+hurried|2|S-02|hurryed|We _ to the station so we would not miss the train.
+quietly|2|S-02|quitely|The students walked _ past the library during the test.
+disagree|2|S-03|disagre|Some people _ with the new rule about hats at recess.
+replay|2|S-03|replai|The umpire asked to watch a _ of the final goal.
+weight|2|S-01|wait|The vet checked the _ of our cat on a special scale.
+thief|2|S-01|theif|The police caught the _ who took the bikes from the shed.
+pour|2|S-06|poor|Ask an adult to _ the hot water into the teapot.
+whole|2|S-06|hole|We spent the _ afternoon building a cubby in the garden.
+picture|2|S-07|picher|Mia painted a _ of the beach for the art show.
+middle|2|S-07|middel|The bird built its nest in the _ of the hedge.
 # --- difficulty 3
-answered|3|S-02|anserd|She _ every question correctly.
-beginning|3|S-02|begining|We missed the _ of the movie.
-tidiest|3|S-02|tidyest|Ellie has the _ desk in the class.
-careful|3|S-02|carefull|Be _ with the glass jar.
-unhappy|3|S-03|unhapy|The lost puppy looked _.
-mistake|3|S-03|mestake|Everyone makes a _ sometimes.
-preheat|3|S-03|preheet|_ the oven before you bake the bread.
-wrist|3|S-04|rist|He wore a watch on his _.
-climbing|3|S-04|climing|We went rock _ on the weekend.
-honest|3|S-04|onest|Always be _ with your friends.
-knives|3|S-05|knifes|Put the _ in the drawer.
-stories|3|S-05|storys|Grandpa tells funny _.
-heroes|3|S-05|heros|The firefighters were _.
-groan|3|S-06|grown|I heard a _ from the tired players.
-flour|3|S-06|flower|Add a cup of _ to the mixture.
-station|3|S-07|stashun|Meet me at the train _.
-nature|3|S-07|nacher|We went on a _ walk.
-bottle|3|S-07|bottel|Fill your water _ before the run.
-journey|3|S-01|jurney|The _ took three days.
-spoonful|3|S-02|spoonfull|Add a _ of sugar.
-discover|3|S-03|diskover|Did you _ anything new?
-couple|3|S-01|cupple|We waited a _ of minutes.
+answered|3|S-02|anserd|Jai _ every question in the quiz before the bell rang.
+beginning|3|S-02|begining|We missed the _ of the movie because the bus was late.
+tidiest|3|S-02|tidyest|Our class won the prize for the _ classroom this term.
+careful|3|S-02|carefull|Be _ when you carry the fish tank across the room.
+unhappy|3|S-03|unhapy|The farmer was _ when the storm flattened his wheat.
+mistake|3|S-03|mestake|I fixed the _ in my story before handing it in.
+preheat|3|S-03|preheet|The recipe says to _ the oven before you mix the batter.
+wrist|3|S-04|rist|Sam wore a bandage on his _ after falling off his bike.
+climbing|3|S-04|climing|The children were _ the rope in the school gym.
+honest|3|S-04|onest|It was _ of Ava to return the wallet she found.
+knives|3|S-05|knifes|Keep sharp _ in the drawer away from small children.
+stories|3|S-05|storys|Grandpa tells funny _ about growing up on a farm.
+heroes|3|S-05|heros|The firefighters were treated as _ after the bushfire.
+groan|3|S-06|grown|I heard my sister _ when she saw the pile of homework.
+flour|3|S-06|flower|You need two cups of _ to make this pancake batter.
+station|3|S-07|stashun|We waited at the bus _ for nearly twenty minutes.
+nature|3|S-07|nacher|We went on a _ walk to look for birds and insects.
+bottle|3|S-07|bottel|Fill your water _ before you go out to the oval.
+journey|3|S-01|jurney|The _ to the outback took us three whole days.
+spoonful|3|S-02|spoonfull|Add one _ of sugar to the mixture and stir well.
+discover|3|S-03|diskover|Scientists hope to _ new species in the deep ocean.
+couple|3|S-01|cupple|A _ of kangaroos hopped across the road in front of us.
 # --- difficulty 4
-enormous|4|S-07|enormus|An _ wave crashed on the shore.
-dangerous|4|S-07|dangerus|It is _ to swim in a flooded river.
-adventure|4|S-07|adventcher|Our camping trip was a great _.
-measure|4|S-07|mesure|Use a ruler to _ the line.
-temperature|4|S-07|temprature|The _ dropped below zero.
-height|4|S-01|hight|We measured the _ of the tree.
-receive|4|S-01|recieve|Did you _ my letter?
-naughty|4|S-01|norty|The _ puppy chewed my shoe.
-replied|4|S-02|replyed|"Yes," she _ with a smile.
-happiness|4|S-02|happyness|The baby giggled with _.
-excitement|4|S-02|excitment|There was great _ before the race.
-misbehave|4|S-03|missbehave|The dog did not _ at the vet.
-disappear|4|S-03|dissapear|Watch the coin _ from my hand.
-knowledge|4|S-04|knowlege|She has a lot of _ about frogs.
-whistle|4|S-04|wissle|The referee blew the _.
-calves|4|S-05|calfs|The cows and their _ grazed in the field.
-potatoes|4|S-05|potatos|We roasted _ for dinner.
-families|4|S-05|familys|Many _ came to the school fair.
-quarter|4|S-01|quater|I ate a _ of the orange.
-steal|4|S-06|steel|Magpies sometimes _ shiny things.
-weather|4|S-06|whether|The _ is warm and sunny.
-through|4|S-06|threw|We walked _ the forest.
-brought|4|S-01|brort|Jo _ her guitar to school.
-shelves|4|S-05|shelfs|The library _ were full.
-believe|4|S-01|beleive|I _ you can do it.
-interesting|4|S-07|intresting|That was an _ book.
+enormous|4|S-07|enormus|An _ whale swam slowly past our boat.
+dangerous|4|S-07|dangerus|Swimming at a beach with no lifeguards can be _.
+adventure|4|S-07|adventcher|Our camping trip turned into a real _ when it flooded.
+measure|4|S-07|mesure|Use a ruler to _ the length of your pencil case.
+temperature|4|S-07|temprature|The _ dropped below zero during the night.
+height|4|S-01|hight|The nurse checked my _ and wrote it on a chart.
+receive|4|S-01|recieve|Did you _ the invitation to Lily's party?
+naughty|4|S-01|norty|The _ goat ate the washing off the line.
+replied|4|S-02|replyed|When the teacher asked a question, Tom _ straight away.
+happiness|4|S-02|happyness|Her face was full of _ when she saw the new puppy.
+excitement|4|S-02|excitment|There was a lot of _ before the school concert began.
+misbehave|4|S-03|missbehave|Dogs sometimes _ when they are left alone all day.
+disappear|4|S-03|dissapear|We watched the sun _ behind the hills.
+knowledge|4|S-04|knowlege|Her _ of dinosaurs impressed everyone at the museum.
+whistle|4|S-04|wissle|The referee blew the _ to start the second half.
+calves|4|S-05|calfs|The farmer fed the young _ with a bottle of milk.
+potatoes|4|S-05|potatos|We dug up a bucket of _ from the vegetable garden.
+families|4|S-05|familys|Many _ came to watch the athletics carnival.
+quarter|4|S-01|quater|Cut the orange into _ pieces for the players.
+steal|4|S-06|steel|The magpie tried to _ a chip from my lunchbox.
+weather|4|S-06|whether|The _ was too windy for us to go sailing.
+through|4|S-06|threw|We walked _ the rainforest on a wooden boardwalk.
+brought|4|S-01|brort|Ella _ her pet lizard to school for news.
+shelves|4|S-05|shelfs|The library _ were full of new books.
+believe|4|S-01|beleive|I could not _ how tall the giant redwood trees were.
+interesting|4|S-07|intresting|The guest speaker told us an _ story about space.
 # --- difficulty 5
-necessary|5|S-07|neccessary|Is it _ to bring a hat?
-especially|5|S-02|especialy|I love fruit, _ mangoes.
-disappointed|5|S-03|dissapointed|We were _ when the game was cancelled.
-unnecessary|5|S-03|unecessary|Shouting is _ in a small room.
-scientist|5|S-04|sientist|The _ looked through a microscope.
-character|5|S-04|caracter|My favourite _ in the book is the dragon.
-rhyme|5|S-04|ryme|Can you find a word that will _ with cat?
-countries|5|S-05|countrys|We learnt about three different _.
-volcanoes|5|S-05|volcanos|Some _ are still active.
-wolves|5|S-05|wolfs|The _ howled at the moon.
-piece|3|S-06|peace|Can I have a _ of birthday cake?
-aloud|5|S-06|allowed|The teacher read the poem _.
-cereal|5|S-06|serial|I eat _ for breakfast.
-conversation|5|S-07|conversasion|We had a long _ about space.
-vegetable|5|S-07|vegtable|Carrot is my favourite _.
-favourite|5|S-07|favorit|My _ sport is netball.
-mysterious|5|S-07|misterious|A _ box appeared on the doorstep.
-immediately|5|S-02|immediatly|Come inside _!
-library|5|S-07|libary|The school _ has new books.
-government|5|S-04|goverment|The _ is building a new road.
-argument|5|S-02|arguement|The twins had an _ about the remote.
-neighbour|5|S-01|nieghbour|Our _ has a friendly dog.
-separate|5|S-07|seperate|Keep the eggs _ from the flour.
-pigeon|5|S-01|pidgeon|A _ landed on the window sill.
-February|5|S-04|Febuary|School starts again in late January or early _.
-beautifully|5|S-02|beautifuly|The choir sang _.
-guarantee|5|S-04|garantee|I _ you will enjoy the show.
-mischievous|5|S-07|mischievious|The _ monkey stole a banana.
+necessary|5|S-07|neccessary|It is _ to wear a hat when you play outside.
+especially|5|S-02|especialy|I love all fruit, _ mangoes in summer.
+disappointed|5|S-03|dissapointed|We were _ when the excursion was cancelled.
+unnecessary|5|S-03|unecessary|Leaving the lights on all night is _ and wastes power.
+scientist|5|S-04|sientist|The _ studied the water samples under a microscope.
+character|5|S-04|caracter|My favourite _ in the book is the brave little mouse.
+rhyme|5|S-04|ryme|Can you think of a word that will _ with "cat"?
+countries|5|S-05|countrys|Our class has students from twelve different _.
+volcanoes|5|S-05|volcanos|Some _ in Iceland are still active today.
+wolves|5|S-05|wolfs|The _ howled at the moon from the top of the hill.
+piece|3|S-06|peace|May I have a _ of birthday cake, please?
+aloud|5|S-06|allowed|Our teacher read the poem _ to the whole class.
+cereal|5|S-06|serial|I eat a bowl of _ with milk every morning.
+conversation|5|S-07|conversasion|We had a long _ about our favourite books.
+vegetable|5|S-07|vegtable|Carrot is my favourite _ to grow in the garden.
+favourite|5|S-07|favorit|Spring is my _ time of the year.
+mysterious|5|S-07|misterious|A _ light appeared in the sky above the town.
+immediately|5|S-02|immediatly|When the alarm rang, everyone left the building _.
+library|5|S-07|libary|We borrowed three books from the school _.
+government|5|S-04|goverment|The _ built a new hospital in our town.
+argument|5|S-02|arguement|My brothers had an _ about whose turn it was.
+neighbour|5|S-01|nieghbour|Our _ looks after our cat when we go away.
+separate|5|S-07|seperate|Please put the paper and plastic into _ bins.
+pigeon|5|S-01|pidgeon|A grey _ landed on the window ledge.
+February|5|S-04|Febuary|Our school year starts in late January or early _.
+beautifully|5|S-02|beautifuly|The choir sang _ at the end-of-year concert.
+guarantee|5|S-04|garantee|The shop gave us a _ that the bike would last two years.
+mischievous|5|S-07|mischievious|The _ kitten knocked the vase off the shelf.
 # --- extra
-tough|3|S-01|tuff|The steak was too _ to cut.
-caught|2|S-01|cort|The goalie _ the ball.
-gnome|4|S-04|nome|A garden _ stood by the pond.
-reappear|3|S-03|reapear|The sun will _ after the storm.
-lazily|3|S-02|lazyly|The koala yawned _ in the tree.
-babies|2|S-05|babys|The nurse looked after the _.
-board|3|S-06|bored|Write the date on the _.
-gentle|2|S-07|gentel|Be _ with the baby rabbit.
+tough|3|S-01|tuff|The steak was so _ that I could hardly chew it.
+caught|2|S-01|cort|Lucy _ the ball with one hand.
+gnome|4|S-04|nome|There is a little garden _ beside our front door.
+reappear|3|S-03|reapear|The moon will _ when the clouds move away.
+lazily|3|S-02|lazyly|The cat stretched _ in the warm sunshine.
+babies|2|S-05|babys|The koala _ clung to their mothers' backs.
+board|3|S-06|bored|The teacher wrote the date on the _.
+gentle|2|S-07|gentel|Be _ when you hold the baby chicks.

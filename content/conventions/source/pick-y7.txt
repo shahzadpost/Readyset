@@ -1,0 +1,9 @@
+# Year 7 "tap the place" questions (original, written for ReadySet). Format as in pick-y3.txt.
+P-01|3|Where should the missing apostrophe go?|The~ girls^ change rooms~ are next to~ the gym.|The change rooms belong to many girls, so the apostrophe goes after the s: girls'.
+P-01|4|Which word needs an apostrophe?|The +storm was so strong that the tree lost most of +its leaves and *its now +bare.|"Its now bare" means "it is now bare", so it needs an apostrophe: it's.
+P-02|3|Where should the missing comma go?|When the~ siren sounded^ the~ players left~ the field.|A comma goes after the opening clause "When the siren sounded".
+P-02|4|Where should the missing comma go?|Our~ principal^ Ms Rossi, spoke~ at the~ assembly.|"Ms Rossi" is extra information about the principal, so it needs a comma on each side.
+P-03|4|Where should the colon go?|The recipe~ needs three~ ingredients^ flour, sugar~ and eggs.|A colon after a complete clause introduces the list: flour, sugar and eggs.
+P-03|5|Where should the semicolon go?|The ferry~ was cancelled^ we~ caught the~ bus instead.|A semicolon joins the two closely linked sentences.
+P-04|4|Where should the missing speech mark go?|"I think~ we're lost," said~ Omar. "Let's~ check the map.^|Omar's last words end at "map.", so the closing speech mark goes there.
+P-05|3|Which word needs a capital letter?|We +studied the +gold rush and visited +Sovereign Hill in *ballarat.|"Ballarat" is the name of a city, so it needs a capital letter.

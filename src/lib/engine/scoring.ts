@@ -1,5 +1,6 @@
 import { LEVELS } from '../config';
 import type { Question } from '../types';
+import { pickLabel } from '../pick';
 
 /** Starting difficulty in logits for difficulty levels 1-5 */
 export const logit = (d: number) => [-2.5, -1.25, 0, 1.25, 2.5][d - 1] ?? 0;
@@ -41,7 +42,7 @@ export function isRight(q: Question, v: string | undefined | null): boolean {
     return got.length === want.length && got.every((x, i) => x === want[i]);
   }
   // A picked option must match exactly: punctuation and capital-letter questions differ only in commas or case.
-  if (q.fmt === 'mc' && q.o.length) return String(v) === String(q.a);
+  if ((q.fmt === 'mc' || q.fmt === 'pick') && q.o.length) return String(v) === String(q.a);
   if (q.fmt === 'text') return word(v) === word(q.a);
   if (norm(v) === norm(q.a)) return true;
   // Typed numbers: the child may leave out (or add) "$", commas and the unit, e.g. "22" for "22 cm".
@@ -66,6 +67,7 @@ export function answerText(q: Question, v: string | undefined | null): string {
   if (q.fmt === 'grid') return (q.rows || []).map((r, i) => `${r}: ${q.cols?.[+p[i]] ?? '—'}`).join('; ');
   if (q.fmt === 'match') return (q.rows || []).map((r, i) => `${r}: ${p[i] || '—'}`).join('; ');
   if (q.fmt === 'order') return p.map((x) => x || '—').join(', ');
+  if (q.fmt === 'pick') return pickLabel(q, v);
   return String(v);
 }
 

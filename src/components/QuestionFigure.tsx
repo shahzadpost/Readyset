@@ -6,7 +6,7 @@ import type { Passage, Question } from '@/lib/types';
 export function QuestionFigure({ q }: { q: Question }) {
   return (
     <>
-      {q.ln && (
+      {q.ln && q.fmt !== 'pick' && (
         <p className="ln">
           <Marked text={q.ln} />
         </p>
