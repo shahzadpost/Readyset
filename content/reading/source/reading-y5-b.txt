@@ -460,3 +460,580 @@ In the afternoon the wind dropped and the big kites drifted down like tired bird
 - newspaper and bamboo ~D
 - sunburnt and happy ~D
 = These time phrases move the recount through the day.
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# C3 reuses the Year 3 F3 passages (link items), each with one extra Year 5 question.
+
+@link R3-P48 | C3
+@q T-02 2 | Why is the last line "Little by little does the trick." set apart on its own?
++ It is the lesson of the fable, so it stands out.
+- It is the title of the story. ~D
+- It is something the crow says. ~N
+- It starts a new story. ~N
+= Fables often end with a separate line stating the moral.
+
+@link R3-P49 | C3
+@q W-01 2 | In the text, "hardly used" means
++ almost never used
+- used very hard ~L
+- broken ~N
+- used every day ~O
+= "Hardly" means almost not at all.
+
+@passage 32 | The Spelling Bee | Narrative | B3
+Tama had practised for weeks. Every night after dinner, Nan read words from the list and Tama spelled them back. "Rhythm." "R-h-y-t-h-m." "Necessary." "N-e-c-e-s-s-a-r-y."
+
+On the day of the school spelling bee, Tama's hands were sweaty. One by one, the other children were knocked out. Soon only Tama and a girl named Priya were left on the stage.
+
+"Tama, your word is 'island'."
+
+Tama's mind went blank. He knew there was a silent letter somewhere. "I-l-a-n-d," he said.
+
+The judge shook her head. Priya spelled it correctly and won.
+
+At home, Tama threw his list on the table. Nan picked it up and smoothed it out. "Second in the whole school," she said. "And now you will never forget that silent s."
+
+Tama almost smiled. "I-s-l-a-n-d," he said.
+
+@q L-01 1 | Who helped Tama practise?
++ Nan
+- Priya ~D
+- the judge ~D
+- his teacher ~N
+= "Nan read words from the list and Tama spelled them back."
+@q L-01 1 | Which word did Tama spell wrongly?
++ island
+- rhythm ~D
+- necessary ~D
+- silent ~N
+= He spelled "island" as "I-l-a-n-d".
+@q I-01 2 | Why were Tama's hands sweaty?
++ He was nervous.
+- It was a hot day. ~L
+- He had been running. ~N
+- He was holding a drink. ~N
+= Sweaty hands are a sign of nerves before a big event.
+@q L-02 2 | What happened just before Tama's mind went blank?
++ He was given the word "island".
+- Priya won. ~S
+- He threw his list on the table. ~S
+- Nan smoothed out the list. ~S
+= The judge gave him "island", and then his mind went blank.
+@q I-02 2 | Why did Tama throw his list on the table?
++ He was upset that he had lost.
+- He was finished with spelling forever. ~O
+- Nan asked for it. ~N
+- He was looking for a word. ~N
+= He had just lost the final round.
+@q W-02 3 | Nan "smoothed it out". This action shows she
++ is calm and caring
+- is angry with Tama ~O
+- wants to read it ~N
+- likes tidy tables ~L
+= She gently fixes the crumpled list while encouraging him.
+@q I-01 3 | Why does Tama "almost smile" at the end?
++ Nan's words help him feel a little better.
+- He has just won. ~O
+- He thinks the judge was wrong. ~N
+- He is laughing at Priya. ~N
+= Nan reminds him he came second and learned something.
+
+@passage 33 | How Bees Make Honey | Explanation | B3
+Honey is made by honeybees, and it takes a lot of teamwork.
+
+First, worker bees fly from flower to flower collecting a sweet liquid called nectar. They suck it up with their long tongues and store it in a special "honey stomach".
+
+When a bee returns to the hive, it passes the nectar to another bee, mouth to mouth. As the nectar is passed along, it slowly changes and becomes thicker.
+
+Next, the bees put the nectar into small wax cells. The nectar is still too runny, so the bees fan it with their wings. This dries out the water.
+
+Finally, when the honey is thick enough, the bees cover each cell with a lid of wax. The honey is now stored as food for the colder months, when there are few flowers.
+
+One bee makes only about a twelfth of a teaspoon of honey in its whole life.
+
+@q L-01 1 | What is the sweet liquid bees collect called?
++ nectar
+- honey ~D
+- wax ~D
+- pollen ~N
+= "A sweet liquid called nectar."
+@q L-02 2 | What do bees do after putting nectar into the wax cells?
++ fan it with their wings
+- collect it from flowers ~S
+- pass it mouth to mouth ~S
+- eat it ~N
+= Next the bees fan the nectar to dry it.
+@q I-02 2 | Why do bees fan the nectar?
++ to dry out the water so it thickens
+- to keep cool ~N
+- to scare away other insects ~N
+- to make it sweeter ~N
+= "This dries out the water."
+@q W-01 2 | In the text, "runny" means
++ thin and watery
+- fast moving ~L
+- sticky ~O
+- frozen ~N
+= The nectar is too runny, so it needs to be dried.
+@q T-02 2 | Why does the writer use "First", "Next" and "Finally"?
++ to show the order of steps
+- to rank the best bees ~N
+- to list types of flowers ~N
+- to start a story ~P
+= These words show the sequence of the process.
+@q I-02 3 | Why do bees store honey?
++ for food in the colder months when there are few flowers
+- to sell it ~N
+- to feed people ~N
+- to build the hive ~N
+= The honey is "stored as food for the colder months".
+@q I-04 3 | What does the last sentence suggest?
++ A jar of honey needs the work of many bees.
+- Bees are lazy. ~O
+- A teaspoon is a big amount. ~N
+- Bees only live a short time. ~G
+= If one bee makes so little, a jar needs thousands of bees.
+
+@passage 34 | The Note in the Library Book | Narrative | A3
+Ella borrowed a book about volcanoes. Inside the cover she found a folded note. It said: "If you love volcanoes too, write back and leave this note in the book. From J."
+
+Ella wrote: "Volcanoes are amazing! Did you know some islands are made by them? From E." She returned the book.
+
+A week later, she borrowed it again. There was a new message: "Yes! Hawaii was made by volcanoes. What's your favourite? From J."
+
+For a whole term, the note went back and forth. Ella learned about Mount Etna, about lava tubes and about a volcano under the ice in Antarctica. She still did not know who J was.
+
+On the last day of term, the librarian, Mr James, handed her the book. "I think this is for you," he said. Inside was a new note: "Thanks for being my volcano pen pal. You can call me Mr J. P.S. My favourite is Etna."
+
+@q L-01 2 | What was the library book about?
++ volcanoes
+- islands ~D
+- Antarctica ~D
+- writing letters ~N
+= "Ella borrowed a book about volcanoes."
+@q L-02 2 | What did Ella do after reading the first note?
++ wrote back and returned the book
+- told the librarian ~N
+- threw the note away ~O
+- went to Hawaii ~L
+= She wrote a reply and returned the book.
+@q W-01 2 | A "pen pal" is
++ a friend you write letters to
+- a person who sells pens ~L
+- a librarian ~N
+- a class teacher ~N
+= Ella and J were friends who wrote notes to each other.
+@q I-01 3 | How did Ella feel about the notes?
++ curious and interested
+- bored ~O
+- scared ~N
+- angry ~N
+= She kept writing back all term and learned a lot.
+@q I-02 4 | Who was J?
++ Mr James, the librarian
+- another student ~O
+- Ella's teacher ~N
+- Ella's brother ~N
+= The final note says "You can call me Mr J", and Mr James handed her the book.
+@q T-03 4 | Why doesn't the writer reveal who J is until the end?
++ to keep readers guessing and create a surprise
+- because the writer forgot ~N
+- because it does not matter ~O
+- to make the story longer ~N
+= Holding back J's identity builds suspense.
+@q I-04 3 | Which detail shows Ella learned a lot from the notes?
++ She learned about Mount Etna, lava tubes and a volcano under the ice.
+- She borrowed the book twice. ~D
+- The librarian handed her the book. ~D
+- The note was folded. ~D
+= These facts came from the notes over the term.
+
+@passage 35 | Water Under Our Feet | Information report | A3
+When rain falls, not all of it runs into rivers. Some of it soaks into the ground. It trickles down through soil, sand and cracks in rocks until it reaches a layer where the spaces are full of water. This hidden water is called groundwater.
+
+Groundwater is very important in Australia, the driest inhabited continent. In many country towns, people pump it up from bores to drink and to water crops and animals. The Great Artesian Basin, which lies under almost a quarter of Australia, is one of the biggest groundwater systems in the world.
+
+Groundwater can take thousands of years to build up, but it can be used up much more quickly. If too much is pumped out, wells and springs can dry up. Pollution can also seep down from the surface and spoil it.
+
+That is why it is important to use groundwater carefully and to keep chemicals and rubbish off the land.
+
+@q L-01 2 | What is groundwater?
++ water stored in spaces under the ground
+- water in rivers ~N
+- rain on the roof ~N
+- water in the ocean ~N
+= Water that soaks down and fills spaces underground.
+@q W-01 2 | In the text, "trickles" means
++ moves slowly in small amounts
+- rushes quickly ~O
+- freezes ~N
+- jumps ~N
+= Rain trickles slowly through soil and cracks.
+@q L-01 3 | How do country towns get groundwater?
++ They pump it up from bores.
+- They collect it from rivers. ~N
+- They buy it from the city. ~N
+- It falls as rain. ~O
+= "People pump it up from bores."
+@q I-02 3 | Why is groundwater especially important in Australia?
++ Australia is very dry, so other water is scarce.
+- Australia has no rivers. ~O
+- Groundwater tastes better. ~N
+- It is cheap to buy. ~N
+= It is "the driest inhabited continent".
+@q I-04 4 | Why can using too much groundwater be a problem?
++ It builds up slowly but can be used up quickly.
+- It makes the rain stop. ~N
+- It causes floods. ~O
+- It turns into salt. ~N
+= It takes thousands of years to build up.
+@q T-01 3 | What is the main purpose of this text?
++ to inform readers about groundwater and why to protect it
+- to tell a story about a town ~P
+- to sell water pumps ~P
+- to explain how to build a well ~P
+= It gives facts and ends with why care is needed.
+@q I-03 4 | What is the main message of the last paragraph?
++ People should use groundwater carefully and protect it.
+- Groundwater is easy to find. ~O
+- People should pump more water. ~O
+- Rubbish is useful. ~N
+= It says to use it carefully and keep chemicals off the land.
+
+@passage 36 | The Silver Fox | Narrative | E3
+Nobody believed Arlo about the silver fox.
+
+"Foxes are red," said his sister, Kit. "You saw a cat."
+
+But Arlo knew what he had seen at the edge of the paddock at dusk: a fox with a coat the colour of moonlight, standing perfectly still and watching him.
+
+The next night he took Dad's old camera and hid behind the water tank. He waited until the cold crept through his jumper and his legs went numb. Nothing.
+
+On the third night, just as he was about to give up, a shape slipped through the fence. Click. The fox turned, its eyes glowing, and was gone.
+
+At breakfast, Arlo slid the photo across the table without a word. Kit stared at it for a long time.
+
+"Can I come tomorrow night?" she asked.
+
+@q L-01 2 | Where did Arlo hide?
++ behind the water tank
+- in the paddock ~D
+- under the table ~N
+- behind the fence ~D
+= "He hid behind the water tank."
+@q W-02 3 | The fox's coat was "the colour of moonlight". This means it was
++ pale and silvery
+- dark black ~O
+- bright red ~O
+- spotty ~N
+= Moonlight is pale and silvery.
+@q I-01 3 | What does waiting "until his legs went numb" show about Arlo?
++ He was determined to get a photo.
+- He was lazy. ~O
+- He was hurt. ~L
+- He did not care about the fox. ~O
+= He kept waiting in the cold.
+@q L-02 3 | On which night did Arlo take the photo?
++ the third night
+- the first night ~S
+- the second night ~S
+- the next morning ~N
+= "On the third night ... Click."
+@q I-01 4 | Why did Arlo slide the photo across "without a word"?
++ The photo proved he was right, so he did not need to say anything.
+- He was too tired to speak. ~N
+- He was angry with Kit. ~N
+- He wanted to keep it secret. ~O
+= The photo spoke for itself.
+@q I-01 4 | What does Kit's question at the end show?
++ She now believes Arlo and wants to see the fox too.
+- She still thinks it was a cat. ~O
+- She wants to borrow the camera for something else. ~N
+- She is scared of foxes. ~N
+= She asks to come along tomorrow night.
+@q I-03 4 | Which idea fits the story best?
++ Sticking with something can prove others wrong.
+- Foxes are dangerous. ~N
+- Sisters are always right. ~O
+- Cameras are expensive. ~D
+= Arlo kept trying until he had proof.
+
+@passage 37 | Kids' Guide to Recycling Batteries | Procedure | E3
+Used batteries should never go in the household rubbish bin. They contain metals and chemicals that can leak into the soil. Some batteries can even start fires in rubbish trucks. Here is how to recycle them safely.
+
+What you need:
+- a small cardboard box or jar with a lid
+- some sticky tape
+
+Steps:
+1. Put the box somewhere cool and dry, away from children's toys.
+2. Each time a battery runs flat, put a small piece of tape over each end. This stops batteries touching and sparking.
+3. Place the taped battery in the box.
+4. When the box is full, take it to a battery drop-off point. Many supermarkets and libraries have one.
+
+Remember: Swollen or leaking batteries should be handled by an adult.
+
+@q L-01 2 | Where can you often find a battery drop-off point?
++ at supermarkets and libraries
+- at the beach ~N
+- in the rubbish bin ~O
+- at school only ~N
+= "Many supermarkets and libraries have one."
+@q I-02 3 | Why should batteries not go in the rubbish bin?
++ They can leak chemicals and start fires.
+- They are too heavy. ~N
+- They are worth money. ~N
+- They are too small. ~N
+= They "can leak into the soil" and "start fires in rubbish trucks".
+@q I-02 3 | Why do you put tape over each end of a battery?
++ to stop batteries touching and sparking
+- to stop them getting wet ~N
+- to label them ~N
+- to make them last longer ~N
+= Step 2 explains the tape "stops batteries touching and sparking".
+@q T-01 3 | What is this text mainly for?
++ to tell readers how to recycle batteries safely
+- to tell a story about batteries ~P
+- to sell batteries ~P
+- to explain how batteries are made ~P
+= It gives steps to follow.
+@q W-01 4 | In the text, "swollen" means
++ puffed up larger than normal
+- shrunk ~O
+- wet ~N
+- very old ~N
+= A swollen battery has puffed up, which can be dangerous.
+@q T-02 4 | Why does the text begin with reasons before the steps?
++ to explain why the steps matter
+- because steps always come last ~N
+- to tell a story ~P
+- to make the text shorter ~N
+= Readers are more likely to follow steps if they know why.
+@q I-04 4 | Why should an adult handle leaking batteries?
++ They can be dangerous to touch.
+- Children are not allowed in shops. ~N
+- Adults like batteries. ~N
+- They are too heavy. ~N
+= Leaking chemicals can be harmful, so an adult should deal with them.
+
+@passage 38 | The Bridge Builder | Narrative | D3
+Every morning, Old Ruthie walked to the creek with a basket of stones. And every morning, the village children laughed.
+
+"What are you doing, Ruthie?"
+
+"Building a bridge," she said, placing one flat stone in the water.
+
+The creek was wide, and the stones were small. A bridge would take years. The children decided she must be a little strange.
+
+Seasons passed. The stones crept across the creek, one beside the other. Some washed away in winter floods, and Ruthie quietly put new ones in their place.
+
+Then one spring, a storm swept away the wooden footbridge at the other end of the village. The road to the school was cut off.
+
+The children stood at the creek, wondering how they would get across. Then one of them pointed. Ruthie's stones reached all the way to the far bank.
+
+They crossed in single file, carefully, saying nothing. On the other side, the eldest girl turned around and walked back to Ruthie's house to say thank you.
+
+@q I-01 3 | What did the children think of Ruthie at first?
++ They thought she was strange.
+- They thought she was clever. ~O
+- They were scared of her. ~N
+- They thought she was their teacher. ~N
+= "The children decided she must be a little strange."
+@q W-02 4 | "The stones crept across the creek." This suggests the bridge
++ grew very slowly
+- moved by itself ~L
+- was being stolen ~N
+- was built quickly ~O
+= "Crept" shows slow progress over time.
+@q I-01 4 | What does Ruthie replacing washed-away stones "quietly" show about her?
++ She is patient and does not give up.
+- She is angry about the floods. ~O
+- She wants people to notice her. ~O
+- She is lazy. ~O
+= She keeps going without complaining.
+@q I-02 4 | Why did the children need Ruthie's bridge?
++ The storm had swept away the wooden footbridge.
+- The creek had dried up. ~N
+- They wanted to visit Ruthie. ~N
+- They were playing a game. ~N
+= The footbridge was gone and the road to school was cut off.
+@q I-01 5 | Why do the children cross "saying nothing"?
++ They feel ashamed for laughing at Ruthie.
+- They are told to be quiet. ~N
+- They are too cold to talk. ~N
+- They do not like each other. ~N
+= Her "strange" work now saves them, so they feel sorry.
+@q T-03 4 | Why does the story start with the children laughing?
++ so the ending, where they need her bridge, has more impact
+- to show the children are happy ~G
+- to describe the village ~N
+- because the story is funny ~O
+= The contrast between the start and end makes the point stronger.
+@q I-03 5 | What is the main message of the story?
++ Small, patient efforts can make something important.
+- Never cross a creek. ~N
+- Wooden bridges are best. ~O
+- Laughing is always wrong. ~G
+= Ruthie's stones, one at a time, became a bridge that saved the day.
+
+@passage 39 | Should Children Have Phones in Primary School? | Discussion | D3
+Many parents now give their children a mobile phone before high school. Some schools ban phones altogether, while others let students keep them in their bags. Should primary school children have phones?
+
+Supporters say phones help keep children safe. A child walking home can call a parent if something goes wrong. Phones also let families organise pick-ups and after-school activities. Some say learning to use technology responsibly is an important skill.
+
+Others disagree. They say phones distract children from learning and from playing with friends. There are worries about cyberbullying, which can follow a child home. Some studies suggest that too much screen time may affect sleep.
+
+One middle path is a simple phone that can only call and text. This gives families a way to stay in touch without games, apps or the internet.
+
+In the end, each family needs to weigh up the benefits and the risks for their own child.
+
+@q T-01 3 | What kind of text is this?
++ a discussion of different views
+- a story ~P
+- a set of instructions ~P
+- an advertisement for phones ~P
+= It presents arguments for and against.
+@q I-04 4 | Which is an argument AGAINST children having phones?
++ Phones may distract children from learning.
+- A child can call a parent if something goes wrong. ~O
+- Families can organise pick-ups. ~O
+- Children learn to use technology. ~O
+= Distraction is given by those who disagree.
+@q W-01 4 | In the text, "cyberbullying" means
++ bullying that happens online or through phones
+- bullying in the playground ~O
+- a type of computer game ~N
+- a phone app ~N
+= "Cyber" refers to computers and the internet.
+@q I-02 4 | Why might cyberbullying be worse than playground bullying?
++ It can follow a child home.
+- It only happens at school. ~O
+- It is easier to see. ~N
+- Teachers can stop it quickly. ~N
+= The text says it "can follow a child home".
+@q I-02 5 | Why might a simple phone be called a "middle path"?
++ It gives some benefits of a phone while avoiding some risks.
+- It is half the price. ~N
+- It is used in the middle of the day. ~L
+- It only works on walking paths. ~L
+= It allows calls and texts but no games, apps or internet.
+@q T-03 5 | What is the writer's own view?
++ The writer stays neutral and leaves the decision to families.
+- The writer strongly supports phones. ~O
+- The writer wants phones banned. ~O
+- The writer thinks phones are dangerous for everyone. ~O
+= The ending says "each family needs to weigh up" the decision.
+@q T-02 4 | What is the job of the second and third paragraphs?
++ to give the arguments for and then against
+- to tell a story ~P
+- to describe how phones work ~N
+- to give the writer's conclusion ~D
+= Paragraph 2 gives supporters' views; paragraph 3 gives the other side.
+
+@passage 40 | The Map Maker's Daughter | Narrative | F3
+In the year 1792, in a narrow house above a harbour, Clara Hale grew up surrounded by maps. Her father drew them for sea captains: coastlines, reefs, the soundings of channels that only a few ships had ever sailed.
+
+Clara was not allowed to touch the inks. Girls, her father said, did not draw maps. So she watched. She watched how he turned a captain's scrawled notes into neat lines, how he shaded the shallows and marked the rocks with tiny crosses.
+
+When her father's eyes began to fail, he kept it secret. Ships still needed charts. One night Clara found him squinting at a page, his pen hovering over the wrong bay.
+
+Without speaking, she took the pen from his hand. He did not stop her.
+
+For six years the charts of Hale & Daughter guided ships safely through the strait. Captains praised the steady hand that drew them. None of them ever knew it belonged to a girl who had once been told she could not.
+
+@q I-02 4 | Why was Clara not allowed to draw maps at first?
++ Her father believed girls did not draw maps.
+- She was too young to hold a pen. ~N
+- She could not see well. ~D
+- The inks were too expensive. ~N
+= "Girls, her father said, did not draw maps."
+@q I-01 4 | How did Clara learn to draw maps?
++ by watching her father closely
+- at school ~N
+- from the sea captains ~N
+- from a book ~N
+= "So she watched."
+@q W-01 4 | In the text, "squinting" means
++ looking with eyes partly closed to see better
+- laughing ~N
+- writing quickly ~N
+- sleeping ~N
+= He squinted because his eyes were failing.
+@q I-01 5 | Why did her father not stop Clara taking the pen?
++ He knew he could no longer draw well and trusted her.
+- He was asleep. ~N
+- He wanted to punish her. ~O
+- He did not notice. ~O
+= His failing eyes meant he needed her help.
+@q I-02 5 | What does the name "Hale & Daughter" suggest?
++ Her father openly gave Clara credit for her work.
+- Clara started her own shop. ~O
+- The captains named the business. ~N
+- Clara's father had two daughters. ~N
+= Adding "& Daughter" recognises her part.
+@q T-03 5 | Why does the writer end with "a girl who had once been told she could not"?
++ to highlight how wrong the old belief was
+- to show Clara was sad ~G
+- to explain how maps are made ~N
+- to start a new story ~N
+= It contrasts her success with what she had been told.
+@q I-03 5 | Which statement best states a theme of the story?
++ Ability matters more than what others expect of you.
+- Maps should be drawn by captains. ~N
+- Fathers are always right. ~O
+- Harbours are dangerous. ~D
+= Clara proved her ability despite expectations.
+
+@passage 41 | Cities in the Sky: Vertical Gardens | Information report | F3
+Look up in some modern cities and you will see buildings covered in plants. These are vertical gardens, or "green walls", and they are becoming more popular around the world.
+
+A vertical garden is a wall where plants grow in pockets, panels or trays. Water and nutrients are usually delivered through thin pipes, sometimes controlled by computers. Plants are chosen carefully to suit the amount of sun and wind each wall receives.
+
+Green walls do more than look attractive. In summer, plants shade the building and release water through their leaves, which cools the air around them. This can lower the energy needed for air-conditioning. The plants also trap some dust and pollution, and they give birds and insects a place to feed in areas with few parks.
+
+However, vertical gardens are not easy to build. They can be expensive, and if the watering system breaks down, the plants can die within days. Experts say a good green wall needs careful planning and regular care.
+
+One of the most famous examples, in Sydney's inner city, has more than 30 000 plants growing on its sides.
+
+@q W-01 4 | In the text, "vertical" means
++ upright, going up and down
+- flat on the ground ~O
+- very small ~N
+- made of glass ~N
+= Vertical gardens grow up the walls.
+@q L-01 4 | How do plants on green walls usually get water?
++ through thin pipes
+- only from rain ~O
+- from buckets carried up ~N
+- from a pond at the bottom ~N
+= "Water and nutrients are usually delivered through thin pipes."
+@q I-02 5 | How can green walls reduce the need for air-conditioning?
++ The plants shade the building and cool the air.
+- They block the wind. ~N
+- They make the building smaller. ~N
+- They keep people outside. ~N
+= Shade and water released from leaves cool the air.
+@q I-04 5 | Which is a problem with vertical gardens?
++ If the watering system fails, the plants can die quickly.
+- They attract too many birds. ~O
+- They make buildings hotter. ~O
+- They do not trap dust. ~O
+= "If the watering system breaks down, the plants can die within days."
+@q T-02 4 | What is the purpose of the fourth paragraph?
++ to explain the difficulties of green walls
+- to describe how green walls look ~D
+- to list the benefits ~D
+- to give an example of a famous wall ~D
+= It begins with "However" and lists challenges.
+@q T-03 5 | Why does the writer end with the Sydney example?
++ to show a real, impressive green wall
+- to argue that Sydney is the best city ~N
+- to explain how pipes work ~N
+- to show green walls always fail ~O
+= A real example with 30 000 plants makes the idea concrete.
+@q I-03 5 | What is the main idea of the text?
++ Vertical gardens have many benefits but need careful planning and care.
+- All buildings must have green walls. ~O
+- Plants cannot grow in cities. ~O
+- Green walls are cheap and easy. ~O
+= The text describes both benefits and challenges.
