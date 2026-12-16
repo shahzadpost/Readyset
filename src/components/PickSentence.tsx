@@ -41,7 +41,7 @@ export function PickSentence({ q, v, onChange, locked, reveal }: Props) {
             {w}
             {keys.has(`w${i}`) && bubble(`w${i}`, `the word ${w}`)}
           </span>
-          {keys.has(`g${i}`) && <span className="pkgap">{bubble(`g${i}`, pickLabel(q, `g${i}`))}</span>}{' '}
+          {keys.has(`g${i}`) ? <><span className="pkgap">{bubble(`g${i}`, pickLabel(q, `g${i}`))}</span><wbr /></> : ' '}
         </span>
       ))}
     </p>
