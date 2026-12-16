@@ -40,7 +40,7 @@ export default function DemoTest() {
         <div className="startcard">
           <h1>That&apos;s how the test works</h1>
           <p>You tried every kind of question. In a real test your answers are saved and scored.</p>
-          <Link className="bigbtn" href="/">
+          <Link className="bigbtn" href="/learn">
             Back to ReadySet
           </Link>
         </div>

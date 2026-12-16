@@ -75,7 +75,7 @@ export default function PreTest() {
         <Link className="link" href="/test/demo">
           Try the buttons first
         </Link>
-        <Link className="link" href="/">
+        <Link className="link" href={`/learn/${bank.domain}`}>
           Not now
         </Link>
       </div>

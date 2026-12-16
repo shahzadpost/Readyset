@@ -106,7 +106,7 @@ export default function Player() {
       }
       // the effect above opens the "Well done" page once the test is marked done
       onFinish={() => update(() => finishTest(bank, a))}
-      onPause={() => router.push('/')}
+      onPause={() => router.push(`/learn/${a.domain}`)}
       ncEnd={nc ? nc - 1 : undefined}
       ncDone={!!a.ncDone}
       onCloseNc={() => update(() => void (a.ncDone = true))}

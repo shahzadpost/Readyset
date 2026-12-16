@@ -1,6 +1,6 @@
 'use client';
-import { Dashboard } from '@/components/Dashboard';
+import { YearHome } from '@/components/YearHome';
 
 export default function Home() {
-  return <Dashboard />;
+  return <YearHome />;
 }

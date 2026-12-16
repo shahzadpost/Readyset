@@ -64,7 +64,7 @@ export function WritingFeedback({ a, p }: { a: WritingAttempt; p: WritingPrompt 
   return (
     <section className="wrap" style={{ padding: '24px 0 40px' }}>
       <p className="note">
-        <Link className="link" href="/">
+        <Link className="link" href="/learn/writing">
           ← Writing
         </Link>{' '}
         · {fmtDate(a.end)} · Year {a.year} · {p.genre === 'narrative' ? 'Narrative' : 'Persuasive'}
@@ -189,7 +189,7 @@ export function WritingFeedback({ a, p }: { a: WritingAttempt; p: WritingPrompt 
             Write this one again
           </button>
         )}
-        <Link className="btn alt" href="/">
+        <Link className="btn alt" href="/learn/writing">
           Back to Writing
         </Link>
       </div>

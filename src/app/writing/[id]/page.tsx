@@ -99,7 +99,7 @@ function Writer({ a, p, plan }: { a: WritingAttempt; p: WritingPrompt; plan: [st
             className="pb"
             onClick={() => {
               save();
-              router.push('/');
+              router.push('/learn/writing');
             }}
           >
             Pause

@@ -5,6 +5,7 @@ import { useParams, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { PassageView, QuestionFigure, speak } from '@/components/QuestionFigure';
+import { Celebrate } from '@/components/magic/Celebrate';
 import { Shell } from '@/components/Shell';
 import { usePractice } from '@/components/usePractice';
 import { CalcIcon } from '@/components/player/icons';
@@ -33,13 +34,14 @@ export default function Practice() {
   if (p.done) {
     const right = p.items.filter((i) => i.first).length;
     return (
-      <Shell>
-        <section className="band">
+      <Shell magic>
+        <section className="sky done">
           <div className="wrap empty">
             <h1>{right >= p.n * 0.7 ? 'Great work!' : 'Good effort!'}</h1>
             <p>
               {right} out of {p.n} right first time, on {p.skills.map((s) => bank.skills[s]?.name ?? s).join(', ')}.
             </p>
+            <Celebrate attemptId={p.id} />
             <p className="note">The skill map has been updated.</p>
             <div className="actions" style={{ justifyContent: 'center' }}>
               {p.type !== 'focus' && (
@@ -47,7 +49,7 @@ export default function Practice() {
                   5-question focus check
                 </button>
               )}
-              <Link className="btn yl" href="/">
+              <Link className="btn yl" href={`/learn/${p.domain}`}>
                 Back to results
               </Link>
             </div>
@@ -75,7 +77,7 @@ export default function Practice() {
     update((s) => {
       s.attempts = s.attempts.filter((x) => x.id !== p.id);
     });
-    router.push('/');
+    router.push(`/learn/${p.domain}`);
   };
 
   return (

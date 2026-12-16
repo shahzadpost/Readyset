@@ -150,8 +150,11 @@ export function WritingHome() {
         </div>
       </div>
 
-      <div className="card" style={{ marginTop: 20 }}>
-        <h2>Or choose a prompt</h2>
+      {/* Kept folded so the page stays simple; open for those who want them. */}
+      <details className="card fold" style={{ marginTop: 20 }}>
+        <summary>
+          <h2>Or choose a prompt</h2>
+        </summary>
         <p className="note">
           Year {c.year} prompts. {bandOf(c.year) === '35' ? 'Years 3 and 5' : 'Years 7 and 9'} share prompts, as in NAPLAN.
         </p>
@@ -165,10 +168,12 @@ export function WritingHome() {
             {list('persuasive')}
           </div>
         </div>
-      </div>
+      </details>
 
-      <div className="card" style={{ marginTop: 20 }}>
-        <h3>How NAPLAN Writing is marked</h3>
+      <details className="card fold" style={{ marginTop: 20 }}>
+        <summary>
+          <h3>How NAPLAN Writing is marked</h3>
+        </summary>
         <p className="note">
           Markers score 10 things. Stories are marked out of {maxScore('narrative')}, persuasive writing out of{' '}
           {maxScore('persuasive')}. After each piece, {c.name} gets automatic tips and can score their work against each one.
@@ -184,7 +189,7 @@ export function WritingHome() {
             </div>
           ))}
         </div>
-      </div>
+      </details>
     </>
   );
 }
