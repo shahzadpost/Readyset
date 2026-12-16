@@ -9,7 +9,7 @@ beak|1|S-01|beek|The parrot cracked the seed with its _.
 claw|1|S-01|clor|The crab waved one big _ at us.
 boil|1|S-01|boyl|Wait for the water to _ before you add the pasta.
 stair|1|S-01|stare|Grandpa tripped on the bottom _.
-sooner|1|S-02|soonner|The _ we leave, the sooner we will get there.
+sooner|1|S-02|soonner|If we leave _, we will get there early.
 hopeful|1|S-02|hopefull|We are _ that the rain will stop.
 quickly|1|S-02|quickley|The cat _ climbed the tree.
 darkness|1|S-02|darknes|The torch lit up the _ of the cave.
