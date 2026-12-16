@@ -1626,3 +1626,1190 @@ Any change would affect families, teachers and communities. Before deciding, sch
 - why sport is important ~N
 - how to find childcare ~D
 = The opening question states the issue.
+
+# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+
+@link R3-P72 | C5
+@q W-01 2 | In the fable, "spare" means
++ give some away because you have enough
+- keep everything ~O
+- a spare tyre ~L
+- hide ~N
+= The grasshopper asks the ant to give him a little food.
+
+@link R3-P73 | C5
+@q T-02 2 | What is the job of the paragraph that begins "Some people might say"?
++ to answer an argument against the idea
+- to give the first reason ~D
+- to end the text ~D
+- to describe the oval ~N
+= The writer gives the objection and replies to it.
+
+@passage 52 | Grandad's Shed | Narrative | B5
+Grandad's shed was full of treasures. There were jars of screws, coils of rope, old paint tins and a radio that only played one station.
+
+Every school holidays, Theo helped Grandad fix things. This time it was an old bike with a bent wheel and a rusty chain.
+
+"It's junk," said Theo.
+
+"It's not junk," said Grandad. "It's a bike that's waiting."
+
+They straightened the wheel with a special tool. They soaked the chain in oil overnight. They pumped up the tyres and painted the frame bright green.
+
+On the last day of the holidays, Theo rode the bike down the driveway and all the way to the corner shop. The wind was in his face and the chain clicked smoothly.
+
+When he got back, Grandad was waiting at the gate. "Not junk?" he asked.
+
+Theo grinned. "Not junk."
+
+@q L-01 1 | What did the radio do?
++ It only played one station.
+- It was broken. ~O
+- It played music loudly. ~N
+- It was brand new. ~N
+= "A radio that only played one station."
+@q L-01 1 | What colour did they paint the bike?
++ bright green
+- red ~N
+- blue ~N
+- black ~N
+= "Painted the frame bright green."
+@q L-02 2 | What did they do to the chain?
++ soaked it in oil overnight
+- threw it away ~O
+- painted it ~D
+- bought a new one ~N
+= "They soaked the chain in oil overnight."
+@q W-02 2 | What does Grandad mean by "a bike that's waiting"?
++ It is waiting to be fixed and used again.
+- It is waiting at a bus stop. ~L
+- It is too slow. ~N
+- It belongs to someone else. ~N
+= He sees it as something that can be repaired.
+@q I-01 2 | How did Theo's view of the bike change?
++ He first thought it was junk but then saw its value.
+- He always loved it. ~O
+- He still thinks it is junk. ~O
+- He wanted a new bike. ~N
+= He ends by agreeing "Not junk."
+@q I-02 3 | Why was Grandad waiting at the gate?
++ He wanted to see how the bike went and remind Theo it wasn't junk.
+- He was worried Theo was lost. ~N
+- He was going to the shop. ~N
+- He wanted his bike back. ~N
+= He asks "Not junk?"
+@q I-03 3 | What is a message of the story?
++ Old things can be given new life with care.
+- Bikes are dangerous. ~N
+- Sheds should be tidy. ~N
+- Always buy new things. ~O
+= Grandad and Theo repair the old bike.
+
+@passage 53 | The Great Barrier Reef | Information report | B5
+The Great Barrier Reef lies off the coast of Queensland. It is the largest coral reef system in the world. It stretches for about 2300 kilometres and can even be seen from space.
+
+The reef is made up of almost 3000 separate reefs and hundreds of islands. It is home to an amazing variety of life, including more than 1500 kinds of fish, six kinds of sea turtle and many sharks, rays and dolphins.
+
+Coral may look like rock or plants, but it is made by tiny animals called polyps. Over thousands of years, they build up hard skeletons that form the reef.
+
+The reef faces many threats. Warmer seas can cause coral bleaching. Pollution washing off the land can harm the water. Crown-of-thorns starfish eat coral.
+
+Scientists, Traditional Owners, tourism operators and governments are working together to protect this World Heritage area for the future.
+
+@q L-01 1 | How long is the Great Barrier Reef?
++ about 2300 kilometres
+- about 300 kilometres ~N
+- about 3000 kilometres ~D
+- about 1500 kilometres ~D
+= "It stretches for about 2300 kilometres."
+@q L-01 2 | What makes coral?
++ tiny animals called polyps
+- rocks ~O
+- plants ~O
+- sea turtles ~N
+= "It is made by tiny animals called polyps."
+@q I-04 2 | Which is a threat to the reef?
++ crown-of-thorns starfish eating coral
+- tourists seeing it from space ~L
+- turtles laying eggs ~N
+- dolphins swimming there ~N
+= "Crown-of-thorns starfish eat coral."
+@q W-01 2 | In the text, "variety" means
++ many different kinds
+- a small number ~O
+- a type of fish ~N
+- a danger ~N
+= The reef has many kinds of living things.
+@q T-02 2 | What is the purpose of the fourth paragraph?
++ to describe threats to the reef
+- to describe the size of the reef ~D
+- to explain what coral is ~D
+- to list the animals ~D
+= "The reef faces many threats."
+@q T-01 3 | What is the main purpose of the text?
++ to inform readers about the Great Barrier Reef
+- to tell a story about a turtle ~P
+- to sell holidays ~P
+- to explain how to dive ~P
+= It gives facts about the reef.
+@q I-03 3 | What is the main idea of the last paragraph?
++ Many groups are working to protect the reef.
+- The reef cannot be saved. ~O
+- Only scientists care about the reef. ~O
+- The reef is getting bigger. ~N
+= It lists people working together.
+
+@passage 54 | The Snow Globe | Narrative | A5
+Every Christmas, Nana took the snow globe down from the top shelf. Inside was a tiny village with a church, a bridge and three snowy trees.
+
+"This came all the way from Austria with my mother," Nana told Amelia. "She carried it on the ship in her coat pocket so it wouldn't break."
+
+Amelia loved to shake it and watch the snow swirl.
+
+This year, Nana's hands shook too much to lift it down. Amelia climbed the ladder instead. As she reached for it, her foot slipped. The snow globe tumbled, hit the carpet, and rolled under the couch.
+
+Amelia's heart stopped. She crawled under and pulled it out. It was whole. Not even a crack.
+
+She carried it to Nana with both hands. Nana held it for a long time, watching the snow fall on the little village.
+
+"Next year," she said, "it will be yours to take down."
+
+@q L-01 2 | Where did the snow globe come from?
++ Austria
+- Australia ~N
+- Germany ~N
+- a shop in town ~N
+= "This came all the way from Austria."
+@q L-01 2 | How did Nana's mother keep it safe on the ship?
++ She carried it in her coat pocket.
+- She wrapped it in paper. ~N
+- She put it in a box. ~N
+- She left it at home. ~O
+= "She carried it on the ship in her coat pocket."
+@q I-02 3 | Why did Amelia climb the ladder?
++ Nana's hands shook too much to lift it down.
+- Nana asked her to clean the shelf. ~N
+- She wanted to break it. ~O
+- It was her turn every year. ~O
+= The text explains Nana could not reach it.
+@q W-02 3 | "Amelia's heart stopped" means
++ she was very frightened for a moment
+- she was ill ~L
+- she was tired ~N
+- she was happy ~O
+= It shows sudden fear.
+@q I-01 3 | Why did Amelia carry the globe "with both hands"?
++ She was being extra careful after nearly breaking it.
+- It was very heavy. ~N
+- Nana told her to. ~N
+- She was cold. ~N
+= She did not want to drop it again.
+@q I-02 4 | What does Nana mean by "it will be yours to take down"?
++ Amelia will take over the family tradition.
+- Amelia must take it to the shop. ~N
+- Nana is angry. ~O
+- The globe will be thrown away. ~O
+= Nana passes the job, and the globe, on to Amelia.
+@q I-03 4 | What is the story mostly about?
++ a treasured object passed through a family
+- how snow globes are made ~D
+- a trip to Austria ~D
+- a broken ladder ~N
+= The globe links four generations.
+
+@passage 55 | How to Make a Simple Compass | Procedure | A5
+A compass shows which way is north. You can make a simple one using everyday things.
+
+You will need:
+- a sewing needle
+- a magnet
+- a small piece of cork or a leaf
+- a bowl of water
+
+Steps:
+1. Stroke the needle with one end of the magnet about 30 times, always in the same direction. This turns the needle into a weak magnet.
+2. Carefully push the needle through the cork, or lay it on top of the leaf.
+3. Float the cork or leaf gently in the middle of the bowl of water.
+4. Watch as it slowly turns. When it stops, the needle will point north and south.
+5. To check which end is north, use the sun. In Australia, the sun is in the northern part of the sky at midday.
+
+Be careful with the needle, and keep the magnet away from phones and computers.
+
+@q L-01 2 | How many times should you stroke the needle?
++ about 30
+- about 3 ~N
+- about 100 ~N
+- once ~N
+= "About 30 times."
+@q L-02 2 | What do you do after pushing the needle through the cork?
++ float it in the bowl of water
+- stroke it with the magnet ~S
+- check with the sun ~S
+- remove the needle ~N
+= Step 3 follows step 2.
+@q I-02 3 | Why do you stroke the needle with a magnet?
++ to turn the needle into a weak magnet
+- to make it sharper ~N
+- to clean it ~N
+- to make it float ~D
+= Step 1 explains this.
+@q I-02 3 | Why do you float the needle on water?
++ so it can turn freely
+- so it will rust ~N
+- to keep it cool ~N
+- so it sinks ~O
+= Floating lets the needle turn to point north.
+@q W-01 3 | In the text, "gently" means
++ carefully and softly
+- quickly ~O
+- loudly ~N
+- roughly ~O
+= Float it gently so it does not sink.
+@q I-04 4 | How can you tell which end points north?
++ by using the sun at midday
+- by looking at the cork ~N
+- by asking a friend ~N
+- by the colour of the needle ~N
+= In Australia the midday sun is in the northern sky.
+@q T-02 3 | Why is the warning about phones and computers placed at the end?
++ to give safety advice after the steps
+- because it is the first step ~O
+- to tell a story ~P
+- to list what you need ~D
+= Safety notes often come last.
+
+@passage 56 | The Storm Drain | Narrative | E5
+After three days of rain, the creek behind Finn's house had turned brown and fast. It roared through the storm drain under the road.
+
+"Stay away from the creek," Mum said. "It's dangerous."
+
+Finn meant to. But on the way home from school, his little sister Bella's hat blew off and landed on the edge of the bank. Before he could stop her, Bella ran after it.
+
+"Bella, stop!"
+
+She reached for the hat. The bank crumbled under her feet.
+
+Finn didn't think. He grabbed the back of her jumper with both hands and pulled. They both fell backwards onto the wet grass. The hat floated away, spinning, and disappeared into the drain.
+
+Bella started crying about the hat. Finn was shaking so badly that he could not speak.
+
+That night, when Mum heard what happened, she hugged them both for a long time. Then she said, very quietly, "Hats can be replaced."
+
+@q L-01 2 | How long had it been raining?
++ three days
+- three hours ~N
+- a week ~N
+- all night ~N
+= "After three days of rain."
+@q I-02 3 | Why did Bella run towards the creek?
++ to get her hat
+- to go swimming ~N
+- to find Finn ~N
+- because she was lost ~N
+= Her hat blew off and landed on the bank.
+@q W-01 3 | In the story, "crumbled" means
++ broke into small pieces and fell away
+- grew bigger ~O
+- stayed strong ~O
+- became muddy ~G
+= The bank broke apart under her feet.
+@q I-01 3 | Why was Finn shaking?
++ He was frightened by how close Bella came to danger.
+- He was cold from the rain. ~G
+- He was angry with Bella. ~O
+- He was laughing. ~O
+= He had just saved her from falling in.
+@q I-01 4 | Why did Bella cry about the hat, not the danger?
++ She was young and did not understand how dangerous it was.
+- She was hurt. ~N
+- Finn was mean to her. ~N
+- She hated the creek. ~N
+= Young children may not realise the danger.
+@q I-02 4 | What does Mum mean by "Hats can be replaced"?
++ Losing the hat doesn't matter; her children are what matter.
+- She will buy a new hat tomorrow. ~L
+- Bella should stop crying. ~G
+- The hat will come back. ~O
+= She is grateful they are safe.
+@q I-03 4 | What is the main message of the story?
++ Floodwater is dangerous, and safety matters more than belongings.
+- Always wear a hat. ~D
+- Creeks are fun to play in. ~O
+- Little sisters are annoying. ~N
+= The story shows the danger and Mum's priorities.
+
+@passage 57 | Lunchtime Clubs | Notice | E5
+Hillside Primary School
+LUNCHTIME CLUBS: TERM 2
+
+Looking for something to do at lunchtime? Join a club! All clubs are free and open to Years 3 to 6.
+
+Monday: Chess Club (Library, with Mr Grant)
+Beginners welcome. Learn the moves, then challenge your friends.
+
+Tuesday: Choir (Music Room, with Ms Akbari)
+No experience needed. We are preparing for the end-of-year concert.
+
+Wednesday: Coding Club (Computer Lab, with Mrs Dunn)
+Build your own games. Limited to 20 places, so sign up early!
+
+Thursday: Garden Club (Veggie patch, with Mr Lu)
+Wear a hat. In wet weather, we meet in Room 4.
+
+Friday: Free play
+
+To join, write your name on the list outside the office by Friday 18 April.
+
+@q L-01 2 | Which club meets on Wednesday?
++ Coding Club
+- Chess Club ~D
+- Choir ~D
+- Garden Club ~D
+= "Wednesday: Coding Club."
+@q L-01 3 | Where does Garden Club meet in wet weather?
++ Room 4
+- the veggie patch ~D
+- the library ~D
+- the music room ~D
+= "In wet weather, we meet in Room 4."
+@q I-02 3 | Why should students sign up early for Coding Club?
++ It only has 20 places.
+- It starts first. ~N
+- It costs money. ~O
+- Mrs Dunn is leaving. ~N
+= "Limited to 20 places."
+@q I-04 3 | Which club is preparing for a concert?
++ Choir
+- Chess Club ~D
+- Coding Club ~D
+- Garden Club ~D
+= "We are preparing for the end-of-year concert."
+@q T-01 3 | What is the purpose of this notice?
++ to tell students about lunchtime clubs and how to join
+- to tell a story about a school ~P
+- to persuade students to stop playing ~P
+- to explain how to play chess ~P
+= It lists clubs and joining details.
+@q T-02 4 | Why is the information organised by days of the week?
++ to make it easy to find which club is on each day
+- because the clubs are listed by size ~N
+- to tell a story in order ~P
+- because Friday is the most important ~N
+= Days help readers plan their week.
+@q I-01 4 | Who would most enjoy Monday's club?
++ a student who likes strategy games
+- a student who loves singing ~D
+- a student who likes digging ~D
+- a student who wants to build games ~D
+= Chess is a strategy game.
+
+@passage 58 | The Fox and the Crow | Fable | D5
+A crow found a piece of cheese and flew up to a high branch to eat it.
+
+A fox, passing below, smelled the cheese and wanted it badly. He sat down beneath the tree and looked up with admiring eyes.
+
+"Good morning, Crow," he called. "How beautiful you look today! Your feathers are so glossy, your eyes so bright. Surely a bird so lovely must have a beautiful voice too. If only I could hear you sing, I would know you are the queen of all birds."
+
+The crow was flattered. She lifted her head, opened her beak, and let out a loud "Caw!"
+
+The cheese fell. The fox snapped it up before it hit the ground.
+
+"Thank you," said the fox, licking his lips. "Your voice is fine. It is your judgement that needs work. Never trust someone who flatters you."
+
+@q L-01 3 | Where did the crow go to eat the cheese?
++ a high branch
+- the ground ~N
+- her nest ~N
+- the fox's den ~N
+= "Flew up to a high branch."
+@q I-02 3 | Why did the fox praise the crow?
++ He wanted her to drop the cheese.
+- He thought she really was the queen. ~O
+- He wanted to be her friend. ~O
+- He liked her singing. ~O
+= The fox wanted the cheese.
+@q W-01 4 | In the fable, "flattered" means
++ pleased by praise that may not be honest
+- angry ~O
+- confused ~N
+- hungry ~N
+= The crow liked the fox's compliments.
+@q I-01 4 | Why did the crow open her beak?
++ She wanted to show off her voice.
+- She was hungry. ~N
+- She wanted to talk to the fox. ~N
+- She dropped the cheese on purpose. ~O
+= The fox tricked her into singing.
+@q W-02 4 | What does the fox mean by "It is your judgement that needs work"?
++ She made a foolish decision by believing him.
+- She cannot see well. ~L
+- She sings badly. ~O
+- She should practise singing. ~O
+= Her mistake was trusting his flattery.
+@q T-03 5 | Why does the writer have the fox say "Thank you" at the end?
++ to show his cunning and make his trick clear
+- to show he is polite and kind ~O
+- because he is grateful for the song ~O
+- to start a new fable ~N
+= It adds an ironic, sly tone.
+@q I-03 5 | What lesson does the fable teach?
++ Be careful of people who praise you to get something.
+- Foxes like cheese. ~D
+- Crows should not sing. ~G
+- Always share your food. ~N
+= "Never trust someone who flatters you."
+
+@passage 59 | Should Children Wear School Uniforms? | Discussion | D5
+Most Australian schools ask students to wear a uniform. But not everyone agrees that uniforms are a good idea.
+
+People who support uniforms say they make getting ready in the morning easier, because there is no need to choose what to wear. They believe uniforms help students feel part of their school community and make it easy to spot students on excursions. Some also say uniforms reduce teasing about clothes, because everyone looks the same.
+
+People who are against uniforms say they can be expensive, especially for families with several children. They argue that uniforms can be uncomfortable, for example, heavy jumpers on warm days or skirts that make it hard to play. Others believe children should be able to show their personality through their clothes.
+
+Some schools have found a middle ground. They have simple uniforms, such as a school polo shirt with any plain shorts or pants, or allow "free dress" days once a term.
+
+Whatever the rules, most people agree that school clothes should be comfortable, practical and affordable.
+
+@q L-01 3 | According to supporters, how do uniforms help on excursions?
++ They make students easy to spot.
+- They keep students warm. ~N
+- They are cheaper. ~O
+- They are more comfortable. ~O
+= "Make it easy to spot students on excursions."
+@q I-04 3 | Which is an argument AGAINST uniforms?
++ They can be expensive.
+- They reduce teasing. ~O
+- They make mornings easier. ~O
+- They build school community. ~O
+= Those against say they can be expensive.
+@q W-01 4 | In the text, "affordable" means
++ not too expensive
+- very fashionable ~N
+- comfortable ~D
+- free ~O
+= Families can afford to buy it.
+@q I-02 4 | Why might uniforms reduce teasing?
++ Everyone looks the same, so clothes are not compared.
+- Teachers watch students more. ~N
+- Uniforms are bright colours. ~N
+- Students wear name tags. ~N
+= The text gives this reason.
+@q T-02 4 | What is the purpose of the fourth paragraph?
++ to describe compromises some schools use
+- to argue for strict uniforms ~O
+- to argue against all uniforms ~O
+- to introduce the topic ~D
+= It describes "a middle ground".
+@q T-03 5 | What is the writer's own view?
++ The writer stays balanced and focuses on what most people agree on.
+- The writer strongly supports uniforms. ~O
+- The writer strongly opposes uniforms. ~O
+- The writer thinks clothes do not matter. ~O
+= The conclusion finds common ground.
+@q I-03 5 | What is the main issue in this text?
++ whether school uniforms are a good idea
+- how to buy school shoes ~D
+- what to wear on excursions ~D
+- why free dress days are fun ~D
+= The text discusses both sides.
+
+@passage 60 | The Last Dodo | Narrative | F5
+On the island of Mauritius, in the year 1681, a sailor named Pieter wrote in his journal: "Today we saw a great clumsy bird near the shore, the kind the old sailors spoke of. It did not run from us. It only stared, as if it had never learned to be afraid."
+
+The bird was a dodo. For thousands of years, dodos had lived on Mauritius with no natural enemies. They nested on the ground and waddled through the forest, too heavy to fly. They had no reason to fear anything.
+
+Then the ships came. Sailors hunted the birds for food. Worse, they brought rats, pigs and monkeys, which raided the dodos' nests and ate their eggs.
+
+Pieter's journal does not say what happened to the bird he saw. But historians believe it may have been one of the last. Within a few decades of that entry, the dodo was gone forever.
+
+"It only stared," Pieter had written. Perhaps that was the saddest part. The dodo never had a chance to learn what fear was for.
+
+Note: Pieter is an imagined sailor. The facts about the dodo are real.
+
+@q L-01 4 | Where did dodos live?
++ on the island of Mauritius
+- in Australia ~N
+- in the Netherlands ~N
+- on a ship ~N
+= "On the island of Mauritius."
+@q I-02 4 | Why didn't the dodo run from the sailors?
++ It had never learned to be afraid, because it had no natural enemies.
+- It was too sick. ~N
+- It wanted food from them. ~N
+- It was trapped. ~N
+= Dodos had lived with no enemies.
+@q I-04 4 | What was even worse for dodos than being hunted?
++ the rats, pigs and monkeys that ate their eggs
+- the sailors' journals ~N
+- the cold weather ~N
+- the lack of trees ~N
+= The text says "Worse, they brought rats, pigs and monkeys".
+@q I-01 5 | Why does the writer think "It only stared" is the saddest part?
++ The dodo's lack of fear made it helpless against new dangers.
+- The dodo was lonely. ~G
+- The dodo was bored. ~N
+- The sailors were cruel to stare at it. ~O
+= Without fear, it could not protect itself.
+@q T-03 5 | Why does the writer include the note at the end?
++ to make clear which parts are imagined and which are true
+- to give the source of the journal ~O
+- to show the story is all made up ~O
+- to tell readers about another sailor ~N
+= It separates fiction from fact.
+@q T-01 5 | Why does the writer use a sailor's journal entry?
++ to make the history feel personal and real
+- because the dodo wrote the journal ~L
+- to list the dates dodos lived ~N
+- to persuade readers to become sailors ~N
+= A first-hand voice brings the history to life.
+@q I-03 5 | Which statement best describes the theme?
++ Human arrival can quickly destroy species that cannot adapt.
+- Dodos were clumsy and deserved to vanish. ~O
+- Sailors kept good journals. ~D
+- Islands are always safe. ~O
+= The story shows how quickly the dodo disappeared.
+
+@passage 61 | Why Dogs Should Be Allowed on Public Transport | Persuasive | F5
+In many Australian cities, pet dogs are not allowed on buses or trains unless they are assistance animals. I believe this should change. Well-behaved, leashed dogs should be allowed on public transport.
+
+Firstly, it would help people without cars. Many dog owners cannot drive or do not own a car. Taking their pet to the vet, to a dog park or to visit family can be very difficult. Allowing dogs on trains would make life fairer for these owners.
+
+Secondly, it works overseas. In cities such as London and Paris, dogs travel on buses and trains every day without problems. If it works there, it can work here.
+
+Thirdly, it could reduce traffic. If people could take their dogs on public transport, fewer would need to drive.
+
+Some people worry about allergies, fear of dogs or mess. These are fair concerns. But rules could solve them: dogs could travel only outside peak hours, in certain carriages, on short leads or in carriers.
+
+It is time to make public transport work for everyone, including our four-legged family members.
+
+@q I-04 4 | Which cities does the writer give as examples?
++ London and Paris
+- Sydney and Melbourne ~N
+- New York and Tokyo ~N
+- Perth and Adelaide ~N
+= "In cities such as London and Paris."
+@q I-02 4 | Why would allowing dogs help people without cars?
++ They could travel with their dogs to places like the vet.
+- They could sell their dogs. ~N
+- They could buy cars. ~O
+- They would walk more. ~N
+= Without cars, travelling with a dog is hard.
+@q W-02 5 | What does "four-legged family members" mean?
++ pet dogs
+- tables ~L
+- children ~N
+- horses ~G
+= The writer calls dogs part of the family.
+@q T-03 5 | How does the writer respond to concerns about allergies and mess?
++ by agreeing they are fair and suggesting rules to solve them
+- by saying they are silly ~O
+- by ignoring them ~O
+- by agreeing dogs should be banned ~O
+= Rules like off-peak travel and carriers.
+@q T-02 5 | Why does the writer use "Firstly", "Secondly" and "Thirdly"?
++ to clearly introduce each reason
+- to show the order of train stops ~L
+- to count dogs ~L
+- to tell a story ~P
+= They signal each new argument.
+@q T-03 4 | Why does the writer say "If it works there, it can work here"?
++ to argue that overseas success shows it is possible in Australia
+- to say Australia is the same as London ~O
+- to say dogs prefer Paris ~N
+- to end the text ~N
+= It uses examples as evidence.
+@q T-01 5 | What is the writer's main purpose?
++ to persuade readers that dogs should be allowed on public transport
+- to explain how trains work ~P
+- to give facts about dog breeds ~P
+- to tell a story about a dog ~P
+= The writer argues one side.
+
+# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+
+@link R3-P84 | C6
+@q T-02 2 | Why is the last line, "Gentleness can achieve what force cannot.", on its own?
++ It is the moral of the fable.
+- It is the title. ~D
+- It is what the Wind says. ~N
+- It starts the next part. ~N
+= Fables often finish with the lesson set apart.
+
+@link R3-P85 | C6
+@q W-01 2 | In the text, "practical" means
++ useful and sensible
+- very expensive ~N
+- old-fashioned ~N
+- difficult ~O
+= A practical idea is one that works well.
+
+@passage 62 | The Broken Window | Narrative | B6
+The cricket ball flew off Sam's bat, over the fence and straight through Mrs Kelly's kitchen window. CRASH.
+
+Sam and his friend Arjun froze. Then Arjun said, "Run!"
+
+Sam wanted to run. Mrs Kelly was old and grumpy, and everyone said she yelled at kids who walked on her lawn. But it was his ball and his hit.
+
+"No," said Sam. "I'm going to tell her."
+
+He knocked on her door. His knees felt like jelly. Mrs Kelly opened it, holding the cricket ball.
+
+"I'm really sorry," Sam said quickly. "I'll pay for the window from my pocket money."
+
+Mrs Kelly looked at him for a long time. Then she said, "Do you know how many balls have come over that fence in thirty years? Hundreds. Do you know how many children have knocked on my door? One." She handed him the ball. "My grandson fixes windows. You can help him on Saturday."
+
+Sam helped all Saturday morning. Mrs Kelly made them scones.
+
+@q L-01 1 | Whose window did the ball break?
++ Mrs Kelly's
+- Sam's ~N
+- Arjun's ~N
+- the school's ~N
+= "Through Mrs Kelly's kitchen window."
+@q L-01 1 | What did Arjun want to do?
++ run
+- tell Mrs Kelly ~D
+- fix the window ~N
+- keep playing ~N
+= "Arjun said, 'Run!'"
+@q W-02 2 | "His knees felt like jelly" means Sam
++ felt very nervous and shaky
+- had hurt his knees ~L
+- was hungry ~L
+- was tired from cricket ~N
+= Jelly wobbles, like legs do when you are scared.
+@q I-02 2 | Why did Sam decide to tell Mrs Kelly?
++ It was his ball and his hit, so it was his responsibility.
+- He wanted scones. ~N
+- He wanted to meet her grandson. ~N
+- Arjun told him to. ~O
+= "It was his ball and his hit."
+@q I-02 2 | What surprised Mrs Kelly?
++ Sam was the only child who had ever knocked to own up.
+- Sam could hit the ball so far. ~N
+- Her window was broken. ~O
+- Sam had pocket money. ~N
+= "How many children have knocked on my door? One."
+@q I-01 3 | How was Mrs Kelly different from what the children expected?
++ She was kind and fair, not grumpy.
+- She yelled at Sam. ~O
+- She called the police. ~N
+- She kept the ball. ~O
+= She gave the ball back and made scones.
+@q I-03 3 | What is the main message of the story?
++ Owning up to mistakes is the right thing to do.
+- Never play cricket near houses. ~G
+- Old people are always grumpy. ~O
+- Running away is smart. ~O
+= Sam's honesty turned out well.
+
+@passage 63 | Antarctica | Information report | B6
+Antarctica is the continent at the bottom of the world. It is the coldest, windiest and driest place on Earth.
+
+Almost all of Antarctica is covered by a thick sheet of ice. In some places the ice is more than four kilometres deep. About 70 per cent of the world's fresh water is frozen in this ice.
+
+No people live in Antarctica permanently. Instead, scientists from many countries stay at research stations for months at a time. Australia has three stations: Casey, Davis and Mawson.
+
+Antarctica is home to penguins, seals and whales, which find food in the cold, rich seas around it. Very few land animals can survive there.
+
+In 1959, twelve countries signed the Antarctic Treaty. It says Antarctica should be used only for peaceful purposes and science. Today more than 50 countries have signed it.
+
+@q L-01 1 | Which is true about Antarctica?
++ It is the coldest place on Earth.
+- It is the hottest place on Earth. ~O
+- It has many cities. ~N
+- It has no ice. ~O
+= "The coldest, windiest and driest place on Earth."
+@q L-01 2 | How much of the world's fresh water is in Antarctica's ice?
++ about 70 per cent
+- about 7 per cent ~N
+- about 40 per cent ~N
+- all of it ~O
+= "About 70 per cent."
+@q L-01 2 | What are the names of Australia's stations?
++ Casey, Davis and Mawson
+- Sydney, Perth and Hobart ~N
+- Casey, Hobart and Mawson ~N
+- Davis only ~O
+= The third paragraph names them.
+@q I-02 2 | Why do penguins, seals and whales live around Antarctica?
++ They find food in the cold, rich seas.
+- They like the land. ~O
+- Scientists feed them. ~N
+- There are no other animals. ~N
+= The fourth paragraph explains this.
+@q W-01 2 | In the text, "permanently" means
++ for always, not just for a while
+- for a short time ~O
+- in winter only ~N
+- in tents ~N
+= Scientists stay only for months, not permanently.
+@q I-04 3 | What does the Antarctic Treaty say?
++ Antarctica should be used only for peace and science.
+- Antarctica belongs to Australia. ~O
+- People can build cities there. ~N
+- Whales cannot live there. ~N
+= The last paragraph explains this.
+@q T-01 3 | What kind of text is this?
++ an information report
+- a narrative ~P
+- a persuasive text ~P
+- a procedure ~P
+= It gives facts about Antarctica.
+
+@passage 64 | The Robot Who Wanted a Name | Narrative | A6
+Unit 7 swept the floors of the space station every night. It swept, polished and emptied the bins. It never complained. It had no name, just a number.
+
+One night, the youngest crew member, a girl named Ada, couldn't sleep. She found Unit 7 polishing the window that looked out over the stars.
+
+"Do you like the stars?" she asked.
+
+Unit 7 stopped. No one had ever asked it a question before. "I do not know," it said. "I have never been asked to like things."
+
+Ada sat down beside it. She told it the names of the stars she knew. Sirius. Vega. Betelgeuse. Unit 7 stored every name.
+
+"You should have a name too," said Ada. "How about Polly? Because you polish."
+
+Unit 7 thought for 0.4 seconds, which, for a robot, is a long time. "Polly," it said. "I would like that."
+
+From then on, every night, Polly polished the window a little slower than it needed to.
+
+@q L-01 2 | What was Unit 7's job?
++ cleaning the space station
+- flying the space station ~N
+- studying the stars ~O
+- looking after Ada ~N
+= "Swept, polished and emptied the bins."
+@q L-01 2 | Why was Ada awake at night?
++ She couldn't sleep.
+- She was on duty. ~N
+- She was cleaning. ~N
+- She was looking for Unit 7. ~N
+= "Ada couldn't sleep."
+@q I-02 3 | Why did Unit 7 stop when Ada asked a question?
++ No one had ever asked it a question before.
+- It had broken down. ~N
+- It did not hear her. ~O
+- It finished its work. ~N
+= The text says this directly.
+@q I-02 3 | Why did Ada suggest the name Polly?
++ because the robot polishes
+- because it was her own name ~N
+- because it was a star's name ~D
+- because it sounded like Unit 7 ~N
+= "Because you polish."
+@q W-02 4 | Why does the writer say 0.4 seconds is "a long time" for a robot?
++ Robots usually think very fast, so this shows it was thinking carefully.
+- Robots are slow. ~O
+- The robot was broken. ~N
+- Ada was counting. ~N
+= For a fast-thinking robot, a pause shows thought.
+@q I-01 4 | Why does Polly polish the window "a little slower than it needed to"?
++ It enjoys looking at the stars now.
+- It is getting old. ~N
+- The window is very dirty. ~N
+- Ada told it to. ~N
+= It now has something it likes.
+@q I-03 4 | What is the story mostly about?
++ how kindness helps someone feel noticed and valued
+- how to clean a space station ~D
+- the names of the stars ~D
+- a robot that breaks ~N
+= Ada's attention changes Polly.
+
+@passage 65 | Bushfire Ready | Information report | A6
+Australia is one of the most bushfire-prone countries in the world. Hot, dry and windy weather, combined with dry plants, can cause fires to spread very quickly.
+
+Families who live in or near the bush should have a Bushfire Survival Plan. This plan explains what each person will do if a fire starts. Many fire services advise that leaving early, before a fire is near, is the safest choice.
+
+Homes can be made safer too. Clearing gutters of dry leaves, keeping grass short and moving firewood away from the house all help. Embers, which are burning bits of leaves and bark carried by the wind, cause many houses to catch fire.
+
+During the fire season, it is important to check the Fire Danger Rating each day. There are four levels: Moderate, High, Extreme and Catastrophic. On Catastrophic days, people in bushfire areas are told to leave.
+
+Fire services also use apps and websites to share warnings, so families can stay informed.
+
+@q L-01 2 | How many levels are in the Fire Danger Rating?
++ four
+- two ~N
+- three ~N
+- ten ~N
+= "There are four levels."
+@q W-01 2 | In the text, "embers" are
++ burning bits of leaves and bark carried by the wind
+- firefighters ~N
+- water bombers ~N
+- types of trees ~N
+= The text defines them.
+@q I-02 3 | Why should gutters be cleared of dry leaves?
++ Dry leaves could catch fire from embers.
+- They block the rain. ~G
+- They look messy. ~N
+- Birds nest in them. ~N
+= Embers landing in dry leaves can start fires.
+@q I-04 3 | What is the safest choice, according to many fire services?
++ leaving early, before a fire is near
+- staying to fight the fire ~O
+- waiting for the fire to arrive ~O
+- hiding in the house ~O
+= "Leaving early ... is the safest choice."
+@q I-02 3 | What should people in bushfire areas do on Catastrophic days?
++ leave
+- go to the beach ~N
+- clean their gutters ~D
+- light a campfire ~O
+= "People in bushfire areas are told to leave."
+@q T-01 3 | What is the purpose of this text?
++ to inform families how to prepare for bushfires
+- to tell a story about a fire ~P
+- to sell fire alarms ~P
+- to explain how trees grow ~P
+= It gives safety information.
+@q T-02 4 | Why does the writer explain what "embers" are?
++ so readers understand an important cause of house fires
+- to make the text longer ~N
+- because embers are trees ~L
+- to describe firefighters ~N
+= Understanding embers helps readers protect homes.
+
+@passage 66 | The Lighthouse Cat | Narrative | E6
+Nobody knew where the cat had come from. One stormy night it simply appeared at the lighthouse door, thin and wet, and Mr Harding let it in.
+
+He called it Captain. Captain slept by the stove, ate fish scraps, and climbed the 112 steps to the lamp room every evening with Mr Harding, as if checking the light was its job too.
+
+One winter night, the fog was so thick that Mr Harding could not see the sea. He was about to go to bed when Captain began to yowl. The cat paced by the window, ears flat, tail twitching.
+
+Mr Harding looked out. Nothing. But Captain would not stop. So he went to the gallery outside and listened. Faintly, through the fog, he heard a ship's bell, too close to the rocks.
+
+He rang the foghorn, long and loud, again and again. Slowly, the bell moved away from the rocks and out to safer water.
+
+The next morning a fishing boat came into the harbour. The captain of the boat, a woman with a red beanie, climbed the 112 steps to say thank you.
+
+Mr Harding pointed to the cat asleep by the stove. "Thank him," he said. "He's the real Captain here."
+
+@q L-01 2 | How many steps led to the lamp room?
++ 112
+- 12 ~N
+- 211 ~N
+- 100 ~N
+= "Climbed the 112 steps."
+@q I-02 3 | Why did Mr Harding go out to the gallery?
++ Captain would not stop yowling.
+- He wanted fresh air. ~N
+- He heard a foghorn. ~O
+- He saw a ship. ~O
+= Captain's behaviour made him check.
+@q W-01 3 | In the story, "yowl" means
++ make a loud, wailing cry
+- purr softly ~O
+- sleep ~N
+- eat ~N
+= A yowl is a loud cat cry.
+@q I-01 3 | What did Captain's flat ears and twitching tail show?
++ He was alert and upset.
+- He was sleepy. ~O
+- He was hungry. ~N
+- He was happy. ~O
+= These are signs of a worried cat.
+@q I-02 4 | Why did Mr Harding ring the foghorn?
++ to warn the ship it was too close to the rocks
+- to wake up the town ~N
+- to call the cat ~N
+- because it was morning ~N
+= He heard a bell too close to the rocks.
+@q W-02 4 | Why does Mr Harding call the cat "the real Captain"?
++ The cat's warning saved the boat, like a captain looking after a ship.
+- The cat is in charge of the lighthouse. ~L
+- The woman's name was Captain. ~N
+- The cat can drive a boat. ~L
+= It is a play on the cat's name.
+@q I-03 4 | What is the main idea of the story?
++ A stray cat helps save a boat in the fog.
+- Lighthouses need many steps. ~D
+- Fog is always dangerous. ~G
+- Cats should not live in lighthouses. ~O
+= The cat's warning leads to the rescue.
+
+@passage 67 | Keep Our Beaches Clean | Persuasive letter | E6
+Dear Councillors,
+
+I am writing because I am worried about the rubbish on Shelly Beach.
+
+Every weekend my family walks along the beach, and every weekend we see plastic bottles, chip packets, fishing line and cigarette butts in the sand. Last Sunday we filled two whole bags in only twenty minutes.
+
+This rubbish is not just ugly. It is dangerous. Seabirds and turtles can swallow plastic, thinking it is food. Fishing line can wrap around birds' legs and wings. Broken glass can cut people's feet.
+
+I have three suggestions. First, please put more bins near the car park, with lids so seagulls cannot pull out the rubbish. Second, please put up signs reminding people to take their rubbish home. Third, the council could run a monthly beach clean-up day for families.
+
+I know these ideas will cost some money. But a clean beach brings more visitors, and it protects the animals that live there.
+
+Please help us look after Shelly Beach.
+
+Yours sincerely,
+Mei Tanaka, Year 5
+
+@q L-01 2 | How many bags did Mei's family fill?
++ two
+- one ~N
+- twenty ~D
+- five ~N
+= "We filled two whole bags."
+@q I-04 3 | Why is rubbish dangerous for seabirds and turtles?
++ They can swallow plastic thinking it is food.
+- They are scared of bins. ~N
+- They like the rubbish. ~N
+- It makes them too warm. ~N
+= The third paragraph explains this.
+@q I-02 3 | Why does Mei want bins with lids?
++ so seagulls cannot pull out the rubbish
+- so they look nicer ~N
+- so they do not smell ~G
+- so they are harder to use ~O
+= The text explains this.
+@q T-02 3 | How does Mei organise her suggestions?
++ She numbers them with First, Second and Third.
+- She puts them in a story. ~P
+- She lists them in a table. ~N
+- She leaves them to the end without order. ~O
+= This makes them clear.
+@q T-03 4 | Why does Mei admit "these ideas will cost some money"?
++ to show she has thought about the council's concerns before answering them
+- to ask for money ~O
+- to say the ideas are bad ~O
+- to end the letter ~N
+= She then explains the benefits.
+@q T-01 4 | What is Mei's main purpose?
++ to persuade the council to help keep the beach clean
+- to describe a holiday ~P
+- to explain how turtles swim ~P
+- to complain about her family ~N
+= She gives reasons and suggestions.
+@q I-01 4 | Why might Mei include that her family filled bags in twenty minutes?
++ to show how much rubbish there is
+- to show her family is fast ~G
+- to show bags are cheap ~N
+- to show they were bored ~N
+= It is evidence of the problem.
+
+@passage 68 | Mapping the Stars | Explanation | D6
+Long before phones and GPS, people used the stars to find their way.
+
+The stars appear to move across the sky each night because the Earth is spinning. But they stay in the same patterns, called constellations. Because these patterns are always in the same place relative to each other, people learned to use them like a map.
+
+In the Southern Hemisphere, many travellers used the Southern Cross. It is a group of five bright stars shaped like a kite. By imagining a line through the long part of the cross and extending it, travellers could find the direction of south.
+
+Aboriginal and Torres Strait Islander peoples have used the stars for tens of thousands of years, not only for finding the way but also to know when seasons were changing. For example, in some parts of Australia, the appearance of certain stars signals that it is time to collect particular foods, such as emu eggs.
+
+Sailors from the Pacific Islands also navigated vast oceans by reading the stars, along with waves, winds and birds.
+
+Today, most people rely on technology. But the stars are still there, and knowing them can help you find your way.
+
+@q L-01 3 | How many stars make up the Southern Cross?
++ five bright stars
+- four stars ~N
+- one star ~N
+- hundreds of stars ~N
+= "A group of five bright stars."
+@q W-01 3 | In the text, "constellations" are
++ patterns of stars
+- planets ~N
+- maps on paper ~L
+- sailors ~N
+= Stars "stay in the same patterns, called constellations".
+@q I-02 4 | Why do stars appear to move each night?
++ The Earth is spinning.
+- The stars are flying. ~O
+- Clouds push them. ~N
+- The moon moves them. ~N
+= The second paragraph explains this.
+@q I-04 4 | How have Aboriginal and Torres Strait Islander peoples used the stars?
++ to find their way and to know when seasons change
+- only to tell stories ~O
+- to build boats ~N
+- to measure the sea ~N
+= The fourth paragraph explains both uses.
+@q T-02 4 | Why does the writer mention emu eggs?
++ as an example of how stars signal seasonal food
+- because emus live in the sky ~L
+- to explain the Southern Cross ~D
+- to talk about cooking ~N
+= It gives a specific example.
+@q I-04 5 | Besides stars, what did Pacific Island sailors use to navigate?
++ waves, winds and birds
+- GPS and phones ~O
+- maps and compasses ~N
+- the Southern Cross only ~O
+= The fifth paragraph lists them.
+@q I-03 5 | What is the main idea of the text?
++ People have long used the stars to navigate and understand seasons.
+- Stars are only useful to scientists. ~O
+- GPS is better than stars. ~O
+- The Southern Cross moves around. ~N
+= The text describes many uses of the stars.
+
+@passage 69 | The Secret of the Old Oak | Narrative | D6
+Behind Rhys's school stood an old oak tree, so wide that three children holding hands could not reach around it. Everyone said it was the oldest tree in town.
+
+When the council announced it would be cut down to widen the road, the town argued for weeks. Some said the road was needed. Others said the tree was history. Nothing changed.
+
+Rhys did something different. He went to the library and asked Mrs Okoye, the librarian, about the tree. She brought out a box of old photographs. In one, from 1910, a group of soldiers stood beneath the oak, young men about to leave for war. On the back was written: "Planted by the town's first teacher, 1868."
+
+Rhys copied the photo and the words. He took them to the next council meeting, where he stood up, his voice shaking, and read the words aloud.
+
+The room went quiet.
+
+A week later, the council announced that the road would curve gently around the oak. A small sign was placed beneath it, with the photograph and the words: "Planted by the town's first teacher, 1868. Saved by one of its students, 2026."
+
+@q L-01 3 | Why did the council want to cut the tree down?
++ to widen the road
+- because it was sick ~N
+- to build a school ~N
+- because it was too old ~O
+= "To widen the road."
+@q L-02 3 | What did Rhys do after finding the photograph?
++ took a copy to the council meeting and read the words
+- planted a new tree ~N
+- wrote to the newspaper ~N
+- climbed the tree ~N
+= He read it aloud at the meeting.
+@q I-01 4 | Why did "the room go quiet"?
++ People were moved by the tree's history.
+- Rhys spoke too softly. ~O
+- The meeting was over. ~N
+- They were bored. ~O
+= The history touched the audience.
+@q I-02 4 | Why was the photograph from 1910 important?
++ It showed the tree's link to the town's past.
+- It showed the road. ~N
+- It showed Rhys's family. ~N
+- It proved the tree was dangerous. ~O
+= Soldiers and the first teacher connect it to history.
+@q W-02 4 | Why does the writer say the road would "curve gently around the oak"?
++ to show the council found a way to keep the tree and still build the road
+- to show the road would be dangerous ~O
+- to describe the tree's branches ~L
+- to show the road was cancelled ~O
+= The road changes shape to save the tree.
+@q T-03 5 | Why does the new sign say "Saved by one of its students"?
++ It links Rhys to the town's first teacher who planted the tree.
+- Rhys planted the tree. ~O
+- All students saved the tree. ~O
+- It is a mistake on the sign. ~N
+= The teacher planted it; a student saved it.
+@q I-03 5 | What is a theme of the story?
++ One person's research and courage can change a decision.
+- Old trees should always be cut down. ~O
+- Libraries are boring. ~O
+- Roads are more important than history. ~O
+= Rhys's effort saved the tree.
+
+@passage 70 | The Girl Who Talked to Whales | Narrative | F6
+Every winter, the humpback whales passed close to the headland on their way north. And every winter, Mila sat on the rocks and sang to them.
+
+She did not sing words. She sang long, low notes, rising and falling, the way she had heard whales sing on her grandfather's old recordings. Her grandfather had been a fisherman who, later in life, became a whale watcher instead. "They taught me to listen," he used to say.
+
+The town thought Mila was odd. Kids at school called her Fish Girl. She did not mind much. She had the whales.
+
+The winter after her grandfather died, Mila went to the rocks as usual. But she could not sing. Her throat felt tight, as if the notes were stuck.
+
+She sat for a long time, watching the grey water.
+
+Then, close to the rocks, a whale surfaced. It blew a cloud of mist and rolled onto its side, one long white fin lifting from the water like a hand. It stayed there, unusually close, for a long moment.
+
+Mila didn't know if whales understood grief. She didn't know if it meant anything at all. But she found, as the whale slid back under, that she could sing again.
+
+@q I-02 4 | How did Mila learn to sing like whales?
++ by listening to her grandfather's old recordings
+- from a music teacher ~N
+- from the kids at school ~N
+- from the fishermen ~N
+= She sang "the way she had heard whales sing on her grandfather's old recordings".
+@q I-01 4 | What does her grandfather's saying "They taught me to listen" suggest?
++ The whales changed how he saw the world.
+- He was deaf. ~L
+- He was a music teacher. ~N
+- Whales can talk. ~L
+= He went from fisherman to whale watcher.
+@q I-01 5 | Why couldn't Mila sing that winter?
++ She was grieving for her grandfather.
+- She had a cold. ~L
+- The whales did not come. ~O
+- The kids teased her. ~D
+= "The winter after her grandfather died."
+@q W-02 5 | The whale's fin lifted "like a hand". What does this suggest?
++ The whale seemed to be greeting or comforting Mila.
+- The whale was waving goodbye forever. ~O
+- The whale was hurt. ~N
+- The fin was small. ~N
+= The simile makes the whale seem human.
+@q T-03 5 | Why does the writer say Mila "didn't know if it meant anything at all"?
++ to leave the meaning open, while showing the moment still helped her
+- to show Mila does not care ~O
+- to explain how whales think ~N
+- to show the whale was not real ~O
+= The writer avoids claiming the whale understood.
+@q I-04 5 | What does Mila's ability to sing again show?
++ She has found some comfort and begun to heal.
+- She has forgotten her grandfather. ~O
+- She wants to become a fisherman. ~N
+- She is showing off to the town. ~N
+= Singing again shows her grief easing.
+@q I-03 5 | Which statement best expresses a theme?
++ Connection to nature can bring comfort in times of loss.
+- Whales are dangerous. ~N
+- Children should not sit on rocks. ~N
+- Singing is only for whales. ~O
+= The whale's appearance helps Mila cope.
+
+@passage 71 | Should Children Have Smartwatches? | Discussion | F6
+Smartwatches are now common among adults, and many companies make versions for children. These watches can make calls, send messages, track location and count steps. But should children have them?
+
+Supporters say smartwatches give parents peace of mind. A parent can see where their child is and contact them quickly, without giving them a full smartphone with internet access and social media. Some watches have an SOS button that sends an alert in an emergency. Supporters also say step counters and activity goals can encourage children to move more.
+
+Critics raise several concerns. Location tracking may give children less chance to develop independence and to learn to manage on their own. There are also privacy worries: some cheaper watches have been found to have weak security, which could allow strangers to access location data. In schools, watches can distract students, and some schools ask that they be switched to "school mode" or left at home.
+
+Experts suggest that if families choose a smartwatch, they should research brands with good security, set clear rules about use, and talk with their children about privacy and trust.
+
+In the end, a smartwatch is a tool. Whether it helps or harms depends on how it is used.
+
+@q W-01 4 | In the text, "peace of mind" means
++ a feeling of not being worried
+- a quiet place ~L
+- a type of watch ~N
+- a sleep setting ~N
+= Parents feel less worried.
+@q I-04 4 | Which is a feature that supporters say helps in emergencies?
++ an SOS button
+- a step counter ~D
+- social media ~O
+- school mode ~D
+= "An SOS button that sends an alert."
+@q I-02 5 | Why might location tracking reduce independence?
++ Children may not learn to manage on their own if they are always tracked.
+- The watch stops them leaving home. ~N
+- It makes them walk more. ~D
+- It turns off when they go out. ~N
+= Critics say this.
+@q I-02 5 | Why are cheaper watches a privacy concern?
++ Weak security could let strangers see location data.
+- They break easily. ~N
+- They cannot make calls. ~N
+- They have social media. ~O
+= The third paragraph explains this.
+@q T-02 4 | What is the purpose of the fourth paragraph?
++ to give advice to families who choose a smartwatch
+- to argue against smartwatches ~O
+- to list features ~D
+- to introduce the topic ~D
+= "Experts suggest ..."
+@q T-03 5 | What does the final sentence suggest about the writer's view?
++ The writer is balanced: the effect depends on use.
+- The writer thinks smartwatches are dangerous. ~O
+- The writer wants every child to have one. ~O
+- The writer has not decided what a smartwatch is. ~N
+= "Whether it helps or harms depends on how it is used."
+@q I-03 5 | What is the main issue in this text?
++ whether children should have smartwatches
+- how to make a smartwatch ~D
+- how many steps children walk ~D
+- why schools have rules ~D
+= The opening question states the issue.
