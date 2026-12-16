@@ -70,7 +70,11 @@ After editing a source file, rebuild:
     python3 -I content/conventions/generator/build.py public/data/conventions.json content/conventions/conventions-y3-y9-bank.xlsx
     python3 -I content/reading/generator/build.py public/data/reading.json content/reading/reading-y3-y9-bank.xlsx
 
-Each builder checks set sizes (A1 to F2, 12/14/16/16 questions) and prints the average
+Source files come in two batches: `*-y3.txt` (first batch) and `*-y3-b.txt` (second
+batch, added Dec 2026). The second batch only adds new ids, so ids children have already
+answered never change. Conventions now has six test versions per node (A1 to F6); Reading has
+two (A1 to F2) plus extra practice passages (set `P`) for weak skills.
+Each builder checks set sizes (12/14/16/16 questions) and prints the average
 difficulty of every set. The comment at the top of each `build.py` explains the text format.
 Language conventions follows the 2008-2016 papers: spelling as highlighted mistake, unmarked
 mistake to find and fix, tap-the-misspelt-word (Years 3 and 5) and dictation; grammar and
@@ -80,11 +84,19 @@ Spelling dictation questions are read aloud by the browser (`say`); reading ques
 point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
 the hardest Year 3 and Year 7 passages. Everything is "Draft: awaiting teacher review".
 
+## Numeracy versions 4 to 6
+
+The first three numeracy versions came from the generators in `content/numeracy/generator/`.
+Versions 4 to 6 (and extra practice) were added by `add_versions.py`, which keeps every
+existing id and writes `content/numeracy/numeracy-versions-4-6-new.xlsx` for review. It
+refuses to run twice (it stops if set A4 already exists). After it, re-run `diagrams.py`.
+The test engine picks any version it finds for a node, so adding versions needs no code change.
+
 ## Writing
 
 Writing is one task, like NAPLAN: a narrative (story) or persuasive prompt, 40 minutes for
 Year 3 and 42 minutes for Years 5, 7 and 9. Years 3 and 5 share prompts, and so do Years 7 and 9.
-24 original prompts (6 stories + 6 persuasive per pair of years) are written in
+36 original prompts (9 stories + 9 persuasive per pair of years) are written in
 `content/writing/build.py`; rebuild after editing:
 
     python3 -I content/writing/build.py public/data/writing.json content/writing/writing-prompts-y3-y9.xlsx

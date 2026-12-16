@@ -1,0 +1,387 @@
+# Year 7 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+
+@passage 28 | The Long Way Home | Narrative | P
+The argument started over something stupid: whose turn it was to choose the music. By the time the car pulled into the servo outside Dubbo, Ellie and her brother Marcus weren't speaking at all.
+
+"Ten minutes," said Mum, heading inside to pay. "Stretch your legs. Try not to kill each other."
+
+Ellie wandered to the edge of the car park, where the bitumen gave way to red dirt and a fence strung with plastic bags snapped in the wind. Beyond it the plain went on forever, flat and gold and empty. She felt small, the way she always did out here.
+
+A sound made her turn. Marcus was crouched by the fence, very still. At his feet, tangled in a loop of baling twine, was a young magpie. One wing beat uselessly against the dirt.
+
+"Don't," Marcus said, without looking up. "You'll scare it."
+
+Ellie knelt beside him anyway. Together, without a word, they worked out a plan: she would hold the bird gently with her jumper while he picked at the knots. It took six minutes. The magpie pecked Marcus twice, hard enough to draw blood, and he didn't once complain.
+
+When the last loop fell away, the bird hopped three times, opened its wings and was gone, a black-and-white flicker against the sky.
+
+Mum found them sitting on the kerb. "What happened to you two?"
+
+Marcus held up his bleeding thumb and grinned. "Long story," he said. Ellie handed him the aux cord without being asked.
+
+@q I-01 3 | How do Ellie and Marcus feel about each other at the start?
++ annoyed and unwilling to talk
+- close and cheerful ~O
+- scared of each other ~N
+- bored but friendly ~N
+= They had argued and "weren't speaking at all".
+@q W-02 4 | Why does the writer describe the plain as going "on forever, flat and gold and empty"?
++ to show how vast the landscape is and why Ellie feels small
+- to tell us the plain is made of gold ~L
+- to show the weather is about to change ~N
+- to suggest the servo is busy ~O
+= The endless, empty plain makes Ellie feel small, as the next sentence says.
+@q I-02 3 | Why does Marcus tell Ellie "Don't"?
++ He is worried she will frighten the bird.
+- He is still angry and wants her to go away. ~G
+- He wants to keep the bird for himself. ~N
+- He thinks the fence is dangerous. ~N
+= He adds, "You'll scare it."
+@q I-01 4 | What does the way Marcus reacts to being pecked show?
++ He cares more about freeing the bird than about his own pain.
+- He did not notice the pecks. ~N
+- He is angry with the bird. ~O
+- He wants Ellie to feel sorry for him. ~N
+= He "didn't once complain" even though it drew blood.
+@q W-01 4 | "Without a word, they worked out a plan." This suggests that
++ they cooperated naturally, even though they weren't speaking
+- they wrote the plan down ~L
+- they still refused to help each other ~O
+- Mum told them what to do ~N
+= They understood each other without needing to talk.
+@q I-04 5 | What does Ellie handing Marcus the aux cord "without being asked" show?
++ The shared rescue has ended their argument.
+- She doesn't like music any more. ~N
+- She wants him to fix the cord. ~L
+- She is still angry with him. ~O
+= The argument was about choosing music; letting him choose shows they've made up.
+@q I-03 5 | What is the main idea of the story?
++ Working together to help a creature brings two arguing siblings back together.
+- Magpies are dangerous birds. ~D
+- Long car trips are boring. ~G
+- People should not leave rubbish near fences. ~D
+= The rescue changes the siblings' relationship.
+@q T-03 4 | Why does Marcus say "Long story" instead of explaining?
++ It suggests the experience is now something private they share.
+- He has forgotten what happened. ~N
+- He wants Mum to be angry. ~N
+- The story is too boring to tell. ~O
+= Keeping it between them shows their new closeness.
+
+@passage 29 | Underwater Forests | Information report | P
+Off the coast of southern Australia grow forests that few people ever see. These are kelp forests: dense stands of giant brown seaweed that can grow up to 30 centimetres in a single day and reach the surface from depths of more than 20 metres.
+
+Kelp is not a plant, but it works like one. It uses sunlight to make food, and it anchors itself to rocks with a root-like structure called a holdfast. Gas-filled bladders along its blades keep it floating upright, so it can reach the light.
+
+## A crowded neighbourhood
+Kelp forests are home to an extraordinary range of life. Fish shelter among the swaying fronds, crabs and sea stars live in the holdfasts, and weedy seadragons, found only in Australian waters, drift through the canopy disguised as pieces of kelp.
+
+## Forests in trouble
+Since the 1960s, about 95 per cent of the giant kelp forests off Tasmania's east coast have disappeared. Warmer ocean currents have pushed further south, bringing water that is low in nutrients. Warmer water has also allowed long-spined sea urchins to spread. These urchins graze on kelp, leaving bare rock called "urchin barrens".
+
+Scientists are now testing ways to help. One project is breeding kelp that can survive warmer water and planting it on the sea floor. Others are encouraging rock lobsters, which eat urchins, to return.
+
+@q L-01 2 | What holds kelp to the rocks?
++ the holdfast
+- gas-filled bladders ~D
+- its blades ~D
+- sea urchins ~N
+= Kelp anchors itself "with a root-like structure called a holdfast".
+@q W-01 4 | In this text, the "canopy" of the forest is
++ the top layer of the kelp near the surface
+- the rocky sea floor ~O
+- a type of fish ~N
+- the root system ~O
+= Seadragons drift through the canopy, the upper part of the forest.
+@q I-02 4 | According to the text, why have urchins been able to spread?
++ The water has become warmer.
+- Lobsters have been eating kelp. ~N
+- Scientists released them. ~N
+- The kelp grew too fast. ~O
+= "Warmer water has also allowed long-spined sea urchins to spread."
+@q I-04 5 | How would bringing back rock lobsters help kelp forests?
++ Lobsters eat urchins, which eat kelp.
+- Lobsters plant new kelp. ~N
+- Lobsters make the water colder. ~N
+- Lobsters eat the warm currents. ~L
+= Fewer urchins means less grazing on kelp.
+@q T-02 3 | What is the purpose of the subheading "Forests in trouble"?
++ to signal that the next section is about threats to kelp
+- to give an instruction ~P
+- to tell a story ~P
+- to describe what kelp looks like ~D
+= Subheadings tell readers what each section covers.
+@q W-01 3 | "Urchin barrens" are best described as
++ bare areas of rock where urchins have eaten the kelp
+- farms where urchins are raised ~N
+- types of kelp ~N
+- underwater caves ~N
+= The urchins graze on kelp, "leaving bare rock".
+@q I-03 4 | What is the main idea of the last two paragraphs?
++ Kelp forests are disappearing, but scientists are trying to restore them.
+- Kelp grows 30 centimetres a day. ~G
+- Seadragons live only in Australia. ~D
+- Lobsters are expensive. ~N
+= They describe the loss of kelp and the projects to help.
+@q T-01 4 | How does the writer mainly try to engage readers in the opening?
++ by describing a hidden world "few people ever see" and giving striking facts
+- by asking the reader to buy kelp ~P
+- by telling a personal story ~P
+- by giving step-by-step instructions ~P
+= The opening uses mystery and impressive numbers.
+
+@passage 30 | Letter to the Editor: Keep the Library Open Late | Letter | P
+To the Editor,
+
+The council's plan to close the Westbrook Library at 5 pm on weeknights, instead of 8 pm, is short-sighted and unfair.
+
+The council says the change will save $60 000 a year. That sounds like a lot until you consider who uses the library in the evening. Every night I see high school students who have no quiet place to study at home, adults learning English after work, and families who cannot visit during the day. For many of these people, the library is not a luxury. It is the only free, warm, safe and quiet public space in our suburb.
+
+Some will argue that people can borrow books online. But a library is far more than a book collection. It provides computers, printers, internet access and, most importantly, a place to belong.
+
+$60 000 is less than the council spent on new signs for the town centre last year. Surely our community's learning is worth more than signs.
+
+I urge readers to attend the council meeting on 14 March and make their voices heard.
+
+Priya Raman, Westbrook
+
+@q T-01 2 | What is the main purpose of this letter?
++ to persuade readers to oppose shorter library hours
+- to explain how libraries work ~P
+- to describe the town centre signs ~D
+- to advertise a book sale ~P
+= Priya argues the plan is unfair and urges people to act.
+@q W-01 4 | "Short-sighted" in the first paragraph means
++ not thinking about long-term effects
+- unable to see far ~L
+- very generous ~O
+- very quick ~N
+= Priya means the plan ignores its future consequences.
+@q I-02 4 | Why does Priya mention the people she sees in the library at night?
++ to show who would be hurt by the change
+- to complain that the library is too crowded ~O
+- to show she works at the library ~N
+- to name the people who wrote to the council ~N
+= Students, adult learners and families rely on evening hours.
+@q T-03 4 | Why does Priya compare the savings to the cost of new signs?
++ to suggest the money is small compared with other council spending
+- to show she likes the new signs ~O
+- to prove the council has no money ~N
+- to explain how signs are made ~N
+= The comparison makes $60 000 seem unimportant.
+@q T-03 5 | How does Priya respond to the idea that people can borrow books online?
++ She argues a library offers much more than books, such as computers and a place to belong.
+- She agrees online borrowing is better. ~O
+- She says online books are too expensive. ~N
+- She ignores it. ~N
+= She acknowledges the argument and then counters it.
+@q I-04 4 | Which group would be MOST affected if the library closed at 5 pm, according to the letter?
++ people who can only visit in the evening
+- people who visit on weekends ~N
+- council workers ~N
+- people who buy books online ~D
+= The whole argument is about evening users.
+@q W-02 5 | The library is described as "a place to belong". This suggests it
++ gives people a sense of community and acceptance
+- has assigned seats ~L
+- belongs to the council ~L
+- is very large ~N
+= It is about feeling welcome and connected, not just a building.
+@q T-02 3 | What does the final paragraph do?
++ It calls readers to take action.
+- It gives more statistics. ~P
+- It tells a story about the library. ~P
+- It agrees with the council. ~O
+= "I urge readers to attend the council meeting" is a call to action.
+
+@passage 31 | The Clockwork Bird | Narrative | P
+In the window of Mr Ostrowski's repair shop sat a brass bird in a cage. It had not sung for forty years.
+
+Every day after school, Hana stopped to look at it. The feathers were engraved so finely they seemed to move, and its glass eyes caught the afternoon light. One day the old man beckoned her inside.
+
+"It belonged to my mother," he said, setting it on the counter. "She carried it from Kraków in a suitcase, wrapped in her only coat. When I was a boy it sang every evening. Then one day it stopped, and I have never been able to fix it."
+
+Hana looked at his hands. They shook slightly as he lifted the tiny key.
+
+"Could I try?" she asked.
+
+He studied her for a long moment, then slid a set of jeweller's screwdrivers across the counter.
+
+It took her three weeks of afternoons. She learned the names of things: escapement, bellows, cam. She found a spring that had rusted through and a pin bent by some long-ago fall. Mr Ostrowski made her a new spring, his hands steady enough for that, and she fitted it.
+
+On the last afternoon she turned the key. For a moment, nothing. Then a thin, sweet trill filled the shop, and the brass bird tilted its head as though listening to itself.
+
+Mr Ostrowski did not say anything. He took off his glasses and wiped them for a long time.
+
+@q I-02 3 | Why couldn't Mr Ostrowski fix the bird himself, as far as the reader can tell?
++ His hands had become shaky with age.
+- He did not have the right tools. ~O
+- He did not want it fixed. ~O
+- He had never seen it work. ~O
+= His hands "shook slightly", which suggests fine work had become hard.
+@q I-01 4 | Why did Mr Ostrowski study Hana "for a long moment" before handing her the tools?
++ He was deciding whether to trust her with something precious.
+- He did not recognise her. ~N
+- He was angry with her for asking. ~O
+- He was looking for his glasses. ~N
+= The bird was his mother's treasure, so he thought carefully.
+@q W-01 4 | Words like "escapement" and "cam" are included to show
++ Hana was learning the technical parts of clockwork
+- the bird could speak another language ~N
+- Mr Ostrowski was from Kraków ~D
+- the shop sold clocks ~N
+= She "learned the names of things", the parts of the mechanism.
+@q I-04 5 | How did Hana and Mr Ostrowski share the repair?
++ She found the faults and fitted the parts; he made the new spring.
+- He did all the work while she watched. ~O
+- She did everything alone. ~G
+- They paid someone in Kraków to fix it. ~N
+= The text shows each doing part of the job.
+@q W-02 5 | The bird "tilted its head as though listening to itself". This image suggests
++ the bird seems almost alive again after its long silence
+- the bird is broken ~O
+- the bird is deaf ~L
+- Hana made a mistake ~N
+= The writer gives the machine a life-like movement.
+@q I-01 5 | What does Mr Ostrowski's action of wiping his glasses for a long time suggest?
++ He is moved to tears and trying to hide it.
+- His glasses are dirty from the shop. ~L
+- He cannot see the bird. ~N
+- He is bored. ~O
+= The bird is linked to his mother; hearing it again is emotional.
+@q I-03 4 | What is the story mostly about?
++ A girl helps an old man restore a precious object linked to his family.
+- How to become a jeweller. ~N
+- Life in Kraków. ~D
+- Why clocks stop working. ~G
+= The repair and its meaning to Mr Ostrowski are the focus.
+@q T-03 4 | Why does the writer include the detail that the bird was carried "wrapped in her only coat"?
++ to show how much the bird meant to his mother
+- to explain that it was winter ~N
+- to describe what the coat looked like ~D
+- to show the suitcase was full ~N
+= Protecting it with her only coat shows it was precious.
+
+@passage 32 | Should Homework Be Banned in Year 7? | Discussion | P
+Homework has been part of school life for generations, but some schools are now questioning whether it is worth it.
+
+## Arguments for homework
+Supporters say homework helps students practise skills until they become automatic, just as a musician practises scales. It teaches time management and independence, which students will need in senior school and beyond. Homework also lets parents see what their children are learning.
+
+## Arguments against homework
+Critics point out that research on homework for younger students shows only small benefits. Long homework tasks can cause stress and arguments at home and eat into time for sport, hobbies, family and sleep. Homework can also be unfair: some students have quiet desks, internet and help from parents, while others have none of these.
+
+## Finding a middle ground
+Many schools now set short, purposeful homework, such as reading for twenty minutes or practising times tables, rather than long projects. Some offer homework clubs at lunchtime or after school so that every student has a place and help to complete it.
+
+@q T-01 3 | What is the writer's purpose?
++ to present different views about homework
+- to persuade students never to do homework ~P
+- to tell a story about a student ~P
+- to give instructions for homework ~P
+= The text sets out arguments for and against, then a middle ground.
+@q W-02 4 | Why does the writer compare homework to "a musician practises scales"?
++ to show how repetition makes skills automatic
+- to suggest students should learn music ~L
+- to show homework is boring ~N
+- to say musicians do no homework ~N
+= Scales are practised until they are automatic; so are skills.
+@q I-02 4 | According to critics, why can homework be unfair?
++ Students have different resources and support at home.
+- Teachers give some students more homework. ~N
+- Homework is too easy for some. ~N
+- Some students finish too quickly. ~N
+= Some have desks, internet and help; others don't.
+@q W-01 4 | "Eat into time" means
++ use up time that could be spent on other things
+- make people hungry ~L
+- save time ~O
+- happen at dinner time ~L
+= Homework takes away time for sport, family and sleep.
+@q I-04 5 | How do homework clubs respond to one of the arguments against homework?
++ They give every student a place and help, which reduces unfairness.
+- They make homework longer. ~O
+- They remove the need for reading. ~N
+- They give parents more information. ~D
+= Clubs address the unfairness of unequal home resources.
+@q T-02 3 | How has the writer organised the information?
++ into sections with headings for each side and a middle ground
+- as a timeline ~P
+- as a narrative with characters ~P
+- as a list of steps ~P
+= Three headed sections organise the discussion.
+@q T-03 5 | Which phrase shows the writer stays balanced?
++ "Supporters say" and "Critics point out"
+- "Homework is a waste of time" ~P
+- "Every student must do homework" ~P
+- "I believe" ~P
+= The writer reports what others say instead of giving their own opinion.
+@q I-03 4 | What is the main idea of the last section?
++ Many schools now use short, supported homework as a compromise.
+- Homework should be banned. ~O
+- Homework causes arguments. ~G
+- Times tables are important. ~D
+= It describes a middle way between the two sides.
+
+@passage 33 | The Weight of a Medal | Narrative | P
+Jasmine had dreamed about the 200-metre final for a year, but she had never once dreamed about this: standing on the second step of the podium, a silver medal round her neck, watching her best friend Zoe bend her head for the gold.
+
+They had trained together since they were nine. They shared lifts, lunches and, every Thursday at dawn, the freezing water of the outdoor pool. Jasmine had beaten Zoe in training more times than she could count. Today, by a fingertip, Zoe had beaten her.
+
+The anthem played. Jasmine kept her eyes on the flag and her face carefully still, the way she had practised in the mirror at home. Inside, something hot and sour twisted in her stomach.
+
+Afterwards, in the noisy change room, Zoe found her. "That was the best race of my life," Zoe said, her voice shaking, "and only because you were next to me. I could hear you coming the whole last lap."
+
+Jasmine opened her mouth to say something polite. What came out instead was a laugh, half a sob. She hugged Zoe hard, wet hair and all.
+
+On the bus home, she took the silver medal out of her bag and turned it over in her hands. It was heavier than she had expected. Not a bad weight, she decided. Just a heavy one.
+
+@q I-01 4 | How does Jasmine feel during the anthem?
++ disappointed and jealous, though she hides it
+- completely happy for Zoe ~O
+- bored ~N
+- angry at the officials ~N
+= "Something hot and sour twisted in her stomach" while she kept her face still.
+@q W-02 4 | "Something hot and sour twisted in her stomach" describes
++ a strong, unpleasant feeling of disappointment or envy
+- food poisoning ~L
+- being too warm ~L
+- excitement ~O
+= The physical description shows a painful emotion.
+@q I-02 4 | Why had Jasmine practised keeping her face still in the mirror?
++ She wanted to be able to hide her feelings if she lost.
+- She was practising for a photo. ~N
+- She had a sore face. ~N
+- Her coach told her to smile. ~O
+= She prepared to appear calm whatever happened.
+@q I-04 5 | How do Zoe's words in the change room change things for Jasmine?
++ They show Jasmine helped Zoe win, which eases her hurt.
+- They make Jasmine angrier. ~O
+- They show Zoe didn't try hard. ~O
+- They reveal Zoe will quit swimming. ~N
+= Zoe credits Jasmine, and Jasmine responds with a hug.
+@q W-02 5 | The medal is "Not a bad weight ... Just a heavy one." What does this suggest?
++ Coming second carries mixed feelings that Jasmine is learning to accept.
+- The medal is made of lead. ~L
+- Jasmine wants to throw the medal away. ~O
+- Silver medals are heavier than gold. ~L
+= The medal's weight stands for the mixed emotions of the day.
+@q I-01 5 | Jasmine's laugh is "half a sob". This shows she feels
++ a mixture of relief, love for her friend and sadness
+- only happiness ~G
+- only anger ~G
+- confused about the race result ~N
+= Laughing and crying together shows mixed emotions.
+@q T-03 5 | Why does the writer include details about training together since they were nine?
++ to show the depth of their friendship, which makes the loss more complicated
+- to explain swimming rules ~N
+- to show Jasmine is a better swimmer ~G
+- to describe the pool ~D
+= Their long shared history makes losing to Zoe both painful and bearable.
+@q I-03 4 | What is the story mostly about?
++ A swimmer learns to deal with losing to her best friend.
+- How to win a 200-metre race. ~N
+- A swimming coach's training methods. ~N
+- Why outdoor pools are cold. ~D
+= The focus is Jasmine's feelings about coming second to Zoe.

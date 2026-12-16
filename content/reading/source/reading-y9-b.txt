@@ -1,0 +1,378 @@
+# Year 9 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+
+@passage 24 | The Last Shift at Kellerman's | Narrative | P
+Kellerman's Hardware had stood on the corner of Murray Street for sixty-one years, and for the last four of them Dev had worked there every Saturday. Tomorrow a bulldozer would arrive. The block had been sold to a developer, and in eighteen months there would be apartments with a gelato bar underneath.
+
+Mr Kellerman had spent the morning giving things away. A box of hinges to the man who restored old doors. A ladder to the scout hall. A tin of assorted screws, sorted by size over decades, to a girl who said she was building a robot.
+
+By four o'clock the shelves were bare except for a single brass bell, the kind that hung above the door and rang whenever a customer came in.
+
+"That's yours," Mr Kellerman said.
+
+Dev laughed. "What am I going to do with a shop bell?"
+
+The old man shrugged. He was looking around the empty room as if trying to memorise it. "Hang it somewhere you'll walk past every day. Then you'll hear it and remember that people used to come in here to fix things instead of throwing them away."
+
+Dev wanted to say something that mattered. Instead he took the bell and said, "Thanks, Mr K."
+
+At the door he looked back. The old man was sweeping the bare floor, carefully, into every corner, as though someone important were coming tomorrow.
+
+@q I-02 3 | Why was Kellerman's closing?
++ The land had been sold for an apartment development.
+- Mr Kellerman had gone broke. ~N
+- Dev had decided to leave. ~N
+- The building was unsafe. ~N
+= "The block had been sold to a developer."
+@q I-04 4 | What do the items Mr Kellerman gives away have in common?
++ Each goes to someone who will use it to make or mend something.
+- They are all expensive. ~N
+- They all go to his family. ~N
+- They are broken. ~O
+= The door restorer, the scouts and the robot-builder will all put them to use.
+@q W-02 5 | What does the bell come to represent?
++ a way of life based on repairing things and community
+- the noise of the bulldozer ~N
+- Dev's future job ~N
+- the gelato bar ~D
+= Mr Kellerman wants it to remind Dev that people once fixed things.
+@q I-01 4 | Why does Mr Kellerman look around "as if trying to memorise it"?
++ He is saying goodbye to a place that has been part of his life.
+- He is checking for stolen goods. ~N
+- He has forgotten where things are. ~N
+- He is planning to reopen. ~O
+= He knows he will never see the shop again.
+@q I-01 5 | Dev "wanted to say something that mattered" but only says "Thanks, Mr K." This suggests
++ he is moved but cannot find words for his feelings
+- he does not care about the shop ~O
+- he is rude ~N
+- he is in a hurry to leave ~N
+= The gap between what he wants to say and what he says shows strong emotion.
+@q T-03 5 | Why does the story end with Mr Kellerman sweeping "as though someone important were coming tomorrow"?
++ It shows his pride and care for the shop, even at the end.
+- It shows the shop is reopening. ~O
+- It shows he has a visitor coming. ~L
+- It shows he is a cleaner. ~L
+= He treats the shop with respect even though it will be demolished.
+@q T-03 4 | What attitude toward the new development does the story suggest?
++ a sense of loss for something valuable being replaced
+- excitement about the gelato bar ~O
+- anger at Dev ~N
+- no opinion at all ~N
+= The tone mourns the passing of the old shop and its values.
+@q I-03 5 | Which sentence best states a theme of the story?
++ Progress can erase places that held a community's values.
+- Hardware stores are always profitable. ~N
+- Teenagers should get Saturday jobs. ~D
+- Bells are useful in shops. ~L
+= The shop's closure stands for losing a way of life.
+
+@passage 25 | The Problem with Perfect Lawns | Feature article | P
+Drive through almost any Australian suburb and you will see them: rectangles of short, green, weed-free grass. The perfect lawn is so familiar that most of us never question it. Perhaps we should.
+
+Lawns are surprisingly thirsty. In some cities, watering gardens accounts for up to a third of household water use in summer, and much of that goes on grass. Mowers and leaf blowers burn fuel and produce noise. Fertilisers and weed-killers can wash into creeks after rain, feeding algal blooms that starve waterways of oxygen.
+
+And for wildlife, a lawn is close to a desert. Short exotic grass offers almost nothing to native bees, birds or lizards.
+
+There is an alternative. Across the country, gardeners are replacing parts of their lawns with native grasses, groundcovers and flowering shrubs. These need far less water once established, rarely need fertiliser, and attract a remarkable variety of insects and birds. Some councils now offer rebates for "verge gardens" planted with natives.
+
+None of this means every lawn must go. A patch of grass is still the best place to kick a footy. But perhaps the question for the next generation of homeowners is not "How do I keep my lawn perfect?" but "How much lawn do I actually need?"
+
+@q T-01 3 | What is the writer's main purpose?
++ to encourage readers to rethink having large, perfect lawns
+- to explain how to mow a lawn ~P
+- to sell native plants ~P
+- to describe the history of suburbs ~P
+= The writer questions lawns and suggests alternatives.
+@q W-02 4 | The writer says a lawn is "close to a desert" for wildlife. This means
++ it provides very little food or shelter for native animals
+- it is very hot and sandy ~L
+- it has cactus plants ~L
+- it is home to camels ~L
+= Like a desert, a lawn offers wildlife little to survive on.
+@q I-02 4 | How can fertilisers harm creeks, according to the article?
++ They wash in after rain and feed algal blooms that remove oxygen.
+- They make the water too cold. ~N
+- They kill native bees directly. ~N
+- They block the creek with grass. ~N
+= Fertilisers feed algal blooms that "starve waterways of oxygen".
+@q T-03 5 | Why does the writer say "None of this means every lawn must go"?
++ to acknowledge a reasonable objection and seem balanced
+- to change their mind completely ~O
+- to argue that lawns are perfect ~O
+- to introduce a new topic about football ~D
+= Conceding a point makes the argument more persuasive.
+@q T-02 4 | How is the article structured?
++ problem, then evidence of harm, then an alternative, then a closing question
+- a story in time order ~P
+- a list of instructions ~P
+- arguments for lawns only ~P
+= It moves from the problem to solutions and a final reflection.
+@q I-04 5 | Which TWO benefits of native gardens does the writer mention?
++ They need less water and attract wildlife.
+- They are cheaper to buy and grow faster. ~N
+- They are better for football and need mowing. ~O
+- They stop algal blooms and produce fruit. ~N
+= Native plants "need far less water" and "attract a remarkable variety of insects and birds".
+@q T-03 5 | How does the final sentence try to influence the reader?
++ It reframes the issue as a question for readers to consider.
+- It gives a direct order. ~P
+- It summarises the statistics. ~P
+- It tells a personal story. ~P
+= Changing the question invites readers to reflect on their own choices.
+@q W-01 4 | In the article, "rebates" are
++ money given back to people who do something
+- fines for breaking rules ~O
+- new types of plants ~N
+- garden tools ~N
+= Councils offer rebates, money back, for planting native verge gardens.
+
+@passage 26 | Message in a Spreadsheet | Narrative | P
+The email from Head Office had a spreadsheet attached and no explanation. Ms Adeyemi, who taught Year 9 Digital Technologies and had been asked to "have a look at it", forwarded it to her class with a single line: "Someone tell me what this means."
+
+Most of them didn't open it. Lucas did, mainly because it was raining and the alternative was a history essay.
+
+The spreadsheet listed every school bus route in the district: times, stops, passenger numbers. Column G was labelled Cost per student. Column H was labelled Recommendation, and in almost every row it said Continue. Seven rows said Cut.
+
+Lucas sorted by column H. The seven routes marked Cut all ended in the same three places: the caravan park, the Aboriginal community at Wattle Creek and the farms beyond the river.
+
+He sat back. Then he sorted by column D, Passengers, and checked again. Two of the routes marked Continue carried fewer students than the ones being cut.
+
+The next morning he put the screen in front of Ms Adeyemi without a word. She read it, frowned, and read it again.
+
+"Where did you learn to do that?" she asked.
+
+"Here," said Lucas. "Week three. Sorting and filtering."
+
+She smiled, but it was a smile with an edge. "Right," she said, reaching for her phone. "Let's find out who made this spreadsheet."
+
+@q L-01 3 | What did Column H show?
++ a recommendation to continue or cut each route
+- the number of passengers ~D
+- the cost per student ~D
+- the bus times ~D
+= Column H was labelled Recommendation.
+@q I-02 3 | Why did Lucas open the spreadsheet?
++ He preferred it to writing his history essay.
+- Ms Adeyemi asked only him. ~N
+- He catches one of the buses. ~N
+- He wanted to cut bus routes. ~N
+= "Mainly because it was raining and the alternative was a history essay."
+@q I-04 5 | What did Lucas discover by sorting the data?
++ The cuts affected particular communities, and some kept routes had fewer students.
+- All routes were being cut. ~O
+- The buses were always late. ~N
+- The cost per student was the same everywhere. ~N
+= Sorting by H showed who was affected; sorting by D showed the cuts were not just about numbers.
+@q I-02 5 | What does Lucas's discovery suggest about the recommendations?
++ They may be unfair rather than based only on passenger numbers.
+- They are completely fair. ~O
+- They were made by students. ~N
+- They will save the most money. ~N
+= Smaller routes were kept while larger ones to certain communities were cut.
+@q I-01 4 | Why does Lucas put the screen in front of Ms Adeyemi "without a word"?
++ The data speaks for itself and he wants her to see it.
+- He is angry with her. ~N
+- He has lost his voice. ~L
+- He doesn't understand it. ~O
+= He trusts the evidence to make the point.
+@q W-02 5 | Ms Adeyemi's smile is "a smile with an edge". This suggests she is
++ pleased with Lucas but angry about what he has found
+- only amused ~G
+- scared of Head Office ~N
+- disappointed in Lucas ~O
+= She is proud of Lucas but determined to challenge the unfair plan.
+@q T-03 5 | What point is the writer making through Lucas's answer "Here ... Week three"?
++ Simple skills learned at school can be used to expose real problems.
+- Lucas has been skipping classes. ~N
+- Week three was the hardest lesson. ~N
+- Lucas learned it from his parents. ~O
+= A basic classroom skill uncovers something important.
+@q I-03 5 | Which statement best expresses a theme?
++ Careful attention to information can reveal hidden unfairness.
+- Buses are expensive to run. ~D
+- History essays are boring. ~D
+- Teachers should not forward emails. ~N
+= The story shows data analysis revealing an unjust decision.
+
+@passage 27 | Can We Bring Back the Mammoth? | Discussion | P
+In laboratories in the United States and elsewhere, scientists are trying to do something that once belonged only to science fiction: bring back animals that have died out. The best-known target is the woolly mammoth, which disappeared around 4000 years ago.
+
+Strictly speaking, a mammoth cannot be resurrected. Its DNA survives only in damaged fragments. Instead, researchers plan to edit the genes of its closest living relative, the Asian elephant, to give it mammoth-like traits: thick hair, small ears and fat that helps it survive the cold. The result would be a cold-adapted elephant, not a true mammoth.
+
+Supporters argue that herds of these animals could help restore the Arctic grasslands that mammoths once maintained, by trampling snow and knocking down trees. This might even slow the thawing of frozen ground that stores huge amounts of carbon. They also say the techniques developed could help save endangered species alive today.
+
+Critics are unconvinced. Elephants are intelligent, social animals; raising the first calves without a herd or a mother of their own kind raises serious welfare concerns. Others point out that the money, estimated in the hundreds of millions of dollars, could protect many existing species whose habitats are disappearing now. And some ask a simpler question: if humans could not protect the elephants we have, what right do we have to create new ones?
+
+@q W-01 4 | In the second paragraph, "resurrected" means
++ brought back to life
+- studied ~N
+- protected ~N
+- frozen ~N
+= A mammoth cannot be brought back exactly; only an edited elephant can be made.
+@q I-02 4 | Why can't scientists simply recreate a true mammoth?
++ Its DNA survives only in damaged fragments.
+- Elephants are too small. ~N
+- It is against the law. ~N
+- Mammoths never existed. ~O
+= The text says the DNA survives "only in damaged fragments".
+@q I-04 5 | How might the animals help slow climate change, according to supporters?
++ By changing Arctic grasslands so frozen ground thaws more slowly
+- By eating carbon ~L
+- By replacing cars ~N
+- By making more snow ~N
+= Trampling snow and knocking down trees might slow thawing of carbon-rich ground.
+@q T-01 4 | What kind of text is this?
++ a discussion presenting different views
+- a narrative ~P
+- a procedure ~P
+- a biography of a scientist ~P
+= It sets out supporters' and critics' arguments.
+@q T-03 5 | Which argument raises an ethical question about the project itself?
++ "If humans could not protect the elephants we have, what right do we have to create new ones?"
+- Elephants have small ears. ~D
+- Mammoths died out 4000 years ago. ~D
+- The techniques could help endangered species. ~O
+= This asks whether it is morally right to create new animals.
+@q I-01 5 | Why are critics worried about the first calves?
++ They would grow up without a mother or herd of their own kind.
+- They would be too cold. ~N
+- They would be too expensive to feed. ~G
+- They might escape the laboratory. ~N
+= Elephants are social, so lacking a herd raises welfare concerns.
+@q W-02 4 | The writer says the idea "once belonged only to science fiction". This suggests
++ the project used to seem impossible
+- the scientists write novels ~L
+- the project is a film ~L
+- the idea is old-fashioned ~N
+= It was imagined in stories but not considered real.
+@q I-03 5 | What is the main issue the text explores?
++ whether creating mammoth-like elephants is worthwhile and right
+- how elephants live in Asia ~G
+- when mammoths died out ~D
+- how much DNA costs ~N
+= Every paragraph contributes to the debate about the project.
+
+@passage 28 | Breathing Room | Poem | P
+My grandmother breathes in the kitchen
+the way other people pray:
+steam from the rice pot,
+cardamom, onion, the radio low.
+
+She came here with a single bag
+and a language nobody spoke,
+and built, out of flour and patience,
+a country the size of this room.
+
+When I bring friends home
+they stop in the doorway, sniffing,
+and their faces open
+like windows in spring.
+
+I used to want a different kitchen,
+white and silent as a magazine.
+Now I stand in hers on Sundays
+and learn to breathe.
+
+@q W-02 4 | "My grandmother breathes in the kitchen / the way other people pray" suggests the kitchen is
++ a place of comfort and deep meaning for her
+- a place where she is unwell ~L
+- a church ~L
+- a place she dislikes ~O
+= Comparing cooking to prayer shows how important it is to her.
+@q W-02 5 | What does "a country the size of this room" mean?
++ She created a sense of her homeland and culture within her kitchen.
+- Her kitchen is very large. ~L
+- She owns a small country. ~L
+- She wants to go back home. ~N
+= Through cooking, she recreated the feeling of home in a new place.
+@q I-01 4 | How do the speaker's friends react to the kitchen?
++ They are delighted and welcomed by it.
+- They are disgusted by the smells. ~O
+- They want to leave. ~O
+- They ignore it. ~N
+= Their "faces open / like windows in spring", a happy, welcoming image.
+@q I-04 5 | How has the speaker's attitude changed across the poem?
++ They once wanted a plain modern kitchen but now value their grandmother's.
+- They always loved the kitchen. ~O
+- They now want to leave home. ~N
+- They have stopped visiting. ~O
+= The last stanza contrasts "I used to want" with "Now I stand in hers".
+@q W-02 5 | Why is the wished-for kitchen described as "white and silent as a magazine"?
++ to show it would be neat but lifeless compared with the grandmother's
+- because magazines are white ~L
+- to show the speaker reads a lot ~N
+- because the speaker likes quiet ~G
+= The simile suggests a picture-perfect but empty space.
+@q I-03 5 | What is the central idea of the poem?
++ A grandmother's kitchen keeps her culture alive and teaches the speaker its value.
+- Cooking rice is difficult. ~D
+- Migrants should learn English. ~N
+- Modern kitchens are best. ~O
+= The poem links the kitchen with culture, memory and belonging.
+@q T-01 4 | The final line "and learn to breathe" most likely means the speaker
++ is learning to feel at home in their family's culture
+- has asthma ~L
+- is learning to cook rice ~G
+- is learning to swim ~N
+= It echoes the first line; the speaker now shares the grandmother's way of being.
+
+@passage 29 | Plain Packaging, Ten Years On | Information report | P
+In 2012, Australia became the first country in the world to require cigarettes to be sold in plain packaging. Brand colours, logos and designs were banned. Every packet had to be the same drab olive-brown, with large graphic health warnings covering most of the surface. The brand name could appear only in a standard font and size.
+
+The tobacco industry fought the law fiercely, arguing in court that it took away its trademarks without compensation. It lost in Australia's High Court and in international trade disputes.
+
+## Did it work?
+Measuring the effect of a single policy is difficult, because smoking rates in Australia were already falling. Taxes were also rising sharply at the same time. However, government reviews estimated that plain packaging alone led to about 108 000 fewer smokers in its first three years. Surveys found that plain packs made smoking seem less appealing, especially to young people, and made health warnings more noticeable.
+
+## A global model
+Since 2012, more than 20 countries, including France, the United Kingdom, Canada and New Zealand, have introduced similar laws. Researchers now study the Australian example when designing rules for other harmful products, such as junk food and alcohol.
+
+@q L-01 3 | What colour did all packets have to be?
++ olive-brown
+- white ~N
+- black ~N
+- the brand's own colour ~O
+= "Every packet had to be the same drab olive-brown."
+@q W-01 4 | In the first paragraph, "drab" means
++ dull and unattractive
+- bright and colourful ~O
+- expensive ~N
+- small ~N
+= The colour was chosen to be unappealing.
+@q I-02 5 | Why is it difficult to measure the effect of plain packaging?
++ Smoking rates were already falling and taxes rose at the same time.
+- Nobody kept records. ~N
+- Smokers refused surveys. ~N
+- The law only lasted a year. ~N
+= Other factors were changing at the same time.
+@q I-04 5 | What evidence suggests the policy influenced other countries?
++ More than 20 countries introduced similar laws.
+- The tobacco industry lost in court. ~D
+- About 108 000 fewer people smoked. ~D
+- Taxes were rising sharply. ~D
+= The spread of similar laws shows Australia became a model.
+@q T-02 4 | Why does the writer use the subheading "Did it work?"
++ to signal a section evaluating the policy's effects
+- to give the reader a quiz ~P
+- to argue that it failed ~O
+- to describe the packet design ~D
+= The section discusses evidence of effectiveness.
+@q T-03 5 | How would you describe the writer's tone?
++ mostly factual and measured
+- angry and emotional ~O
+- humorous ~N
+- uncertain and confused ~N
+= It reports facts, acknowledges difficulties and avoids emotional language.
+@q I-03 4 | What is the main idea of the text?
++ Australia's plain packaging law reduced smoking's appeal and became a model for other countries.
+- Tobacco companies won in court. ~O
+- Junk food should be banned. ~N
+- Cigarettes are expensive. ~D
+= The text covers the law, its effects and its global influence.
+@q I-02 4 | What argument did the tobacco industry use against the law?
++ It took away their trademarks without compensation.
+- It would increase smoking. ~N
+- It was too expensive for the government. ~N
+- The packets were too small. ~N
+= The industry argued it "took away its trademarks without compensation".

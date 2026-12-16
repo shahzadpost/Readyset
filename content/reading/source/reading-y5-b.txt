@@ -1,0 +1,462 @@
+# Year 5 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+
+@passage 24 | The Bridge Builders | Narrative | P
+The creek behind Nia's house was only knee-deep, but it was wide, and the stepping stones had washed away in the last flood. Every morning, Nia and her little brother Jai had to walk twenty minutes around by the road to reach the school bus.
+
+"We could build a bridge," Jai said one Saturday.
+
+Nia laughed. "With what? Lego?"
+
+But the idea stuck to her like a burr. By lunchtime she had found three old fence palings, a coil of rope and a roll of Dad's duct tape. Jai collected flat rocks to make a base on each bank.
+
+Their first bridge sagged into the water the moment Jai stepped on it. Their second one twisted and threw Nia sideways into the creek. She came up spluttering, with weed in her hair.
+
+Jai expected her to give up. Instead she sat on the bank, dripping, and drew in the mud with a stick. "Two planks side by side," she said slowly. "Tied together underneath. And a rock in the middle to hold it up."
+
+The third bridge held. It creaked and wobbled, but it held. On Monday morning they crossed the creek in thirty seconds and were the first ones at the bus stop.
+
+Dad came to look that evening. He tested it with one foot, then both. "Not bad," he said. "Not bad at all. Next weekend, I'll help you make it safe."
+
+@q L-02 2 | What happened to the second bridge?
++ It twisted and threw Nia into the creek.
+- It sagged into the water. ~S
+- It held, but it wobbled. ~S
+- Dad tested it. ~S
+= The second bridge "twisted and threw Nia sideways into the creek".
+@q W-02 3 | "The idea stuck to her like a burr." This means
++ Nia could not stop thinking about the idea.
+- Nia got a prickle stuck on her clothes. ~L
+- Nia thought the idea was annoying. ~N
+- Nia forgot the idea quickly. ~O
+= A burr is a seed that sticks to clothes; the idea stayed with her.
+@q I-01 3 | How did Nia feel about Jai's idea at first?
++ She didn't think it would work.
+- She was excited and wanted to start straight away. ~O
+- She was angry with Jai. ~N
+- She thought Dad should build it. ~N
+= She laughed and asked "With what? Lego?", which shows she doubted it.
+@q I-01 4 | What does Nia's reaction after falling in the creek show about her?
++ She learns from mistakes and keeps trying.
+- She gives up easily. ~O
+- She is scared of water. ~N
+- She blames her brother. ~N
+= Instead of quitting, she sat and planned a better design.
+@q I-02 3 | Why did the third bridge work when the first two did not?
++ Nia changed the design so it was tied together and supported in the middle.
+- Dad helped them build it. ~N
+- The creek had dried up. ~N
+- They used stronger rope from the shop. ~N
+= Her new plan used two planks tied together with a rock in the middle.
+@q I-04 4 | How did the bridge change the children's mornings?
++ They reached the bus stop much faster than before.
+- They no longer needed to catch the bus. ~N
+- They had to walk around by the road. ~O
+- They were late for school. ~O
+= Before, the walk took twenty minutes; with the bridge it took thirty seconds.
+@q I-03 4 | Which is the best summary of the story?
++ Two children keep trying until they build a bridge that works, and Dad offers to help make it safe.
+- Nia falls into a creek and gets weed in her hair. ~G
+- Dad builds a bridge for his children. ~O
+- The children miss the bus every day. ~N
+= This covers the whole story: the problem, the attempts and the ending.
+@q T-03 4 | What does Dad's comment "Not bad at all" suggest?
++ He is impressed by what they made.
+- He thinks the bridge is terrible. ~O
+- He is angry they used his tape. ~N
+- He wants to knock it down. ~N
+= He tests it and praises it, then offers to help improve it.
+
+@passage 25 | The Secret Life of Ants | Information report | P
+Ants are some of the hardest-working creatures on Earth. Scientists think there are about 20 quadrillion ants alive at any one time. That is roughly two and a half million ants for every person.
+
+## Living together
+Ants live in large groups called colonies. A colony can have a few dozen ants or many millions. Each colony has at least one queen, whose job is to lay eggs. Most of the other ants are workers. Workers find food, look after the young, defend the nest and keep it clean.
+
+## Talking with smells
+Ants cannot talk, but they can communicate. They leave trails of chemicals called pheromones. When a worker finds food, it lays a scent trail on the way back to the nest. Other ants follow the trail, and each one adds more scent. That is why you often see ants marching in a line.
+
+## Strong and clever
+For their size, ants are incredibly strong. Some can carry objects many times heavier than their own bodies. In Australia, green tree ants build nests by pulling leaves together and gluing them with silk made by their larvae.
+
+@q L-01 2 | What is the job of the queen ant?
++ to lay eggs
+- to find food ~D
+- to defend the nest ~D
+- to make silk ~D
+= "Each colony has at least one queen, whose job is to lay eggs."
+@q W-01 3 | In this text, "pheromones" are
++ chemicals that ants use to send messages
+- ants that guard the queen ~N
+- the leaves used to build nests ~D
+- a type of food ~N
+= The text says ants "leave trails of chemicals called pheromones".
+@q I-02 3 | Why do ants often walk in a line?
++ They are following a scent trail to food.
+- They are told to by the queen. ~N
+- They cannot see well. ~N
+- They are carrying leaves. ~D
+= Each ant follows the scent trail and adds more scent to it.
+@q T-02 2 | How do the subheadings help the reader?
++ They show what each section is about.
+- They tell a story in order. ~P
+- They list the steps to make a nest. ~P
+- They give the writer's opinion. ~P
+= Subheadings like "Talking with smells" tell you the topic of each part.
+@q I-04 4 | Which two facts from the text show that ants work as a team?
++ Workers share jobs, and they follow and strengthen each other's scent trails.
+- Ants are strong, and there are many of them. ~G
+- Queens lay eggs, and ants live in Australia. ~G
+- Ants cannot talk, and they are small. ~D
+= Sharing jobs and building trails together are both teamwork.
+@q I-03 4 | What is the main idea of the whole text?
++ Ants live in organised groups and have clever ways of working together.
+- Green tree ants live in Australia. ~G
+- There are 20 quadrillion ants. ~G
+- Ants can carry heavy things. ~G
+= Every section shows how ants live and work together.
+@q T-01 3 | What is the writer's main purpose?
++ to inform readers about how ants live
+- to persuade readers to keep ants as pets ~P
+- to entertain with a story about an ant ~P
+- to explain how to get rid of ants ~P
+= It gives facts about ants, so it is an information report.
+
+@passage 26 | Dear Ms Okafor | Letter | P
+Dear Ms Okafor,
+
+I am writing to ask whether our school could start a chess club at lunchtime on Wednesdays.
+
+At the moment there is nothing to do on wet days except sit in the library, which gets very crowded and noisy. A chess club would give students a quiet, fun activity indoors.
+
+Chess is also good for our brains. It helps us plan ahead, solve problems and concentrate for longer. My uncle says playing chess helped him with maths at school.
+
+We would not need much money. I have asked around, and five families have old chess sets they could donate. Mr Lee has said he would be happy to supervise because he played chess for his university.
+
+I know some people think chess is boring, but I think they have just never had a chance to learn. If the club starts, I promise I will help teach beginners.
+
+Thank you for considering my idea.
+
+Yours sincerely,
+Tahlia Brooks (5B)
+
+@q T-01 2 | Why did Tahlia write this letter?
++ to ask for a chess club to be started
+- to complain about Mr Lee ~P
+- to tell a story about her uncle ~P
+- to give instructions for playing chess ~P
+= Her first sentence asks whether the school could start a chess club.
+@q L-01 2 | Who has offered to supervise the club?
++ Mr Lee
+- Tahlia's uncle ~D
+- Ms Okafor ~D
+- five families ~D
+= "Mr Lee has said he would be happy to supervise."
+@q I-02 3 | Why does Tahlia mention the five families?
++ to show the club would not cost much
+- to show chess is popular overseas ~N
+- to complain that the library is crowded ~D
+- to name the best players ~N
+= The families could donate chess sets, so the club would need little money.
+@q T-03 4 | How does Tahlia deal with people who think chess is boring?
++ She says they just haven't had a chance to learn.
+- She agrees with them. ~O
+- She says they should not join. ~N
+- She ignores them. ~N
+= She answers the objection and offers to teach beginners.
+@q T-02 3 | Why is the letter divided into paragraphs?
++ Each paragraph gives a different reason or point.
+- Each paragraph is written by a different person. ~N
+- The paragraphs are in time order. ~P
+- To make the letter look longer. ~P
+= One paragraph is about wet days, one about brains, one about cost and so on.
+@q W-01 3 | In the letter, "supervise" means
++ watch over and be in charge of
+- play against ~N
+- pay for ~N
+- teach maths ~N
+= Mr Lee would watch over the club.
+@q T-03 5 | Which sentence is the strongest attempt to persuade Ms Okafor?
++ If the club starts, I promise I will help teach beginners.
+- I am writing to ask whether our school could start a chess club. ~G
+- Thank you for considering my idea. ~G
+- My uncle says playing chess helped him. ~D
+= Making a personal promise shows commitment and makes it easier to say yes.
+
+@passage 27 | The Lighthouse Cat | Narrative | P
+For eleven years, a grey cat called Smoke lived at the lighthouse on Cape Swift with the keeper, Mr Harlow. When the lighthouse became automatic and Mr Harlow moved to the city, everyone expected Smoke to go too.
+
+Smoke had other ideas. Twice he was carried, howling, into the car. Twice he escaped before it reached the end of the track and walked back to the cape.
+
+The new rangers, who only came twice a week, did not know what to do. "He'll starve out here," said one.
+
+But Smoke did not starve. He caught mice in the old storeroom and drank from the rainwater tank. On windy nights he curled up inside the lamp room, where the great light turned slowly above him.
+
+People began to visit just to see him. Children left drawings of him taped to the gate. A café in town named a cake after him.
+
+When Mr Harlow came back for a visit the next summer, Smoke strolled up the path, rubbed once against his legs, and then walked back inside the lighthouse, as if to say, "This is where I belong."
+
+@q L-01 1 | How long did Smoke live at the lighthouse with Mr Harlow?
++ eleven years
+- twice a week ~D
+- one summer ~D
+- two years ~N
+= "For eleven years, a grey cat called Smoke lived at the lighthouse."
+@q I-01 3 | Why did Smoke keep escaping from the car?
++ He wanted to stay at the lighthouse, his home.
+- He was afraid of Mr Harlow. ~N
+- He wanted to live in the city. ~O
+- He was hungry. ~N
+= He walked back to the cape each time, showing he wanted to stay.
+@q W-02 4 | "Smoke had other ideas" suggests that
++ Smoke did not want to do what people expected
+- Smoke was clever at maths ~L
+- Smoke was thinking about food ~N
+- Smoke agreed with everyone ~O
+= Everyone expected him to leave, but he did something else.
+@q I-02 4 | Why did the ranger say "He'll starve out here"?
++ The rangers were not there every day to feed him.
+- There were no mice at the lighthouse. ~O
+- Smoke was sick. ~N
+- The café would not feed him. ~N
+= The rangers "only came twice a week", so they thought no one would feed him.
+@q I-04 4 | Which detail shows that Smoke became famous?
++ A café in town named a cake after him.
+- He drank from the rainwater tank. ~D
+- He slept in the lamp room. ~D
+- He was carried into the car. ~D
+= Naming a cake after him shows lots of people knew about him.
+@q I-01 5 | What does Smoke's behaviour at the end show?
++ He is fond of Mr Harlow but has chosen the lighthouse as his home.
+- He has forgotten Mr Harlow. ~O
+- He wants to go back to the city. ~O
+- He is angry with Mr Harlow. ~N
+= He greets Mr Harlow, then goes back inside "as if to say, 'This is where I belong.'"
+@q I-03 4 | What is the main idea of the story?
++ A cat refuses to leave the lighthouse he thinks of as home.
+- Lighthouses do not need keepers any more. ~G
+- Cats are good at catching mice. ~D
+- Children like drawing cats. ~D
+= The whole story is about Smoke staying at the lighthouse.
+
+@passage 28 | Why Do Leaves Change Colour? | Explanation | P
+In autumn, the leaves of some trees turn from green to brilliant yellow, orange and red. But where do these colours come from?
+
+Leaves are green because they contain chlorophyll. Chlorophyll is a chemical that helps plants use sunlight to make food. It is so strong that it hides other colours in the leaf.
+
+As days get shorter and cooler, some trees prepare for winter by shutting down their leaves. They stop making chlorophyll, and the green slowly fades. Yellow and orange colours, which were there all along, can now be seen.
+
+Some trees also make new red and purple colours in autumn. Scientists think these colours may protect the leaf from too much sunlight while the tree takes back useful nutrients.
+
+Finally, a layer of cells forms where each leaf joins the twig. The leaf dries up and falls. Most Australian native trees, like gum trees, keep their leaves all year, so the famous autumn colours here are mostly found on trees from other countries.
+
+@q L-01 2 | What makes leaves green?
++ chlorophyll
+- sunlight ~D
+- nutrients ~D
+- red and purple colours ~D
+= "Leaves are green because they contain chlorophyll."
+@q I-02 3 | Why can we see yellow and orange in autumn?
++ The green chlorophyll fades, so the hidden colours show.
+- Trees paint their leaves. ~L
+- The sun turns leaves yellow. ~N
+- Yellow leaves grow in autumn. ~N
+= The yellow and orange were "there all along" but were hidden by the green.
+@q L-02 3 | What happens last, just before a leaf falls?
++ A layer of cells forms where the leaf joins the twig.
+- The tree stops making chlorophyll. ~S
+- The leaf turns green. ~S
+- Days get shorter. ~S
+= The final paragraph describes the layer of cells and then the leaf falling.
+@q W-01 3 | In this text, "brilliant" means
++ very bright
+- very clever ~L
+- very small ~N
+- very dull ~O
+= Brilliant colours are very bright.
+@q T-02 3 | Why does the writer start with a question?
++ to make the reader curious about the answer
+- to test the reader ~P
+- to show the writer does not know ~N
+- to give an instruction ~P
+= Asking a question draws the reader in before explaining.
+@q I-04 5 | Why are autumn colours not common on Australian native trees?
++ Most native trees keep their leaves all year.
+- Australia has no autumn. ~N
+- Native trees are always red. ~N
+- Australian trees have no chlorophyll. ~O
+= The last paragraph says gum trees keep their leaves all year.
+@q T-01 4 | This is an explanation. What does an explanation do?
++ tells how or why something happens
+- tells a made-up story ~P
+- argues one side of an issue ~P
+- gives a list of rules ~P
+= It explains why leaves change colour.
+
+@passage 29 | Lost in the Library | Narrative | P
+The school library had always seemed small to Oscar until the day the lights went out.
+
+He had stayed behind to finish a book about sharks while Mrs Dimitriou locked up the office. Then there was a click, and the room was suddenly as black as the inside of a pocket.
+
+Oscar stood very still. The shelves that had been friendly a moment ago now loomed like giants. Something rustled near the poetry section. His heart thudded.
+
+"Mrs D?" he whispered.
+
+No answer. The rustle came again, closer this time.
+
+Oscar made himself breathe slowly. He remembered the green exit sign above the back door. He turned in a slow circle until he spotted its faint glow, then shuffled towards it with one hand on the shelves.
+
+He was almost there when a torch beam swung across his face.
+
+"Oscar! There you are," said Mrs Dimitriou. "The power's gone off in the whole street. And look who I found in the poetry section."
+
+She lifted the torch. In her other arm was the school's guinea pig, Biscuit, who had escaped from his cage again.
+
+@q W-02 3 | The room was "as black as the inside of a pocket". This tells us the room was
++ completely dark
+- full of pockets ~L
+- very small ~N
+- painted black ~L
+= The inside of a pocket is very dark, so the room was totally dark.
+@q W-02 4 | The shelves "loomed like giants". This shows that Oscar
++ felt scared of the dark shapes around him
+- thought the shelves were tall people ~L
+- liked the shelves ~O
+- wanted to climb the shelves ~N
+= In the dark, ordinary shelves seemed huge and threatening.
+@q I-01 3 | How did Oscar feel when he heard the rustle?
++ frightened
+- bored ~N
+- excited ~N
+- sleepy ~N
+= "His heart thudded" shows he was scared.
+@q I-02 4 | Why did Oscar look for the exit sign?
++ It glowed in the dark and would lead him to a door.
+- It was green, his favourite colour. ~N
+- Mrs Dimitriou told him to. ~N
+- It made a noise. ~N
+= Its glow showed him the way out.
+@q I-04 4 | What was really making the rustling noise?
++ Biscuit the guinea pig
+- Mrs Dimitriou ~D
+- the wind ~N
+- a shark ~N
+= At the end, Mrs Dimitriou found Biscuit in the poetry section, where the rustling came from.
+@q T-03 5 | How does the writer build suspense?
++ by describing the dark, the strange noise and Oscar's fear before revealing the guinea pig
+- by giving facts about sharks ~P
+- by telling us at the start that it was a guinea pig ~O
+- by using lots of numbers ~P
+= The writer keeps the cause of the noise hidden until the end.
+@q I-01 4 | Which word best describes Oscar in the dark?
++ sensible
+- careless ~O
+- rude ~N
+- lazy ~N
+= He made himself breathe slowly and found the exit sign.
+
+@passage 30 | Ban the Bell? | Discussion | P
+At Riverbank Primary, a loud electric bell rings eight times a day. Some students and teachers want to replace it with music. Others say the bell works fine.
+
+People who want music say the bell is harsh and makes young students jump. A short song, they argue, would be calmer and more pleasant. Different songs could even be used for different times of day, such as a cheerful tune for lunch.
+
+People who want to keep the bell say it is loud for a reason. It can be heard on the far side of the oval, and in an emergency everyone must hear the signal. They also worry that students might ignore a song, especially if it is one they don't like.
+
+The school council will ask every class for its view before the end of term. One compromise would be to play music for normal breaks but keep the bell for emergencies.
+
+@q T-01 3 | What kind of text is this?
++ a discussion that gives both sides
+- a story ~P
+- a persuasive text for one side only ~P
+- a set of instructions ~P
+= It gives reasons for music and reasons for keeping the bell.
+@q L-01 2 | How many times a day does the bell ring?
++ eight
+- two ~N
+- once ~N
+- ten ~N
+= "A loud electric bell rings eight times a day."
+@q I-02 3 | Why do some people say the bell must be loud?
++ so everyone can hear it, especially in an emergency
+- because the students like loud noises ~N
+- because songs are too expensive ~N
+- so the teachers can sleep ~N
+= It can be heard on the far side of the oval and in emergencies.
+@q W-01 4 | In the last paragraph, a "compromise" is
++ a solution where each side gets part of what it wants
+- a loud argument ~N
+- a type of bell ~N
+- a vote by the council ~D
+= Music for breaks and the bell for emergencies gives each side something.
+@q I-04 4 | Which statement would someone who wants to keep the bell agree with?
++ Students might ignore a song they do not like.
+- A song would be calmer. ~O
+- Different songs could be used for lunch. ~O
+- The bell makes young students jump. ~O
+= This worry comes from the people who want to keep the bell.
+@q T-03 5 | Does the writer take a side?
++ No, the writer presents both views and a possible compromise.
+- Yes, the writer wants music. ~P
+- Yes, the writer wants to keep the bell. ~P
+- Yes, the writer wants no bell at all. ~N
+= The writer reports both sides without saying which is right.
+@q I-03 4 | What is the text mostly about?
++ whether the school should replace its bell with music
+- how bells are made ~N
+- what songs students like ~G
+- how loud the oval is ~D
+= Every paragraph relates to the bell-or-music question.
+
+@passage 31 | The Kite Festival | Recount | P
+Last Sunday our family went to the kite festival at Bondi Beach. It was the windiest day of the year, which is perfect for kites.
+
+When we arrived, the sky was already crowded. There was a giant octopus with legs ten metres long, a red dragon, and a kite shaped like a whale that took six people to fly.
+
+My sister Lily and I had made our own kite from newspaper and bamboo. At first it just bounced along the sand. Then a man from the kite club showed us how to let out the string slowly while running into the wind. Suddenly our little kite shot up, higher and higher, until it was dancing above the octopus.
+
+At lunch we ate fish and chips on the grass, and a seagull stole one of Dad's chips right out of his hand.
+
+In the afternoon the wind dropped and the big kites drifted down like tired birds. We packed up, sunburnt and happy. Lily has already started planning next year's kite: a flying kangaroo.
+
+@q L-02 2 | What happened just after the man from the kite club helped?
++ Their kite flew up high.
+- A seagull stole a chip. ~S
+- The wind dropped. ~S
+- They made a kite from newspaper. ~S
+= "Suddenly our little kite shot up, higher and higher."
+@q W-02 4 | The kite was "dancing above the octopus". This means the kite was
++ moving lightly and happily in the wind
+- doing a real dance ~L
+- falling down ~O
+- tangled with the octopus ~N
+= The kite moved about in the air as if it were dancing.
+@q W-02 4 | The big kites "drifted down like tired birds". This shows
++ they came down slowly as the wind dropped
+- they were real birds ~L
+- they crashed suddenly ~O
+- they flew away ~N
+= Tired birds come down slowly; so did the kites when the wind dropped.
+@q I-02 3 | Why was it a perfect day for kites?
++ It was very windy.
+- It was sunny. ~D
+- There were lots of people. ~D
+- It was Sunday. ~D
+= "It was the windiest day of the year, which is perfect for kites."
+@q I-01 4 | How does the writer feel about the day?
++ They enjoyed it and want to go again.
+- They were bored. ~O
+- They were upset about the sunburn. ~G
+- They were angry about the seagull. ~G
+= They were "sunburnt and happy", and Lily is planning next year's kite.
+@q T-01 3 | What is the purpose of this recount?
++ to tell about a real day out in the order things happened
+- to give instructions for building kites ~P
+- to persuade people to visit Bondi ~P
+- to explain how wind works ~P
+= It tells events from the day in order.
+@q T-02 4 | Which words help show the order of the day?
++ When we arrived, At lunch, In the afternoon
+- giant octopus, red dragon ~D
+- newspaper and bamboo ~D
+- sunburnt and happy ~D
+= These time phrases move the recount through the day.
