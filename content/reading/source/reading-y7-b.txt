@@ -1140,3 +1140,749 @@ Ana sat back in her plastic chair. For the first time all day, nobody needed her
 - She speaks Portuguese. ~O
 - She tells Ana off. ~O
 = Her offer changes Ana's day.
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@passage 46 | The Lost Phone | Narrative | C4
+Sophie realised her phone was missing when she got off the bus. She checked every pocket twice. Nothing.
+
+She ran back to the stop, but the bus had already gone. Her stomach dropped. The phone had all her photos on it, including the ones from her grandmother's eightieth birthday.
+
+At home, Mum helped her use the laptop to track the phone. A little dot appeared on the map. It was moving along the bus route, towards the depot.
+
+Mum rang the bus company. The woman who answered was kind. "Leave it with me," she said.
+
+An hour later, the phone rang. Not Sophie's phone, but Mum's. It was the bus driver. He had found Sophie's phone wedged between two seats and would drop it at the front office of her school in the morning.
+
+The next day, Sophie left a thank-you card at the office for the driver. Inside, she drew a picture of a bus with a big smile on the front.
+
+@q L-01 1 | Where did Sophie realise her phone was missing?
++ when she got off the bus
+- at school ~N
+- at home ~N
+- at her grandmother's party ~D
+= "When she got off the bus."
+@q L-01 1 | What photos were on the phone?
++ photos from her grandmother's eightieth birthday
+- photos of the bus ~N
+- photos from school camp ~N
+- photos of her pet ~N
+= The photos included her grandmother's birthday.
+@q L-02 2 | What did Mum do after they saw the dot on the map?
++ rang the bus company
+- drove to the depot ~N
+- rang the school ~N
+- bought a new phone ~O
+= "Mum rang the bus company."
+@q W-02 2 | "Her stomach dropped" means Sophie
++ suddenly felt worried
+- felt sick from food ~L
+- fell over ~L
+- was hungry ~L
+= It describes a sinking feeling of worry.
+@q L-01 2 | Where did the driver find the phone?
++ wedged between two seats
+- on the floor of the bus ~N
+- at the bus stop ~D
+- at the depot office ~N
+= "Wedged between two seats."
+@q I-02 2 | How did they know the phone was still on the bus?
++ The tracking dot was moving along the bus route.
+- The driver told them straight away. ~O
+- Sophie remembered leaving it there. ~N
+- A friend saw it. ~N
+= The dot moved along the route towards the depot.
+@q I-01 2 | Why did Sophie draw a smiling bus on the card?
++ to thank the driver in a friendly, cheerful way
+- because she likes drawing buses ~G
+- because the bus was new ~N
+- to complain about the bus ~O
+= It shows her gratitude.
+@q T-01 1 | What kind of text is this?
++ a narrative
+- a procedure ~P
+- a persuasive letter ~P
+- a news report ~P
+= It tells a story with a problem and resolution.
+
+@passage 47 | Volcanoes | Information report | C4
+A volcano is an opening in the Earth's surface where hot melted rock, gas and ash escape from deep underground.
+
+Deep below the surface, temperatures are so high that some rock melts. This melted rock is called magma. Because magma is lighter than the solid rock around it, it slowly rises. When it reaches the surface, it is called lava.
+
+Some volcanoes erupt explosively, blasting ash and rock high into the sky. Others ooze lava gently, which flows like a slow, glowing river.
+
+Volcanoes can be very dangerous. Lava destroys anything in its path, and clouds of ash can block sunlight and make breathing difficult. But volcanoes also create new land. The Hawaiian Islands were formed by volcanoes, and volcanic soil is very rich, making it excellent for farming.
+
+Australia has no active volcanoes on the mainland today, but there are many old ones. Mount Gambier in South Australia is an extinct volcano with a famous blue lake in its crater.
+
+@q L-01 1 | What is melted rock called when it is underground?
++ magma
+- lava ~D
+- ash ~D
+- crater ~N
+= "This melted rock is called magma."
+@q L-01 1 | What is magma called when it reaches the surface?
++ lava
+- magma ~D
+- gas ~N
+- soil ~N
+= "When it reaches the surface, it is called lava."
+@q I-02 2 | Why does magma rise?
++ It is lighter than the solid rock around it.
+- The wind pulls it up. ~N
+- It is pushed by water. ~N
+- It is heavier than rock. ~O
+= The text gives this reason.
+@q W-01 2 | In the text, "ooze" means
++ flow slowly
+- explode ~O
+- freeze ~N
+- disappear ~N
+= Some volcanoes "ooze lava gently".
+@q I-04 2 | Which is a benefit of volcanoes?
++ They create rich soil and new land.
+- They block sunlight. ~O
+- They destroy forests. ~O
+- They make breathing difficult. ~O
+= Volcanic soil is rich and volcanoes form land.
+@q L-01 2 | Where is Mount Gambier?
++ South Australia
+- Hawaii ~D
+- Queensland ~N
+- New Zealand ~N
+= "Mount Gambier in South Australia."
+@q T-02 2 | What is the purpose of the fourth paragraph?
++ to explain the dangers and benefits of volcanoes
+- to describe how magma forms ~D
+- to describe Australian volcanoes ~D
+- to define a volcano ~D
+= It discusses both dangers and benefits.
+@q W-01 2 | In the text, "extinct" volcano means one that
++ will not erupt again
+- is erupting now ~O
+- is underwater ~N
+- is very small ~N
+= An extinct volcano is no longer active.
+
+@passage 48 | The Choir Audition | Narrative | B4
+Mrs Rossi held auditions for the school choir every February. This year, Elijah wanted in.
+
+The problem was that Elijah had never sung in front of anyone, except the shower. He practised every night in the garage, with the door shut, until his little sister banged on it and told him he sounded like a sick seagull.
+
+On audition day he stood in the music room. Mrs Rossi played a note on the piano. Elijah opened his mouth, and nothing came out.
+
+"Take a breath," said Mrs Rossi. "Look out the window, not at me."
+
+He looked out the window at the gum trees. He breathed. And then he sang, a little shakily at first, then louder.
+
+When he finished, Mrs Rossi was quiet for a moment. "You're a bit flat on the high notes," she said. "But you have a lovely warm tone, and the high notes can be taught. Rehearsals are Tuesday."
+
+Walking home, Elijah sang the whole way. He didn't care who heard.
+
+@q L-01 1 | When did Mrs Rossi hold choir auditions?
++ every February
+- every December ~N
+- every Tuesday ~D
+- at the end of term ~N
+= "Every February."
+@q L-01 2 | Where did Elijah practise?
++ in the garage
+- in the music room ~D
+- in the shower only ~O
+- at school ~N
+= "He practised every night in the garage."
+@q I-01 2 | Why did nothing come out when Elijah first tried to sing?
++ He was very nervous.
+- He had a sore throat. ~N
+- He forgot the song. ~N
+- The piano was too loud. ~N
+= He had never sung in front of anyone.
+@q I-02 2 | Why did Mrs Rossi tell him to look out the window?
++ to help him relax and stop feeling watched
+- because there was a bird outside ~N
+- because she did not want to hear him ~O
+- to check the weather ~N
+= Not looking at her would help with nerves.
+@q W-02 3 | His sister said he sounded "like a sick seagull". This was meant to be
++ a rude, joking insult
+- a compliment ~O
+- a description of a real bird ~L
+- advice ~N
+= Siblings often tease each other.
+@q I-04 3 | What does Mrs Rossi say Elijah needs to improve?
++ his high notes
+- his warm tone ~O
+- his breathing ~D
+- his posture ~N
+= "You're a bit flat on the high notes."
+@q I-01 3 | What does singing "the whole way" home show about Elijah?
++ He has gained confidence and is happy.
+- He is practising for Tuesday only. ~G
+- He is trying to annoy people. ~N
+- He failed the audition. ~O
+= "He didn't care who heard."
+@q I-03 3 | What is a theme of the story?
++ Overcoming fear can lead to success.
+- Little sisters are always right. ~N
+- Choirs need many singers. ~N
+- Practising in a garage is best. ~D
+= Elijah overcame nerves and got into the choir.
+
+@passage 49 | Microplastics | Information report | B4
+Plastic does not simply disappear. Over time, sunlight, waves and wear break plastic rubbish into smaller and smaller pieces. Pieces less than five millimetres long are called microplastics.
+
+Microplastics also come from other sources. Tiny fibres shed from synthetic clothing, such as polyester, every time it is washed. Car tyres release particles as they wear down on roads. Some cosmetics and cleaning products once contained plastic "microbeads", although Australia has phased most of these out.
+
+Microplastics have now been found almost everywhere scientists look: in deep ocean trenches, Arctic ice, drinking water, sea salt and even inside human bodies.
+
+Sea creatures can mistake microplastics for food. Small animals such as plankton eat them, and the plastic can move up the food chain to fish, birds and people. Scientists are still studying how this affects health.
+
+Reducing microplastics is a challenge, but steps can help: using fewer single-use plastics, choosing natural fibres, and fitting filters to washing machines to catch fibres before they reach waterways.
+
+@q L-01 1 | How small are microplastics?
++ less than five millimetres long
+- less than five centimetres long ~N
+- less than one metre long ~N
+- too small to measure ~O
+= "Pieces less than five millimetres long."
+@q L-01 2 | Where can microplastics come from besides rubbish?
++ synthetic clothing and car tyres
+- trees and leaves ~N
+- sand and rocks ~N
+- rain clouds ~N
+= The second paragraph lists these sources.
+@q W-01 2 | In the text, "synthetic" means
++ made by people, not natural
+- very soft ~N
+- old ~N
+- natural ~O
+= Polyester is an example of a synthetic fibre.
+@q I-02 2 | How can microplastics end up in people?
++ They move up the food chain from small animals to fish and people.
+- People breathe them in at the beach only. ~N
+- People make them in factories. ~N
+- They are added to food on purpose. ~N
+= Plankton eat them, then fish, birds and people.
+@q I-04 3 | What does the third paragraph show about microplastics?
++ They are found almost everywhere.
+- They are only in the ocean. ~O
+- They are easy to clean up. ~O
+- They only affect fish. ~O
+= They have been found in many places, even inside bodies.
+@q T-02 3 | How does the text end?
++ with ways to help reduce microplastics
+- with a story ~P
+- with the history of plastic ~D
+- with a question for readers ~N
+= The last paragraph suggests steps.
+@q I-02 3 | Why might fitting filters to washing machines help?
++ They catch fibres before they reach waterways.
+- They make clothes cleaner. ~N
+- They stop tyres wearing down. ~D
+- They make washing faster. ~N
+= The text explains this.
+@q I-03 2 | What is the main idea of this text?
++ Microplastics are widespread and need to be reduced.
+- Plastic is always harmless. ~O
+- Clothes should not be washed. ~O
+- Only cosmetics make microplastics. ~O
+= The text explains sources, spread and solutions.
+
+@passage 50 | The Woman Who Counted Birds | Narrative | A4
+When Margaret Cameron was a girl in the 1940s, she kept a notebook of every bird she saw on her family's farm near Bendigo. Magpies, wrens, honeyeaters, and once, to her great excitement, a powerful owl.
+
+She never stopped. For more than sixty years, Margaret recorded birds every week, in the same patch of bush, in the same careful handwriting. She was not a scientist. She left school at fifteen and worked in a bank. But her notebooks grew into one of the longest bird records in Australia.
+
+In 2005, a researcher from a nearby university heard about the notebooks. When she read them, she realised they showed something important. Some species, like the hooded robin, had slowly disappeared from the area as land was cleared. Others, such as noisy miners, had become much more common.
+
+The notebooks were published, and scientists now use them to understand how bird populations have changed over time.
+
+Margaret was surprised by the attention. "I just liked birds," she said. "I didn't know anyone would ever read it."
+
+@q L-01 1 | Where was Margaret's family farm?
++ near Bendigo
+- near Sydney ~N
+- in Tasmania ~N
+- in Western Australia ~N
+= "Her family's farm near Bendigo."
+@q L-01 2 | What was Margaret's job?
++ She worked in a bank.
+- She was a scientist. ~O
+- She was a farmer. ~N
+- She was a teacher. ~N
+= "She left school at fifteen and worked in a bank."
+@q W-01 2 | In the text, "species" means
++ types of living things
+- special birds ~L
+- bird songs ~N
+- notebooks ~N
+= Hooded robins and noisy miners are different species.
+@q I-02 3 | Why were Margaret's notebooks valuable to scientists?
++ They showed how bird populations changed over a long time.
+- They had beautiful drawings. ~N
+- They were very old and rare. ~G
+- They were written by a scientist. ~O
+= Long-term records showed some birds disappearing.
+@q I-04 3 | What happened to the hooded robin?
++ It slowly disappeared as land was cleared.
+- It became much more common. ~D
+- It moved to the city. ~N
+- It was named after Margaret. ~N
+= The notebooks showed it disappeared.
+@q I-01 3 | What does Margaret's comment "I just liked birds" show?
++ She was modest and did it for love, not fame.
+- She did not care about birds. ~O
+- She wanted to be famous. ~O
+- She was angry about the attention. ~O
+= She was surprised anyone would read it.
+@q T-02 3 | How is the story mainly organised?
++ in time order through Margaret's life
+- as a list of bird types ~N
+- as arguments for and against ~P
+- as a set of instructions ~P
+= It follows Margaret from the 1940s to 2005 and after.
+@q I-03 3 | What message does the text suggest?
++ Ordinary people can make important contributions through dedication.
+- Only scientists can study birds. ~O
+- Banks are good places to work. ~D
+- Noisy miners are the best birds. ~N
+= Margaret's long effort helped science.
+
+@passage 51 | Restaurant Review: The Little Dumpling House | Review | A4
+Tucked between a laundromat and a phone repair shop, The Little Dumpling House is easy to miss. Don't.
+
+The menu is short: six kinds of dumplings, two soups, and a cucumber salad. That's it. But everything on it is excellent. The pork and chive dumplings arrive in a bamboo steamer, thin-skinned and juicy enough that you need to eat them in one bite or risk a shirt stain. The vegetable dumplings, filled with mushroom and cabbage, are just as good.
+
+The dining room is tiny, with eight tables and a mural of a river on one wall. It gets crowded and noisy at dinnertime, and you may have to wait for a seat. The service is quick, though, and the owner, Mrs Zhou, often comes out to ask how everything is.
+
+Prices are reasonable. A family of four can eat well for about sixty dollars.
+
+If you are looking for a quiet, romantic dinner, this isn't it. But if you want honest, delicious food made with care, The Little Dumpling House is worth the wait.
+
+Rating: four and a half stars out of five.
+
+@q L-01 1 | What is the restaurant next to?
++ a laundromat and a phone repair shop
+- a bank and a bakery ~N
+- a school ~N
+- a park ~N
+= "Tucked between a laundromat and a phone repair shop."
+@q L-01 2 | How many tables does the restaurant have?
++ eight
+- six ~D
+- four ~D
+- twelve ~N
+= "Eight tables."
+@q I-02 2 | Why might you need to eat the pork dumplings in one bite?
++ They are so juicy they might stain your shirt.
+- They are very small. ~N
+- They are hot. ~N
+- The owner insists. ~N
+= "Juicy enough that you need to eat them in one bite or risk a shirt stain."
+@q W-02 3 | What does the writer mean by "Don't" at the end of the first paragraph?
++ Don't miss this restaurant.
+- Don't go there. ~O
+- Don't eat dumplings. ~O
+- Don't use the laundromat. ~L
+= It follows "easy to miss", so it means don't miss it.
+@q I-04 3 | Which is a negative point the reviewer mentions?
++ It can be crowded and noisy.
+- The dumplings are not juicy. ~O
+- The service is slow. ~O
+- The prices are too high. ~O
+= "It gets crowded and noisy at dinnertime."
+@q T-01 2 | What is the purpose of this text?
++ to give an opinion on a restaurant to help readers decide whether to go
+- to tell a story about Mrs Zhou ~P
+- to give a recipe for dumplings ~P
+- to advertise the laundromat ~N
+= It is a review with a rating.
+@q T-03 3 | Why does the reviewer say it is not for a "quiet, romantic dinner"?
++ to be fair and help readers know if it suits them
+- to say the food is bad ~O
+- to make it sound boring ~N
+- because the reviewer is single ~N
+= Balanced reviews mention who it suits.
+@q I-03 3 | What is the reviewer's overall opinion?
++ The restaurant is excellent and worth the wait.
+- The restaurant is too small to visit. ~O
+- The restaurant is average. ~O
+- The restaurant is too expensive. ~O
+= Four and a half stars and "worth the wait".
+
+@passage 52 | The Old Man and the Sea Wall | Poem | E4
+Every winter the sea comes for the town,
+grey and patient, gnawing at the wall.
+Every spring old Tomas goes down
+with his barrow and trowel, mending it all.
+
+Stone by stone, the way his father did,
+and his father's father before.
+He knows which rocks the winter hid,
+which cracks will open more.
+
+The council sent a man with plans,
+a concrete wall, a grant, a date.
+Tomas listened, cap in hands,
+and said, "The sea won't wait."
+
+So every spring he still goes down,
+slow now, and the wall still stands.
+The sea keeps coming for the town.
+The town is held in two old hands.
+
+@q L-01 2 | When does Tomas mend the wall?
++ every spring
+- every winter ~D
+- every summer ~N
+- only when the council asks ~N
+= "Every spring old Tomas goes down."
+@q W-02 3 | The sea is described as "gnawing at the wall". This suggests the sea
++ slowly wears the wall away, like an animal chewing
+- is eating fish ~L
+- is calm and gentle ~O
+- builds the wall ~O
+= Gnawing is slow, persistent biting.
+@q I-02 3 | Who taught Tomas how to mend the wall?
++ It was passed down from his father and grandfather.
+- The council man ~O
+- He learned at school ~N
+- He taught himself from books ~N
+= "The way his father did, / and his father's father before."
+@q I-01 4 | What does Tomas mean by "The sea won't wait"?
++ The wall needs fixing now, not when the plans are ready.
+- He is going swimming. ~L
+- The sea will go away. ~O
+- He does not want a new wall. ~G
+= The council's plan has a later date, but repairs are urgent.
+@q W-02 4 | What does "The town is held in two old hands" suggest?
++ The town's safety depends on Tomas's work.
+- Tomas is holding the town in his hands. ~L
+- The town is very small. ~L
+- Tomas owns the town. ~N
+= His mending protects the town.
+@q T-02 3 | What do the rhyming lines in each verse help create?
++ a steady rhythm, like the repeating seasons and work
+- a funny tone ~O
+- a list of facts ~P
+- a conversation ~P
+= The regular rhyme matches the routine.
+@q T-03 4 | How does the poet present the council?
++ as slow and distant compared to Tomas's practical action
+- as heroes who saved the town ~O
+- as cruel and greedy ~O
+- as very fast ~O
+= Plans and dates contrast with Tomas's immediate work.
+@q I-03 4 | What is a theme of the poem?
++ the quiet dedication of people who protect their community
+- the beauty of concrete ~N
+- the danger of swimming ~N
+- how to get a council grant ~D
+= Tomas keeps mending the wall year after year.
+
+@passage 53 | The Debate About Daylight Saving | Discussion | E4
+Twice a year, most of south-eastern Australia changes its clocks. In October, clocks go forward one hour for daylight saving. In April, they go back. But Queensland, Western Australia and the Northern Territory do not take part.
+
+Supporters say daylight saving gives people more light in the evening, when they are awake to enjoy it. That extra hour means more time for outdoor sport, gardening and socialising after work or school. Some businesses, such as cafes and tourist attractions, say they benefit from longer evenings.
+
+Opponents argue that the change disrupts sleep, especially for young children, shift workers and farmers whose work is tied to sunrise. In hot places like Queensland, many people say they do not want extra hours of afternoon heat. Others point out that different states using different times causes confusion for businesses, airlines and television schedules.
+
+Studies on the effects are mixed. Some suggest a slight increase in accidents in the days after the clocks change, as people adjust. Others find that the evening light reduces road crashes overall.
+
+Queensland has held a referendum on daylight saving before, in 1992, and voters narrowly rejected it. The debate continues today.
+
+@q L-01 2 | Which month do clocks go forward?
++ October
+- April ~D
+- January ~N
+- July ~N
+= "In October, clocks go forward one hour."
+@q L-01 2 | Which places do not take part in daylight saving?
++ Queensland, Western Australia and the Northern Territory
+- Victoria and New South Wales ~O
+- Tasmania only ~N
+- All of Australia ~O
+= The first paragraph lists them.
+@q I-04 3 | Which reason do supporters give?
++ more light in the evening for outdoor activities
+- better sleep for children ~O
+- less confusion for airlines ~O
+- cooler afternoons ~O
+= Supporters say it gives more evening light.
+@q I-02 3 | Why might people in Queensland especially dislike daylight saving?
++ They do not want extra hours of afternoon heat.
+- They do not have clocks. ~N
+- They prefer to wake up late. ~N
+- They have no businesses. ~N
+= Queensland is hot.
+@q W-01 3 | In the text, "referendum" means
++ a vote by the public on a question
+- a sports event ~N
+- a government building ~N
+- a type of clock ~N
+= Queensland held a public vote in 1992.
+@q T-03 4 | Why does the writer say the studies are "mixed"?
++ The research does not clearly support one side.
+- The studies were all wrong. ~O
+- The studies were combined into one. ~L
+- The writer did not read them. ~N
+= Some found more accidents, others fewer.
+@q T-02 3 | How is the text organised?
++ background, then supporters, opponents, evidence and current situation
+- as a story in time order ~P
+- as instructions ~P
+- as a comparison of two clocks ~N
+= Each paragraph has a different role.
+@q I-03 4 | What is the main issue in this text?
++ whether daylight saving is worthwhile
+- how clocks work ~N
+- why Queensland is hot ~D
+- how to vote ~D
+= The text presents both sides of the debate.
+
+@passage 54 | The Long Walk | Narrative | D4
+At the end of the school year, Year 7 went on the Long Walk: thirty kilometres over two days, through hills and along a river, camping overnight.
+
+Hamish dreaded it. He was not sporty. He was the kid who came last in cross-country and sat out of soccer. He had begged his parents to let him stay home. They had said no.
+
+The first morning went worse than he expected. By lunch his feet had blisters, and the group had pulled ahead. Only Nadia, who had sprained her ankle the week before and was walking with a strapped leg, stayed back with him.
+
+They didn't talk much at first. Then Nadia started pointing things out: a lizard sunning itself on a rock, the shape of a cloud like a running dog. Hamish found himself noticing more. He told her the names of the trees. His grandfather had taught him.
+
+They arrived at camp an hour after everyone else. Some kids cheered sarcastically. Hamish felt his face burn, but Nadia leaned over and said, "We saw more than any of them."
+
+On the second day they were last again. Hamish did not care. When they crossed the finish, Mr Brennan shook his hand. "Most people walk this to get it over with," he said. "You two actually went somewhere."
+
+@q L-01 3 | How long was the Long Walk?
++ thirty kilometres over two days
+- thirteen kilometres in one day ~N
+- thirty kilometres in one day ~O
+- three kilometres ~N
+= The first paragraph gives this.
+@q I-02 3 | Why did Nadia walk slowly?
++ She had sprained her ankle the week before.
+- She was not sporty. ~D
+- She wanted to stay with Hamish. ~O
+- She was carrying heavy gear. ~N
+= "Who had sprained her ankle the week before."
+@q I-01 3 | How did Hamish feel about the walk at the start?
++ He dreaded it.
+- He was excited. ~O
+- He was bored. ~N
+- He was confident. ~O
+= "Hamish dreaded it."
+@q W-01 4 | In the story, "sarcastically" means
++ in a mocking way, not meaning it
+- very loudly ~N
+- sincerely ~O
+- happily ~O
+= The cheers were meant to tease them.
+@q I-01 4 | Why did Hamish start to enjoy the walk?
++ Nadia helped him notice and share things along the way.
+- He caught up with the group. ~O
+- His blisters healed. ~N
+- He won a prize. ~N
+= Pointing out lizards and clouds changed how he saw it.
+@q I-02 4 | Why might Hamish know the names of the trees?
++ His grandfather had taught him.
+- He read a sign. ~N
+- Nadia told him. ~O
+- The teacher gave a lesson. ~N
+= "His grandfather had taught him."
+@q T-03 5 | What does Mr Brennan mean by "You two actually went somewhere"?
++ They experienced and appreciated the journey, not just finished it.
+- They walked further than others. ~L
+- They got lost. ~L
+- They went somewhere else. ~L
+= He praises them for noticing the walk itself.
+@q I-03 4 | Which statement best expresses a theme?
++ The journey can matter more than how fast you finish.
+- Sporty people always win. ~O
+- Long walks should be banned. ~N
+- Never go camping. ~N
+= Hamish and Nadia valued the experience.
+
+@passage 55 | Bringing Back the Platypus | Information report | D4
+The platypus is one of the world's strangest animals: a mammal that lays eggs, with a duck-like bill, webbed feet and, in males, a venomous spur on each back leg. It lives only in eastern Australia, in rivers, creeks and lakes.
+
+For a long time, scientists assumed platypuses were common. But surveys over recent decades suggest numbers have fallen, and in some rivers they have disappeared completely. Since 2021, the platypus has been listed as threatened in some states.
+
+Several factors are to blame. Dams and weirs change the flow of rivers, and the clearing of trees along banks causes erosion, which fills streams with mud. Drought dries up the pools where platypuses shelter. Some are drowned in illegal fishing nets called opera house traps, and foxes and dogs can kill them on land.
+
+There is good news. In 2023, scientists reintroduced platypuses to Sydney's Royal National Park, where they had not been seen for more than 50 years. The animals were fitted with tiny trackers so their movements could be studied. Communities have also joined "Platypus Watch" surveys, recording sightings to help scientists track populations.
+
+Protecting river health, planting trees along banks, and removing illegal traps are some of the ways people can help platypuses survive.
+
+@q L-01 3 | Where in Australia does the platypus live?
++ only in eastern Australia
+- all over Australia ~O
+- only in Western Australia ~N
+- only in the Northern Territory ~N
+= "It lives only in eastern Australia."
+@q W-01 3 | In the text, "venomous" means
++ able to inject poison
+- very fast ~N
+- covered in fur ~N
+- harmless ~O
+= The male's spur delivers venom.
+@q I-02 4 | How does tree clearing along banks harm platypuses?
++ It causes erosion that fills streams with mud.
+- It removes their food from trees. ~N
+- It makes the water too cold. ~N
+- It lets in more sunlight. ~N
+= Clearing "causes erosion, which fills streams with mud".
+@q I-04 4 | Why did scientists put trackers on the reintroduced platypuses?
++ to study their movements
+- to stop them being caught ~N
+- to keep them warm ~N
+- so people could find them as pets ~N
+= "So their movements could be studied."
+@q T-02 4 | What is the purpose of the third paragraph?
++ to explain the causes of the platypus's decline
+- to describe what a platypus looks like ~D
+- to describe the good news ~D
+- to suggest ways to help ~D
+= "Several factors are to blame."
+@q T-03 4 | Why does the writer describe the platypus as "one of the world's strangest animals"?
++ to grab interest by highlighting its unusual features
+- to say it is ugly ~O
+- to suggest it is not real ~N
+- to compare it to a duck ~G
+= The opening hooks the reader.
+@q I-04 5 | How do "Platypus Watch" surveys help?
++ Community sightings help scientists track populations.
+- They catch platypuses for zoos. ~N
+- They remove illegal traps. ~D
+- They plant trees. ~D
+= People record sightings to help scientists.
+@q I-03 5 | Which statement best sums up the text?
++ Platypus numbers have declined, but efforts are under way to help them recover.
+- Platypuses are common everywhere. ~O
+- Platypuses are dangerous to people. ~G
+- Only scientists can help platypuses. ~O
+= The text covers the decline and recovery efforts.
+
+@passage 56 | The Archive | Narrative | F4
+The archive was in the basement of the town hall, and nobody had touched most of it in forty years.
+
+Priya had volunteered for the school history project mainly because it meant missing sport. Mr Lowe, the archivist, was a small man with a cardigan and a cough. He gave her a pair of white cotton gloves and a box labelled "Misc. 1918-1925".
+
+Inside were letters, ration books, a wedding invitation and a photograph of a group of women in front of a factory. On the back, someone had written in pencil: "Munitions girls, 1918. We built the shells. No one will remember."
+
+Priya turned the photo over and looked again at the women's faces. Some were laughing. One stared straight at the camera, unsmiling, her arms folded.
+
+That night, Priya looked up the factory. It had made explosives during the First World War. The work was dangerous; women's skin often turned yellow from the chemicals. Several had died in an explosion in 1917. None of this was in her history textbook.
+
+Her project, when she presented it, was not the one she had planned. It was called "No One Will Remember". At the end, she put the photograph on the screen and read out each name she had found, one by one.
+
+When she finished, the room was silent. Then Mr Lowe, who had come to watch, began to clap.
+
+@q I-02 4 | Why did Priya volunteer for the history project?
++ mainly because it meant missing sport
+- because she loved history ~O
+- because Mr Lowe asked her ~N
+- because she found the photo ~S
+= The text says "mainly because it meant missing sport".
+@q W-01 4 | In the text, "munitions" means
++ weapons and ammunition, such as shells
+- factory workers ~D
+- wedding gifts ~N
+- photographs ~N
+= The women "built the shells".
+@q I-01 5 | What does the note "No one will remember" suggest about the women?
++ They felt their dangerous work would be forgotten.
+- They did not want to be remembered. ~O
+- They had lost their memories. ~L
+- They were famous. ~O
+= They feared their contribution would be overlooked.
+@q I-01 5 | Why does the writer describe one woman "unsmiling, her arms folded"?
++ to suggest some women felt the seriousness or hardship of their work
+- to show she was rude ~O
+- to show she was cold ~L
+- to show she was the boss ~N
+= Her expression contrasts with the laughing women.
+@q I-04 5 | Why did Priya change her project?
++ She discovered a forgotten history that she felt should be told.
+- Her teacher told her to. ~N
+- She could not finish the original plan. ~N
+- She wanted to impress Mr Lowe. ~O
+= The textbook had left out the women's story.
+@q T-03 5 | Why does Priya read out each name one by one?
++ to show the women are now remembered, answering the note
+- to fill time ~N
+- to practise her reading ~N
+- to show how many workers there were ~G
+= It directly answers "No one will remember".
+@q T-02 4 | How does the story change in tone from beginning to end?
++ from casual and unimportant to serious and moving
+- from sad to funny ~O
+- from exciting to boring ~O
+- it stays the same ~O
+= It starts with missing sport and ends with silence and applause.
+@q I-03 5 | What is a central idea of the story?
++ Ordinary people's contributions to history deserve to be remembered.
+- Archives are boring places. ~O
+- Sport is more important than history. ~O
+- Factories are dangerous today. ~G
+= Priya's project recovers the women's story.
+
+@passage 57 | Why We Should Learn an Australian Indigenous Language | Persuasive | F4
+Before 1788, more than 250 Indigenous languages were spoken across the continent we now call Australia, along with many hundreds of dialects. Today, only around a dozen are still learned as a first language by children. Many others survive only in recordings, word lists and the memories of elders. I believe every Australian school should offer students the chance to learn a local Indigenous language.
+
+First, these languages hold knowledge that exists nowhere else. Words for plants, animals, seasons and places carry tens of thousands of years of understanding about this land. In some languages, there are many more than four seasons, each marked by changes in wind, flowering plants or animal behaviour. Losing a language means losing that knowledge.
+
+Second, learning a language is a powerful act of respect. For many Aboriginal and Torres Strait Islander communities, language is bound up with identity, culture and connection to Country. When schools teach a local language, with the guidance of community members, they show that these cultures are valued rather than just studied from a distance.
+
+Some argue there are more "useful" languages to learn, such as Mandarin or Spanish. But usefulness is not only about business or travel. Understanding the place where you live, and the people who have cared for it longest, is useful in ways that matter just as much.
+
+Language revival programs are already working. In South Australia, Kaurna, once thought lost, is now taught in schools and spoken at public events. If one language can return, others can too. Let's give every student the chance to help.
+
+@q L-01 4 | How many Indigenous languages were spoken before 1788?
++ more than 250
+- around a dozen ~D
+- about 50 ~N
+- four ~D
+= "More than 250 Indigenous languages."
+@q I-02 4 | Why does the writer mention languages with more than four seasons?
++ to show they hold detailed knowledge about the land
+- to say Australia has strange weather ~N
+- to criticise the calendar ~N
+- to explain how to count seasons ~N
+= Seasons marked by wind, plants and animals show deep knowledge.
+@q W-02 5 | What does "studied from a distance" suggest?
++ learning about a culture without truly engaging with it
+- studying through binoculars ~L
+- learning online ~L
+- living far away ~L
+= Teaching a language involves real connection, not just observation.
+@q T-03 5 | How does the writer respond to the argument that other languages are more "useful"?
++ by widening the meaning of "useful" to include understanding place and people
+- by agreeing Mandarin is better ~O
+- by ignoring it ~O
+- by saying business is not important at all ~O
+= The writer redefines usefulness.
+@q I-04 5 | What evidence does the writer give that language revival can work?
++ Kaurna is now taught in schools and spoken at public events.
+- Many languages survive in recordings. ~D
+- There are 250 languages. ~D
+- Mandarin is popular. ~N
+= The South Australian example shows success.
+@q T-02 4 | What is the purpose of the first paragraph?
++ to give background and state the writer's position
+- to give the strongest argument ~D
+- to respond to an opposing view ~D
+- to conclude the argument ~D
+= It explains the situation and states "I believe".
+@q T-03 5 | Why does the writer use the phrase "If one language can return, others can too"?
++ to give hope and encourage action
+- to warn that languages are dying ~O
+- to argue that Kaurna is the only one ~O
+- to make a joke ~N
+= It builds optimism before the final call to action.
+@q T-01 4 | What is the writer's main purpose?
++ to persuade schools to offer Indigenous language learning
+- to teach readers words in Kaurna ~P
+- to compare Mandarin and Spanish ~D
+- to describe the history of 1788 ~D
+= The text argues for a specific change.
