@@ -31,11 +31,13 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
 
   const domName = domainInfo(domain).name;
   const tests = state.attempts.filter(
-    (a): a is TestAttempt => a.childId === c.id && a.done && isTest(a) && a.domain === domain,
+    (a): a is TestAttempt =>
+      a.childId === c.id && a.done && isTest(a) && a.domain === domain && String(a.year) === String(c.year),
   );
   const last = (attemptId && tests.find((a) => a.id === attemptId)) || tests[tests.length - 1];
   const paused = state.attempts.find(
-    (a): a is TestAttempt => a.childId === c.id && !a.done && isTest(a) && a.domain === domain,
+    (a): a is TestAttempt =>
+      a.childId === c.id && !a.done && isTest(a) && a.domain === domain && String(a.year) === String(c.year),
   );
   const m = skillMap(state, bank, c);
   const set = state.settings;
@@ -195,6 +197,9 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
   return (
     <Shell>
       <div className="wrap">
+        <Link className="back plain" href="/learn">
+          ← Year {c.year} course
+        </Link>
         <div className="domains" role="tablist">
           {DOMAINS.map((d) => (
             <button
@@ -203,7 +208,7 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
               role="tab"
               aria-selected={d.id === domain}
               aria-current={d.id === domain ? 'true' : undefined}
-              onClick={() => (d.ready ? setDomain(d.id) : setSoon(d.id))}
+              onClick={() => (d.ready ? router.push(`/learn/${d.id}`) : setSoon(d.id))}
             >
               {d.name}
               {!d.ready && <small>{d.when}</small>}

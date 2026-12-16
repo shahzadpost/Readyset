@@ -2,21 +2,30 @@
 import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
 import { useApp } from './AppProvider';
+import { StarIcon } from './magic/Icons';
+import { useRewards } from './magic/useRewards';
 
-export function Shell({ children }: { children: React.ReactNode }) {
+/** Page frame. magic = the starry look used on the home, course and rewards pages (never in tests). */
+export function Shell({ children, magic }: { children: React.ReactNode; magic?: boolean }) {
   const { state, child, update, remote, saveError } = useApp();
+  const rw = useRewards();
   const canSettings = !remote || state.isAdmin;
   const router = useRouter();
   const path = usePathname();
   return (
     <>
-      <header className="top">
+      <header className={`top${magic ? ' glass' : ''}`}>
         <div className="wrap">
           <Link className="logo" href="/" aria-label="ReadySet home">
             <i />
             ReadySet
           </Link>
           <nav className="kids" aria-label="Children">
+            {rw && (
+              <Link className="kid stars" href="/rewards" aria-pressed={path === '/rewards'} aria-label={`${rw.stars} stars: rewards`}>
+                <StarIcon size={18} /> {rw.stars}
+              </Link>
+            )}
             {state.children.map((k) => (
               <button
                 key={k.id}
@@ -60,7 +69,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <div className="wrap">{saveError}</div>
         </div>
       )}
-      <main>{children}</main>
+      <main className={magic ? 'magic' : undefined}>{children}</main>
       <footer>
         <div className="wrap">
           ReadySet is NAPLAN-style practice made by an independent team. Our questions are our own. NAPLAN is run by

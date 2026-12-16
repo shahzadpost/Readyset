@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useApp } from '@/components/AppProvider';
+import { Celebrate } from '@/components/magic/Celebrate';
 import { Shell } from '@/components/Shell';
 import { isTest } from '@/lib/types';
 
@@ -11,8 +12,8 @@ export default function Done() {
   const a = state.attempts.find((x) => x.id === id);
   if (!a || !isTest(a)) return null;
   return (
-    <Shell>
-      <section className="band">
+    <Shell magic>
+      <section className="sky done">
         <div className="wrap empty">
           <h1>Well done, {child?.name}!</h1>
           <p>You finished the {a.type === 'full' ? 'practice test' : 'quick check-up'}.</p>
@@ -22,6 +23,7 @@ export default function Done() {
               <small> out of {a.total}</small>
             </div>
           )}
+          <Celebrate attemptId={a.id} />
           <div className="actions" style={{ justifyContent: 'center' }}>
             <Link className="btn yl" href={`/results/${a.id}`}>
               See results

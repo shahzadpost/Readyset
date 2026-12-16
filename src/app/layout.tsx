@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Lexend } from 'next/font/google';
 import { AppProvider } from '@/components/AppProvider';
 import './globals.css';
+import './magic.css';
 
 const lexend = Lexend({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-lexend' });
 
