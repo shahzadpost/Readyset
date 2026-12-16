@@ -47,7 +47,8 @@ export const DOMAINS: DomainInfo[] = [
     audio: 'none',
     tools: false,
   },
-  { id: 'writing', name: 'Writing', ready: false, when: 'Later', audio: 'none', tools: false },
+  // Writing is one prompt, not a question bank: prompts in public/data/writing.json, pages in src/app/writing/.
+  { id: 'writing', name: 'Writing', ready: true, audio: 'none', tools: false },
 ];
 
 export const domainInfo = (id: DomainId | string): DomainInfo => DOMAINS.find((d) => d.id === id) ?? DOMAINS[0];

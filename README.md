@@ -1,6 +1,6 @@
 # ReadySet
 
-NAPLAN-style practice website for Years 3, 5, 7 and 9 Numeracy. A child takes an
+NAPLAN-style practice website for Years 3, 5, 7 and 9: Numeracy, Language conventions, Reading and Writing. A child takes an
 adaptive three-section practice test (like NAPLAN Online), then the parent sees
 the score, an estimated level range, strong skills, skills to work on, and a
 worked explanation for every question. Targeted practice sets are built from the
@@ -75,6 +75,29 @@ difficulty of every set. The comment at the top of each `build.py` explains the 
 Spelling dictation questions are read aloud by the browser (`say`); reading questions
 point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
 the hardest Year 3 and Year 7 passages. Everything is "Draft: awaiting teacher review".
+
+## Writing
+
+Writing is one task, like NAPLAN: a narrative (story) or persuasive prompt, 40 minutes for
+Year 3 and 42 minutes for Years 5, 7 and 9. Years 3 and 5 share prompts, and so do Years 7 and 9.
+24 original prompts (6 stories + 6 persuasive per pair of years) are written in
+`content/writing/build.py`; rebuild after editing:
+
+    python3 -I content/writing/build.py public/data/writing.json content/writing/writing-prompts-y3-y9.xlsx
+
+The writing screen has the prompt, a planning box, a timer and a typing box (spell check off, as
+in NAPLAN Online). Afterwards the child sees automatic tips (length, paragraphs, capitals and full
+stops, run-on sentences, linking words, repeated words, persuasive language) and scores their work
+on the 10 NAPLAN criteria (narrative out of 47, persuasive out of 48). Level descriptions are our own
+plain-words summaries (`src/lib/writing.ts`).
+
+**AI marking** (`src/app/api/mark-writing/route.ts`) is off until `ANTHROPIC_API_KEY` is set in
+Vercel (optional `WRITING_AI_MODEL`, default `claude-sonnet-5-5`). It then needs a signed-in parent
+(or `WRITING_AI_DEMO=on` in demo mode). It sends the child's writing, without their name, to
+Anthropic: update the privacy notice before switching it on.
+
+Writing attempts are saved with the other attempts (`domain: 'writing'`; in Supabase the row's
+`type` column says `practice` so no database change is needed).
 
 ## Updating the Numeracy questions
 
