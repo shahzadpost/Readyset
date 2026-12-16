@@ -73,7 +73,7 @@ After editing a source file, rebuild:
 Source files come in two batches: `*-y3.txt` (first batch) and `*-y3-b.txt` (second
 batch, added Dec 2026). The second batch only adds new ids, so ids children have already
 answered never change. Conventions now has six test versions per node (A1 to F6); Reading has
-four (A1 to F4) plus extra practice passages (set `P`) for weak skills.
+six (A1 to F6) plus extra practice passages (set `P`) for weak skills.
 Each builder checks set sizes (12/14/16/16 questions) and prints the average
 difficulty of every set. The comment at the top of each `build.py` explains the text format.
 Language conventions follows the 2008-2016 papers: spelling as highlighted mistake, unmarked
@@ -82,7 +82,7 @@ punctuation in the papers' mix of question types. "Tap the place" questions (`fm
 answer `w3` = word 3 or `g3` = gap after word 3) come from `source/pick-y*.txt`.
 Spelling dictation questions are read aloud by the browser (`say`); reading questions
 point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
-the hardest Year 3 and Year 7 passages (F1 to F4). Everything is "Draft: awaiting teacher review".
+the hardest Year 3 and Year 7 passages (F1 to F6). Everything is "Draft: awaiting teacher review".
 
 ## Numeracy versions 4 to 6
 

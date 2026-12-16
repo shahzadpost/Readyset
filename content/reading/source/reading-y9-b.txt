@@ -2286,3 +2286,643 @@ So next time you are bored, resist the urge to reach for your phone. Look out th
 - to describe a study in detail ~D
 - to complain about school ~N
 = The text argues for boredom.
+
+# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+
+@link R7-P80 | C6
+
+@link R7-P81 | C6
+
+@passage 60 | The Part-Time Job | Narrative | B6
+Jordan got his first job at fifteen, stacking shelves at the local supermarket on Thursday nights and Saturday mornings. He thought it would be easy money.
+
+On his first night, the supervisor, Deb, handed him a price gun and a trolley piled high with tinned tomatoes. "Front-face everything," she said. "Labels out, cans lined up. Customers notice."
+
+Jordan didn't see why it mattered. But by ten o'clock, his aisle looked like a photograph. He stood back and felt something he hadn't expected: pride.
+
+There were bad nights too. A customer shouted at him because the bread had sold out. A carton of eggs slipped and smashed across the floor. One Saturday, he had to work through his friend's birthday party.
+
+But he learned things. How to talk to a stranger who was upset. How to fix a mistake without making excuses. How long eight hours actually is.
+
+At the end of his first year, Deb gave him a new name badge. Under his name it said "Team Leader".
+
+"Don't let it go to your head," she said. "You still have to front-face the tomatoes."
+
+@q L-01 1 | When did Jordan work?
++ Thursday nights and Saturday mornings
+- every afternoon ~N
+- Sundays only ~N
+- school holidays ~N
+= The first paragraph gives this.
+@q W-01 2 | In the story, "front-face" means
++ arrange products neatly with labels facing out
+- greet customers ~N
+- clean the floor ~N
+- check prices ~D
+= Deb explains: "Labels out, cans lined up."
+@q I-01 2 | Why did Jordan feel pride at the end of his first night?
++ He saw how good his neat aisle looked.
+- Deb gave him a raise. ~N
+- Customers thanked him. ~N
+- He finished early. ~N
+= "His aisle looked like a photograph."
+@q I-04 2 | Which was one of the "bad nights"?
++ A customer shouted about the bread.
+- He was made team leader. ~O
+- He front-faced the tomatoes. ~O
+- He learned to talk to strangers. ~O
+= The fourth paragraph lists bad nights.
+@q I-02 2 | What skills did Jordan learn from the job?
++ dealing with upset people and owning his mistakes
+- how to bake bread ~N
+- how to drive a forklift ~N
+- how to price items online ~N
+= The fifth paragraph lists them.
+@q W-02 3 | What does "Don't let it go to your head" mean?
++ Don't become arrogant because of the promotion.
+- Don't wear the badge on your head. ~L
+- Don't forget your training. ~G
+- Don't get a headache. ~L
+= It is a warning against pride.
+@q T-03 3 | Why does the story end with Deb mentioning the tomatoes again?
++ to link back to the beginning and add humour
+- to show Jordan failed ~O
+- to show tomatoes are important food ~N
+- to introduce a new task ~N
+= It echoes the first night.
+@q I-03 3 | What is a theme of the story?
++ Ordinary work can build skills and self-respect.
+- Jobs are always easy. ~O
+- Supermarkets are boring. ~O
+- Teenagers should not work. ~O
+= Jordan grows through his job.
+
+@passage 61 | Why Do We Yawn? | Explanation | B6
+Everyone yawns. Babies yawn even before they are born. Many animals yawn too, including dogs, cats and fish. Yet scientists still debate exactly why we do it.
+
+One older idea was that yawning brings extra oxygen into the body when levels are low. However, experiments in which people breathed air with extra oxygen found they yawned just as often, so this explanation is now considered unlikely.
+
+A more popular theory today is that yawning helps cool the brain. When we yawn, we take in a large breath of air and stretch the jaw, increasing blood flow to the head. Some studies have found that people yawn less when they hold a cold pack to their forehead, and more often when the air is warm but not hot.
+
+Yawning is also famously contagious. Seeing, hearing or even reading about yawning can make people yawn. Some researchers believe this may be linked to empathy, our ability to share others' feelings, because people are more likely to catch a yawn from friends and family than from strangers.
+
+Have you yawned yet while reading this?
+
+@q L-01 1 | Which animals are mentioned as yawning?
++ dogs, cats and fish
+- birds and snakes ~N
+- horses and cows ~N
+- only humans ~O
+= The first paragraph lists them.
+@q I-02 2 | Why is the oxygen theory now considered unlikely?
++ People with extra oxygen yawned just as often.
+- Animals don't need oxygen. ~N
+- Babies don't breathe. ~N
+- It was never tested. ~O
+= Experiments disproved it.
+@q I-04 2 | What evidence supports the brain-cooling theory?
++ People yawn less with a cold pack on their forehead.
+- People yawn more with extra oxygen. ~O
+- Fish yawn underwater. ~D
+- People yawn when reading. ~D
+= The third paragraph gives this evidence.
+@q W-01 2 | In the text, "contagious" means
++ easily passed from one person to another
+- dangerous ~O
+- very loud ~N
+- rare ~O
+= Seeing a yawn can cause a yawn.
+@q I-02 2 | Why do some researchers link yawning to empathy?
++ People catch yawns more from those they are close to.
+- Yawning makes people kind. ~O
+- Strangers yawn more. ~O
+- Empathy cools the brain. ~N
+= Friends and family pass on yawns more.
+@q T-03 3 | Why does the writer end with "Have you yawned yet while reading this?"
++ to engage the reader with a playful example of contagious yawning
+- to test the reader's knowledge ~P
+- to criticise the reader ~N
+- to introduce a new theory ~N
+= Reading about yawning can trigger one.
+@q T-02 2 | How does the text present the different theories?
++ It explains an older theory, then why a newer one is favoured.
+- It argues strongly for one only. ~O
+- It tells a story. ~P
+- It lists animals. ~D
+= It compares ideas using evidence.
+@q I-03 3 | What is the main idea?
++ Scientists have several theories about yawning but are still not certain why it happens.
+- Yawning brings in oxygen. ~O
+- Only humans yawn. ~O
+- Yawning is dangerous. ~N
+= The opening says scientists still debate it.
+
+@passage 62 | The Tutor | Narrative | A6
+Aisha was the top maths student in Year 9, so when Mrs Lam asked her to tutor Connor on Tuesday afternoons, she agreed without thinking.
+
+Connor was not grateful. He arrived late, slouched in his chair and said, "I'm just dumb at maths. Everyone knows."
+
+The first three sessions went nowhere. Aisha explained fractions three different ways. Connor stared at the table.
+
+In the fourth session, frustrated, Aisha pushed the worksheet away. "What do you actually like doing?"
+
+Connor shrugged. "Building stuff. My uncle and I are making a cubby for my sister."
+
+"Show me the plans."
+
+He pulled a crumpled piece of paper from his pocket. It was covered in measurements, angles and calculations. Aisha checked them. They were all right.
+
+"Connor," she said slowly, "you just did about six things we've been studying all term."
+
+He looked at the page as if he had never seen it before.
+
+From then on, every Tuesday, they worked on the cubby. Lengths, areas, angles, costs. By the end of term, the cubby was finished, and Connor's test score had gone up by thirty marks.
+
+@q L-01 1 | Who asked Aisha to tutor Connor?
++ Mrs Lam
+- Connor's uncle ~N
+- Connor ~N
+- Aisha's parents ~N
+= "Mrs Lam asked her to tutor Connor."
+@q L-01 2 | What was Connor building with his uncle?
++ a cubby for his sister
+- a bookshelf ~N
+- a car ~N
+- a fence ~N
+= "Making a cubby for my sister."
+@q I-01 2 | What does Connor's statement "I'm just dumb at maths" show?
++ He has a low opinion of his own ability.
+- He is very confident. ~O
+- He is joking. ~O
+- He likes maths. ~O
+= He has given up on himself.
+@q I-02 3 | Why did Aisha ask what Connor liked doing?
++ She was frustrated and wanted a new way to reach him.
+- She wanted to end the session. ~O
+- She was making conversation. ~G
+- Mrs Lam told her to. ~N
+= The usual explanations were not working.
+@q I-02 3 | Why was Aisha surprised by Connor's plans?
++ They showed he could already do the maths he thought he couldn't.
+- They were very messy. ~G
+- They were wrong. ~O
+- They were drawn by his uncle. ~N
+= His calculations were all correct.
+@q W-02 3 | Connor "looked at the page as if he had never seen it before". This suggests
++ he was seeing his own work in a new way
+- he had forgotten his plans ~L
+- he could not read ~N
+- he was angry ~N
+= He realises it is maths.
+@q T-03 3 | Why does the writer give the exact improvement of thirty marks?
++ to show clear evidence that the new approach worked
+- to show Connor cheated ~N
+- to show Aisha's marks ~D
+- to describe the cubby ~N
+= A specific number makes the result concrete.
+@q I-03 3 | What is a theme of the story?
++ People learn best when learning connects to their interests.
+- Some people can never learn maths. ~O
+- Tutoring is a waste of time. ~O
+- Cubbies are easy to build. ~D
+= Connor learned through his project.
+
+@passage 63 | The Great Pacific Garbage Patch | Information report | A6
+Somewhere between Hawaii and California lies one of the largest accumulations of rubbish on Earth. It is known as the Great Pacific Garbage Patch.
+
+Despite its name, the patch is not a solid island of rubbish you could walk on. Most of it consists of small pieces of plastic, many smaller than a grain of rice, spread through the water like flakes in a snow globe. Larger items, such as fishing nets, crates and bottles, are also present. Scientists estimate the patch covers an area about twice the size of Texas.
+
+It forms because of ocean currents. Large systems of rotating currents, called gyres, sweep floating debris from around the Pacific into a central area, where it collects.
+
+The plastic harms wildlife. Turtles mistake plastic bags for jellyfish. Seabirds feed plastic fragments to their chicks. Abandoned fishing nets, sometimes called "ghost nets", continue to trap and drown animals.
+
+Cleaning up the patch is extremely difficult because of its size and the tiny size of most pieces. Projects have tested floating barriers to collect larger debris, but most scientists agree the most important step is stopping more plastic from entering the ocean.
+
+@q L-01 1 | Where is the Great Pacific Garbage Patch?
++ between Hawaii and California
+- near Australia ~N
+- in the Atlantic ~N
+- near Japan only ~N
+= The first sentence gives this.
+@q I-04 2 | What is most of the patch made of?
++ small pieces of plastic
+- a solid island of rubbish ~O
+- seaweed ~N
+- dead fish ~N
+= Most consists of small plastic pieces.
+@q W-01 2 | In the text, "gyres" are
++ large systems of rotating ocean currents
+- types of fish ~N
+- floating barriers ~D
+- fishing nets ~D
+= The text defines them.
+@q W-02 2 | Why does the writer compare the plastic to "flakes in a snow globe"?
++ to show the pieces are tiny and spread through the water
+- to show the water is cold ~L
+- to show the patch is beautiful ~O
+- to show it is a toy ~L
+= The simile shows how the particles are scattered.
+@q I-02 3 | Why are abandoned fishing nets called "ghost nets"?
++ They keep trapping animals with no one using them.
+- They are white. ~L
+- They are invisible. ~L
+- They were used long ago. ~G
+= They continue to catch animals.
+@q I-02 3 | Why is the patch hard to clean up?
++ It is huge and most pieces are tiny.
+- It is too deep. ~N
+- It is guarded. ~N
+- It moves every day to a new ocean. ~O
+= The last paragraph explains this.
+@q T-03 3 | Why does the writer say "Despite its name"?
++ to correct a common misunderstanding about the patch
+- to argue the name is perfect ~O
+- to change the topic ~N
+- to explain where the name came from ~G
+= People imagine a solid island.
+@q I-03 3 | What do most scientists agree is the most important step?
++ stopping more plastic from entering the ocean
+- building floating barriers ~D
+- moving the patch ~N
+- saving the turtles ~G
+= The final sentence says this.
+
+@passage 64 | The Old House | Poem | E6
+The house remembers everything:
+the scuffs where children ran,
+the marks upon the kitchen door
+where height was measured, and began
+
+to climb year after year
+in pencil, then in pen,
+then stopped. The names are faint now.
+The children grown, gone, then
+
+the slow returning: weekends, Christmas,
+a grandchild on a hip,
+the kettle on, the creaking stair,
+the screen door's broken clip.
+
+They've sold it now. The new folks paint
+the kitchen door bright white.
+The house says nothing. Houses don't.
+But something dims its light.
+
+@q L-01 2 | Where were the children's heights marked?
++ on the kitchen door
+- on the stair ~D
+- on the screen door ~D
+- on the wall outside ~N
+= "The marks upon the kitchen door."
+@q I-02 3 | What does the change from "pencil, then in pen, then stopped" show?
++ the children grew up and stopped being measured
+- they ran out of pencils ~L
+- the door was replaced ~N
+- the parents forgot ~G
+= The marks show growth over the years.
+@q W-02 3 | "The house remembers everything" is an example of
++ giving a house human qualities
+- a fact about houses ~L
+- a rhyme ~N
+- a question ~N
+= Houses cannot literally remember.
+@q I-01 4 | What does the third stanza suggest about the family?
++ The grown children kept coming back, bringing their own children.
+- They never visited. ~O
+- They moved overseas. ~N
+- They sold the house early. ~O
+= Weekends, Christmas and a grandchild.
+@q I-02 4 | Why is painting the door "bright white" significant?
++ It erases the height marks and the family's history.
+- It makes the kitchen brighter. ~G
+- The new owners are artists. ~N
+- The door was dirty. ~N
+= The marks would be covered over.
+@q T-03 4 | What is the effect of "The house says nothing. Houses don't."?
++ It admits houses cannot feel, while still suggesting loss.
+- It shows the speaker is angry with the house. ~O
+- It ends the poem happily. ~O
+- It shows the house is empty. ~G
+= The next line suggests the house is changed anyway.
+@q T-02 4 | How is the poem organised?
++ It moves through time from childhood to the house being sold.
+- It describes one day. ~O
+- It lists the rooms of a house. ~N
+- It is a conversation. ~P
+= The stanzas move forward through the years.
+@q I-03 4 | What is the poem mainly about?
++ the memories a family home holds and the sadness of leaving them
+- how to measure children ~D
+- painting a kitchen ~D
+- fixing a screen door ~D
+= The poem traces a family's history in a house.
+
+@passage 65 | Should Cities Ban Cars from Their Centres? | Discussion | E6
+Several European cities, including Oslo and parts of Paris and Barcelona, have dramatically reduced car access to their central areas. Streets once filled with traffic now have cycle lanes, outdoor cafes, trees and play spaces. Should Australian cities follow?
+
+Supporters say car-free centres are healthier, quieter and safer. Fewer cars mean less air pollution and fewer road injuries. People walk and cycle more, which improves fitness. Some businesses report that pedestrians spend more time and money in shops when streets are pleasant to walk along.
+
+Opponents argue that Australian cities are very different from European ones. Our cities are spread out, and many people live far from public transport. For them, driving into the city may be the only realistic option. Some retailers fear losing customers who cannot easily reach them. People with disabilities, older residents and tradespeople carrying tools may also find car-free areas difficult.
+
+Many experts suggest a gradual approach: improving public transport and bike paths first, creating car-free zones on certain streets or days, and ensuring access for those who need it, such as delivery and emergency vehicles.
+
+The debate is ultimately about what city centres are for, and who they should serve.
+
+@q L-01 2 | Which city is named as having reduced car access?
++ Oslo
+- Sydney ~N
+- Melbourne ~N
+- Tokyo ~N
+= Oslo is listed.
+@q I-04 3 | Which is a benefit given by supporters?
++ less air pollution and fewer road injuries
+- easier parking ~O
+- more cars in the city ~O
+- fewer bike lanes ~O
+= The second paragraph lists this.
+@q I-02 3 | Why might Australian cities be different from European ones?
++ They are more spread out, with many people far from public transport.
+- They have more trains. ~O
+- They have no cars. ~N
+- They are older. ~N
+= Opponents make this point.
+@q W-01 3 | In the text, "pedestrians" are
++ people walking
+- people driving ~O
+- cyclists ~D
+- shop owners ~N
+= Pedestrians walk along streets.
+@q I-02 4 | Why might tradespeople find car-free areas difficult?
++ They need to carry tools.
+- They dislike walking. ~N
+- They work at night. ~N
+- They drive bikes. ~N
+= The third paragraph mentions this.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe a gradual, compromise approach
+- to support an immediate ban ~O
+- to reject the idea completely ~O
+- to describe European cities ~D
+= It suggests steps over time.
+@q T-03 4 | What deeper question does the conclusion raise?
++ what city centres are for and who they serve
+- how to build cars ~N
+- which city is best ~N
+- how much parking costs ~D
+= The final sentence states this.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a narrative ~P
+- a procedure ~P
+- an advertisement ~P
+= It presents different viewpoints.
+
+@passage 66 | The Visitor's Book | Narrative | D6
+The hut sat high on the ridge, a tin shed with four bunks, a water tank and a visitor's book chained to the table. Lena and her father reached it at dusk, soaked and exhausted after nine hours of walking.
+
+While her father lit the stove, Lena opened the book. It went back fifteen years. Most entries were brief: names, dates, the weather. "Cold!" "Saw a wombat." "Knees destroyed."
+
+But one entry stood out, written in shaky blue handwriting from six years earlier. "Third time up here. First time alone. Mum always said this was her favourite place in the world. I scattered her ashes over the eastern edge this morning. I think she would have liked the view. — Sophie."
+
+Below it, other walkers had added notes. "Thinking of you, Sophie." "We looked out from the eastern edge too." "Your mum had great taste." Dozens of them, from people who had never met her.
+
+Lena showed her father. He read it slowly, then sat quiet for a while. Lena's mother had left when she was small, and they rarely talked about her.
+
+The next morning, before they set off, Lena wrote her own entry: "Dad and me. Wet, then sunny. Sophie, we stood at the eastern edge too." Then, after a moment, she added: "Maybe I'll bring Mum one day, if she wants to come."
+
+Her father read it over her shoulder. He didn't say anything. But he squeezed her shoulder before they shut the door.
+
+@q L-01 3 | How long had Lena and her father walked?
++ nine hours
+- six hours ~D
+- fifteen hours ~D
+- four hours ~D
+= "After nine hours of walking."
+@q I-02 3 | Why was Sophie's entry different from most others?
++ It was personal and emotional, about her mother's ashes.
+- It was the longest. ~G
+- It was written in red. ~N
+- It was the first entry. ~N
+= Most entries were brief notes about weather.
+@q I-01 4 | Why might strangers have added notes under Sophie's entry?
++ They were moved by her loss and wanted to show support.
+- They knew her mother. ~O
+- They were told to. ~N
+- They wanted to correct her spelling. ~N
+= People who never met her responded with kindness.
+@q I-01 4 | Why did Lena's father "sit quiet for a while"?
++ The entry made him think about Lena's absent mother.
+- He was too tired to speak. ~G
+- He did not like the book. ~O
+- He was angry with Lena. ~O
+= They rarely talked about her mother.
+@q I-02 4 | What does Lena's last line suggest?
++ She is open to reconnecting with her mother someday.
+- Her mother is coming on the walk. ~O
+- She wants to scatter ashes. ~O
+- She is angry with her mother. ~O
+= "If she wants to come."
+@q W-02 4 | What does the father squeezing Lena's shoulder show?
++ silent support for what she wrote
+- he wants her to hurry ~N
+- he is angry ~O
+- he is cold ~L
+= A gentle gesture without words.
+@q T-03 5 | Why is the visitor's book an effective device in the story?
++ It connects strangers' experiences and prompts Lena's reflection.
+- It describes the hut's history. ~G
+- It explains how to walk safely. ~P
+- It lists animals seen. ~D
+= The book links Sophie's story to Lena's.
+@q I-03 5 | What is a theme of the story?
++ Shared experiences can connect people and open up difficult feelings.
+- Walking is exhausting. ~D
+- Huts should not have visitors' books. ~O
+- Wombats live on ridges. ~D
+= Strangers' words help Lena express something personal.
+
+@passage 67 | The Science of Lying | Explanation | D6
+Lying is common. Studies suggest most people tell at least one or two lies a day, many of them small "white lies" told to be polite, such as praising a gift we do not like.
+
+Children begin lying around the age of two or three. Psychologists see this as a developmental milestone, because to lie successfully a child must understand that other people have different thoughts and knowledge from their own. This ability is called theory of mind.
+
+Many people believe they can spot a liar by signs such as avoiding eye contact or fidgeting. Research suggests this is largely a myth. In experiments, people correctly identify lies only slightly more often than they would by chance, about 54 per cent of the time. Nervous honest people often show the same signs as liars.
+
+Lie detector machines, or polygraphs, measure changes in heart rate, breathing and sweating. But these reactions reflect stress, not dishonesty. For this reason, polygraph results are not accepted as reliable evidence in Australian courts.
+
+Some researchers believe a better approach is to ask people to tell their story in reverse order or to give unexpected details. Lying takes mental effort, and extra demands can make lies harder to keep consistent.
+
+@q L-01 3 | At what age do children typically begin lying?
++ around two or three
+- around ten ~N
+- around six ~N
+- as teenagers ~N
+= The second paragraph gives this.
+@q W-01 4 | In the text, "theory of mind" means
++ understanding that others have different thoughts and knowledge
+- a scientific theory about the brain's size ~N
+- the ability to lie ~O
+- a type of memory ~N
+= The text defines it.
+@q I-02 4 | Why is avoiding eye contact not a reliable sign of lying?
++ Nervous honest people often show the same signs.
+- Liars always look you in the eye. ~O
+- Eye contact is rude. ~N
+- Everyone avoids eye contact. ~G
+= The third paragraph explains this.
+@q I-04 4 | How accurate are people at detecting lies?
++ about 54 per cent of the time, only slightly better than chance
+- almost always correct ~O
+- never correct ~O
+- about 90 per cent of the time ~N
+= The research figure is given.
+@q I-02 5 | Why are polygraph results not accepted in Australian courts?
++ They measure stress, not dishonesty.
+- The machines are too expensive. ~N
+- They are always wrong. ~O
+- They only work on children. ~N
+= Physical reactions reflect stress.
+@q I-02 4 | Why might telling a story in reverse order expose a liar?
++ Lying takes mental effort, and extra demands make it harder to stay consistent.
+- Liars cannot speak backwards. ~L
+- It makes them nervous. ~G
+- It confuses honest people. ~O
+= The last paragraph explains this.
+@q T-02 4 | How is the text structured?
++ how common lying is, its development, myths about detection, then better methods
+- a story about a liar ~P
+- arguments for and against lying ~P
+- a list of famous lies ~N
+= Each paragraph covers a different aspect.
+@q I-03 5 | What is the main idea?
++ Lying is common and hard to detect, despite popular beliefs.
+- Lie detectors always work. ~O
+- Children never lie. ~O
+- Eye contact proves honesty. ~O
+= The text challenges myths about detection.
+
+@passage 68 | The Translator's Daughter | Narrative | F6
+My father translated novels from Vietnamese into English for thirty years. He worked at the kitchen table, surrounded by dictionaries, muttering, crossing out, rewriting a single sentence twenty times.
+
+"Why does it take so long?" I asked once, when I was nine. "Can't you just swap the words?"
+
+He laughed and pointed at a line. "This word means 'homesick'," he said. "But in Vietnamese it is also the smell of rice cooking in your grandmother's house, and the sound of rain on a tin roof, and a feeling in your chest that has no English name. If I just write 'homesick', I have told the truth and told a lie at the same time."
+
+I didn't understand. I thought he was being dramatic.
+
+After he died, I found his last unfinished translation on the table. Beside it was a notebook filled with alternatives for a single word, page after page, crossed out and rewritten. At the bottom of the last page, he had written in English: "Maybe some things cannot be carried across. Maybe they can only be pointed at."
+
+I am thirty-four now. I don't speak Vietnamese well; I never studied it properly. Last month, I enrolled in a class. The teacher asked why.
+
+"There's a word I need to understand," I said. "My father spent his whole life trying to translate it for me."
+
+@q I-02 4 | Why did the father rewrite sentences so many times?
++ He was trying to capture meanings that do not translate simply.
+- He made many spelling mistakes. ~O
+- He was paid by the word. ~N
+- He did not like the novels. ~N
+= He explains the problem with "homesick".
+@q W-02 5 | What does he mean by "told the truth and told a lie at the same time"?
++ The English word is accurate but leaves out much of the meaning.
+- He would be lying about the book. ~L
+- The word is completely wrong. ~O
+- The author lied. ~N
+= "Homesick" captures only part of the Vietnamese word.
+@q I-01 4 | How did the narrator view their father's explanation as a child?
++ as dramatic and hard to understand
+- as wise and obvious ~O
+- as boring ~G
+- as funny ~N
+= "I thought he was being dramatic."
+@q W-02 5 | What does "Maybe some things cannot be carried across. Maybe they can only be pointed at." suggest?
++ Some meanings cannot be fully translated, only hinted at.
+- Some books are too heavy to carry. ~L
+- Translators should point at words. ~L
+- He wanted to stop translating. ~O
+= He reflects on the limits of translation.
+@q I-01 5 | Why does the narrator enrol in a Vietnamese class?
++ to understand directly what their father could not fully translate
+- to become a translator for money ~N
+- because a teacher asked them ~N
+- to finish the novel ~G
+= "There's a word I need to understand."
+@q T-03 5 | What is the effect of the narrator admitting "I never studied it properly"?
++ It suggests regret and a lost connection with their heritage.
+- It shows the narrator is lazy. ~O
+- It explains why they are a translator. ~N
+- It shows the language is easy. ~O
+= The admission highlights what they missed.
+@q T-03 5 | Why does the story focus on a single word?
++ It shows how much meaning, culture and feeling one word can hold.
+- Because the father knew only one word. ~L
+- To explain how dictionaries work. ~P
+- Because the story is about spelling. ~N
+= One word represents the father's whole culture.
+@q I-03 5 | What is a central theme of the story?
++ Language holds culture and connection that can be lost between generations.
+- Translation is easy. ~O
+- Fathers work too hard. ~G
+- Dictionaries are useful. ~D
+= The narrator seeks to reconnect with their heritage.
+
+@passage 69 | The Case for a Universal School Breakfast | Persuasive | F6
+Every school morning, thousands of Australian children arrive at class hungry. Some have parents who leave for work before dawn. Some come from families struggling with the cost of living. Some simply were not hungry at seven and are starving by ten. Whatever the reason, the result is the same: it is very hard to learn on an empty stomach.
+
+Research is clear that breakfast matters. Students who eat breakfast tend to concentrate better, behave better and achieve higher results, particularly in maths and reading. Hunger, by contrast, is linked to tiredness, irritability and absence.
+
+Many Australian schools already run breakfast programs, often relying on volunteers, charities and donations. These programs do wonderful work, but they are patchy. Some schools have them; many do not. Some run every day; others only once a week.
+
+I believe Australia should fund free breakfast for every student who wants it, in every public school. Making it universal, rather than only for students in need, removes any stigma. No child should feel embarrassed about lining up for toast.
+
+Critics will say this is too expensive, or that feeding children is the job of families, not schools. But the cost of a simple breakfast is small compared with the cost of lost learning, and many countries, such as Finland and parts of the United Kingdom, already provide free school meals. Families are not failing; many are simply stretched.
+
+A full stomach is not a luxury. It is the foundation of learning. Let's make sure every child starts the day ready.
+
+@q I-04 4 | Which reason for children arriving hungry is NOT given in the text?
++ Children do not like breakfast foods.
+- Parents leave for work before dawn. ~D
+- Families struggle with the cost of living. ~D
+- Children are not hungry early in the morning. ~D
+= The first paragraph lists the other three.
+@q I-02 4 | Why does the writer describe current programs as "patchy"?
++ They are not available everywhere or every day.
+- They serve poor-quality food. ~N
+- They are run by schools. ~O
+- They are too large. ~N
+= Some schools have them; many do not.
+@q W-01 5 | In the text, "stigma" means
++ shame or a sense of being judged
+- a type of food ~N
+- a school rule ~N
+- a cost ~N
+= Universal breakfast avoids embarrassment.
+@q T-03 5 | Why does the writer argue for "universal" breakfast rather than only for students in need?
++ to avoid singling out and embarrassing needy students
+- because all students are poor ~O
+- because it is cheaper ~N
+- because Finland requires it ~N
+= "No child should feel embarrassed about lining up for toast."
+@q T-03 5 | How does the writer answer the argument that feeding children is the job of families?
++ by saying families are not failing but are stretched, and that lost learning costs more
+- by agreeing completely ~O
+- by blaming parents ~O
+- by ignoring it ~O
+= The fifth paragraph responds.
+@q I-04 4 | What evidence does the writer give that breakfast matters?
++ Students who eat breakfast concentrate better and achieve higher results.
+- Finland has free meals. ~D
+- Volunteers run programs. ~D
+- Toast is cheap. ~N
+= The second paragraph gives research findings.
+@q W-02 5 | What does "A full stomach is not a luxury. It is the foundation of learning." emphasise?
++ Food is a basic need that learning depends on.
+- Food is expensive. ~O
+- Buildings need foundations. ~L
+- Students should eat more at lunch. ~N
+= The metaphor of a foundation stresses importance.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers that Australia should fund free school breakfasts
+- to describe a school canteen ~P
+- to explain how Finland's schools work ~D
+- to give breakfast recipes ~P
+= The text argues for a policy.
