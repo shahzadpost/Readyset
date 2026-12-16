@@ -1,0 +1,12 @@
+# Year 5 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+P-01|2|Which word needs a capital letter?|Our +class went to the +museum in *canberra last +week.|"Canberra" is the name of a city.
+P-01|3|Which word needs a capital letter?|We +watched the +parade on *anzac Day with +Grandpa.|"Anzac Day" is the name of a special day, so both words need capitals.
+P-02|2|Which word needs an apostrophe?|My +brothers *bike has a flat +tyre and a +broken bell.|The bike belongs to my brother, so it is "brother's".
+P-02|4|Which word needs an apostrophe?|The +teachers' staffroom is +next to the *principals +office.|The office belongs to the principal: "principal's".
+P-03|3|Where should the missing speech mark go?|"Is~ it lunch time yet?^ asked~ Tom, rubbing~ his tummy.|Tom's words end at "yet?", so the closing speech mark goes there.
+P-03|4|Where should the missing comma go?|"We~ won the final^ shouted~ the captain as~ she lifted the cup.|A comma goes after the spoken words "We won the final", inside the speech marks.
+P-04|2|Where should the missing comma go?|In~ the morning^ we~ went for a~ long walk.|A comma goes after the opening phrase "In the morning".
+P-04|3|Where should the missing comma go?|If~ you are cold^ put on~ your jumper~ now.|A comma goes after the opening clause "If you are cold".
+P-04|5|Where should the missing comma go?|Mr Ng^ our new~ teacher, comes from~ Darwin~ originally.|"Our new teacher" is extra information, so it needs a comma on each side.
+P-05|3|Where should the missing full stop go?|The~ creek had dried~ up^ the~ frogs had gone.|"The creek had dried up" is a complete sentence.
+P-05|5|Where should the missing full stop go?|We~ looked everywhere for the~ kitten^ at last~ we found it in the shed.|"We looked everywhere for the kitten" is complete. "At last" begins the next sentence.

@@ -1,0 +1,198 @@
+# Year 3 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
+# S-01 short vowels and blends, S-02 long vowel patterns, S-03 consonant digraphs,
+# S-04 adding endings, S-05 compound and longer words, S-06 tricky words and homophones
+# --- difficulty 1
+dog|1|S-01|dogg|The _ wagged its tail at the gate.
+bed|1|S-01|bedd|I made my _ before school.
+sun|1|S-01|sunn|The _ came out after the rain.
+cup|1|S-01|cupp|Dad drank a _ of tea.
+red|1|S-01|redd|She wore a _ hat to the beach.
+nest|1|S-01|nets|The bird sat on its _ all day.
+flag|1|S-01|flagg|The _ flapped in the wind.
+drum|1|S-01|drumm|Leo banged the _ very loudly.
+swim|1|S-01|swimm|We _ at the pool on Fridays.
+best|1|S-01|bets|This is the _ day ever!
+jump|1|S-01|jum|Can you _ over the rope?
+desk|1|S-01|dsek|Put your book on your _.
+spot|1|S-01|spott|The puppy has a black _ on its ear.
+fish|1|S-03|fich|We saw a big _ in the river.
+shop|1|S-03|chop|Mum went to the _ to buy bread.
+then|1|S-03|ten|We ate dinner and _ we read a story.
+duck|1|S-03|duk|A _ swam across the pond.
+much|1|S-03|mutch|How _ does the apple cost?
+with|1|S-03|wiv|Come and play _ me.
+back|1|S-03|bak|I sat at the _ of the bus.
+tail|1|S-02|tale|The cat has a long fluffy _.
+seed|1|S-02|sead|Plant the _ in the soil.
+road|1|S-02|rode|Look both ways before you cross the _.
+bike|1|S-02|biek|I rode my _ to the park.
+home|1|S-02|hoam|We walked _ after school.
+tree|1|S-02|trea|A koala slept in the _.
+day|1|S-02|dai|It was a hot _ at the beach.
+cats|1|S-04|catz|The two _ slept on the mat.
+the|1|S-06|teh|We fed _ ducks at the lake.
+you|1|S-06|yoo|Can _ help me carry this box?
+are|1|S-06|ar|We _ going to the zoo.
+here|1|S-06|hear|Come _ and look at this shell.
+some|1|S-06|sum|Would you like _ grapes?
+come|1|S-06|cum|Please _ to my party.
+# --- difficulty 2
+clap|2|S-01|clapp|Everyone began to _ at the end of the show.
+blink|2|S-01|blinc|The owl did not _ once.
+skunk|2|S-01|skunc|The _ has a white stripe down its back.
+belt|2|S-01|bellt|Dad's _ was too tight after lunch.
+twig|2|S-01|twigg|A bird carried a _ to its nest.
+plum|2|S-01|plumb|I ate a sweet purple _.
+splash|2|S-03|splach|The baby likes to _ in the bath.
+chick|2|S-03|chik|The _ came out of its egg.
+thick|2|S-03|thik|We read a _ book about dinosaurs.
+whisk|2|S-03|wisk|Use a _ to mix the eggs.
+shell|2|S-03|shel|I found a pink _ on the sand.
+match|2|S-03|mach|We won the football _ on Saturday.
+bench|2|S-03|bensh|Grandma sat on the _ in the park.
+light|2|S-02|lite|Turn off the _ when you leave.
+snail|2|S-02|snale|A _ left a shiny trail on the path.
+green|2|S-02|grean|The grass is very _ after the rain.
+float|2|S-02|flote|Will the leaf _ on the water?
+slide|2|S-02|slied|The children went down the _.
+stone|2|S-02|stoan|I skipped a flat _ across the lake.
+play|2|S-02|plai|Can I _ outside now?
+queen|2|S-02|qeen|The _ wore a golden crown.
+moon|2|S-02|mune|The _ was round and bright.
+high|2|S-02|hi|The kite flew _ above the trees.
+cooked|2|S-04|cookt|Dad _ pancakes for breakfast.
+jumping|2|S-04|jumpping|The kangaroo was _ across the field.
+dishes|2|S-04|dishs|I helped wash the _.
+faster|2|S-04|fastter|Mia ran _ than her brother.
+rained|2|S-04|raind|It _ all night.
+playing|2|S-04|plaing|We were _ tag at lunch.
+sleepy|2|S-04|sleepey|The baby was _ after her bath.
+helped|2|S-04|helpt|Tom _ his dad in the garden.
+rainbow|2|S-05|rainbo|We saw a _ after the storm.
+sunhat|2|S-05|sunat|Wear your _ in the playground.
+popcorn|2|S-05|popkorn|We ate _ at the movies.
+inside|2|S-05|insied|It was too wet to play, so we stayed _.
+were|2|S-06|wer|The children _ very excited.
+what|2|S-06|wot|_ is your favourite colour?
+one|2|S-06|won|I have _ sister and two brothers.
+two|2|S-06|too|There are _ eggs in the nest.
+does|2|S-06|dose|Where _ the bus stop?
+paid|2|S-02|payed|Dad _ for our ice creams.
+four|2|S-06|for|A dog has _ legs.
+there|2|S-06|thair|Put the box over _ by the door.
+blue|2|S-02|bloo|The sky was clear and _.
+# --- difficulty 3
+crunch|3|S-03|crunsh|I like the _ of a fresh apple.
+switch|3|S-03|swich|Press the _ to turn on the fan.
+fetch|3|S-03|fech|Can your dog _ a ball?
+badge|3|S-03|bage|Ava wore a shiny _ on her shirt.
+wheel|3|S-03|weel|The bike's front _ had a flat tyre.
+fridge|3|S-03|frige|Put the milk back in the _.
+shrink|3|S-03|srink|My jumper will _ if it goes in the dryer.
+thrown|3|S-03|throne|The ball was _ over the fence.
+peach|3|S-02|peech|The _ was soft and juicy.
+frighten|3|S-02|friten|Loud noises _ our cat.
+toad|3|S-02|tode|A fat _ sat by the pond.
+stroke|3|S-02|stroak|Gently _ the kitten behind its ears.
+pray|3|S-02|prai|Some people _ before they eat.
+bright|3|S-02|brite|The stars were _ last night.
+freeze|3|S-02|freez|Water will _ when it is very cold.
+explain|3|S-02|explane|Can you _ how you got the answer?
+running|3|S-04|runing|The dog was _ after a ball.
+hopped|3|S-04|hoped|The rabbit _ into its hole.
+baking|3|S-04|bakeing|Nana is _ biscuits for us.
+smiled|3|S-04|smileed|The baby _ at her mum.
+cries|3|S-04|crys|My little brother _ when he is tired.
+ladies|3|S-04|ladys|The two _ waved from the bus.
+sunny|3|S-04|suny|It was a warm and _ morning.
+wetter|3|S-04|weter|The towel was _ after the second swim.
+watched|3|S-04|wached|We _ the fireworks from the hill.
+boxes|3|S-04|boxs|We packed all our toys into _.
+skipping|3|S-04|skiping|The girls were _ in the playground.
+hottest|3|S-04|hotest|Today is the _ day of the year.
+something|3|S-05|somthing|There is _ under my bed.
+everyone|3|S-05|everyon|_ clapped at the end of the play.
+playground|3|S-05|playgrownd|We ran around the _ at recess.
+seashell|3|S-05|seeshell|I held a _ up to my ear.
+afternoon|3|S-05|afternun|We go swimming every Tuesday _.
+grandmother|3|S-05|granmother|My _ lives near the beach.
+outside|3|S-05|outsied|The dog sleeps _ in its kennel.
+teacher|3|S-02|teecher|Our _ read us a funny story.
+sister|3|S-05|sistor|My big _ is in Year 6.
+would|3|S-06|wood|_ you like to come to the park?
+could|3|S-06|cood|I _ not find my shoes.
+school|3|S-06|skool|We walk to _ every day.
+many|3|S-06|meny|How _ apples are in the bag?
+where|3|S-06|wear|_ did you put my hat?
+eight|3|S-06|ate|The spider has _ legs.
+know|3|S-06|no|I _ the answer to that question.
+right|3|S-06|rite|Turn _ at the corner.
+again|3|S-06|agen|Can we read that book _?
+water|3|S-06|warter|Please give the plants some _.
+people|3|S-06|peeple|Lots of _ came to the fair.
+after|3|S-05|arfter|We had ice cream _ dinner.
+# --- difficulty 4
+scratch|4|S-03|scrach|The kitten gave me a little _.
+judge|4|S-03|juge|The _ gave our dog first prize.
+hedge|4|S-03|hege|The ball rolled under the _.
+whisper|4|S-03|wisper|Please _ in the library.
+chicken|4|S-03|chiken|We had roast _ for dinner.
+thirsty|4|S-03|thursty|I was _ after the long run.
+stretch|4|S-03|strech|Cats like to _ after a long sleep.
+copied|4|S-04|copyed|Sam _ the words from the board.
+carried|4|S-04|carryed|Dad _ the heavy box upstairs.
+happiest|4|S-04|happyest|That was the _ day of my life.
+hurried|4|S-04|hurryed|We _ to catch the bus.
+swimming|4|S-04|swiming|We are going _ at the beach.
+dropped|4|S-04|droped|Max _ his ice cream on the ground.
+shopping|4|S-04|shoping|Mum went _ for new school shoes.
+waving|4|S-04|waveing|The crowd was _ flags.
+flies|4|S-04|flys|A bird _ south for the winter.
+ponies|4|S-04|ponys|We fed the _ some apples.
+dentist|4|S-05|dentest|I went to the _ to have my teeth checked.
+umbrella|4|S-05|umbrela|Take an _ in case it rains.
+yesterday|4|S-05|yesturday|We went to the museum _.
+tomorrow|4|S-05|tomorow|It will be cold _.
+elephant|4|S-05|elefant|The _ sprayed water with its trunk.
+dinosaur|4|S-05|dinosor|We saw a huge _ skeleton at the museum.
+together|4|S-05|togethe|We built the cubby house _.
+remember|4|S-05|rember|Do you _ where we parked the car?
+blanket|4|S-05|blankit|I put a warm _ on my bed.
+weekend|4|S-05|weakend|We visited the farm on the _.
+cousin|4|S-06|cuzin|My _ is coming to stay for a week.
+enough|4|S-06|enuf|Is there _ cake for everyone?
+once|4|S-06|wunce|_ upon a time, there lived a dragon.
+since|4|S-06|sinse|I have not seen her _ last year.
+whole|4|S-06|hole|The dog ate the _ sausage.
+hour|4|S-06|our|We waited for an _ at the doctor's.
+build|4|S-06|bild|Let's _ a sandcastle.
+answered|4|S-04|ansered|Zara _ every question in the quiz.
+heard|4|S-06|herd|We _ thunder in the night.
+autumn|4|S-06|autum|Leaves fall from the trees in _.
+young|4|S-06|yung|The _ birds waited for their mother.
+toward|4|S-05|tord|The puppy ran _ me.
+# --- difficulty 5
+beginning|5|S-04|begining|We were late, so we missed the _ of the film.
+happened|5|S-04|happend|What _ to your bike?
+studied|5|S-04|studyed|Ali _ the map before the walk.
+bravest|5|S-04|bravist|The _ firefighter went into the smoke.
+naughtiest|5|S-04|naughtyest|Our puppy is the _ dog in the street.
+kangaroo|5|S-05|kangeroo|A _ hopped past our tent.
+chocolate|5|S-05|choclate|We made a _ cake for Dad.
+octopus|5|S-05|octapus|The _ has eight long arms.
+vegetable|5|S-05|vegtable|Carrots are my favourite _.
+everybody|5|S-05|everybudy|_ was happy when the rain stopped.
+computer|5|S-05|compooter|We used the _ to find out about bats.
+sometimes|5|S-05|somtimes|_ we walk to school.
+beach|5|S-06|beech|We built a castle on the _.
+guitar|5|S-06|gitar|My uncle plays the _.
+minute|5|S-06|minit|Wait a _ while I find my shoes.
+women|5|S-06|wimen|Two _ were walking their dogs.
+fruit|5|S-06|froot|I eat _ for morning tea.
+lightning|5|S-06|lightening|The _ lit up the whole sky.
+quiet|5|S-06|quite|Please be _ while the baby sleeps.
+pretty|5|S-06|pritty|Mum planted some _ flowers.
+sugar|5|S-06|shugar|Do you take _ in your tea?
+ocean|5|S-06|oshun|Whales live in the _.
+idea|5|S-06|ideer|Making a cubby was a great _.

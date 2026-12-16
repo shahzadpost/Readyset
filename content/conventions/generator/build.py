@@ -3,7 +3,8 @@
 Usage:  python3 -I build.py <out.json> <out.xlsx>
 
 Reads ../source/spelling-y*.txt and ../source/gp-y*.txt (original ReadySet items),
-turns them into questions, assembles test sets A1..F2 per year and puts the rest
+turns them into questions, assembles test sets A1..F6 per year (batch 1 = A1..F2 from spelling-y3.txt etc.,
+batch 2 = A3..F6 from spelling-y3-b.txt etc.) and puts the rest
 in the practice pool. Output JSON has the same shape as public/data/numeracy.json.
 """
 import sys, os, re, json, random, collections
@@ -16,7 +17,8 @@ from assemble import assemble, write_xlsx, STATUS  # noqa: E402
 
 SRC = os.path.join(HERE, "..", "source")
 YEARS = ["3", "5", "7", "9"]
-VERSIONS = 2
+VERSIONS = 2   # batch 1: sets A1..F2
+VERSIONS2 = 4  # batch 2: sets A3..F6
 SET_SIZE = {"3": 12, "5": 14, "7": 16, "9": 16}
 R = random.Random(2027)
 
@@ -85,9 +87,9 @@ def misspellings(w):
     return prim + sorted(x for x in f if x != w and x not in REAL and x not in prim)
 
 
-def spelling_items(y):
+def spelling_items(y, part=""):
     out = []
-    for n, s in lines(os.path.join(SRC, f"spelling-y{y}.txt")):
+    for n, s in lines(os.path.join(SRC, f"spelling-y{y}{part}.txt")):
         p = [x.strip() for x in s.split("|")]
         if len(p) != 5:
             raise SystemExit(f"spelling-y{y}.txt line {n}: expected 5 fields, got {len(p)}")
@@ -110,7 +112,7 @@ def cap(sent, word):
     return word[:1].upper() + word[1:] if sent.startswith("_") else word
 
 
-def spell_q(y, it, kind):
+def spell_q(y, it, kind, R=R):
     w, sent, sk = it["w"], it["sent"], it["sk"]
     lab = LABELS.get(sk, "spelling pattern not known yet")
     blank = sent.replace("_", "_____")
@@ -161,9 +163,9 @@ def spell_q(y, it, kind):
 
 
 # ---------- grammar and punctuation ----------
-def gp_items(y):
+def gp_items(y, part="", R=R):
     out = []
-    for n, s in lines(os.path.join(SRC, f"gp-y{y}.txt")):
+    for n, s in lines(os.path.join(SRC, f"gp-y{y}{part}.txt")):
         p = [x.strip() for x in s.split("|")]
         if len(p) != 9:
             raise SystemExit(f"gp-y{y}.txt line {n}: expected 9 fields, got {len(p)}: {s[:60]}")
@@ -185,10 +187,10 @@ def gp_items(y):
     return out
 
 
-def pick_items(y):
+def pick_items(y, part=""):
     """"Tap the place" questions: tap the word that needs fixing or the gap where a mark goes."""
     out = []
-    for n, s in lines(os.path.join(SRC, f"pick-y{y}.txt")):
+    for n, s in lines(os.path.join(SRC, f"pick-y{y}{part}.txt")):
         p = [x.strip() for x in s.split("|")]
         if len(p) != 5:
             raise SystemExit(f"pick-y{y}.txt line {n}: expected 5 fields, got {len(p)}")
@@ -231,34 +233,56 @@ def gp_kind(q):
     return "Gx"
 
 
+def kinds_for(y):
+    # Format mix from the 2008-2016 papers (circled mistake, unmarked mistake and, in Years 3 and 5,
+    # "shade the bubble under the mistake") plus the online test's audio dictation.
+    if y in ("3", "5"):
+        return ["proof", "find", "dictate", "proof", "spot", "find", "dictate", "proof", "find", "dictate"]
+    return ["proof", "find", "dictate"]
+
+
+# Mix from the 2008-2016 papers: about half spelling; in grammar and punctuation about a third
+# "which word/words complete the sentence", a third "which sentence is correct / punctuated
+# correctly", a fifth about word types and sentence parts, and a few "where does the mark go".
+SPLIT = {"S": 0.5, "Gw": 0.16, "Gs": 0.18, "Gx": 0.11, "Gp": 0.05}
+
+
+def batch(y, sp, gp, R):
+    kinds = kinds_for(y)
+    sq = []
+    for i, it in enumerate(sp):
+        q = spell_q(y, it, kinds[i % len(kinds)], R)
+        q["_kind"] = "S"
+        sq.append(q)
+    for q in gp:
+        q["_kind"] = gp_kind(q)
+    return sq + gp
+
+
 def main(out_json, out_xlsx):
     questions, sets = [], {}
     for y in YEARS:
+        # Batch 1 (sets A1..F2): exactly as first built, so ids and sets never change.
         sp = spelling_items(y)
         gp = gp_items(y) + pick_items(y)
         if not sp and not gp:
             continue
-        # Format mix from the 2008-2016 papers (circled mistake, unmarked mistake and, in Years 3 and 5,
-        # "shade the bubble under the mistake") plus the online test's audio dictation.
-        if y in ("3", "5"):
-            kinds = ["proof", "find", "dictate", "proof", "spot", "find", "dictate", "proof", "find", "dictate"]
-        else:
-            kinds = ["proof", "find", "dictate"]
-        sq = []
-        for i, it in enumerate(sp):
-            q = spell_q(y, it, kinds[i % len(kinds)])
-            q["_kind"] = "S"
-            sq.append(q)
-        for q in gp:
-            q["_kind"] = gp_kind(q)
-        # Mix from the 2008-2016 papers: about half spelling; in grammar and punctuation about a third
-        # "which word/words complete the sentence", a third "which sentence is correct / punctuated
-        # correctly", a fifth about word types and sentence parts, and a few "where does the mark go".
-        test, practice, ysets = assemble(sq + gp, y, SET_SIZE[y], VERSIONS, R, prefix=f"C{y}",
-                                         split={"S": 0.5, "Gw": 0.16, "Gs": 0.18, "Gx": 0.11, "Gp": 0.05})
-        questions += test + practice
-        sets[y] = ysets
-        print(f"Year {y}: {len(sp)} spelling + {len(gp)} grammar/punctuation -> {len(test)} test, {len(practice)} practice")
+        test, practice, ysets = assemble(batch(y, sp, gp, R), y, SET_SIZE[y], VERSIONS, R, prefix=f"C{y}", split=SPLIT)
+        # Batch 2 (sets A3..F6 and more practice): the "-b" source files, with their own random seed.
+        R2 = random.Random(3000 + int(y))
+        sp2 = spelling_items(y, "-b")
+        gp2 = gp_items(y, "-b", R2) + pick_items(y, "-b")
+        dup = {it["w"].lower() for it in sp} & {it["w"].lower() for it in sp2}
+        if dup:
+            raise SystemExit(f"Year {y}: spelling words in both batches: {sorted(dup)}")
+        test2, practice2, ysets2 = [], [], {}
+        if sp2 or gp2:
+            test2, practice2, ysets2 = assemble(batch(y, sp2, gp2, R2), y, SET_SIZE[y], VERSIONS2, R2, prefix=f"C{y}",
+                                                split=SPLIT, v0=VERSIONS + 1, n0=len(test), q0=len(practice))
+        questions += test + practice + test2 + practice2
+        sets[y] = dict(sorted({**ysets, **ysets2}.items(), key=lambda kv: (kv[0][0], int(kv[0][1:]))))
+        print(f"Year {y}: batch 1 {len(sp)} spelling + {len(gp)} grammar/punctuation -> {len(test)} test, {len(practice)} practice; "
+              f"batch 2 {len(sp2)} + {len(gp2)} -> {len(test2)} test, {len(practice2)} practice")
     for q in questions:
         q.pop("_kind", None)
         q.pop("line", None)
