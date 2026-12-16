@@ -4,6 +4,7 @@ import { AppProvider } from '@/components/AppProvider';
 import './globals.css';
 import './magic.css';
 import './adventure.css';
+import './landing.css';
 
 const lexend = Lexend({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-lexend' });
 

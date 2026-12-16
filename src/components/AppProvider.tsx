@@ -43,7 +43,7 @@ export function useApp(): Ctx {
 }
 
 // Pages that work without signing in or loading questions.
-const PUBLIC_PATHS = ['/privacy'];
+const PUBLIC_PATHS = ['/privacy', '/try', '/support'];
 
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const path = usePathname();

@@ -75,7 +75,7 @@ export function Shell({ children, magic }: { children: React.ReactNode; magic?: 
           ReadySet is NAPLAN-style practice made by an independent team. Our questions are our own. NAPLAN is run by
           ACARA and state and territory test authorities, who have not endorsed this site.{' '}
           {remote ? 'Your children and results are saved securely in Australia.' : 'Demo mode: data stays in this browser only.'}{' '}
-          <Link href="/privacy">Privacy notice</Link>
+          <Link href="/privacy">Privacy notice</Link> · <Link href="/support">Help and contact</Link>
         </div>
       </footer>
     </>
