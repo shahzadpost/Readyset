@@ -1139,3 +1139,601 @@ A quiet corner would help everyone learn better and get along. Let's make one th
 - give a new fact ~P
 - ask a question ~N
 = "Let's make one this term!" urges action.
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@passage 50 | Tom's Kite | Narrative | C4
+Tom had a new kite. It was red and blue, with a long tail.
+
+He ran up the hill with Mum. The wind was strong. Tom let go of the kite and it went up, up, up into the sky.
+
+"Hold on tight!" said Mum.
+
+The kite pulled and pulled. Then the string slipped out of Tom's hand. The kite flew away over the trees.
+
+Tom was sad. But then he saw it. The kite was stuck in a tree at the bottom of the hill. Mum lifted Tom up and he grabbed the tail.
+
+"Got it!" he said. This time he held on very tight.
+
+@q L-01 1 | What colours was Tom's kite?
++ red and blue
+- red and yellow ~N
+- green and blue ~N
+- all red ~N
+= "It was red and blue."
+@q L-01 1 | Who went up the hill with Tom?
++ Mum
+- Dad ~N
+- his sister ~N
+- his friend ~N
+= "He ran up the hill with Mum."
+@q L-02 1 | What happened after the string slipped?
++ The kite flew away over the trees.
+- Tom ran up the hill. ~S
+- Mum lifted Tom up. ~S
+- The kite went up into the sky. ~S
+= The kite flew away after the string slipped.
+@q I-02 2 | Why did the kite fly away?
++ The string slipped out of Tom's hand.
+- Mum let it go. ~O
+- The tail broke. ~N
+- The wind stopped. ~O
+= "The string slipped out of Tom's hand."
+@q I-01 2 | How did Tom feel when the kite flew away?
++ sad
+- happy ~O
+- angry ~N
+- sleepy ~N
+= "Tom was sad."
+@q I-02 2 | Why did Tom hold on "very tight" at the end?
++ He did not want to lose the kite again.
+- His hands were cold. ~N
+- Mum was holding him. ~N
+- The kite was heavy. ~N
+= He had already lost it once.
+
+@passage 51 | Our Class Worm Farm | Recount | C4
+Last term, our class made a worm farm.
+
+First, we got a big box with holes in the bottom. Then we put in wet paper and soil. Next, Ms Lin tipped in hundreds of wriggly red worms.
+
+Every day we fed the worms. They ate fruit peels and old lettuce. They did not like onion or orange peel.
+
+After a few weeks, the worms had turned the scraps into dark, crumbly soil. We used it in the school garden. Our tomatoes grew very big!
+
+@q L-01 1 | What colour were the worms?
++ red
+- brown ~N
+- pink ~N
+- green ~N
+= "Hundreds of wriggly red worms."
+@q L-01 1 | What did the worms eat?
++ fruit peels and old lettuce
+- onion ~O
+- orange peel ~O
+- meat ~N
+= "They ate fruit peels and old lettuce."
+@q L-02 1 | What did the class put in the box first?
++ wet paper and soil
+- worms ~S
+- fruit peels ~S
+- tomatoes ~N
+= First the box, then wet paper and soil, then worms.
+@q W-01 2 | In the text, "crumbly" soil is soil that
++ breaks into small bits
+- is very wet ~O
+- is hard like rock ~O
+- smells bad ~N
+= Crumbly means it falls apart into small pieces.
+@q I-02 2 | Why did the tomatoes grow very big?
++ The worm soil helped them grow.
+- They were watered every hour. ~N
+- The worms ate the weeds. ~N
+- Ms Lin bought big tomatoes. ~N
+= The class used the worm soil in the garden.
+@q T-01 2 | What kind of text is this?
++ a recount of what a class did
+- a story about magic worms ~P
+- a poem ~P
+- a set of rules ~P
+= It tells what happened, in order.
+
+@passage 52 | The Missing Library Book | Narrative | B4
+Zara could not find her library book. It was called "The Brave Little Owl" and it was due back today.
+
+She looked under her bed. Only socks. She looked in her school bag. Only crumbs. She looked on the bookshelf. Only other books.
+
+"Have you looked in the car?" asked Dad.
+
+Zara ran outside. The book was not on the seats. But when she looked under the front seat, there it was, a bit squashed but safe.
+
+At the library, Zara told Mrs Hill what happened. Mrs Hill laughed. "Books like to go on adventures too," she said.
+
+@q L-01 1 | What was the name of the book?
++ The Brave Little Owl
+- The Lost Book ~N
+- The Library Car ~N
+- The Little Owl Goes Home ~N
+= It was called "The Brave Little Owl".
+@q L-01 2 | Where did Zara find the book?
++ under the front seat of the car
+- under her bed ~D
+- in her school bag ~D
+- on the bookshelf ~D
+= "When she looked under the front seat, there it was."
+@q I-02 2 | Why was Zara in a hurry to find the book?
++ It was due back today.
+- She wanted to read it again. ~N
+- Dad needed it. ~N
+- It was her favourite. ~N
+= "It was due back today."
+@q T-02 2 | Why does the writer repeat "Only ..." three times?
++ to show Zara kept looking and not finding it
+- to list Zara's favourite things ~N
+- to make the story rhyme ~N
+- to show the room was empty ~O
+= Each "Only" shows another place without the book.
+@q W-02 3 | What does Mrs Hill mean by "Books like to go on adventures too"?
++ She is joking that the book went on a trip.
+- Books can really walk. ~L
+- Zara should not take books in the car. ~O
+- She is angry the book is squashed. ~O
+= She is being playful and kind.
+@q I-01 3 | How does Mrs Hill feel about what happened?
++ amused
+- very angry ~O
+- worried ~N
+- sad ~N
+= "Mrs Hill laughed."
+
+@passage 53 | Penguins of Phillip Island | Information report | B4
+Phillip Island is near Melbourne. It is home to thousands of little penguins.
+
+Little penguins are the smallest penguins in the world. They are only about 33 centimetres tall. They have blue and white feathers.
+
+During the day, the penguins swim far out to sea to catch small fish. At sunset, they come back to the beach in groups. Then they waddle up the sand to their burrows.
+
+Many people come to watch the "penguin parade". Visitors must sit still and quiet. Cameras are not allowed, because bright flashes can hurt the penguins' eyes.
+
+@q L-01 1 | How tall are little penguins?
++ about 33 centimetres
+- about 1 metre ~N
+- about 10 centimetres ~N
+- about 50 centimetres ~N
+= "They are only about 33 centimetres tall."
+@q L-01 2 | When do the penguins come back to the beach?
++ at sunset
+- in the morning ~O
+- at lunchtime ~N
+- at midnight ~N
+= "At sunset, they come back to the beach."
+@q W-01 2 | In the text, "waddle" means
++ walk with short steps, rocking side to side
+- swim fast ~N
+- fly ~N
+- run very fast ~O
+= Penguins walk with a rocking step.
+@q I-02 2 | Why are cameras not allowed?
++ Bright flashes can hurt the penguins' eyes.
+- They scare the fish. ~N
+- They are too noisy. ~N
+- The penguins are shy of photos. ~L
+= The text gives this reason.
+@q I-04 3 | Why do the penguins swim far out to sea?
++ to catch small fish
+- to escape the visitors ~N
+- to find new burrows ~N
+- to play in the waves ~N
+= "To catch small fish."
+@q T-01 3 | What is the main purpose of this text?
++ to give facts about little penguins
+- to tell a story about one penguin ~P
+- to sell tickets ~P
+- to explain how to draw a penguin ~P
+= It informs readers about penguins.
+
+@passage 54 | The Kindness Jar | Narrative | A4
+Mr Bell put an empty jar on his desk. "Every time you see someone being kind," he said, "write it on a note and put it in the jar."
+
+At first, the jar stayed empty. Then Leo wrote, "Mia shared her pencils." Mia wrote, "Sam helped me tie my shoe."
+
+Soon the jar was half full. Children started looking for kind things to do, just so someone would write about them. Then they forgot about the notes and kept being kind anyway.
+
+On Friday, Mr Bell read the notes out loud. There were forty-two.
+
+"Our jar is full," he said. "And I think our class is full of kindness too."
+
+@q L-01 1 | Where did Mr Bell put the jar?
++ on his desk
+- on the window ~N
+- in the cupboard ~N
+- by the door ~N
+= "Mr Bell put an empty jar on his desk."
+@q L-01 2 | How many notes were in the jar on Friday?
++ forty-two
+- twenty-four ~N
+- twelve ~N
+- one hundred ~N
+= "There were forty-two."
+@q L-02 2 | What did Leo write?
++ Mia shared her pencils.
+- Sam helped me tie my shoe. ~D
+- Our jar is full. ~D
+- Mr Bell is kind. ~N
+= Leo wrote, "Mia shared her pencils."
+@q I-02 3 | Why did children start looking for kind things to do?
++ so someone would write about them
+- because Mr Bell told them off ~N
+- to win a prize ~N
+- because the jar was broken ~N
+= "Just so someone would write about them."
+@q I-01 4 | What changed about the children by the end?
++ They were kind even without thinking about the notes.
+- They stopped being kind. ~O
+- They only cared about the jar. ~O
+- They wanted a new jar. ~N
+= "Then they forgot about the notes and kept being kind anyway."
+@q W-02 3 | What does Mr Bell mean by "our class is full of kindness"?
++ The children are now very kind.
+- The classroom is crowded. ~L
+- There are too many notes. ~L
+- The class needs a bigger jar. ~L
+= He means kindness is everywhere in the class.
+
+@passage 55 | Making a Rain Gauge | Procedure | A4
+A rain gauge measures how much rain falls. You can make your own.
+
+You will need:
+- a clear plastic bottle
+- scissors (ask an adult to help)
+- a ruler
+- tape
+- some small stones
+
+Steps:
+1. Ask an adult to cut the top off the bottle.
+2. Put a few stones in the bottom so the bottle will not blow over.
+3. Tape the ruler to the side of the bottle.
+4. Turn the top upside down and put it in the bottle like a funnel.
+5. Put your rain gauge outside in an open place, away from trees.
+6. Each day, check how high the water is and write it down.
+
+@q L-01 1 | What does a rain gauge measure?
++ how much rain falls
+- how hot it is ~N
+- how strong the wind is ~N
+- how tall plants grow ~N
+= "A rain gauge measures how much rain falls."
+@q L-01 2 | Who should cut the bottle?
++ an adult
+- you, by yourself ~O
+- a friend ~N
+- a teacher only ~N
+= "Ask an adult to cut the top off the bottle."
+@q I-02 3 | Why do you put stones in the bottle?
++ so it will not blow over
+- to make the water clean ~N
+- to measure the rain ~N
+- so it looks nice ~N
+= Step 2 explains this.
+@q I-02 3 | Why should the rain gauge be away from trees?
++ so leaves do not block the rain
+- because trees are too noisy ~N
+- so birds cannot drink the water ~N
+- so it stays cold ~N
+= Trees would stop some rain falling in.
+@q W-01 3 | In the text, a "funnel" is
++ a shape that is wide at the top and narrow at the bottom
+- a type of ruler ~D
+- a lid that keeps rain out ~O
+- a cup ~N
+= The upside-down top guides rain into the bottle.
+@q T-02 4 | Why is the list under "You will need" before the steps?
++ so you can get everything ready first
+- because it is the most important part ~N
+- so you know when to stop ~N
+- because steps always go last ~N
+= You gather materials before starting.
+
+@passage 56 | The Moon and the Sea | Poem | E4
+Each night the moon looks down
+at her face in the sea.
+The waves rock her softly,
+as gentle as can be.
+
+She pulls the tide up the beach,
+then lets it slide away.
+She hums to all the fishes
+until the break of day.
+
+And when the sun comes climbing,
+all golden, bright and new,
+the moon fades like a whisper
+and leaves the sky to you.
+
+@q L-01 2 | Where does the moon see her face?
++ in the sea
+- in a mirror ~L
+- in a puddle ~N
+- in the sky ~N
+= "At her face in the sea."
+@q W-02 3 | In the poem, the moon "hums to all the fishes". This makes the moon seem
++ like a gentle, caring person
+- noisy ~O
+- scary ~O
+- hungry ~N
+= The poet gives the moon human actions.
+@q I-02 3 | What does "She pulls the tide up the beach" tell us?
++ The moon makes the sea move up and down the beach.
+- The moon swims in the sea. ~L
+- The moon builds sandcastles. ~N
+- The tide goes out at night only. ~N
+= The moon causes the tides.
+@q W-02 4 | "The moon fades like a whisper" means the moon
++ disappears quietly and slowly
+- shouts goodbye ~O
+- falls into the sea ~L
+- gets brighter ~O
+= A whisper is soft and quiet.
+@q T-02 4 | Which part of the day does the last verse describe?
++ morning
+- midnight ~O
+- evening ~O
+- lunchtime ~N
+= "When the sun comes climbing."
+@q T-03 4 | What do lines 2 and 4 of each verse do?
++ They rhyme.
+- They ask questions. ~N
+- They repeat the same words. ~N
+- They are about the sun. ~D
+= sea/be, away/day, new/you.
+
+@passage 57 | Granny's Secret Recipe | Narrative | E4
+Every Sunday, Granny made pancakes. They were the fluffiest pancakes in the whole world, and nobody knew why.
+
+"What's your secret?" Kai asked, for the hundredth time.
+
+"If I told you, it wouldn't be a secret," said Granny, flipping a pancake high into the air.
+
+One Sunday, Granny hurt her wrist. She could not hold the pan. Kai looked at her. "Could I make them?"
+
+Granny thought for a long moment. Then she pulled a chair to the bench. "Stand here and listen carefully."
+
+She told him everything: the right flour, the eggs beaten until they were bubbly, and the most important part. "You let the batter rest. Ten minutes. No peeking. Good things take time."
+
+Kai's pancakes were nearly as fluffy as Granny's. "Now you know the secret," she said. "Don't you dare tell anyone."
+
+@q L-01 2 | When did Granny make pancakes?
++ every Sunday
+- every morning ~N
+- on birthdays ~N
+- every Saturday ~N
+= "Every Sunday, Granny made pancakes."
+@q I-02 3 | Why couldn't Granny make pancakes one Sunday?
++ She had hurt her wrist.
+- She had no eggs. ~N
+- She was asleep. ~N
+- Kai wanted to do it. ~O
+= "Granny hurt her wrist. She could not hold the pan."
+@q W-02 3 | Kai asked "for the hundredth time". This means he
++ had asked many, many times
+- had asked exactly one hundred times ~L
+- was counting pancakes ~N
+- was a hundred years old ~L
+= It shows he asked again and again.
+@q I-01 3 | Why did Granny think "for a long moment" before saying yes?
++ She was deciding whether to share her secret.
+- She did not hear Kai. ~N
+- She was tired. ~N
+- She did not have a chair. ~N
+= Sharing the secret was a big decision.
+@q L-01 3 | What was the most important part of the secret?
++ letting the batter rest for ten minutes
+- using lots of eggs ~D
+- flipping the pancakes high ~D
+- using special flour ~D
+= "You let the batter rest. Ten minutes."
+@q I-03 4 | What is the story mostly about?
++ Granny trusting Kai with something special
+- how to fix a sore wrist ~N
+- a pancake competition ~N
+- Kai being naughty ~O
+= Granny passes on her secret to Kai.
+
+@passage 58 | Why Leaves Change Colour | Explanation | D4
+In autumn, the leaves on some trees turn yellow, orange and red. Why does this happen?
+
+Leaves are green because they contain chlorophyll. Chlorophyll helps the tree use sunlight to make food. But leaves also have other colours hiding inside them, like yellow and orange.
+
+In autumn, the days get shorter and colder. The tree stops making chlorophyll. As the green fades, the hidden yellow and orange colours can be seen at last. Some trees also make new red colours.
+
+Soon the leaves fall off. The tree rests through winter. In spring, new green leaves grow again.
+
+Most Australian native trees, like gum trees, keep their leaves all year. That is why autumn colours in Australia are mostly seen on trees that came from other countries.
+
+@q L-01 3 | What makes leaves green?
++ chlorophyll
+- sunlight ~D
+- water ~N
+- autumn ~N
+= "Leaves are green because they contain chlorophyll."
+@q I-02 3 | Why do yellow and orange colours appear in autumn?
++ The green fades, so the hidden colours can be seen.
+- The tree paints them. ~L
+- The sun turns them yellow. ~N
+- Rain washes the green off. ~N
+= "As the green fades, the hidden yellow and orange colours can be seen."
+@q W-01 4 | In the text, "fades" means
++ slowly disappears
+- gets brighter ~O
+- falls off ~D
+- grows ~N
+= The green colour slowly goes away.
+@q T-02 4 | How does the writer organise the information?
++ by following the tree through the seasons
+- as a list of tree names ~N
+- as a story about one leaf ~P
+- by comparing two countries only ~G
+= Autumn, winter, then spring.
+@q I-04 5 | Why are autumn colours in Australia mostly seen on trees from other countries?
++ Most native trees keep their leaves all year.
+- Native trees are always red. ~N
+- Australia has no autumn. ~O
+- Native trees grow in spring only. ~N
+= Gum trees and other natives keep their leaves.
+@q I-03 5 | What is the main idea of this text?
++ Leaves change colour because trees stop making chlorophyll in autumn.
+- Gum trees are the best trees. ~N
+- Trees rest in winter. ~D
+- Leaves fall off in spring. ~O
+= The text explains the reason for the colour change.
+
+@passage 59 | Dear Diary | Diary | D4
+Monday
+Today a new girl started in our class. Her name is Noor and she came from Iraq. She doesn't speak much English yet. At lunch she sat by herself. I wanted to sit with her, but I didn't know what to say.
+
+Tuesday
+I sat with Noor today. I still didn't know what to say, so I showed her my drawing of a horse. She smiled and drew a horse too. Hers was better than mine!
+
+Thursday
+Noor taught me how to say "horse" in Arabic. It sounds like "hissan". I taught her how to say "gallop". We laughed so much that Mr Diaz told us to settle down.
+
+Friday
+Noor asked if she could sit with me every day. I said yes before she even finished asking.
+
+@q L-01 3 | Where did Noor come from?
++ Iraq
+- India ~N
+- Italy ~N
+- Iran ~N
+= "She came from Iraq."
+@q L-02 3 | On which day did Noor teach the writer an Arabic word?
++ Thursday
+- Monday ~S
+- Tuesday ~S
+- Friday ~S
+= The Thursday entry describes this.
+@q I-01 4 | Why didn't the writer sit with Noor on Monday?
++ The writer did not know what to say.
+- The writer did not like Noor. ~O
+- Noor wanted to be alone. ~N
+- Mr Diaz said no. ~N
+= "I didn't know what to say."
+@q I-02 4 | How did the drawing help?
++ It let them share something without needing many words.
+- It was a gift for Mr Diaz. ~N
+- It showed Noor how to speak English. ~O
+- It won a prize. ~N
+= They both drew horses, which helped them connect.
+@q I-01 5 | What does "I said yes before she even finished asking" show?
++ The writer really wanted to be Noor's friend.
+- The writer was rude. ~O
+- The writer did not hear the question. ~N
+- The writer was in a hurry. ~N
+= Answering so quickly shows eagerness.
+@q T-01 4 | How can you tell this is a diary?
++ It has entries for different days written by one person.
+- It has steps to follow. ~P
+- It gives facts about Iraq. ~P
+- It rhymes. ~N
+= Diaries have dated entries about the writer's life.
+
+@passage 60 | The Tortoise Who Wanted to Fly | Fable | F4
+A tortoise watched the birds every day. "How I wish I could fly," he sighed.
+
+Two kind geese heard him. "We can help," they said. "Hold this stick in your mouth. We will each take one end and carry you into the sky. But whatever happens, do not open your mouth."
+
+The tortoise bit the stick, and up they went. Higher and higher they flew, over fields and rivers. The tortoise had never seen anything so wonderful.
+
+Below, some children looked up and pointed. "Look! A flying tortoise! How silly!"
+
+The tortoise was annoyed. He wanted to tell them that he was not silly at all. He opened his mouth to speak, and down he fell, landing with a thump in a soft pile of hay.
+
+He was not hurt, but he never flew again.
+
+Sometimes it is wiser to stay quiet than to prove a point.
+
+@q I-02 4 | How did the geese help the tortoise fly?
++ They carried a stick he held in his mouth.
+- They gave him wings. ~N
+- They taught him to flap. ~N
+- They put him on their backs. ~N
+= He bit the stick and the geese held the ends.
+@q I-02 4 | Why did the tortoise fall?
++ He opened his mouth to answer the children.
+- The geese dropped the stick. ~O
+- The stick broke. ~N
+- He fell asleep. ~N
+= "He opened his mouth to speak, and down he fell."
+@q I-01 4 | Why was the tortoise annoyed?
++ The children called him silly.
+- The geese flew too fast. ~N
+- He was hungry. ~N
+- He could not see well. ~N
+= He wanted to tell them he was not silly.
+@q W-02 5 | "Landing with a thump" helps the reader
++ hear and imagine the heavy fall
+- know the tortoise was hurt ~O
+- see the colour of the hay ~N
+- understand the geese were sad ~N
+= "Thump" is a sound word.
+@q I-03 5 | What does the last line mean?
++ It can be better to keep quiet than to argue back.
+- Tortoises should never fly. ~G
+- Children are always silly. ~O
+- Geese are wise. ~N
+= The tortoise fell because he wanted to prove he was not silly.
+@q T-01 5 | Why is this story called a fable?
++ It is a short animal story with a lesson at the end.
+- It is true. ~O
+- It has a list of facts. ~P
+- It is a poem. ~N
+= Fables teach a moral using animal characters.
+
+@passage 61 | Should Kids Have Pocket Money? | Persuasive | F4
+I believe all children should get pocket money. Here are my reasons.
+
+Pocket money teaches children how to save. If you want something special, like a book or a toy, you have to put some money away each week. This teaches patience.
+
+Pocket money also teaches children to make choices. If you spend all your money on lollies, you won't have any left for the movies. Learning this when you are young is much better than learning it when you are grown up with bills to pay.
+
+Some people say children will waste their money. But making small mistakes now helps children make better choices later.
+
+Pocket money does not have to be a lot. Even a small amount each week can teach big lessons. So, parents, please think about giving your children pocket money!
+
+@q I-04 4 | Which TWO things does the writer say pocket money teaches?
++ saving and making choices
+- cooking and cleaning ~N
+- spelling and reading ~N
+- sharing and swimming ~N
+= Paragraphs 2 and 3 give these reasons.
+@q I-02 4 | Why does the writer say learning about money is better when young?
++ Mistakes are smaller before you have bills to pay.
+- Children have more money than adults. ~O
+- Lollies are cheap. ~N
+- Adults don't like money. ~N
+= It is "much better than learning it when you are grown up with bills to pay".
+@q T-03 5 | Why does the writer mention that some people say children will waste money?
++ to answer an argument against pocket money
+- because the writer agrees with them ~O
+- to change the topic ~N
+- to tell a story ~P
+= The writer gives the other view and then responds.
+@q W-02 5 | "A small amount each week can teach big lessons" means
++ even a little money can help children learn important things
+- children should get big amounts ~O
+- lessons cost money ~L
+- money is only for school ~N
+= The contrast between small and big shows the value.
+@q T-01 5 | Who is the writer trying to persuade?
++ parents
+- children ~O
+- teachers ~N
+- shopkeepers ~N
+= "So, parents, please think about giving your children pocket money!"
+@q T-02 4 | What does the final paragraph do?
++ sums up and asks readers to act
+- gives a new reason ~D
+- tells a story ~P
+- argues against pocket money ~O
+= It ends with a call to parents.
