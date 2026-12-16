@@ -2,6 +2,7 @@ import type { Question } from './types';
 
 // "Try the buttons" test: one question of each answer type, so a child can practise
 // the controls before a real test. Our own easy questions; answers are not saved or scored.
+// (DEMO-7 is a Language conventions style question: tap a place in the sentence.)
 const base = { y: 3 as const, sk: '', d: 1, dg: '', tw: [], ex: '', h: '', pool: 'practice' as const, st: 'demo' };
 
 export const DEMO_QUESTIONS: Question[] = [
@@ -56,6 +57,15 @@ export const DEMO_QUESTIONS: Question[] = [
     rows: ['How heavy a dog is', 'How long a pencil is', 'How much water a bath holds'],
     o: [['litres', ''], ['kilograms', ''], ['centimetres', '']],
     a: 'kilograms|centimetres|litres',
+  },
+  {
+    ...base,
+    id: 'DEMO-7',
+    fmt: 'pick',
+    t: 'Where should the missing comma go? Tap the bubble.',
+    ln: 'We packed hats, towels drinks and sunscreen.',
+    o: [['g1', ''], ['g3', ''], ['g4', ''], ['g5', '']],
+    a: 'g3',
   },
 ];
 

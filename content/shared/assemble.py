@@ -61,8 +61,9 @@ def assemble(items, y, size, versions, R, prefix, split):
                 used.add(id(q))
                 want[q["_kind"]] = want.get(q["_kind"], 0) - 1
                 chosen.append(q)
-            kinds = list(split)
-            chosen.sort(key=lambda q: (kinds.index(q["_kind"]), q["d"], R.random()))
+            # group by the first letter of the kind (e.g. all spelling, then all grammar and punctuation)
+            groups = list(dict.fromkeys(k[0] for k in split))
+            chosen.sort(key=lambda q: (groups.index(q["_kind"][0]), q["d"], R.random()))
             sets[f"{node}{v}"] = chosen
     test, n = [], 0
     out_sets = {}

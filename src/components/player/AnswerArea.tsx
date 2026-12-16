@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { parts } from '@/lib/engine/scoring';
 import type { Question } from '@/lib/types';
+import { PickSentence } from '../PickSentence';
 
 type Props = { q: Question; v?: string; onChange: (v: string) => void; locked?: boolean };
 
@@ -18,6 +19,8 @@ export function AnswerArea(p: Props) {
       return <Slots {...p} kind="order" />;
     case 'match':
       return <Slots {...p} kind="match" />;
+    case 'pick':
+      return <PickSentence q={p.q} v={p.v} onChange={p.onChange} locked={p.locked} />;
     default:
       return p.q.o.length ? <Single {...p} /> : <Typed {...p} />;
   }

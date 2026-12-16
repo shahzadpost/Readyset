@@ -203,13 +203,14 @@ Thank you for the kite you sent for my birthday. It is shaped like a dragon and 
 
 On Saturday, Dad and I took it to the park. At first there was no wind and the kite just flopped on the grass. I was a bit sad. Then a big gust came. The kite shot up into the sky! Its tail wiggled like a real dragon.
 
+We had a picnic under a tree while the kite flew. Dad tied the string to the bench so we could eat our sandwiches. A magpie walked over to look at our crusts, but Dad shooed it away.
+
 A little boy asked if he could hold the string. I let him have a turn. He laughed the whole time.
 
 I can't wait to fly it with you when you visit in the holidays.
 
 Love from
 Mila
-
 @q T-01 1 | Why did Mila write this letter?
 + to thank Grandpa for a present
 - to invite Grandpa to a party ~N
@@ -252,10 +253,11 @@ The echidna is a small Australian animal. It is covered in sharp spines, like a 
 
 Echidnas eat ants and termites. They use their long, thin snout to sniff out food. Then they flick out a sticky tongue to catch the insects.
 
+Echidnas do not have teeth. Instead, they have hard pads on the roof of the mouth and the back of the tongue. These pads grind up the insects before the echidna swallows them.
+
 When an echidna is in danger, it does not run away. Instead, it curls into a spiky ball or digs straight down into the soil. Only its spines are left showing.
 
 The echidna is one of only two mammals in the world that lay eggs. The other one is the platypus.
-
 @q L-01 1 | What do echidnas eat?
 + ants and termites
 - grass and leaves ~N
@@ -298,12 +300,13 @@ Every day at lunch, Arlo looked at Noor's lunchbox. Noor always had something in
 
 Arlo always had a cheese sandwich. Every single day.
 
+Arlo did not mind cheese. But after a whole term of the same sandwich, he could tell you exactly how it would taste before he even opened the lid.
+
 "Want to swap?" asked Noor one Monday. Arlo nodded fast before she could change her mind.
 
 The pancakes were sweet and soft. Arlo ate every crumb. Noor bit into the cheese sandwich and smiled. "My mum never makes these," she said. "It's delicious!"
 
 On Tuesday, Arlo's dad packed his lunch. Arlo peeked inside his lunchbox and grinned. There were two cheese sandwiches, and a note that said, "One for Noor."
-
 @q L-01 1 | What did Arlo have for lunch every day?
 + a cheese sandwich
 - rice rolls ~D
@@ -348,8 +351,9 @@ In the first week, we pulled out weeds and dug the soil. It was hard work and ou
 
 We took turns to water the garden. Some days, a magpie came to watch us. We named him Captain.
 
-After six weeks, the lettuce was ready. We picked it and made a big salad for the whole class. Everyone said it was the freshest salad they had ever eaten.
+Not everything went well. One hot week, we forgot to water the peas, and some of them dried up. Ms Taylor said that every gardener makes mistakes. We planted new seeds and made a roster so nobody would forget again.
 
+After six weeks, the lettuce was ready. We picked it and made a big salad for the whole class. Everyone said it was the freshest salad they had ever eaten.
 @q L-01 1 | Where is the garden?
 + behind the library
 - next to the canteen ~N
@@ -392,12 +396,13 @@ The sky turned dark grey. Leaves spun in circles across the yard. Zac's mum call
 
 Then the thunder began. BOOM! Zac jumped and grabbed his dog, Muffin. Muffin's ears were flat against her head and she was shaking.
 
+Zac counted the seconds between the flash of lightning and the boom of thunder. One, two, three. His dad had told him that when the numbers get smaller, the storm is coming closer.
+
 "It's all right, Muffin," Zac whispered, even though his own heart was thumping. He wrapped them both in his blanket and switched on his torch.
 
 Zac began to tell Muffin a story about a brave dog who chased away the clouds. Slowly, Muffin stopped shaking. By the time the story ended, the thunder was just a grumble far away.
 
 Zac peeked out the window. The rain had stopped and a rainbow stretched over the roofs.
-
 @q L-01 1 | What is the name of Zac's dog?
 + Muffin
 - Zac ~D
@@ -442,12 +447,13 @@ Wombats are chunky Australian animals with short legs and strong claws. They can
 ## Where do they live?
 Wombats live in burrows that they dig themselves. A burrow can be up to 30 metres long, with many tunnels and rooms.
 
+Inside the burrow, the air stays cool in summer and warm in winter. Other animals sometimes shelter in wombat burrows during bushfires.
+
 ## What do they eat?
 Wombats eat grass, roots and bark. They feed mostly at night, when it is cooler.
 
 ## An amazing fact
 Wombats are the only animals in the world whose poo is shaped like cubes. Scientists think this stops the poo from rolling away. Wombats use it to mark their home area.
-
 @q T-02 1 | Which heading would help you find out what wombats eat?
 + What do they eat?
 - Where do they live? ~D
@@ -491,10 +497,11 @@ Every Saturday, Nana and I go to the farmers' market. We leave home early, when 
 
 First, we buy bread from the baker. He always gives me a free bread roll. Next, we visit the fruit stall. Nana squeezes the peaches to check if they are ripe. I choose the reddest strawberries I can find.
 
+The market is noisy and busy. People call out prices, a busker plays the violin, and dogs on leads sniff at every stall. I hold on to Nana's basket so I don't get lost in the crowd.
+
 Our last stop is the honey stall. Mr Ivanov keeps bees on his farm. He lets me taste the honey on a tiny wooden stick. This week, I tried a dark honey that tasted a bit like toffee.
 
 We carry our heavy bags back to the car. My arms are tired, but I don't mind. Saturday mornings are my favourite part of the week.
-
 @q L-01 1 | Who does the writer go to the market with?
 + Nana
 - Mr Ivanov ~D
@@ -537,8 +544,9 @@ The Moon is Earth's closest neighbour in space. It travels around Earth about on
 
 The Moon does not make its own light. It looks bright because sunlight shines on it. As the Moon moves around Earth, we see different amounts of its sunny side. That is why the Moon seems to change shape. Sometimes it looks like a full circle. Other times it is a thin curve, like a fingernail.
 
-There is no air or water on the Moon. Nothing can live there without a spacesuit. In 1969, two astronauts became the first people to walk on the Moon. Their footprints are still there today, because there is no wind to blow them away.
+The Moon is much smaller than Earth. About fifty Moons could fit inside our planet. Even so, it is big enough to pull on Earth's oceans and make the tides go in and out.
 
+There is no air or water on the Moon. Nothing can live there without a spacesuit. In 1969, two astronauts became the first people to walk on the Moon. Their footprints are still there today, because there is no wind to blow them away.
 @q L-01 1 | How often does the Moon travel around Earth?
 + about once a month
 - once a day ~N
@@ -639,8 +647,10 @@ Please do NOT put food in the yellow bin. Wet food makes the paper go soggy and 
 
 The green bin is emptied into our school compost every Friday. The compost helps the school garden grow.
 
-If you are not sure which bin to use, ask a Bin Monitor. This week's Bin Monitors are Harry and Seo-yeon.
+## Why recycle?
+Recycling means old things can be made into new things. Our class threw away three full bins of rubbish every week last year. This year we want to make it just one.
 
+If you are not sure which bin to use, ask a Bin Monitor. This week's Bin Monitors are Harry and Seo-yeon.
 @q T-01 2 | What is the main purpose of this notice?
 + to tell students how to use the bins
 - to tell a story about recycling ~P
@@ -744,10 +754,11 @@ On the first day, only Hana and her friend Jett came. They picked up rubbish aro
 
 On the second day, they helped a little kindy boy find his lost water bottle. His teacher saw them and smiled.
 
+On Thursday it rained, so the club stayed inside. Hana and Jett tidied the messy book corner and sorted the pencils by colour. Their teacher, Ms Okafor, said the room had never looked so neat.
+
 By Friday, six children were in the club. They read stories to the younger kids and wrote a thank-you card for the cleaner, Mr Bell. When Mr Bell read the card, he put it in his shirt pocket and patted it.
 
 At assembly the next week, the principal held up a sign. It said "Kindness Club: Meeting Room 4". Hana's mouth fell open. Now they had their own room.
-
 @q L-01 2 | What was the one rule of the club?
 + do one kind thing every day
 - pick up rubbish every day ~G
@@ -790,6 +801,8 @@ Grandma could never find her glasses. Every morning the hunt began.
 
 "Have you seen my glasses, Leo?" she would ask. Leo would check the kitchen bench, the bathroom shelf and under the couch cushions. Usually, they were sitting right on top of Grandma's head.
 
+Grandma tried everything. She put a sticky note on the fridge that said "GLASSES?" She asked Leo to remind her at breakfast. Once she even wore two pairs at the same time, just in case.
+
 One day, Leo had an idea. He found an old shoelace in the junk drawer and tied it to both arms of Grandma's glasses. Now the glasses could hang around her neck like a necklace.
 
 Grandma tried it on and looked in the mirror. "Well, look at that," she said. "I'm a fashion model."
@@ -797,7 +810,6 @@ Grandma tried it on and looked in the mirror. "Well, look at that," she said. "I
 For a whole week, there was no hunt at all. Then, on Sunday morning, Grandma called out from the garden.
 
 "Leo! Have you seen my shoelace?"
-
 @q I-04 3 | Where were Grandma's glasses usually found?
 + on top of her head
 - on the kitchen bench ~D
@@ -842,8 +854,9 @@ There are two main kinds of bats in Australia. Flying-foxes are large bats with 
 
 Microbats are tiny. Some weigh less than a coin. They catch insects in the dark by using echoes. A microbat makes a high squeak, and the sound bounces off insects. The bat listens to the echo to work out where its dinner is.
 
-Bats are the only mammals that can truly fly. Their wings are made of thin skin stretched between long finger bones.
+In the daytime, bats sleep upside down, hanging by their feet from branches or cave roofs. They wrap their wings around their bodies like a blanket.
 
+Bats are the only mammals that can truly fly. Their wings are made of thin skin stretched between long finger bones.
 @q W-01 3 | "Bats wake up at dusk." Dusk is
 + the time when the sun goes down
 - the middle of the night ~D
@@ -891,11 +904,12 @@ I would like to make friends. Please come to a party at my den this Saturday. Th
 
 Do not bring the farm dog. Dogs are very noisy at parties.
 
+My den is easy to find. It is the dark hole under the big rock at the end of the paddock.
+
 Your friend (truly),
 Mr Fox
 
 P.S. Please come after dark.
-
 @q T-01 3 | What does Mr Fox say is the reason for his letter?
 + to say sorry and invite the hens to a party
 - to tell the hens about the stars ~D
@@ -938,10 +952,11 @@ In some countries, such as Thailand, people shop at floating markets. Instead of
 
 The boats are piled high with fruit, vegetables and flowers. Some sellers cook food right on their boats, such as noodles, soup and sweet coconut pancakes. Shoppers can stand on the riverbank and call out to a boat. The seller paddles over, and the shopper pays with coins or notes.
 
+Some shoppers do not stand on the bank at all. They hire a small boat and paddle from seller to seller, so they can see everything up close.
+
 Floating markets began long ago, when rivers and canals were the main roads. Many people did not have cars, so boats were the easiest way to move goods.
 
 Today, some floating markets are mostly for tourists. Others are still busy places where local families buy their food each morning.
-
 @q L-01 3 | What do the sellers use instead of stalls?
 + small wooden boats
 - trucks ~N
@@ -1182,10 +1197,11 @@ In some parts of Australia, there are hospitals just for koalas. Koalas are brou
 
 At the hospital, vets check each koala carefully. Some need bandages or medicine. Baby koalas without mothers are fed special milk from a bottle.
 
+Some koalas stay at the hospital for weeks. Each one has its own pen with branches to climb. Volunteers write down how much each koala eats and how much it weighs, so the vets can see if it is getting better.
+
 Koalas eat only gum leaves, so volunteers collect fresh leaves every day. A koala can eat about half a kilogram of leaves daily.
 
 When a koala is well again, it is taken back to where it was found and set free. Each koala gets a tiny tag in its ear so the hospital knows if it comes back.
-
 @q L-01 1 | What do koalas eat?
 + gum leaves
 - grass ~N
@@ -1230,12 +1246,13 @@ Inside, they put two cushions, a torch and a tin of biscuits. Ellie made a sign 
 
 That afternoon, a wind came up. The sheet flapped and one pole fell over. The roof sagged down onto their heads.
 
+Ellie wanted to give up and go inside. Sam was cross too, but he took a deep breath and walked around the cubby slowly, looking at every pole.
+
 "Our cubby is broken!" Ellie wailed.
 
 Sam looked around. He found some pegs and a ball of string in the shed. Together, they tied the poles to the tree and pegged the sheet tight.
 
 When Dad came out to call them for dinner, he read the sign and grinned. He passed a plate of sandwiches through the door instead.
-
 @q L-01 1 | What did Sam and Ellie use for the roof?
 + an old sheet
 - a blanket ~N
@@ -1283,8 +1300,9 @@ Riding a bike is fun, but it is important to stay safe. Follow these tips every 
 - Use a bell to let walkers know you are coming.
 - Stop and look both ways before crossing a road.
 
-Remember, a helmet only works if you wear it properly. A loose helmet can slip off in a fall.
+Before a long ride, check your tyres too. Press each one with your thumb. If it feels soft, ask an adult to help you pump it up.
 
+Remember, a helmet only works if you wear it properly. A loose helmet can slip off in a fall.
 @q T-01 1 | What is this text mostly about?
 + how to stay safe on a bike
 - how to fix a bike ~N

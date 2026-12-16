@@ -345,3 +345,14 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .rubric .lv input{width:20px;height:20px;margin-top:2px;accent-color:var(--tl);flex:none}
 .rubric .lv .n{flex:none;width:22px;font-weight:700;color:var(--tl2)}
 .aiscore{display:block;font-size:14px;color:var(--tl2);margin-top:4px}
+/* "pick" questions: tap a word or the gap between words */
+.ln.pick{line-height:3.2;font-size:1.15em;padding-bottom:20px}
+.pkw{white-space:nowrap}
+.pkword{position:relative;display:inline-block;line-height:1.25}
+.pkgap{display:inline-block;position:relative;width:16px;height:1.25em;vertical-align:text-bottom}
+.pkword .pk,.pkgap .pk{position:absolute;left:50%;top:100%;transform:translate(-50%,6px)}
+.pkgap .pk{width:18px;height:18px}
+.pk{width:22px;height:22px;border-radius:50%;border:2px solid #557;background:#fff;padding:0;cursor:pointer}
+.pk.on{border:7px solid #0b7472}
+.pk.right{border-color:#1d7a3d;background:#bfe8cc}.pk.wrong{border-color:#b0322b;background:#f6c9c5}
+.pk:focus-visible{outline:3px solid #d9a400;outline-offset:2px}

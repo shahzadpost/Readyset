@@ -1,0 +1,7 @@
+# Year 9 "tap the place" questions (original, written for ReadySet). Format as in pick-y3.txt.
+P-01|4|Where should the semicolon go?|The trial~ was a success^ the~ vaccine will be~ released next year.|A semicolon joins two complete, closely related sentences.
+P-01|5|Where should the colon go?|The scientists~ were certain of~ one thing^ the reef~ was recovering.|A colon after a complete clause introduces the explanation that follows.
+P-02|4|Where should the missing comma go?|The novel~ which won~ three awards^ is~ being made into a film.|"Which won three awards" is extra information, so it needs a comma on each side.
+P-03|4|Which word needs an apostrophe?|The *committees report +was +released on +Monday.|The report belongs to the committee (one committee), so we write committee's.
+P-04|4|Where should the missing quotation mark go?|The coach~ said the team had played with^ real heart~ and~ courage."|The quoted words are "real heart and courage", so the opening quotation mark goes after "with", just before "real".
+P-05|4|Where should the missing hyphen go?|She is~ a~ well^ known author~ of historical fiction.|"Well-known" is a compound adjective before a noun, so it needs a hyphen.

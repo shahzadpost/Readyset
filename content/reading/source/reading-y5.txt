@@ -324,10 +324,11 @@ The wall was not built all at once. Different rulers built and joined sections o
 
 The wall was built to protect China from invaders from the north. Soldiers kept watch from towers along the wall. If they saw an enemy, they lit fires or sent smoke signals. The message could travel from tower to tower very quickly.
 
+Each tower was built a few hundred metres from the next, so soldiers could always see their neighbours' signals. Some towers had rooms where soldiers slept, cooked and stored weapons. In winter, guards on the high mountain sections had to keep watch through snow and freezing winds.
+
 Building the wall was dangerous and difficult. Millions of workers, including soldiers, farmers and prisoners, carried heavy materials up steep slopes.
 
 If you measure all its sections and branches, the Great Wall is more than 20,000 kilometres long. Some people believe the wall can be seen from space with the naked eye, but astronauts say this is a myth. The wall is very long, but it is quite narrow.
-
 @q L-01 1 | Where is the Great Wall?
 + northern China
 - southern China ~O
@@ -504,10 +505,11 @@ Lena was the only one who applied. She was twelve and had never fixed anything m
 
 For the first month, he let her do nothing but sort screws into tiny jars. Lena's fingers ached and she often wondered if she'd made a mistake. But she noticed things. Some screws were brass and some were steel. Some had threads as fine as a hair.
 
+In the evenings, Lena watched Mr Varga work. He never hurried. He laid each tiny wheel on a square of black velvet, checked it under a magnifying glass, and cleaned it with a brush finer than an eyelash. "A clock tells the truth," he said once, "only if every part is honest."
+
 One rainy afternoon, Mr Varga handed her a pocket watch that had stopped. "Your turn," he said.
 
 It took Lena three days. When the watch finally ticked in her palm, she held it to her ear for a long time. Mr Varga said nothing. He simply took down the sign from the window.
-
 @q W-02 3 | The clocks sounded "like rain on a tin roof". This suggests the ticking was
 + many small, quick sounds all at once
 - one loud bang ~O
@@ -554,6 +556,8 @@ It took Lena three days. When the watch finally ticked in her palm, she held it 
 @passage 10 | Life in a Coral Reef | Explanation | E1
 Coral reefs are sometimes called the "rainforests of the sea". They cover less than one per cent of the ocean floor, yet about a quarter of all ocean animals depend on them.
 
+A single reef can be home to thousands of different species. Clownfish shelter among the stinging arms of sea anemones, turtles graze on seagrass nearby, and sharks patrol the edges looking for prey. Even the tiniest gaps in the coral are homes for crabs, shrimps and sea slugs.
+
 A coral reef may look like rock, but it is made by living animals. Each coral is a colony of tiny creatures called polyps. A polyp is soft, like a jellyfish, but it builds a hard skeleton of limestone around itself. Over thousands of years, millions of these skeletons pile up to form a reef.
 
 Corals get most of their food from tiny algae that live inside them. The algae use sunlight to make food, and they share it with the coral. In return, the coral gives the algae a safe home. The algae also give coral its bright colours.
@@ -561,7 +565,6 @@ Corals get most of their food from tiny algae that live inside them. The algae u
 When the sea becomes too warm, the coral becomes stressed and pushes the algae out. Without the algae, the coral turns white. This is called coral bleaching. If the water cools quickly, the algae can return. If it stays warm for too long, the coral may starve and die.
 
 Scientists are working on ways to help reefs survive, such as growing heat-tolerant corals and reducing pollution that runs into the sea from rivers.
-
 @q W-02 3 | Why are coral reefs called the "rainforests of the sea"?
 + They are home to a huge variety of living things.
 - They have trees growing on them. ~L
@@ -618,6 +621,8 @@ Across the hall, a long queue snaked from the chocolate brownie stall. Josie wat
 
 Ahmed shook his head. "My nan's lemon cupcakes are famous. People just don't know what they're missing."
 
+Josie looked at their stall. The cupcakes sat in neat rows on a white plate, under a sign that just said LEMON CUPCAKES $2. Nobody even slowed down as they walked past. "Maybe the problem isn't the cupcakes," she said slowly. "Maybe nobody knows how good they are."
+
 Josie had an idea. She cut two cupcakes into small pieces and put them on a plate with a sign: FREE TASTE. Then she walked around the hall offering them to people.
 
 A woman took a piece, chewed, and her eyebrows shot up. "These are delicious!" she said, and bought four. Her friend bought two more.
@@ -625,7 +630,6 @@ A woman took a piece, chewed, and her eyebrows shot up. "These are delicious!" s
 By lunchtime, the tray was empty. Ahmed counted the money twice. "We sold everything," he said, amazed. "Even after giving some away."
 
 Josie grinned. "Sometimes you have to give a little to get a lot."
-
 @q L-01 2 | How many cupcakes had they sold by eleven o'clock?
 + five
 - forty ~D
@@ -675,6 +679,8 @@ Homework is one of the most argued-about topics in schools. Some people think it
 ## For homework
 Supporters say homework helps students practise what they learn in class. Reading every night, for example, can improve vocabulary and fluency. Homework can also teach students to manage their time and work independently. Some parents like homework because it shows them what their child is learning.
 
+Some teachers add that homework builds good habits for high school, where students are expected to study on their own. A few minutes of practice each night, they say, is easier than cramming before a test.
+
 ## Against homework
 Critics argue that, for primary students, homework does not make much difference to results. They say children need time to play outside, join sport and spend time with family, which also helps them learn. Homework can cause arguments at home and stress for children who find it hard. Not all families have the time, space or resources to help.
 
@@ -682,7 +688,6 @@ Critics argue that, for primary students, homework does not make much difference
 Many schools now choose a balance: short, simple tasks such as nightly reading, with no long projects. Some let students choose from a list of activities. The goal is for homework to be useful, not a burden.
 
 What do you think? The best answer may depend on the age of the student and the type of homework.
-
 @q T-01 3 | What kind of text is this?
 + a discussion giving more than one point of view
 - a persuasive text for one side only ~P
@@ -731,6 +736,8 @@ The dam on the Morrisons' farm had shrunk to a brown puddle. Cracks spread acros
 
 It had not rained properly for eleven months. The paddocks, once green, were the colour of cardboard. The sheep crowded around the feeder when Jack's mum drove out with hay, pushing and bleating.
 
+Every second day, a truck came to fill the water tank by the house. The family showered for two minutes and saved the washing-up water for Mum's vegetable patch. Even so, the tomato plants drooped by lunchtime, and the dog spent the hottest hours lying under the veranda.
+
 "We'll have to sell some of the flock," Dad said one night at dinner. He said it quietly, but Jack heard the crack in his voice.
 
 Jack lay awake that night listening to the roof creak in the wind. He thought about Patch, the lamb he had raised by hand when its mother died. Would Patch be sold?
@@ -740,7 +747,6 @@ In the morning, Jack found his dad at the shed. "Can Patch stay?" he asked. "I'l
 Dad looked at him for a long moment. Then he put a heavy hand on Jack's shoulder. "Patch stays," he said. "We look after our own."
 
 Two weeks later, Jack woke to a strange sound drumming on the iron roof. He ran outside in his pyjamas. Rain. Real, heavy rain, soaking the thirsty ground. Dad was already standing in the yard, his face turned up to the sky, laughing.
-
 @q W-02 3 | Cracks spread "like the lines on an old map". This image shows the mud was
 + very dry and split in many places
 - covered in water ~O
@@ -791,10 +797,11 @@ The platypus is real, of course, and it is even stranger than those scientists k
 
 A platypus hunts underwater with its eyes, ears and nose shut tight. So how does it find food? Its rubbery bill is packed with tens of thousands of sensors. These can detect the tiny electric signals given off by the muscles of shrimps, worms and insect larvae hiding in the mud.
 
+Underwater, a platypus paddles with its webbed front feet and steers with its back feet and tail. It does not eat underwater. Instead, it stores its catch in pouches in its cheeks, then floats to the surface to chew. Because adult platypuses have no teeth, they grind their food between hard pads in their bills.
+
 Male platypuses have a sharp spur on each back ankle that can deliver venom. The venom is not deadly to humans, but it causes terrible pain that can last for weeks.
 
 Platypuses live only in eastern Australia, in rivers and lakes. Because they are shy and active mostly at dawn and dusk, many Australians have never seen one in the wild.
-
 @q I-02 3 | Why did scientists in England think the platypus was a joke?
 + It looked like parts of different animals joined together.
 - It was very small. ~N
@@ -849,13 +856,14 @@ The garden would also make the street safer and more attractive. Right now, peop
 
 Some councillors may worry about the cost. However, community gardens are usually run by volunteers. Our school's environment club has already offered to help build garden beds, and the hardware store on Main Road has offered to donate soil and tools.
 
+A garden would also be a place for children to learn. My class could visit to study plants and insects, and older residents could teach us how to grow our own food. Some community gardens even hold cooking days where people share what they have grown.
+
 Finally, a garden would be good for the environment. Plants provide food and shelter for birds and bees, and they help keep the area cool in summer.
 
 I hope you will consider my idea. I have attached a petition with 214 signatures from local residents who agree.
 
 Yours sincerely,
 Talia Nguyen, Year 5
-
 @q T-01 3 | What does Talia want the council to do?
 + turn the empty block into a community garden
 - build a new train station ~N
@@ -904,6 +912,8 @@ Long ago, before there were roads or towns, a great river wound through the vall
 
 Mirri gave the people everything they needed: fish to eat, water to drink and reeds to weave baskets. In return, she asked only one thing. "Take what you need," she told them, "and never more."
 
+Every season, the people fished with small hand nets and took only what they could eat that day. When they cut reeds, they left the roots so new shoots would grow. Children were taught to thank the river each evening before they slept.
+
 For many years, the people kept this promise. But one summer, a man named Tolek grew greedy. He built a great net that stretched from one bank to the other. In a single morning he caught more fish than his family could eat in a month. He laughed and said, "Why should I share with a fish?"
 
 That night, the river grew quiet. By morning, the water had sunk so low that the fish lay gasping on the mud. The reeds turned brown. The people were frightened. They went to Tolek and demanded that he make things right.
@@ -913,7 +923,6 @@ Ashamed, Tolek cut his net and threw every fish he still had back into the shall
 For three days nothing happened. On the fourth, a silver flash appeared in the shallows. Then the rain began, and the river rose until it ran full and clear once more.
 
 From that day, the people never took more than they needed, and they told the story of Tolek to every child.
-
 @q L-01 3 | What form did the river spirit take?
 + a silver fish
 - a bird ~N
@@ -964,10 +973,11 @@ Magma contains dissolved gases, such as water vapour and carbon dioxide, a littl
 
 If the magma is runny, the gas escapes more gently. Instead of exploding, the volcano oozes rivers of lava, the name for magma once it reaches the surface. The volcanoes of Hawaii are famous for these slow, glowing lava flows, which can be watched from a safe distance.
 
+Scientists who study volcanoes are called volcanologists. They watch for warning signs that an eruption may be coming, such as small earthquakes, swelling of the ground and changes in the gases escaping from the vent. These warnings can give people living nearby time to leave.
+
 Over many eruptions, layers of ash and cooled lava build up around the opening, or vent. This is how the familiar cone shape of a volcano forms. Some volcanoes are still growing today.
 
 Although volcanoes can be destructive, they also create. The ash breaks down into some of the most fertile soil on Earth, and many islands, including Hawaii and Iceland, were built entirely by volcanic eruptions.
-
 @q W-01 4 | What is the difference between magma and lava?
 + Magma is underground; lava is magma that has reached the surface.
 - Magma is hot; lava is cold. ~N
@@ -1016,6 +1026,8 @@ On her first day at Cedar Park Primary, Amara's mum told her to "just be yoursel
 
 At her old school she had been the girl who knew every dinosaur, who could hold her breath for forty seconds, who laughed so loudly that the teacher sometimes had to pause. Here, she felt like a blank page.
 
+In class, the teacher asked everyone to share a fun fact about themselves. When it was Amara's turn, her mind went completely empty. "I like... reading," she said. It was true, but it wasn't really her. A boy at the back yawned.
+
 At recess she sat on the edge of a bench and pretended to be very interested in her apple. A group of girls nearby were arguing about whether a Spinosaurus could beat a T. rex.
 
 "T. rex, obviously," said one girl with a long plait. "It's the king."
@@ -1031,7 +1043,6 @@ Then the girl with the plait grinned. "Okay, dinosaur expert. Which one would wi
 By the end of recess, Amara was sitting in the middle of the bench. And when someone made a joke about a Stegosaurus's tiny brain, she laughed so loudly that a teacher on duty looked over.
 
 She was beginning to remember exactly who she was.
-
 @q W-02 4 | Amara "felt like a blank page". This means she felt
 + as though nobody knew anything about her yet
 - bored ~N
@@ -1078,6 +1089,8 @@ She was beginning to remember exactly who she was.
 @passage 19 | Sir Douglas Mawson's Journey | Biography | F2
 In 1912, the Australian geologist Douglas Mawson led an expedition to explore an unknown part of Antarctica. With two companions, Belgrave Ninnis and Xavier Mertz, he set out with dog sledges to map the frozen coast.
 
+The expedition was part of a bigger scientific project. Mawson's team planned to collect rocks, measure the Earth's magnetism and record the weather in one of the coldest and windiest places on the planet. The three men carried food, scientific instruments and a tent on their sledges, pulled by teams of husky dogs.
+
 For five weeks the journey went well. Then, on 14 December, disaster struck. Ninnis, his sledge and his team of dogs vanished into a deep crevasse, a crack in the ice hidden beneath a crust of snow. Mawson and Mertz peered over the edge but could see only darkness. Ninnis was gone, and with him most of their food and their tent.
 
 The two survivors turned back. They were more than 500 kilometres from their base hut. With almost no supplies, they were forced to eat their remaining dogs. Mertz grew weaker and weaker, and on 8 January 1913 he died.
@@ -1087,7 +1100,6 @@ Mawson was alone. His feet were so damaged that the soles came away; he tied the
 Mawson struggled on for another month. When he finally reached the hut on 8 February, he saw the ship that was meant to carry the expedition home sailing away on the horizon. He had missed it by a matter of hours. Six men had stayed behind to look for him, and Mawson had to spend another long winter in Antarctica.
 
 He returned to Australia in 1914 as a hero. His scientific work, including some of the first detailed maps and studies of the region, is still valued today. His face once appeared on the Australian $100 note.
-
 @q W-01 4 | What is a crevasse?
 + a deep crack in the ice
 - a frozen lake ~N
@@ -1138,10 +1150,11 @@ Supporters point out that robots can do jobs that are dangerous, dirty or dull. 
 
 Others are more cautious. If robots can do many jobs more cheaply than people, some workers may lose their jobs. Truck drivers, factory workers and checkout staff are among those whose work could change. Critics also worry about privacy, since many robots collect information using cameras and microphones.
 
+Robots are also appearing in classrooms and homes. Some schools use small robots to teach coding, and in some countries robots keep elderly people company, remind them to take medicine and call for help if they fall. Not everyone is comfortable with this. Some people believe that caring for others is a job only humans should do.
+
 There is a further question about responsibility. If a self-driving car causes an accident, who is to blame: the owner, the company that built it, or the person who wrote its computer program? Our laws were written for a world without thinking machines, and they may need to change.
 
 Most experts agree that robots will become a bigger part of everyday life. The real choice may not be whether to use robots, but how to use them fairly and safely. That decision belongs to all of us.
-
 @q T-01 4 | What is the main purpose of this text?
 + to explore different views about robots
 - to persuade readers to buy a robot ~P
@@ -1197,11 +1210,12 @@ Pepper went missing from Wattle Grove Park on Sunday afternoon at about 4 pm. Sh
 
 Pepper is very friendly but may be scared. Please do not chase her. If you see her, call her name gently and offer food.
 
+Pepper loves tennis balls and will usually come running if she hears one squeak. She may be hiding somewhere quiet, such as under a house, in a garden shed or in thick bushes near the creek. Please check your yards and sheds.
+
 She has a microchip. Any vet can scan it.
 
 REWARD offered for her safe return.
 Call Mia on 0400 000 000.
-
 @q T-01 1 | What is the purpose of this poster?
 + to help find a lost dog
 - to sell a puppy ~N
@@ -1250,10 +1264,11 @@ The bilby is a small marsupial with long rabbit-like ears and silky grey fur. It
 
 Bilbies were once found across most of Australia. Today they survive in only a few areas. Their numbers dropped because of foxes and feral cats, which hunt them, and rabbits, which compete with them for food and burrows.
 
+Bilbies are nocturnal, which means they come out at night. They use their long ears to listen for insects, seeds, bulbs and fungi, and they dig for food with their strong front claws. A bilby gets almost all the water it needs from its food, so it rarely drinks.
+
 To protect bilbies, conservation groups have built large fenced areas that keep predators out. Inside these safe zones, bilby numbers are growing again.
 
 Many Australians now celebrate the Easter Bilby instead of the Easter Bunny, and some chocolate makers give part of their profits to bilby recovery.
-
 @q L-01 1 | What does the bilby look like?
 + It has long ears and silky grey fur.
 - It has short ears and spiky fur. ~O
@@ -1300,6 +1315,8 @@ Many Australians now celebrate the Easter Bilby instead of the Easter Bunny, and
 @passage 23 | The Talent Show | Narrative | P
 Leo had practised his magic trick for three weeks. On the night of the talent show, he walked onto the stage holding a top hat and a red scarf.
 
+Backstage, Leo could hear the act before him: a girl playing the violin so beautifully that the whole hall was silent. His hands felt damp. He checked his hat for the third time to make sure the secret pocket was still there.
+
 "For my first trick," he announced, "I will make this scarf disappear."
 
 He pushed the scarf into the hat and waved his hand. But when he tipped the hat over, the scarf flopped out onto the floor. A few people giggled.
@@ -1309,7 +1326,6 @@ Leo's cheeks burned. For a moment he wanted to run off the stage. Then he picked
 The whole audience laughed, and this time it was a warm laugh. Leo tried again. This time the scarf vanished perfectly.
 
 He didn't win first prize, but the judges gave him a special award for "best recovery".
-
 @q L-01 1 | What was Leo's magic trick?
 + making a scarf disappear
 - pulling a rabbit from a hat ~N

@@ -3,122 +3,122 @@
 # S-01 -tion/-sion/-cian/-ous, S-02 -able/-ible/-ance/-ence/-ant/-ent, S-03 doubling,
 # S-04 Greek and Latin parts, S-05 silent letters and unstressed vowels, S-06 homophones, S-07 prefixes
 # --- difficulty 1
-action|1|S-01|acshun|The film was full of _.
-famous|1|S-01|famus|She wants to be a _ singer.
-useful|1|S-03|usefull|A torch is _ when camping.
-planning|1|S-03|planing|We are _ a surprise party.
-telephone|1|S-04|telefone|The old _ hung on the kitchen wall.
-listen|1|S-05|lisen|Please _ carefully to the instructions.
-unlock|1|S-07|unlok|Use this key to _ the shed.
-breathe|1|S-06|breath|Remember to _ slowly and deeply.
-comfortable|1|S-02|comfterble|This couch is very _.
-lesson|1|S-03|leson|Our first _ is science.
-whose|1|S-06|who's|_ bag is this?
-foggy|1|S-03|fogy|It was a cold and _ morning.
+action|1|S-01|acshun|The final chapter of the novel was packed with fast-paced _ and suspense.
+famous|1|S-01|famus|The town became _ after a dinosaur skeleton was found in a nearby quarry.
+useful|1|S-03|usefull|A compass is a _ tool when you are hiking in unfamiliar bushland.
+planning|1|S-03|planing|Careful _ helped the students finish their science project on time.
+telephone|1|S-04|telefone|Before mobile phones, most families had one _ in the hallway.
+listen|1|S-05|lisen|The students had to _ carefully to the instructions for the experiment.
+unlock|1|S-07|unlok|You need a four-digit code to _ the storeroom where the sports gear is kept.
+breathe|1|S-06|breath|Divers use tanks of compressed air so they can _ underwater.
+comfortable|1|S-02|comfterble|The new chairs in the library are much more _ than the old ones.
+lesson|1|S-03|leson|In today's history _ we learned how the first fleet arrived in Sydney.
+whose|1|S-06|who's|The principal asked _ bag had been left on the bus.
+foggy|1|S-03|fogy|The ferry was delayed because the harbour was too _ to see across.
 # --- difficulty 2
-mention|2|S-01|menshun|Did she _ the excursion?
-nervous|2|S-01|nervus|I felt _ before my speech.
-reliable|2|S-02|relyable|Our old car is very _.
-important|2|S-02|importent|It is _ to drink water.
-shopping|2|S-03|shoping|We went _ for school shoes.
-travelled|2|S-03|traveled|We _ by train to Melbourne.
-autograph|2|S-04|ortograph|The player signed my _.
-aquarium|2|S-04|aquareum|We saw sharks at the _.
-castle|2|S-05|cassle|The _ had four tall towers.
-doubt|2|S-05|dout|I _ it will snow in Darwin.
-there|2|S-06|their|Put the boxes over _.
-misplace|2|S-07|missplace|Don't _ your house keys.
-patient|2|S-02|pacient|The doctor saw her next _.
-season|2|S-05|seasen|Summer is my favourite _.
-explosion|2|S-01|explotion|The _ shook the windows.
-cottage|2|S-05|cotage|They rented a _ by the sea.
+mention|2|S-01|menshun|The article did not _ how many people attended the festival.
+nervous|2|S-01|nervus|Mia felt _ before she gave her speech at the school assembly.
+reliable|2|S-02|relyable|Scientists need _ data before they can draw a conclusion.
+important|2|S-02|importent|It is _ to drink plenty of water during a long cross-country run.
+shopping|2|S-03|shoping|The new _ centre has a cinema, a library and forty shops.
+travelled|2|S-03|traveled|The explorers _ hundreds of kilometres across the desert on camels.
+autograph|2|S-04|ortograph|After the match, the young fans lined up for the captain's _.
+aquarium|2|S-04|aquareum|The class visited the _ to study the life cycle of sea turtles.
+castle|2|S-05|cassle|The ruins of the old stone _ stood on a hill above the village.
+doubt|2|S-05|dout|There is no _ that regular exercise improves your health.
+there|2|S-06|their|The teacher said _ would be a test on fractions next week.
+misplace|2|S-07|missplace|People often _ their keys when they are in a hurry.
+patient|2|S-02|pacient|The nurse explained the treatment to the _ and her family.
+season|2|S-05|seasen|The football _ finishes with the grand final in September.
+explosion|2|S-01|explotion|The volcanic _ could be heard hundreds of kilometres away.
+cottage|2|S-05|cotage|We stayed in a small stone _ near the edge of the national park.
 # --- difficulty 3
-decision|3|S-01|decition|It was a hard _ to make.
-electrician|3|S-01|electrition|An _ fixed the lights.
-curious|3|S-01|curius|The _ kitten explored the box.
-visible|3|S-02|visable|The island was barely _ through the fog.
-attendance|3|S-02|attendence|The teacher marked the _ roll.
-different|3|S-02|diffrent|We tried a _ way home.
-occurred|3|S-03|occured|The accident _ on a wet road.
-forgotten|3|S-03|forgoten|I had _ my lunch.
-biography|3|S-04|biografy|I read a _ of a famous scientist.
-transport|3|S-04|transpoart|Trains are a fast form of _.
-microscope|3|S-04|microscop|Look at the leaf under the _.
-government|3|S-05|goverment|The _ announced a new park.
-Wednesday|3|S-05|Wensday|Sport is on _ afternoon.
-principal|3|S-06|principle|The _ spoke at assembly.
-stationery|3|S-06|stationary|Pens and paper are kept in the _ cupboard.
-illegal|3|S-07|ilegal|It is _ to litter in the park.
-disappear|3|S-07|dissappear|The magician made the rabbit _.
-information|3|S-01|infermation|The website had useful _.
-guard|3|S-05|gard|A security _ stood at the gate.
-crumbling|3|S-05|crumling|The _ wall needed repairs.
+decision|3|S-01|decition|The committee made a _ to plant more trees along the creek.
+electrician|3|S-01|electrition|We called an _ to fix the faulty wiring in the kitchen.
+curious|3|S-01|curius|The _ students asked the visiting astronaut dozens of questions.
+visible|3|S-02|visable|The comet will be _ in the night sky for about two weeks.
+attendance|3|S-02|attendence|The teacher takes the _ roll at the start of every lesson.
+different|3|S-02|diffrent|Each region of Australia has a _ climate and landscape.
+occurred|3|S-03|occured|The accident _ at the busy intersection near the school.
+forgotten|3|S-03|forgoten|By the end of the holidays, I had _ my locker combination.
+biography|3|S-04|biografy|She read a _ of a famous scientist for her research task.
+transport|3|S-04|transpoart|Public _ helps reduce traffic and pollution in large cities.
+microscope|3|S-04|microscop|Under the _ we could see the cells in an onion skin.
+government|3|S-05|goverment|The state _ announced funding for three new schools.
+Wednesday|3|S-05|Wensday|Our science excursion has been moved to next _.
+principal|3|S-06|principle|The _ welcomed the parents to the end-of-year assembly.
+stationery|3|S-06|stationary|Students should bring their own _, including pens and a ruler.
+illegal|3|S-07|ilegal|It is _ to take shells or rocks from a marine park.
+disappear|3|S-07|dissappear|Many frog species could _ if their wetlands are drained.
+information|3|S-01|infermation|The museum guide gave us _ about the ancient Egyptians.
+guard|3|S-05|gard|A security _ stood at the entrance of the art gallery.
+crumbling|3|S-05|crumling|The _ walls of the old fort were held together with steel beams.
 # --- difficulty 4
-possession|4|S-01|posession|The ring was her most precious _.
-musician|4|S-01|musition|The street _ played the violin.
-delicious|4|S-01|delicous|The soup was _.
-responsible|4|S-02|responsable|Who is _ for feeding the fish?
-independent|4|S-02|independant|My older sister is very _.
-appearance|4|S-02|appearence|He changed his _ with a new haircut.
-committee|4|S-03|commitee|The _ voted on the new rules.
-beginning|4|S-03|begining|The _ of the story was exciting.
-preferred|4|S-03|prefered|She _ the blue jacket.
-atmosphere|4|S-04|atmosfere|The _ at the concert was electric.
-photograph|4|S-04|fotograph|Can I take a _ of the view?
-thermometer|4|S-04|thermomiter|The _ showed 38 degrees.
-definitely|4|S-05|definately|I will _ be at the game.
-environment|4|S-05|enviroment|We must protect the _.
-library|4|S-05|libary|Return the books to the _.
-affect|4|S-06|effect|Lack of sleep can _ your mood.
-complement|4|S-06|compliment|The sauce will _ the fish nicely.
-immature|4|S-07|imature|Throwing food is _ behaviour.
-unnatural|4|S-07|unatural|The bright green lake looked _.
-dissatisfied|4|S-07|disatisfied|The customer was _ with the service.
-miniature|4|S-05|miniture|He collects _ trains.
-cautious|4|S-01|cautous|Be _ near the cliff edge.
-benefited|4|S-03|benefitted|The whole town _ from the new pool.
+possession|4|S-01|posession|The rare coin had been in the family's _ for over a century.
+musician|4|S-01|musition|The _ played the didgeridoo during the opening ceremony.
+delicious|4|S-01|delicous|The class cooked a _ curry using vegetables from the school garden.
+responsible|4|S-02|responsable|Each group is _ for cleaning up its own workbench.
+independent|4|S-02|independant|Living away from home taught her to be more _.
+appearance|4|S-02|appearence|The sudden _ of a snake near the path startled the hikers.
+committee|4|S-03|commitee|The student _ voted to hold a fundraiser for the local shelter.
+beginning|4|S-03|begining|At the _ of the term, every student received a new timetable.
+preferred|4|S-03|prefered|Most of the class _ the online quiz to the paper version.
+atmosphere|4|S-04|atmosfere|Earth's _ protects us from harmful radiation from the sun.
+photograph|4|S-04|fotograph|An old _ of the school's first students hangs in the office.
+thermometer|4|S-04|thermomiter|We used a _ to record the water temperature every hour.
+definitely|4|S-05|definately|I will _ finish my assignment before the weekend.
+environment|4|S-05|enviroment|Plastic waste can harm the marine _ for hundreds of years.
+library|4|S-05|libary|The school _ has a quiet room for students who want to study.
+affect|4|S-06|effect|Lack of sleep can _ your concentration at school.
+complement|4|S-06|compliment|The fresh herbs _ the flavour of the tomato sauce.
+immature|4|S-07|imature|The coach said that throwing the ball at the umpire was _.
+unnatural|4|S-07|unatural|The fish's bright green colour looked _ under the lights.
+dissatisfied|4|S-07|disatisfied|Customers who are _ with the product can ask for a refund.
+miniature|4|S-05|miniture|The museum displayed a _ model of the Sydney Harbour Bridge.
+cautious|4|S-01|cautous|Be _ when crossing the creek because the rocks are slippery.
+benefited|4|S-03|benefitted|The whole community _ from the new skate park.
 # --- difficulty 5
-suspicious|5|S-01|suspicous|The detective found the note _.
-conscious|5|S-01|concious|He was _ of everyone watching him.
-irresistible|5|S-02|irresistable|The smell of baking was _.
-convenience|5|S-02|convienience|The corner shop is open for our _.
-existence|5|S-02|existance|Scientists debated the _ of the rare frog.
-embarrassed|5|S-03|embarassed|I was _ when I tripped on stage.
-accommodation|5|S-03|accomodation|We booked _ near the beach.
-parallel|5|S-03|paralell|Draw two _ lines.
-democracy|5|S-04|democrasy|In a _, people vote for their leaders.
-hydraulic|5|S-04|hydrolic|The truck has a _ lift.
-pneumonia|5|S-05|neumonia|She was in hospital with _.
-rhythm|5|S-05|rythm|Clap along to the _.
-separate|5|S-05|seperate|Keep the recycling _ from the rubbish.
-desert|5|S-06|dessert|Camels can cross the _ without much water.
-precede|5|S-06|proceed|A short speech will _ the awards.
-misspell|5|S-07|mispell|It is easy to _ long words.
-irrelevant|5|S-07|irrelevent|That detail is _ to the story.
-mischievous|5|S-01|mischievious|The _ puppy stole my sock.
-privilege|5|S-05|priviledge|It was a _ to meet the author.
-guarantee|5|S-05|garantee|The shop gave a two-year _.
-occasionally|5|S-03|occasionaly|We _ eat out on Fridays.
-noticeable|5|S-02|noticable|There was a _ change in the weather.
-silhouette|5|S-05|silouette|We saw the _ of a tree against the sunset.
+suspicious|5|S-01|suspicous|The detective became _ when the witness changed his story.
+conscious|5|S-01|concious|The patient was _ and talking when the ambulance arrived.
+irresistible|5|S-02|irresistable|The smell of freshly baked bread was _ to the hungry campers.
+convenience|5|S-02|convienience|The hotel offers free parking for the _ of its guests.
+existence|5|S-02|existance|Scientists debated the _ of water on Mars for many years.
+embarrassed|5|S-03|embarassed|He was _ when he tripped on the stage during the concert.
+accommodation|5|S-03|accomodation|The school found cheap _ for the students on the Canberra trip.
+parallel|5|S-03|paralell|The two roads run _ to each other for about five kilometres.
+democracy|5|S-04|democrasy|In a _, citizens vote to choose their leaders.
+hydraulic|5|S-04|hydrolic|The truck used a _ lift to raise the heavy containers.
+pneumonia|5|S-05|neumonia|My grandfather spent a week in hospital with _ last winter.
+rhythm|5|S-05|rythm|The drummer kept a steady _ throughout the whole song.
+separate|5|S-05|seperate|Our teacher asked us to write our answers on a _ sheet of paper.
+desert|5|S-06|dessert|Very few plants can survive in the hot, dry _.
+precede|5|S-06|proceed|A short speech will _ the presentation of the awards.
+misspell|5|S-07|mispell|It is easy to _ words that have silent letters.
+irrelevant|5|S-07|irrelevent|The lawyer argued that the new evidence was _ to the case.
+mischievous|5|S-01|mischievious|The _ monkeys stole sunglasses from the tourists.
+privilege|5|S-05|priviledge|Meeting the Prime Minister was a great _ for our school captain.
+guarantee|5|S-05|garantee|The company offers a five-year _ on all its laptops.
+occasionally|5|S-03|occasionaly|We _ see whales from the lookout during winter.
+noticeable|5|S-02|noticable|There was a _ improvement in her times after weeks of training.
+silhouette|5|S-05|silouette|The _ of a kangaroo stood out against the orange sky.
 # --- extra
-enthusiastic|4|S-04|enthusiastik|The crowd was _ about the new team.
-tragedy|3|S-04|tradgedy|The play was a _ with a sad ending.
-vehicle|4|S-05|vehical|No _ may park on the grass.
-fascinate|4|S-05|facinate|Volcanoes _ my little brother.
-expensive|2|S-01|expencive|That bike was too _.
-reversible|4|S-02|reversable|My jacket is _.
-annual|3|S-03|anual|The school holds an _ swimming carnival.
-hopeful|1|S-03|hopefull|I am _ that we will win.
-weird|3|S-05|wierd|A _ noise came from the cupboard.
-threw|1|S-06|through|He _ the ball over the fence.
-aloud|2|S-06|allowed|Read the poem _ to the class.
-antibiotic|4|S-04|antibiodic|The doctor gave me an _.
-fortunately|3|S-05|fortunatly|_, nobody was hurt.
-recommend|4|S-03|reccomend|Would you _ this book?
-peaceful|2|S-02|peacful|The lake was calm and _.
-interrupt|4|S-03|interupt|Please don't _ when someone is speaking.
-competition|3|S-01|compitition|She won the art _.
-physical|4|S-04|fisical|We have _ education on Monday.
-knowledgeable|5|S-05|knowledgable|Our guide was very _ about birds.
-overrated|3|S-07|overated|I think that movie was _.
+enthusiastic|4|S-04|enthusiastik|The _ crowd cheered as the runners crossed the finish line.
+tragedy|3|S-04|tradgedy|The sinking of the ship was a _ that shocked the nation.
+vehicle|4|S-05|vehical|Every _ must stop at the checkpoint before entering the park.
+fascinate|4|S-05|facinate|Stories about ancient civilisations always _ my younger brother.
+expensive|2|S-01|expencive|Building the new bridge proved more _ than the council expected.
+reversible|4|S-02|reversable|Some chemical changes are _, but burning wood is not.
+annual|3|S-03|anual|The school's _ swimming carnival is held every February.
+hopeful|1|S-03|hopefull|The farmers were _ that the rain would arrive before harvest.
+weird|3|S-05|wierd|We heard a _ noise coming from the empty classroom.
+threw|1|S-06|through|The bowler _ the ball so fast that the batter missed it.
+aloud|2|S-06|allowed|Each student read a paragraph of the play _ to the class.
+antibiotic|4|S-04|antibiodic|The doctor prescribed an _ to treat the infection.
+fortunately|3|S-05|fortunatly|A large tree fell across the road but, _, nobody was hurt.
+recommend|4|S-03|reccomend|Would you _ this novel to other students in Year 7?
+peaceful|2|S-02|peacful|The garden was a _ place to sit and read after school.
+interrupt|4|S-03|interupt|Please do not _ the speaker while she is answering a question.
+competition|3|S-01|compitition|More than two hundred students entered the writing _.
+physical|4|S-04|fisical|Regular _ activity keeps your heart and lungs healthy.
+knowledgeable|5|S-05|knowledgable|The tour guide was very _ about the history of the gold rush.
+overrated|3|S-07|overated|Some critics thought the new superhero film was _.

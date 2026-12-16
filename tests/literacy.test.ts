@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { DEFAULT_SETTINGS, DOMAINS, testMinutes } from '@/lib/config';
 import { advanceStage, chooseSet, finishTest, newTest, order } from '@/lib/engine/adaptive';
-import { isRight, mistakeOf } from '@/lib/engine/scoring';
+import { answerText, isRight, mistakeOf } from '@/lib/engine/scoring';
 import { newPractice, nextPracticeQ } from '@/lib/engine/practice';
 import type { AppState, Child, QuestionBank } from '@/lib/types';
 import { seeded } from '@/lib/util';
@@ -41,7 +41,7 @@ describe.each([
       expect(bank.skills[q.sk], q.id).toBeTruthy();
       expect(isRight(q, q.a), q.id).toBe(true);
       expect(q.ex.length, q.id).toBeGreaterThan(5);
-      if (q.fmt === 'mc') expect(q.o.filter((o) => isRight(q, o[0])), q.id).toHaveLength(1);
+      if (q.fmt === 'mc' || q.fmt === 'pick') expect(q.o.filter((o) => isRight(q, o[0])), q.id).toHaveLength(1);
     }
   });
   it('has a practice pool for every year', () => {
@@ -84,6 +84,25 @@ describe('spelling answers', () => {
   });
   it('dictation questions have audio and never show the word', () => {
     for (const x of conv.questions.filter((x) => x.say)) expect(x.ln?.toLowerCase().includes(x.a.toLowerCase()), x.id).toBe(false);
+  });
+});
+
+describe('tap-the-place (pick) questions', () => {
+  const picks = conv.questions.filter((x) => x.fmt === 'pick');
+  it('exist in every year, with four bubbles on real words or gaps', () => {
+    for (const y of [3, 5, 7, 9]) expect(picks.filter((q) => q.y === y).length, `Y${y}`).toBeGreaterThan(5);
+    for (const q of picks) {
+      const n = q.ln!.split(/\s+/).length;
+      expect(q.o, q.id).toHaveLength(4);
+      for (const [k] of q.o) expect(Number(k.slice(1)), q.id).toBeLessThan(n);
+    }
+  });
+  it('answers read as words in results', () => {
+    const w = picks.find((q) => q.a.startsWith('w'))!;
+    const g = picks.find((q) => q.a.startsWith('g'))!;
+    expect(answerText(w, w.a)).toMatch(/^"\S+"$/);
+    expect(answerText(g, g.a)).toMatch(/^(between|after) "/);
+    expect(isRight(g, g.o.find((o) => o[0] !== g.a)![0])).toBe(false);
   });
 });
 
