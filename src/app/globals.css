@@ -269,3 +269,26 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .startopts{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .stopcard svg text{fill:#fff;font-size:20px;font-weight:700}
 @media(max-width:480px){.tbar .qword{display:none}.tbar .qno{font-size:17px;gap:4px;white-space:nowrap}.tbar .qno svg{width:20px;height:20px}}
+/* Language conventions: sentence box with a highlighted word or a gap */
+.ln{background:#fff;border:1px solid #c9d8d6;border-radius:10px;padding:14px 18px;margin:6px 0 18px;font-size:1.05em;line-height:1.6}
+.ln .hl{background:#fdf1c8;border:2px solid #d9a400;border-radius:6px;padding:0 6px;color:inherit}
+.qbody .ln{font-size:16px}
+.typed.word input{font-size:1.1em;letter-spacing:.02em;min-width:260px;text-align:left}
+/* Reading: text on the left, question on the right, as in NAPLAN Online */
+.qsplit{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;max-width:1240px;margin:0 auto;align-items:start;font-size:calc(18px * var(--z,1))}
+.qsplit-text{background:#fff;border:1px solid #c9d8d6;border-radius:12px;padding:20px 24px;max-height:calc(100vh - 230px);overflow:auto;position:sticky;top:0}
+.qsplit-q.qwrap{max-width:none;margin:0;font-size:calc(19px * var(--z,1))}
+.passage{line-height:1.65}
+.passage h2{margin:2px 0 14px;font-size:1.35em}
+.passage h3{margin:16px 0 6px;font-size:1.05em}
+.passage p{margin:0 0 12px}
+.passage ul{margin:4px 0 12px;padding-left:22px}
+.passage .pkind{margin:0;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#3d5654}
+.passage .pblock{margin:0 0 12px}
+.passage .pline{display:block}
+.ptext{margin:6px 0 12px;background:#fff;border:1px solid #c9d8d6;border-radius:10px;padding:8px 14px}
+.ptext summary{cursor:pointer;font-weight:700;color:#0b5d5c}
+.ptext .passage{font-size:16px;margin-top:8px}
+.dnd.long .slots{grid-template-columns:minmax(0,1fr)!important}
+.dnd.long .slot{min-height:56px}
+@media(max-width:820px){.qsplit{grid-template-columns:minmax(0,1fr)}.qsplit-text{position:static;max-height:none}}

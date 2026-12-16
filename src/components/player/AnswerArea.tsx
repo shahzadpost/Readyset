@@ -55,15 +55,20 @@ function Multi({ q, v, onChange, locked }: Props) {
 }
 
 function Typed({ q, v, onChange, locked }: Props) {
+  const word = q.fmt === 'text';
   return (
-    <div className="typed">
+    <div className={`typed${word ? ' word' : ''}`}>
       <input
         id="typed"
         key={q.id}
         type="text"
-        inputMode="decimal"
+        inputMode={word ? 'text' : 'decimal'}
         autoComplete="off"
-        aria-label="Type your answer"
+        // spelling must be the child's own: no spell check or autocorrect
+        spellCheck={false}
+        autoCorrect="off"
+        autoCapitalize="off"
+        aria-label={word ? 'Type the word' : 'Type your answer'}
         disabled={locked}
         defaultValue={v || ''}
         onChange={(e) => onChange(e.target.value.trim())}
@@ -178,7 +183,7 @@ function Slots({ q, v, onChange, locked, kind }: Props & { kind: 'order' | 'matc
   );
 
   return (
-    <div className={`dnd ${kind}`}>
+    <div className={`dnd ${kind}${q.o.some((o) => o[0].length > 24) ? ' long' : ''}`}>
       {kind === 'order' ? (
         <>
           <div className="pool" aria-label="Cards to place">

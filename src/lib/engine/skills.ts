@@ -27,8 +27,11 @@ export function responses(state: AppState, bank: QuestionBank, childId: string):
   return out.filter((r) => r.q);
 }
 
-export function childTheta(state: AppState, childId: string): number {
-  const t = state.attempts.filter((a) => a.childId === childId && a.done && isTest(a) && a.th != null);
+/** The child's ability from their latest finished test (in one domain, if given) */
+export function childTheta(state: AppState, childId: string, domain?: string): number {
+  const t = state.attempts.filter(
+    (a) => a.childId === childId && a.done && isTest(a) && a.th != null && (!domain || a.domain === domain),
+  );
   const last = t[t.length - 1];
   return last && isTest(last) ? (last.th ?? 0) : 0;
 }
@@ -45,7 +48,7 @@ export interface SkillEstimate {
 
 /** Difficulty-weighted percent correct per skill. A missed easy question counts more than a missed hard one. */
 export function skillMap(state: AppState, bank: QuestionBank, child: Child): Record<string, SkillEstimate> {
-  const th = childTheta(state, child.id);
+  const th = childTheta(state, child.id, bank.domain);
   const st = state.settings.skill;
   const m: Record<string, SkillEstimate> = {};
   for (const r of responses(state, bank, child.id)) {

@@ -1,8 +1,9 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { QuestionFigure } from '@/components/QuestionFigure';
+import { PassageView, QuestionFigure } from '@/components/QuestionFigure';
+import { domainInfo } from '@/lib/config';
 import { hasAnswer } from '@/lib/engine/scoring';
-import type { Answer, Question } from '@/lib/types';
+import type { Answer, Passage, Question } from '@/lib/types';
 import { AnswerArea } from './AnswerArea';
 import { Arrow, CalcIcon, FlagIcon, GridIcon, Lock, Play, ProtractorIcon, RulerIcon, Speaker, StopSign, Zoom } from './icons';
 import { Calculator, FloatingTool } from './Tools';
@@ -24,6 +25,10 @@ export interface PlayerProps {
   year: number;
   bg: string; // colour theme
   getQ: (id: string) => Question;
+  /** Test area: decides what the play button reads and which tools show (default numeracy) */
+  domain?: string;
+  /** Reading texts, for questions with q.p */
+  getPassage?: (id: string) => Passage | undefined;
   onGo: (i: number) => void;
   onAnswer: (v: string) => void;
   onFlag: () => void;
@@ -69,7 +74,11 @@ export function PlayerView(p: PlayerProps) {
   const q = p.getQ(qid);
   const ans = p.answers[qid] || {};
 
-  const words = (q.t.match(/\S+/g) || []).length;
+  const info = domainInfo(p.domain ?? 'numeracy');
+  // Numeracy reads the question; spelling questions read the word; reading tests have no sound.
+  const speech = info.audio === 'all' ? q.t : info.audio === 'say' ? q.say || '' : '';
+  const passage = q.p ? p.getPassage?.(q.p) : undefined;
+  const words = (speech.match(/\S+/g) || []).length;
   const dur = Math.max(4, Math.round(words / 2.4));
 
   // Stop any reading and reset the audio bar when the question changes.
@@ -92,7 +101,7 @@ export function PlayerView(p: PlayerProps) {
       return setAudio((a) => ({ ...a, playing: false }));
     }
     setAudio({ playing: true, t: 0, dur });
-    readAloud(q.t, muted, () => setAudio((a) => ({ ...a, playing: false, t: a.dur })));
+    readAloud(speech, muted, () => setAudio((a) => ({ ...a, playing: false, t: a.dur })));
   };
 
   const ncPart = p.ncEnd !== undefined && p.ncEnd >= 0;
@@ -114,7 +123,7 @@ export function PlayerView(p: PlayerProps) {
   const mins = Math.floor((Math.max(0, p.remaining) % 3600) / 60);
   const secs = Math.max(0, p.remaining) % 60;
   const hidden = p.hideTime && p.remaining > 600;
-  const tools = p.year >= 5;
+  const tools = p.year >= 5 && info.tools;
   const onSummary = view === 'summary' || view === 'final';
 
   const counts = {
@@ -191,9 +200,9 @@ export function PlayerView(p: PlayerProps) {
         </div>
       </div>
 
-      {view === 'q' && (
+      {view === 'q' && speech && (
         <div className="abar">
-          <button className="ib" onClick={play} aria-label={audio.playing ? 'Stop reading' : 'Read the question to me'}>
+          <button className="ib" onClick={play} aria-label={audio.playing ? 'Stop' : info.audio === 'say' ? 'Hear the word' : 'Read the question to me'}>
             <Play size={26} playing={audio.playing} />
           </button>
           <Speaker size={26} muted={muted} />
@@ -207,11 +216,31 @@ export function PlayerView(p: PlayerProps) {
       )}
 
       <div className="pmain" id="qmain" tabIndex={-1} ref={mainRef} style={{ ['--tbg' as string]: p.bg }}>
-        {view === 'q' && (
+        {view === 'q' && passage && (
+          <div className="qsplit" style={{ ['--z' as string]: p.z }}>
+            <div className="qsplit-text" key={passage.id}>
+              <PassageView p={passage} />
+            </div>
+            <div className="qsplit-q qwrap">
+              {lead.map((l, k) => (
+                <p className="qt" key={k}>
+                  {l}
+                </p>
+              ))}
+              <QuestionFigure q={q} />
+              <p className="qt ask">{ask}</p>
+              <AnswerArea q={q} v={ans.v} onChange={p.onAnswer} />
+            </div>
+          </div>
+        )}
+
+        {view === 'q' && !passage && (
           <div className="qwrap" style={{ ['--z' as string]: p.z }}>
-            <button className="say-ic" onClick={play} aria-label="Read the question to me">
-              <Speaker size={24} />
-            </button>
+            {speech && (
+              <button className="say-ic" onClick={play} aria-label={info.audio === 'say' ? 'Hear the word' : 'Read the question to me'}>
+                <Speaker size={24} />
+              </button>
+            )}
             {lead.map((l, k) => (
               <p className="qt" key={k}>
                 {l}

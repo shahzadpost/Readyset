@@ -7,12 +7,19 @@ import { addSampleChild } from '@/lib/engine/sample';
 import type { DataStore } from '@/lib/store';
 import { clearLocal, localStore } from '@/lib/store/local';
 import { createSupabaseStore, supabase, supabaseConfigured } from '@/lib/store/supabase';
-import type { AppState, Child, Question, QuestionBank } from '@/lib/types';
+import type { AppState, Child, DomainId, Question, QuestionBank } from '@/lib/types';
 import { AuthGate } from './AuthGate';
 
 interface Ctx {
   state: AppState;
+  /** Question bank of the test area chosen on the dashboard */
   bank: QuestionBank;
+  /** The test area chosen on the dashboard */
+  domain: DomainId;
+  setDomain: (d: DomainId) => void;
+  /** Question bank for a test area (an attempt's own domain) */
+  bankOf: (d: DomainId) => QuestionBank;
+  /** Any question by id, from any test area (ids are unique across banks) */
   q: (id: string) => Question;
   child: Child | undefined;
   /** Change the saved data. The function may mutate the state it is given. */
@@ -53,15 +60,30 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   );
 }
 
-let bankPromise: Promise<QuestionBank> | null = null;
-function loadBank(): Promise<QuestionBank> {
-  // Only Numeracy is ready today; other domains plug in through DOMAINS.
-  const dom = DOMAINS.find((d) => d.ready && d.dataUrl)!;
-  bankPromise ??= fetch(dom.dataUrl!).then((r) => {
-    if (!r.ok) throw new Error(`Could not load ${dom.dataUrl}`);
-    return r.json();
-  });
+type Banks = Partial<Record<DomainId, QuestionBank>>;
+let bankPromise: Promise<Banks> | null = null;
+/** Loads the question bank of every ready test area (see DOMAINS). */
+function loadBanks(): Promise<Banks> {
+  bankPromise ??= Promise.all(
+    DOMAINS.filter((d) => d.ready && d.dataUrl).map((d) =>
+      fetch(d.dataUrl!).then((r) => {
+        if (!r.ok) throw new Error(`Could not load ${d.dataUrl}`);
+        return r.json() as Promise<QuestionBank>;
+      }),
+    ),
+  ).then((list) => Object.fromEntries(list.map((b) => [b.domain, b])) as Banks);
   return bankPromise;
+}
+
+const DOMAIN_KEY = 'readyset-domain';
+function savedDomain(): DomainId {
+  try {
+    const d = localStorage.getItem(DOMAIN_KEY) as DomainId | null;
+    if (d && DOMAINS.some((x) => x.id === d && x.ready)) return d;
+  } catch {
+    /* storage blocked */
+  }
+  return 'numeracy';
 }
 
 function DataProvider({
@@ -75,7 +97,8 @@ function DataProvider({
 }) {
   const stateRef = useRef<AppState | null>(null);
   const storeRef = useRef<DataStore | null>(null);
-  const [bank, setBank] = useState<QuestionBank | null>(null);
+  const [banks, setBanks] = useState<Banks | null>(null);
+  const [domain, setDomainState] = useState<DomainId>('numeracy');
   const [, setTick] = useState(0);
   const [error, setError] = useState('');
   const [saveError, setSaveError] = useState('');
@@ -83,13 +106,14 @@ function DataProvider({
   useEffect(() => {
     const store = makeStore(setSaveError);
     storeRef.current = store;
-    Promise.all([loadBank(), store.load()])
+    setDomainState(savedDomain());
+    Promise.all([loadBanks(), store.load()])
       .then(([b, s]) => {
-        if (!store.remote && !s.seeded && !s.children.length) addSampleChild(s, b);
+        if (!store.remote && !s.seeded && !s.children.length) addSampleChild(s, b.numeracy!);
         if (!s.current && s.children.length) s.current = s.children[0].id;
         if (!store.remote) store.save(s);
         stateRef.current = s;
-        setBank(b);
+        setBanks(b);
       })
       .catch((e) => {
         console.error(e);
@@ -121,7 +145,17 @@ function DataProvider({
     setTick((t) => t + 1);
   }, []);
 
+  const setDomain = useCallback((d: DomainId) => {
+    setDomainState(d);
+    try {
+      localStorage.setItem(DOMAIN_KEY, d);
+    } catch {
+      /* storage blocked */
+    }
+  }, []);
+
   const reset = useCallback(() => {
+    const bank = banks?.numeracy;
     if (!bank || storeRef.current?.remote) return;
     clearLocal();
     localStore.load().then((s) => {
@@ -130,7 +164,7 @@ function DataProvider({
       stateRef.current = s;
       setTick((t) => t + 1);
     });
-  }, [bank]);
+  }, [banks]);
 
   const signOut = useCallback(async () => {
     await storeRef.current?.flush();
@@ -158,14 +192,22 @@ function DataProvider({
         </div>
       </section>
     );
-  if (!bank || !stateRef.current) return <p className="loading">Loading ReadySet…</p>;
+  if (!banks || !stateRef.current) return <p className="loading">Loading ReadySet…</p>;
 
   const state = stateRef.current;
-  const byId = indexBank(bank);
+  const bankOf = (d: DomainId) => banks[d] ?? banks.numeracy!;
+  const bank = bankOf(domain);
+  const all = Object.values(banks).map((b) => indexBank(b!));
   const value: Ctx = {
     state,
     bank,
-    q: (id) => byId[id],
+    domain: bank.domain,
+    setDomain,
+    bankOf,
+    q: (id) => {
+      for (const m of all) if (m[id]) return m[id];
+      return undefined as unknown as Question;
+    },
     child: state.children.find((c) => c.id === state.current),
     update,
     remote: !!storeRef.current?.remote,

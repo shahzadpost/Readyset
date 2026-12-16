@@ -49,6 +49,8 @@ Next.js, so no settings are needed.
 | `src/lib/config.ts` | Test areas (domains), default settings, colour themes |
 | `public/data/numeracy.json` | The Numeracy question bank the site loads |
 | `content/numeracy/` | Source spreadsheets and the Python scripts that build the bank and draw pictures |
+| `public/data/conventions.json`, `reading.json` | The Language conventions and Reading banks |
+| `content/conventions/`, `content/reading/` | Original source text for those banks, their builders and review spreadsheets |
 | `supabase/` | Database setup for parent accounts, consent and results |
 | `tests/` | Automated checks |
 
@@ -58,6 +60,21 @@ Next.js, so no settings are needed.
    `numeracy.json` (`skills`, `questions`, `sets`).
 2. In `src/lib/config.ts`, set that area to `ready: true` and give it a `dataUrl`.
 3. Every attempt already records its `domain`, so results stay separate.
+
+## Updating Language conventions and Reading
+
+Both banks are written by hand as plain text in `content/<area>/source/` (all original
+writing; ACARA papers were used only privately to match skills, format and difficulty).
+After editing a source file, rebuild:
+
+    python3 -I content/conventions/generator/build.py public/data/conventions.json content/conventions/conventions-y3-y9-bank.xlsx
+    python3 -I content/reading/generator/build.py public/data/reading.json content/reading/reading-y3-y9-bank.xlsx
+
+Each builder checks set sizes (A1 to F2, 12/14/16/16 questions) and prints the average
+difficulty of every set. The comment at the top of each `build.py` explains the text format.
+Spelling dictation questions are read aloud by the browser (`say`); reading questions
+point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
+the hardest Year 3 and Year 7 passages. Everything is "Draft: awaiting teacher review".
 
 ## Updating the Numeracy questions
 

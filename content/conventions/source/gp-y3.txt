@@ -1,0 +1,112 @@
+# Year 3 grammar and punctuation (original items, written for ReadySet).
+# skill | difficulty | question | sentence shown (** = highlighted, ___ = gap) | correct | wrong 1 | wrong 2 | wrong 3 | explanation
+# A wrong option may end with ~label to give its own "mistake if chosen" label.
+# G-01 word types, G-02 verb tense, G-03 subject-verb agreement, G-04 pronouns, G-05 joining words,
+# G-06 prepositions, G-07 comparing words; P-01 capitals, P-02 sentence endings, P-03 list commas,
+# P-04 speech marks, P-05 apostrophes for short forms
+G-01|1|Which word is a noun (a naming word)?|The happy dog ran fast.|dog|happy|ran|fast|A noun names a person, animal, place or thing. "Dog" names an animal.
+G-01|1|Which word is a verb (a doing word)?|Mia kicks the ball.|kicks|Mia|the|ball|A verb tells what someone does. Mia "kicks".
+G-01|2|Which word is an adjective (a describing word)?|We saw a tall giraffe at the zoo.|tall|saw|giraffe|zoo|An adjective describes a noun. "Tall" describes the giraffe.
+G-01|2|Which word is a verb?|The noisy birds sing every morning.|sing|noisy|birds|morning|"Sing" is what the birds do, so it is the verb.
+G-01|3|Which word describes how the turtle moved?|The turtle moved slowly across the sand.|slowly|turtle|moved|sand|"Slowly" tells how the turtle moved. Words like this are adverbs.
+G-01|3|Which word is a noun?|Quickly, she opened the heavy gate.|gate|quickly|opened|heavy|"Gate" names a thing, so it is a noun.
+G-01|4|Which word is used as an adjective?|The children painted a bright mural.|bright|children|painted|mural|"Bright" describes the mural.
+G-01|4|In which sentence is "play" a noun?||We went to see a play.|I play soccer.~treated a verb as a noun|They play outside.~treated a verb as a noun|Let's play a game.~treated a verb as a noun|In "a play", "play" names a thing (a show), so it is a noun. In the others it is something people do.
+G-01|5|Which word is an adverb?|The puppy barked loudly at the mailman.|loudly|puppy|barked|mailman|"Loudly" tells how the puppy barked. Many adverbs end in -ly.
+G-02|1|Which word correctly completes the sentence?|Yesterday I ___ to the shops.|walked|walk|walking|walks|"Yesterday" tells us it already happened, so we use the past tense "walked".
+G-02|1|Which word correctly completes the sentence?|Tomorrow we ___ visit Grandma.|will|did|was|have|"Tomorrow" is in the future, so we use "will visit".
+G-02|2|Which word correctly completes the sentence?|Last night the wind ___ the tree down.|blew|blowed~added -ed to an irregular verb|blows|blowing|"Blow" is irregular. Its past tense is "blew", not "blowed".
+G-02|2|Which word correctly completes the sentence?|Last week Tom ___ a big fish.|caught|catched~added -ed to an irregular verb|catch|catching|"Catch" is irregular. Its past tense is "caught".
+G-02|3|Which word correctly completes the sentence?|Every morning my dad ___ the newspaper.|reads|read~used past tense for something that happens every day|reading|readed|"Every morning" means it happens again and again, so we use the present tense "reads".
+G-02|3|Which word correctly completes the sentence?|We ___ our lunch before the bell rang.|ate|eated~added -ed to an irregular verb|eaten|eat|"Eat" is irregular. Its past tense is "ate".
+G-02|3|Which word correctly completes the sentence?|When I was little, I ___ a red bike.|had|have|has|having|"When I was little" is in the past, so we use "had".
+G-02|4|Which word correctly completes the sentence?|Sara ___ her homework before dinner yesterday.|finished|finishes|finish|will finish|"Yesterday" shows the past, so we need "finished".
+G-02|4|Which word correctly completes the sentence?|The bell rang and the children ___ outside.|ran|run|runned~added -ed to an irregular verb|runs|The sentence is in the past ("rang"), so we use "ran".
+G-02|5|Which word correctly completes the sentence?|By the time we arrived, the movie had already ___.|begun|began~used "began" after "had"|begin|beginned|After "had" we use "begun".
+G-02|5|Which word correctly completes the sentence?|She has ___ three books this week.|written|wrote~used "wrote" after "has"|write|writed|After "has" we use "written".
+G-03|1|Which word correctly completes the sentence?|The cats ___ milk.|like|likes|liking|liked it|"Cats" is more than one, so we use "like".
+G-03|2|Which word correctly completes the sentence?|My sister ___ to school.|walks|walk|walking|are walk|"My sister" is one person, so we add -s: "walks".
+G-03|2|Which word correctly completes the sentence?|The birds ___ in the tree.|are|is|am|be|"Birds" is more than one, so we use "are".
+G-03|3|Which word correctly completes the sentence?|There ___ three apples in the bowl.|are|is|was|be|"Three apples" is more than one, so we use "are".
+G-03|3|Which word correctly completes the sentence?|Ben and Ali ___ good friends.|are|is|am|was|"Ben and Ali" is two people, so we use "are".
+G-03|4|Which word correctly completes the sentence?|The box of pencils ___ on the desk.|is|are~matched the verb to "pencils" instead of "box"|were|be|The main word is "box" (one box), so we use "is".
+G-03|4|Which word correctly completes the sentence?|Each of the girls ___ a hat.|has|have~matched the verb to "girls" instead of "each"|having|are|"Each" means each one, so we use "has".
+G-03|5|Which word correctly completes the sentence?|Neither the dog nor the cat ___ hungry.|is|are~treated "neither ... nor" as more than one|were|be|With "neither ... nor", the verb matches the nearest noun, "the cat", which is one, so we use "is".
+G-04|1|Which word correctly completes the sentence?|Jack lost ___ hat.|his|him|he|hers|"His" shows the hat belongs to Jack.
+G-04|2|Which word correctly completes the sentence?|Mum and ___ went to the beach.|I|me~used "me" as the doer|my|mine|"I" is the doer of the action. Try it alone: "I went to the beach."
+G-04|2|Which word correctly completes the sentence?|The ball belongs to Ella. It is ___.|hers|her's~added an apostrophe to "hers"|she|her|"Hers" means belonging to her. It never has an apostrophe.
+G-04|3|Which word correctly completes the sentence?|Dad gave the tickets to Lily and ___.|me|I~used "I" after "to"|my|mine|After "to" we use "me". Try it alone: "Dad gave the tickets to me."
+G-04|3|Which word correctly completes the sentence?|The children packed ___ bags.|their|there~mixed up their and there|they're~mixed up their and they're|them|"Their" shows the bags belong to the children.
+G-04|4|Which word correctly completes the sentence?|The dog wagged ___ tail.|its|it's~used "it's" (it is) instead of "its"|it|its'|"Its" shows the tail belongs to the dog. "It's" means "it is".
+G-04|4|Which word could replace the underlined words?|**Sam and Priya** made a cake.|They|Them|She|Us|"Sam and Priya" are two people doing the action, so we use "They".
+G-04|5|Which word correctly completes the sentence?|The teacher asked Oscar and ___ to hand out the books.|me|I~used "I" after the verb|myself|mine|Try it alone: "The teacher asked me." So "me" is correct.
+G-05|1|Which word best joins the two ideas?|I like apples ___ bananas.|and|but|because|so|"And" adds one idea to another.
+G-05|2|Which word best joins the two ideas?|I wanted to play outside ___ it was raining.|but|and|so|or|"But" shows a contrast: wanting to play, but rain stopping it.
+G-05|2|Which word best joins the two ideas?|We stayed inside ___ it was raining.|because|but|or|until|"Because" gives the reason we stayed inside.
+G-05|3|Which word best joins the two ideas?|The road was icy, ___ Dad drove slowly.|so|but|or|because~gave the reason the wrong way round|"So" shows what happened as a result of the icy road.
+G-05|3|Which word best joins the two ideas?|Would you like juice ___ water?|or|and|but|so|"Or" gives a choice.
+G-05|4|Which word best joins the two ideas?|Wait here ___ the bus arrives.|until|but|or|because|"Until" means up to the time the bus arrives.
+G-05|4|Which word best joins the two ideas?|___ it was late, we kept reading.|Although|Because|So|And|"Although" shows a contrast: it was late, but we still kept reading.
+G-05|5|Which word best joins the two ideas?|You can go to the park ___ you finish your jobs first.|if|but|so|or|"If" shows a condition: you can go only when the jobs are done.
+G-06|1|Which word correctly completes the sentence?|The cat is sleeping ___ the bed.|on|at|of|by the|"On" shows where the cat is sleeping.
+G-06|2|Which word correctly completes the sentence?|We swam ___ the river.|in|on|at|from of|We swim "in" water.
+G-06|3|Which word correctly completes the sentence?|The plane flew ___ the clouds.|above|in front|between|along of|"Above" shows the plane was higher than the clouds.
+G-06|3|Which word correctly completes the sentence?|I will see you ___ Monday.|on|in|at|by|We say "on" with days: on Monday.
+G-06|4|Which word correctly completes the sentence?|The shop opens ___ 9 o'clock.|at|on|in|for|We say "at" with clock times: at 9 o'clock.
+G-06|4|Which word correctly completes the sentence?|We walked ___ the park to get to school.|through|between|under|onto|"Through" means from one side of the park to the other.
+G-06|5|Which word correctly completes the sentence?|My birthday is ___ June.|in|on|at|to|We say "in" with months: in June.
+G-07|1|Which word correctly completes the sentence?|An elephant is ___ than a mouse.|bigger|big|biggest|more big|When we compare two things we use "-er": bigger.
+G-07|2|Which word correctly completes the sentence?|Ava is the ___ runner in the class.|fastest|faster|fast|most fast|When we compare more than two, we use "-est": fastest.
+G-07|3|Which word correctly completes the sentence?|This is the ___ day of the year.|hottest|hotter|hotest~forgot to double the t|most hot|For "hot" we double the t and add -est: hottest.
+G-07|3|Which word correctly completes the sentence?|My drawing is ___ than yours.|better|gooder~added -er to "good"|best|more good|"Good" changes to "better" when comparing two things.
+G-07|4|Which word correctly completes the sentence?|That was the ___ movie I have ever seen.|worst|baddest~added -est to "bad"|worse|most bad|"Bad" changes to "worst" when comparing more than two.
+G-07|4|Which word correctly completes the sentence?|This puzzle is ___ than the last one.|more difficult|difficulter~added -er to a long word|most difficult|difficultest|Long words use "more": more difficult.
+G-07|5|Which word correctly completes the sentence?|Of the three bags, the green one is the ___.|heaviest|heavier|heavyest~did not change y to i|most heavy|Three bags means we use "-est". Change y to i: heaviest.
+P-01|1|Which word needs a capital letter?|my dog likes bones.|my|dog|likes|bones|The first word of a sentence always starts with a capital letter.
+P-01|2|Which word needs a capital letter?|We went to see aunty kim.|kim|went|see|aunty~capitalised a word that is not part of the name here|"Kim" is a name, so it needs a capital letter.
+P-01|2|Which sentence uses capital letters correctly?||On Friday, Leo and I went swimming.|on Friday, Leo and I went swimming.|On friday, Leo and I went swimming.|On Friday, leo and i went swimming.|Start the sentence with a capital. Days, names and the word "I" always have capitals.
+P-01|3|Which word needs a capital letter?|We drove to sydney for the holidays.|sydney|drove|holidays|for|"Sydney" is the name of a place, so it needs a capital letter.
+P-01|3|Which sentence uses capital letters correctly?||My cousin lives in Perth.|my cousin lives in Perth.|My cousin lives in perth.|My Cousin Lives in Perth.~added capitals to ordinary words|Use capitals for the first word and for the name of the city, Perth.
+P-01|4|Which sentence uses capital letters correctly?||Last April we visited Uncle Ravi in Darwin.|Last april we visited uncle Ravi in Darwin.|Last April we visited uncle ravi in darwin.|last April we visited Uncle Ravi in Darwin.|Months (April), names (Uncle Ravi) and places (Darwin) all need capitals.
+P-01|5|How many capital letters are missing?|on tuesday, nia and i fed the ducks.|4|2|3|5|"On", "Tuesday", "Nia" and "I" all need capitals. That is 4.
+P-02|1|Which mark should go at the end?|What is your name|question mark (?)|full stop (.)|exclamation mark (!)|comma (,)|This sentence asks something, so it ends with a question mark.
+P-02|1|Which mark should go at the end?|The sun is shining|full stop (.)|question mark (?)|comma (,)|speech marks (" ")|This sentence tells us something, so it ends with a full stop.
+P-02|2|Which mark should go at the end?|Watch out for that car|exclamation mark (!)|question mark (?)|comma (,)|apostrophe (')|This sentence is a warning said with strong feeling, so an exclamation mark fits best.
+P-02|3|Which sentence is punctuated correctly?||Where are my shoes?|Where are my shoes.|where are my shoes?|Where are my shoes,|It asks a question, so it starts with a capital and ends with a question mark.
+P-02|3|Which sentence is punctuated correctly?||I fed the fish. Then I went to bed.|I fed the fish then. I went to bed.|I fed the fish, Then I went to bed.|I fed the fish then I went. to bed.|Each sentence starts with a capital and ends with a full stop.
+P-02|4|Where should the full stop go?|We ate pizza for dinner it was delicious|after "dinner"|after "pizza"|after "it"|after "ate"|"We ate pizza for dinner" is one complete idea. "It was delicious" is the next sentence.
+P-02|5|Which is the best way to write this as two sentences?|the storm was loud I hid under my blanket|The storm was loud. I hid under my blanket.|The storm was loud I hid. Under my blanket.|The storm. Was loud I hid under my blanket.|The storm was loud, I hid under my blanket.~joined two sentences with only a comma|Each complete idea becomes its own sentence with a capital letter and a full stop.
+P-03|2|Which sentence uses commas correctly?||I packed a hat, a towel and a drink.|I packed a hat a towel, and a drink.|I packed, a hat a towel and a drink.|I packed a hat a towel and a drink,|Commas separate the things in a list. The last two are joined with "and".
+P-03|3|Which sentence uses commas correctly?||We saw lions, tigers and bears.|We saw lions tigers, and, bears.|We saw, lions, tigers and bears.|We saw lions tigers and bears.~left out the comma in the list|Put a comma between items in a list, and "and" before the last one.
+P-03|4|Where is a comma missing?|At the shop we bought eggs milk and bread.|after "eggs"|after "shop"|after "milk"|after "bought"|The list is eggs, milk and bread. A comma goes after "eggs".
+P-03|5|Which sentence uses commas correctly?||Red, yellow, blue and green are my favourite colours.|Red yellow, blue, and green, are my favourite colours.|Red, yellow, blue, and, green are my favourite colours.|Red yellow blue and green, are my favourite colours.|Commas separate the colours in the list. No comma is needed before "are".
+P-04|2|Which sentence uses speech marks correctly?||"Let's go," said Kai.|Let's go, "said Kai."|"Let's go, said Kai."|Let's "go," said Kai.|Speech marks go around the exact words someone says: "Let's go,".
+P-04|3|Which sentence uses speech marks correctly?||Mum said, "Dinner is ready."|"Mum said, Dinner is ready."|Mum said, Dinner "is ready."|Mum "said, Dinner is ready."|Only the words Mum actually says go inside the speech marks.
+P-04|4|Which words should be inside speech marks?|Can I come too? asked Zara.|Can I come too?|asked Zara|Can I|too? asked|Zara says "Can I come too?", so those words go inside the speech marks.
+P-04|5|Which sentence is punctuated correctly?||"Look at that rainbow!" shouted Finn.|"Look at that rainbow"! shouted Finn.|"Look at that rainbow! shouted Finn."|Look at that rainbow! "shouted Finn."|The exclamation mark belongs to Finn's words, so it goes inside the speech marks.
+P-05|2|What is the short form of "do not"?||don't|dont~left out the apostrophe|do'nt~put the apostrophe in the wrong place|dont'|The apostrophe takes the place of the missing letter o: don't.
+P-05|3|What is the short form of "I am"?||I'm|Im~left out the apostrophe|I'am|Ia'm|The apostrophe replaces the letter a: I'm.
+P-05|3|Which word correctly completes the sentence?|___ going to the zoo today.|We're|Were~left out the apostrophe|Wer'e|We'are|"We're" is the short form of "we are".
+P-05|4|What is the short form of "they are"?||they're|their~mixed up they're and their|there~mixed up they're and there|theyr'e|"They're" is the short form of "they are". The apostrophe replaces the a.
+P-05|4|Which word correctly completes the sentence?|I ___ find my pencil anywhere.|can't|cant~left out the apostrophe|ca'nt|cann't|"Can't" is the short form of "cannot".
+P-05|5|Which sentence uses an apostrophe correctly?||It's going to rain today.|Its going to rain today.~left out the apostrophe|Its' going to rain today.|It is'nt going to rain today.|"It's" means "it is", so it needs an apostrophe.
+P-05|5|What is the short form of "will not"?||won't|willn't~made the short form from "will"|wo'nt|wont|"Will not" has an unusual short form: won't.
+G-01|2|Which word is a noun?|Our teacher smiled warmly.|teacher|our|smiled|warmly|"Teacher" names a person, so it is a noun.
+G-02|2|Which word correctly completes the sentence?|Right now, the baby ___ in the cot.|is sleeping|slept|sleeps yesterday|was sleep|"Right now" means it is happening at this moment, so we use "is sleeping".
+G-03|2|Which word correctly completes the sentence?|The horse ___ in the field.|runs|run|running|are run|"The horse" is one animal, so we use "runs".
+G-04|3|Which word could replace the underlined words?|I gave the book to **my brother**.|him|he|his|they|After "to" we use "him".
+G-05|3|Which word best joins the two ideas?|I was tired, ___ I went to bed early.|so|but|or|because~gave the reason the wrong way round|"So" shows the result of being tired.
+G-06|2|Which word correctly completes the sentence?|The ball rolled ___ the table.|under|of|at|from of|"Under" shows where the ball rolled.
+G-07|2|Which word correctly completes the sentence?|A rabbit is ___ than a snail.|faster|fastest|fast|more fast|We compare two animals, so we use "faster".
+P-01|1|Which word needs a capital letter?|yesterday was hot.|yesterday|was|hot|none of them|"Yesterday" is the first word of the sentence, so it needs a capital.
+P-02|2|Which mark should go at the end?|How old is your cat|question mark (?)|full stop (.)|exclamation mark (!)|comma (,)|The sentence asks something, so it needs a question mark.
+P-03|3|Where is a comma missing?|I can see a duck a swan and a goose.|after "duck"|after "see"|after "swan"|after "goose"|The list is a duck, a swan and a goose. A comma goes after "duck".
+P-04|3|Which sentence uses speech marks correctly?||"It's my turn," said Ruby.|"It's my turn, said Ruby."|It's my turn, "said Ruby."|"It's my turn", said Ruby."|Only Ruby's words go inside the speech marks.
+P-05|3|What is the short form of "is not"?||isn't|isnt~left out the apostrophe|is'nt~put the apostrophe in the wrong place|isn'|The apostrophe replaces the o in "not": isn't.
+G-02|3|Which word correctly completes the sentence?|Last summer we ___ to the Gold Coast.|went|goed~added -ed to an irregular verb|go|going|"Go" is irregular. Its past tense is "went".
+G-03|3|Which word correctly completes the sentence?|My friends ___ coming to my party.|are|is|was|am|"My friends" is more than one, so we use "are".
+G-04|2|Which word correctly completes the sentence?|Grace said ___ would bring a ball.|she|her|hers|herself|"She" is the doer in "she would bring a ball".
+P-01|4|Which word in the sentence needs a capital letter?|We read a book about captain cook.|cook|book|read|about|"Captain Cook" is a name, so both words need capitals. "Cook" is the one listed.
+G-05|4|Which word best joins the two ideas?|We can't go outside ___ the storm stops.|until|because|or|and|"Until" means not before the storm stops.
+G-06|3|Which word correctly completes the sentence?|The library is ___ the bank and the bakery.|between|under|over|along|"Between" means in the middle of two places.
+G-07|4|Which word correctly completes the sentence?|Today is ___ than yesterday.|sunnier|sunnyer~did not change y to i|sunniest|more sunnier|Change y to i and add -er: sunnier.

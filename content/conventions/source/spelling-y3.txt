@@ -1,0 +1,108 @@
+# Year 3 spelling words (original list, written for ReadySet).
+# word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
+# S-01 short vowels and blends, S-02 long vowel patterns, S-03 consonant digraphs,
+# S-04 adding endings, S-05 compound and longer words, S-06 tricky words and homophones
+# --- difficulty 1
+frog|1|S-01|frogg|A little green _ jumped into the pond.
+step|1|S-01|stepp|Mind the _ when you go outside.
+milk|1|S-01|mlik|I poured _ on my cereal.
+hand|1|S-01|hnad|Hold my _ when we cross the road.
+crab|1|S-01|crabb|We found a tiny _ under a rock.
+sock|1|S-03|sok|I lost one _ in the wash.
+ship|1|S-03|shipp|The _ sailed out of the harbour.
+chin|1|S-03|chinn|Grandpa has a beard on his _.
+rain|1|S-02|rane|The _ made puddles on the path.
+feet|1|S-02|feat|My _ were cold after the swim.
+boat|1|S-02|bote|We rowed the _ across the lake.
+cake|1|S-02|caik|Mum baked a chocolate _.
+went|1|S-01|whent|We _ to the park after lunch.
+lunch|1|S-03|lunsh|I ate my _ under the big tree.
+# --- difficulty 2
+plant|2|S-01|plannt|Water the _ every morning.
+stamp|2|S-01|stamb|Put a _ on the letter before you post it.
+smile|2|S-02|smiel|Her _ was as bright as the sun.
+night|2|S-02|nite|Owls hunt at _.
+dream|2|S-02|dreem|I had a funny _ about a flying cat.
+throw|2|S-02|thro|Can you _ the ball to me?
+teeth|2|S-03|teath|Brush your _ before bed.
+catch|2|S-03|cach|I tried to _ the bus.
+think|2|S-03|thinck|I _ it will be sunny tomorrow.
+fishes|2|S-04|fishs|The boy _ in the creek every weekend.
+jumped|2|S-04|jumpt|The cat _ onto the fence.
+singing|2|S-04|singging|The birds were _ in the morning.
+said|2|S-06|sed|"Come inside," _ Dad.
+they|2|S-06|thay|Where did _ put the ball?
+was|2|S-06|wos|The dog _ asleep on the mat.
+sunset|2|S-05|sunsit|We watched the _ from the beach.
+bedroom|2|S-05|bedrom|My _ has a blue door.
+bring|2|S-03|brinng|Please _ your hat to school.
+truck|2|S-03|truk|A big _ rumbled down the street.
+# --- difficulty 3
+bridge|3|S-03|brige|We walked across the old _.
+kitchen|3|S-03|kichen|Dinner smells good in the _.
+whale|3|S-03|wale|A _ splashed near the boat.
+shadow|3|S-05|shaddow|My _ followed me along the path.
+stopped|3|S-04|stoped|The bus _ at the corner.
+hopping|3|S-04|hoping|The kangaroo was _ across the paddock.
+babies|3|S-04|babys|The ducks had six _.
+making|3|S-04|makeing|We are _ a card for Nana.
+foxes|3|S-04|foxs|Two _ hid in the long grass.
+because|3|S-06|becos|I wore a coat _ it was cold.
+friend|3|S-06|freind|My _ lives next door.
+their|3|S-06|thier|The children took off _ shoes.
+toothbrush|3|S-05|toothbrosh|I need a new _.
+football|3|S-05|footbal|We play _ at lunchtime.
+paddle|3|S-05|padle|Dip the _ into the water.
+snowman|3|S-05|snoman|We built a _ in the mountains.
+coach|3|S-02|coche|Our _ blew the whistle.
+gloves|3|S-02|gluvs|Wear your _ in the snow.
+spoil|3|S-02|spoyl|Don't let the rain _ the picnic.
+brown|3|S-02|broun|The puppy has _ spots.
+smoke|3|S-02|smock|We saw _ rising from the chimney.
+cheese|3|S-03|cheez|Would you like _ on your sandwich?
+grabbed|3|S-04|grabed|She _ her bag and ran outside.
+# --- difficulty 4
+answer|4|S-06|anser|Put up your hand if you know the _.
+laugh|4|S-06|larf|The clown made everyone _.
+caught|4|S-06|cort|Sam _ the ball with one hand.
+busy|4|S-06|bizzy|The shop was very _ today.
+early|4|S-06|erly|We got up _ to see the sunrise.
+spiders|4|S-04|spidders|Three _ spun webs in the shed.
+happily|4|S-04|happyly|The puppy wagged its tail _.
+tried|4|S-04|tryed|I _ my best in the race.
+bigger|4|S-04|biger|My brother is _ than me.
+hiding|4|S-04|hidding|The kitten was _ under the bed.
+sandwich|4|S-05|sanwich|I made a cheese _.
+birthday|4|S-05|berthday|It is my _ next week.
+pencil|4|S-05|pensil|Can I borrow a _?
+garden|4|S-05|gardin|We grow tomatoes in the _.
+animal|4|S-05|animul|The wombat is my favourite _.
+thumb|4|S-06|thum|I hurt my _ on the door.
+write|4|S-06|rite|Please _ your name at the top.
+knee|4|S-06|nee|I scraped my _ when I fell.
+juicy|4|S-04|jucy|The peach was sweet and _.
+puzzle|4|S-05|puzzel|We finished the jigsaw _.
+saucepan|4|S-05|sorcepan|Heat the soup in a _.
+holiday|4|S-05|holliday|We went camping on the _.
+noisy|4|S-04|noisey|The classroom was very _.
+# --- difficulty 5
+beautiful|5|S-06|beautifull|What a _ rainbow!
+favourite|5|S-06|favrite|Blue is my _ colour.
+scissors|5|S-06|sissors|Use the _ to cut the paper.
+library|5|S-05|libary|We borrowed books from the _.
+February|5|S-05|Febuary|My cousin was born in _.
+buried|5|S-04|berried|The dog _ its bone in the sand.
+butterflies|5|S-04|butterflys|Colourful _ landed on the flowers.
+surprise|5|S-05|suprise|We planned a _ party for Mum.
+breakfast|5|S-05|brekfast|I eat toast for _.
+different|5|S-05|diffrent|Each shell was a _ shape.
+caterpillar|5|S-05|catapillar|The _ munched on a leaf.
+knitting|5|S-04|niting|Gran is _ me a scarf.
+guess|5|S-06|gess|Can you _ what is in the box?
+hospital|5|S-05|hospitle|The doctor works at the _.
+shoulder|5|S-06|sholder|The parrot sat on my _.
+squeezed|5|S-04|squeezd|She _ the lemon into the jug.
+straight|5|S-06|strait|Draw a _ line with your ruler.
+island|5|S-06|iland|We took a ferry to the _.
+special|5|S-06|spesial|Today is a _ day.
+pirates|5|S-05|pirats|The _ buried their treasure.

@@ -5,7 +5,8 @@ export const YEARS: YearLevel[] = [3, 5, 7, 9];
 /** Questions in each test section (one set), per year level. */
 export const SET_SIZE: Record<string, number> = { '3': 12, '5': 14, '7': 16, '9': 16 };
 /** Years 7 and 9 start with a non-calculator part and then get an on-screen calculator. */
-export const hasCalculator = (year: number | string) => Number(year) >= 7;
+export const hasCalculator = (year: number | string, domain: DomainId | string = 'numeracy') =>
+  Number(year) >= 7 && domainInfo(domain).tools;
 
 export interface DomainInfo {
   id: DomainId;
@@ -14,16 +15,48 @@ export interface DomainInfo {
   when?: string;
   /** Where the question bank JSON is served from (public/ folder) */
   dataUrl?: string;
+  /** Test length in minutes by year. Numeracy leaves this out and uses Settings.minutes (editable). */
+  minutes?: { full: Record<string, number>; check: Record<string, number> };
+  /** What the play button reads: every question, only spelling words (q.say), or nothing (reading is a reading test) */
+  audio: 'all' | 'say' | 'none';
+  /** Ruler, protractor and (Years 7 and 9) calculator */
+  tools: boolean;
 }
 
 // To add a new test area: build its question bank JSON into public/data/<id>.json
 // (same shape as numeracy.json), set ready: true and give it a dataUrl.
 export const DOMAINS: DomainInfo[] = [
-  { id: 'numeracy', name: 'Numeracy', ready: true, dataUrl: '/data/numeracy.json' },
-  { id: 'conventions', name: 'Language conventions', ready: false, when: 'Coming next' },
-  { id: 'reading', name: 'Reading', ready: false, when: 'Coming next' },
-  { id: 'writing', name: 'Writing', ready: false, when: 'Later' },
+  { id: 'numeracy', name: 'Numeracy', ready: true, dataUrl: '/data/numeracy.json', audio: 'all', tools: true },
+  {
+    id: 'conventions',
+    name: 'Language conventions',
+    ready: true,
+    dataUrl: '/data/conventions.json',
+    // NAPLAN Online: 45 minutes for every year
+    minutes: { full: { '3': 45, '5': 45, '7': 45, '9': 45 }, check: { '3': 20, '5': 20, '7': 25, '9': 25 } },
+    audio: 'say',
+    tools: false,
+  },
+  {
+    id: 'reading',
+    name: 'Reading',
+    ready: true,
+    dataUrl: '/data/reading.json',
+    // NAPLAN Online: Year 3 45 minutes, Years 5, 7 and 9 65 minutes
+    minutes: { full: { '3': 45, '5': 65, '7': 65, '9': 65 }, check: { '3': 25, '5': 35, '7': 35, '9': 35 } },
+    audio: 'none',
+    tools: false,
+  },
+  { id: 'writing', name: 'Writing', ready: false, when: 'Later', audio: 'none', tools: false },
 ];
+
+export const domainInfo = (id: DomainId | string): DomainInfo => DOMAINS.find((d) => d.id === id) ?? DOMAINS[0];
+
+/** Minutes allowed for a test in this domain */
+export function testMinutes(settings: Settings, domain: DomainId | string, type: 'full' | 'check', year: number | string) {
+  const d = domainInfo(domain);
+  return (d.minutes ?? settings.minutes)[type][String(year)] ?? settings.minutes[type][String(year)];
+}
 
 export const DEFAULT_SETTINGS: Settings = {
   branching: {

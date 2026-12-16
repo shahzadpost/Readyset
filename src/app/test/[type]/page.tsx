@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { speak } from '@/components/QuestionFigure';
 import { Zoom } from '@/components/player/icons';
-import { hasCalculator, SET_SIZE, THEMES } from '@/lib/config';
+import { domainInfo, hasCalculator, SET_SIZE, testMinutes, THEMES } from '@/lib/config';
 import { newTest } from '@/lib/engine/adaptive';
 
 // Start screen, laid out like the NAPLAN Online start screen: the test name, the child's name and one big button.
@@ -24,7 +24,16 @@ export default function PreTest() {
   const full = type === 'full';
   const y = c.year;
   const per = full ? SET_SIZE[y] : SET_SIZE[y] / 2;
-  const calc = hasCalculator(y);
+  const calc = hasCalculator(y, bank.domain);
+  const info = domainInfo(bank.domain);
+  const note =
+    bank.domain === 'numeracy'
+      ? calc
+        ? `first ${full ? 8 : 4} questions without a calculator, then an on-screen calculator`
+        : 'no calculator'
+      : bank.domain === 'conventions'
+        ? 'spelling questions read the word aloud, so check your sound first'
+        : 'read each text, then answer the questions beside it';
 
   const begin = () => {
     const a = newTest(bank, state.settings, state.attempts, c, type);
@@ -47,11 +56,12 @@ export default function PreTest() {
       </div>
       <div className="startcard">
         <h1>
-          Numeracy {full ? 'Practice Test' : 'Quick Check-up'} Year {y}
+          {info.name} {full ? 'Practice Test' : 'Quick Check-up'} Year {y}
         </h1>
         <p className="sname">{c.name}</p>
         <p className="note">
-          {per * 3} questions in 3 sections · {state.settings.minutes[full ? 'full' : 'check'][y]} minutes · {calc ? `first ${full ? 8 : 4} questions without a calculator, then an on-screen calculator` : 'no calculator'}
+          {per * 3} questions in 3 sections · {testMinutes(state.settings, bank.domain, full ? 'full' : 'check', y)} minutes ·{' '}
+          {note}
         </p>
         <button className="bigbtn" onClick={begin}>
           Test

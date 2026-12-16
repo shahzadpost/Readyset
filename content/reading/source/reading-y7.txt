@@ -1,0 +1,1740 @@
+# Year 7 reading: original passages and questions written for ReadySet.
+# Test sets: two passages each, 8 questions per passage. P = practice pool.
+
+@passage 1 | The Shortcut | Narrative | C1
+Everyone at Hillview knew not to take the track behind the old quarry. Mr Dale, the PE teacher, said it every year at the start of the cross-country season: "Stay on the marked course. The quarry track is closed for a reason."
+
+Nobody had ever asked what the reason was.
+
+On the day of the race, Ollie was running fourth, his lungs burning and his legs heavy. Ahead of him, the course curved around a wide paddock. To his left, through a gap in the fence, the quarry track cut straight across. It would save him at least two hundred metres.
+
+He hesitated for one step. Then he ducked through the fence.
+
+For a while, the track was easy: flat dirt, a few loose rocks. Ollie grinned. He could hear the shouts from the course drifting further away. Then the ground began to slope downwards, and the dirt turned to loose gravel. His foot slipped. He grabbed a branch and stopped himself just before the edge, where the ground fell away into the deep, flooded pit of the quarry.
+
+Ollie stood very still, his heart pounding louder than his breathing. Below him, the water was dark green and perfectly still.
+
+He walked back the way he had come, slowly, testing each step. By the time he climbed through the fence, the last runners were passing. He jogged in behind them and finished second-last.
+
+Mr Dale raised an eyebrow as he crossed the line. "Bad day?"
+
+Ollie looked back towards the quarry. "Actually," he said, "I think it was a lucky one."
+
+@q L-01 1 | Who warned students not to use the quarry track?
++ Mr Dale, the PE teacher
+- Ollie's parents ~N
+- the other runners ~N
+- the principal ~N
+= Mr Dale said it "every year at the start of the cross-country season".
+@q L-01 1 | Where was Ollie in the race before he took the shortcut?
++ fourth
+- first ~N
+- second-last ~D
+- last ~N
+= "Ollie was running fourth."
+@q I-02 2 | Why did Ollie take the quarry track?
++ It was shorter than the marked course.
+- He was lost. ~N
+- Mr Dale told him to. ~O
+- He wanted to see the quarry. ~N
+= "It would save him at least two hundred metres."
+@q I-01 2 | "He hesitated for one step." This shows Ollie
++ knew briefly that it might be wrong
+- was too tired to keep running ~N
+- had tripped over ~L
+- was waiting for a friend ~N
+= His pause shows a moment of doubt before he broke the rule.
+@q L-02 2 order | Put these events in order.
+1 Ollie ducks through the fence.
+2 The ground slopes and turns to gravel.
+3 Ollie grabs a branch near the edge.
+4 Ollie finishes second-last.
+= The events follow the order of the story.
+@q W-02 2 | His heart was "pounding louder than his breathing". This shows Ollie was
++ badly frightened
+- very fit ~N
+- calm ~O
+- angry ~N
+= A pounding heart shows strong fear after the near fall.
+@q I-02 1 | Why did Ollie finish second-last?
++ He had to walk back slowly the way he came.
+- He hurt his leg. ~N
+- He stopped for a swim. ~N
+- He wasn't trying. ~N
+= He walked back "slowly, testing each step" and came in behind the last runners.
+@q I-03 2 | What does Ollie mean when he says it was "a lucky one"?
++ He was lucky not to fall into the quarry.
+- He was lucky to win a prize. ~N
+- He was lucky Mr Dale didn't see him. ~G
+- He was lucky the race was short. ~N
+= He realises he could have been badly hurt, so a bad result doesn't matter.
+
+@passage 2 | How Noise-Cancelling Headphones Work | Explanation | C1
+Sound travels through the air as waves: tiny changes in air pressure that move outward from a source, like ripples spreading across a pond. When these waves reach your ears, your brain turns them into the sounds you hear.
+
+Ordinary headphones block some outside noise simply by covering your ears. This is called passive noise reduction. It works well for high-pitched sounds, such as voices, but low, rumbling sounds like aeroplane engines can pass straight through the padding.
+
+Noise-cancelling headphones go further. Each ear cup has a small microphone that listens to the noise around you. A tiny computer chip analyses the sound wave and, in a fraction of a second, creates a new wave that is its exact opposite. Where the original wave pushes, the new wave pulls. When the two waves meet, they cancel each other out, and the noise seems to disappear. This is called active noise cancellation.
+
+The technology works best on steady, predictable sounds, such as the hum of an engine or an air conditioner. Sudden sounds, like a door slamming or a baby crying, change too quickly for the headphones to cancel completely.
+
+Some people find noise-cancelling headphones helpful for concentrating, travelling or sleeping. However, safety experts warn against wearing them while walking near traffic, because they can block important sounds such as car horns and sirens.
+
+@q W-02 1 | Sound waves are compared to
++ ripples on a pond
+- ocean tides ~N
+- beams of light ~N
+- electric wires ~N
+= Waves spread "like ripples spreading across a pond".
+@q L-01 1 | What does "passive noise reduction" mean?
++ blocking noise by covering the ears
+- using a microphone to cancel noise ~D
+- turning the music up ~N
+- using a computer chip ~D
+= Ordinary headphones block noise "simply by covering your ears. This is called passive noise reduction."
+@q L-01 2 | Which sounds can pass through ordinary headphone padding?
++ low, rumbling sounds
+- high-pitched voices ~O
+- all sounds equally ~N
+- no sounds at all ~O
+= "Low, rumbling sounds like aeroplane engines can pass straight through."
+@q L-02 2 order | Put the steps of active noise cancellation in order.
+1 A microphone picks up the outside noise.
+2 A chip analyses the sound wave.
+3 The chip creates an opposite wave.
+4 The two waves cancel each other out.
+= The third paragraph describes these steps in order.
+@q W-01 2 | "In a fraction of a second" means
++ extremely quickly
+- slowly ~O
+- every second ~N
+- after a few minutes ~O
+= A fraction of a second is less than one second.
+@q I-02 2 | Why can't the headphones fully cancel a door slamming?
++ The sound changes too quickly.
+- It is too quiet. ~O
+- It is a high-pitched sound. ~N
+- The microphone is switched off. ~N
+= Sudden sounds "change too quickly for the headphones to cancel completely".
+@q T-01 1 | The main purpose of this text is to
++ explain how a technology works
+- sell a brand of headphones ~P
+- tell a story about a traveller ~P
+- argue that headphones are dangerous ~G
+= It explains the science of sound and noise cancellation.
+@q I-02 2 | Why do safety experts warn against wearing them near traffic?
++ They can block warning sounds like horns and sirens.
+- They might fall off. ~N
+- They are expensive. ~N
+- Drivers can't see them. ~N
+= They "can block important sounds such as car horns and sirens".
+
+@passage 3 | Letter From Antarctica | Letter | C2
+Casey Station, Antarctica
+14 January
+
+Dear Year 7,
+
+Thank you for your questions! I'll try to answer as many as I can.
+
+Yes, it is cold, but in summer it's not as cold as you might think. Today it was minus two degrees, which is about the same as a winter morning in Canberra's coldest suburbs. In winter, though, it can drop below minus thirty, and the wind can make it feel far colder.
+
+The strangest thing about summer here is that the sun never sets. At midnight, it just dips towards the horizon and rises again. We have thick blinds on our windows so we can sleep. In winter, the opposite happens: weeks of darkness, broken only by the glowing green curtains of the aurora australis.
+
+My job is to study Adelie penguins. I count how many chicks hatch each season and weigh some of them to check they are getting enough food. The penguins are curious and fearless. Yesterday, one walked right up and pecked my boot as if it were checking whether I was edible.
+
+There are about twenty people at the station in winter and up to ninety in summer. We take turns cooking, cleaning and shovelling snow. Fresh fruit runs out quickly, so by the end of winter everyone dreams about crunchy apples.
+
+Keep asking questions. That is what science is all about.
+
+Warm wishes (from a cold place),
+Dr Rana Haddad
+
+@q T-01 1 | Why did Dr Haddad write this letter?
++ to answer a class's questions about Antarctica
+- to apply for a job ~N
+- to complain about the cold ~G
+- to describe penguins only ~G
+= "Thank you for your questions! I'll try to answer as many as I can."
+@q L-01 1 | What was the temperature on the day she wrote?
++ minus two degrees
+- minus thirty degrees ~D
+- zero degrees ~N
+- two degrees ~N
+= "Today it was minus two degrees."
+@q I-02 2 | Why do the station's windows have thick blinds?
++ The sun never sets in summer, so it is light at night.
+- They keep out the cold. ~N
+- They stop penguins looking in. ~N
+- The aurora is too bright. ~D
+= Because the sun never sets, they need blinds to sleep.
+@q W-02 2 | The aurora is described as "glowing green curtains". This means it looks like
++ sheets of green light hanging in the sky
+- real curtains in the station ~L
+- green clouds of snow ~N
+- a sunset ~N
+= The writer compares the moving lights to hanging curtains.
+@q L-01 2 | What is Dr Haddad's job?
++ studying Adelie penguins
+- cooking for the station ~D
+- running the station ~N
+- forecasting the weather ~N
+= "My job is to study Adelie penguins."
+@q I-01 2 | The penguin "pecked my boot as if it were checking whether I was edible". This tells you the penguins are
++ curious and unafraid of people
+- dangerous and aggressive ~O
+- very hungry ~L
+- shy ~O
+= She calls them "curious and fearless" and describes this funny moment.
+@q I-04 2 | How does the number of people at the station change?
++ About twenty in winter and up to ninety in summer.
+- Ninety in winter and twenty in summer. ~O
+- It stays the same all year. ~O
+- Only one person stays in winter. ~N
+= "About twenty people at the station in winter and up to ninety in summer."
+@q W-02 1 | Why does she sign off "Warm wishes (from a cold place)"?
++ as a friendly joke about the cold
+- because she is ill ~N
+- because the station is heated ~L
+- to say she wants to come home ~N
+= It is a playful contrast between "warm wishes" and the cold place.
+
+@passage 4 | The Bike Library | Information report | C2
+In a growing number of Australian towns, you can borrow a bicycle the same way you borrow a book. Bike libraries collect donated bikes, repair them and lend them to people who need one, usually for free.
+
+The idea is simple. Many households have bikes sitting unused in garages and sheds. At the same time, some people cannot afford a bike, or are not sure whether cycling suits them. A bike library connects the two.
+
+Most bike libraries are run by volunteers. Donated bikes are checked, cleaned and fixed in a workshop. Borrowers sign up, choose a bike that fits them, and receive a helmet and lock. Loans usually last from a few weeks to several months. When the borrower no longer needs the bike, they return it so someone else can use it.
+
+Many bike libraries also run free repair workshops. Volunteers teach people how to fix a flat tyre, adjust brakes and oil a chain. The aim is to help riders become confident and independent.
+
+Supporters say bike libraries reduce waste, cut traffic and help people stay active. They are especially popular with students, newly arrived migrants and families with growing children, who may need a bigger bike every year or two.
+
+@q I-03 1 | What is this text mainly about?
++ how bike libraries work and why they are useful
+- how to fix a bicycle ~G
+- the history of the bicycle ~N
+- why people stop cycling ~N
+= Each paragraph explains part of how bike libraries work and their benefits.
+@q L-01 1 | Who runs most bike libraries?
++ volunteers
+- the government ~N
+- bike shops ~N
+- schools ~N
+= "Most bike libraries are run by volunteers."
+@q I-02 2 | What problem do bike libraries solve, according to paragraph 2?
++ Unused bikes sit in sheds while some people can't get one.
+- There are too many bikes on the roads. ~N
+- Libraries have run out of books. ~N
+- Bikes are hard to repair. ~D
+= A bike library "connects the two": unused bikes and people who need them.
+@q L-01 2 | What do borrowers receive with their bike?
++ a helmet and a lock
+- a water bottle ~N
+- a repair kit ~N
+- a map ~N
+= Borrowers "receive a helmet and lock".
+@q W-01 2 | "The aim is to help riders become confident and independent." Independent here means
++ able to look after their bike without help
+- living alone ~L
+- riding without a helmet ~N
+- paying for repairs ~N
+= The workshops teach repairs so riders can manage by themselves.
+@q I-02 2 | Why are bike libraries popular with families with growing children?
++ Children may need a bigger bike every year or two.
+- Children like books. ~L
+- Families can't ride together. ~N
+- The bikes are new. ~N
+= Growing children "may need a bigger bike every year or two".
+@q multi I-04 2 | Which two benefits do supporters mention? Choose two.
++ reducing waste
++ helping people stay active
+- making money for towns ~N
+- selling more new bikes ~O
+- training racing cyclists ~N
+= Supporters say they "reduce waste, cut traffic and help people stay active".
+@q T-01 1 | What type of text is this?
++ an information report
+- a narrative ~P
+- a poem ~P
+- a set of instructions ~P
+= It gives facts about a topic, organised in paragraphs.
+
+@passage 5 | The Map in the Attic | Narrative | B1
+The attic smelled of dust and mothballs. Sunlight fell through a single round window, lighting up a thousand floating specks.
+
+Grandad had asked Tess to find his old photo albums. Instead, behind a stack of hatboxes, she found a tin with a faded picture of a ship on its lid. Inside, wrapped in oilcloth, was a map.
+
+It was hand-drawn in brown ink. A coastline wriggled down one side, and inland were tiny symbols: a tree, a rock shaped like a dog's head, a creek with three bends. In the corner, someone had written in looping letters: "For R. Only when you are ready."
+
+Tess carried it downstairs as if it might crumble. Grandad was sitting by the window with his tea. When he saw the tin, his cup stopped halfway to his mouth.
+
+"Where did you find that?" he asked quietly.
+
+"Behind the hatboxes. Who's R?"
+
+Grandad was silent for a long moment. "Me," he said at last. "Robert. My father drew that map the year before he died. I was eight. I always meant to follow it." He smoothed the oilcloth with a trembling finger. "I suppose I never felt ready."
+
+Tess looked at the map, then at her grandfather. "We could go together," she said. "This summer."
+
+Grandad's eyes shone. He set down his cup. "Do you know," he said, "I think I might finally be ready."
+
+@q W-02 1 | "Sunlight... lighting up a thousand floating specks." The specks are
++ bits of dust in the air
+- stars ~L
+- tiny insects ~N
+- pieces of the map ~N
+= The attic is dusty, so sunlight shows the floating dust.
+@q L-01 1 | What was Tess sent to the attic to find?
++ Grandad's photo albums
+- a map ~D
+- a tin with a ship on it ~D
+- some hatboxes ~D
+= "Grandad had asked Tess to find his old photo albums."
+@q L-01 2 | Which symbol is NOT on the map?
++ a bridge
+- a tree ~D
+- a rock shaped like a dog's head ~D
+- a creek with three bends ~D
+= The map shows a tree, a dog's-head rock and a creek, but no bridge.
+@q I-01 2 | Why did Tess carry the map "as if it might crumble"?
++ It looked old and fragile.
+- It was very heavy. ~N
+- It was wet. ~N
+- Grandad told her to. ~N
+= The faded, hand-drawn map seemed delicate, so she was careful.
+@q I-01 2 | What does Grandad's cup stopping "halfway to his mouth" show?
++ He was shocked to see the tin.
+- His tea was too hot. ~L
+- He was about to fall asleep. ~N
+- He wanted more tea. ~N
+= He froze when he recognised the tin, showing surprise.
+@q I-04 3 | Who drew the map?
++ Grandad's father
+- Grandad ~D
+- Tess ~N
+- a sailor on the ship ~N
+= "My father drew that map the year before he died."
+@q W-01 2 | "Grandad's eyes shone." This means he
++ was moved and excited
+- was crying in pain ~O
+- needed glasses ~L
+- was angry ~O
+= Shining eyes show emotion and hope after Tess's offer.
+@q I-03 3 | What is the story mostly about?
++ a girl helping her grandfather face something from his past
+- how to read a treasure map ~G
+- cleaning out an attic ~D
+- a family's holiday ~N
+= Tess's discovery and offer help Grandad feel "ready" at last.
+
+@passage 6 | Why Do We Yawn? | Explanation | B1
+Everyone yawns, from newborn babies to the elderly. Fish yawn, snakes yawn, and dogs yawn. Yet scientists still are not completely sure why.
+
+For a long time, people believed that yawning brought extra oxygen into the body when we were tired. However, experiments have not supported this idea. When people breathed air with more oxygen, they yawned just as often.
+
+A more recent theory is that yawning helps to cool the brain. When we yawn, we take in a large breath of air and stretch our jaw, which increases blood flow to the head. Researchers found that people yawn more often when the air is slightly warmer than their body, and less when holding a cold pack to their forehead. A cooler brain may work more efficiently, which could explain why we often yawn when we are bored or sleepy and our attention is dropping.
+
+Then there is the mystery of contagious yawning. Seeing, hearing or even reading about someone yawning can make you yawn too. Some scientists think this is linked to empathy, our ability to share the feelings of others. People tend to catch yawns more easily from family and friends than from strangers.
+
+Have you yawned while reading this? If so, you are not alone.
+
+@q I-03 2 | What is the main idea of the first paragraph?
++ All kinds of animals yawn, but no one fully knows why.
+- Only people yawn. ~O
+- Babies yawn the most. ~G
+- Yawning is dangerous. ~N
+= It says many creatures yawn and "scientists still are not completely sure why".
+@q I-02 2 | Why do scientists doubt the oxygen theory?
++ Breathing extra oxygen did not reduce yawning.
+- Fish do not breathe oxygen. ~N
+- Yawning uses up oxygen. ~N
+- No one has tested it. ~O
+= "When people breathed air with more oxygen, they yawned just as often."
+@q L-01 2 | According to the cooling theory, what does a yawn do?
++ increases blood flow to the head
+- slows the heart ~N
+- warms the brain ~O
+- adds oxygen to the blood ~D
+= Yawning "increases blood flow to the head", which may cool the brain.
+@q I-04 3 | Which finding supports the cooling theory?
++ People yawn less when holding a cold pack to their forehead.
+- Fish and snakes yawn. ~D
+- Breathing oxygen didn't change yawning. ~D
+- People catch yawns from friends. ~D
+= If cooling the head reduces yawning, that supports the idea that yawns cool the brain.
+@q W-01 2 | "Contagious yawning" means yawning that
++ spreads from one person to another
+- makes you sick ~L
+- happens only at night ~N
+- is very loud ~N
+= Contagious means passed on, like catching a yawn from someone else.
+@q W-01 3 | What does "empathy" mean in the text?
++ the ability to share the feelings of others
+- feeling very tired ~N
+- a type of breathing ~N
+- being bored ~N
+= The text defines empathy as "our ability to share the feelings of others".
+@q I-02 2 | Why might we catch yawns more easily from family than strangers?
++ We feel more empathy for people we are close to.
+- Family members yawn more often. ~N
+- Strangers don't yawn. ~O
+- Families share the same air. ~N
+= The text links contagious yawning to empathy, which is stronger with people we know.
+@q T-01 3 | Why does the writer end with "Have you yawned while reading this?"
++ to involve the reader and show contagious yawning in action
+- to check the reader is awake ~L
+- to tell readers to go to sleep ~N
+- to introduce a new theory ~N
+= The question playfully suggests that even reading about yawning can make you yawn.
+
+@passage 7 | Saving Seeds for the Future | Information report | B2
+Deep inside a frozen mountain on a Norwegian island, about 1,300 kilometres from the North Pole, sits one of the most important storerooms on Earth. The Svalbard Global Seed Vault holds more than a million samples of seeds from almost every country in the world.
+
+Why store seeds? Farmers once grew thousands of different varieties of crops, each suited to its local soil and weather. Today, much of the world's food comes from just a few varieties. If a new disease or a change in climate damaged those crops, we might need the genes from older or wild varieties to breed new, tougher plants. Seed banks protect that variety.
+
+The vault is built 120 metres into the rock. The temperature inside is kept at minus eighteen degrees Celsius, cold enough to keep many seeds alive for hundreds of years. Even if the power failed, the frozen mountain would keep the seeds cool.
+
+Countries and organisations deposit their own seeds and remain their owners; the vault is like a safety deposit box. In 2015, scientists withdrew seeds for the first time. Their seed bank in Syria had been damaged during war, and they used the vault's copies to rebuild their collection.
+
+Australia has its own seed banks too, including ones that protect native plants threatened by land clearing and bushfires.
+
+@q L-01 1 | Where is the Svalbard Global Seed Vault?
++ inside a mountain on a Norwegian island
+- at the North Pole ~D
+- in Syria ~D
+- in Australia ~D
+= It is "inside a frozen mountain on a Norwegian island".
+@q I-02 2 | Why is it risky that most food comes from only a few crop varieties?
++ One disease or climate change could damage them all.
+- They taste the same. ~N
+- They need too much water. ~N
+- Farmers prefer new varieties. ~N
+= "If a new disease or a change in climate damaged those crops..."
+@q W-01 2 | In the text, "variety" means
++ a type of plant within a crop
+- a television show ~L
+- a mixture of foods ~N
+- a large amount ~N
+= The text talks about "different varieties of crops", meaning different types.
+@q L-01 1 | What temperature is the vault kept at?
++ minus eighteen degrees Celsius
+- zero degrees ~N
+- minus one hundred and twenty degrees ~D
+- eighteen degrees ~O
+= "The temperature inside is kept at minus eighteen degrees Celsius."
+@q I-02 2 | What would happen if the power failed?
++ The frozen mountain would keep the seeds cool.
+- The seeds would all die. ~O
+- The seeds would be moved to Syria. ~N
+- The vault would flood. ~N
+= "Even if the power failed, the frozen mountain would keep the seeds cool."
+@q W-02 3 | Why does the writer compare the vault to "a safety deposit box"?
++ Owners keep their seeds there safely and can take them back.
+- It is a small metal box. ~L
+- It holds money. ~L
+- Anyone can take the seeds. ~O
+= Countries "remain their owners", like keeping valuables in a bank box.
+@q I-04 2 | What happened in 2015?
++ Scientists took out seeds to rebuild a damaged seed bank.
+- The vault was built. ~N
+- The vault was damaged in a war. ~O
+- Australia stored its first seeds there. ~N
+= Seeds were withdrawn because a seed bank in Syria "had been damaged during war".
+@q T-02 2 | What does the final paragraph add?
++ a link to seed banks in Australia
+- the reason the vault was built ~D
+- how cold the vault is ~D
+- a summary of the whole text ~G
+= It mentions Australia's own seed banks for native plants.
+
+@passage 8 | Paper Cranes | Narrative | B2
+Mia's little brother, Theo, was in hospital for the third week. He had stopped asking when he could go home. Mostly he just stared at the ceiling.
+
+On Saturday, Mia brought a packet of coloured paper. "I'm going to teach you something," she said, sitting on the edge of his bed. "Paper cranes."
+
+Theo shrugged. But he watched as Mia folded a square into a triangle, then a smaller triangle, then something that looked like a flat kite. Her fingers moved carefully. At the last fold, she pulled the wings apart, and suddenly a little bird sat on her palm.
+
+"Your turn," she said.
+
+His first crane looked more like a crumpled sock. His second had one wing bigger than the other. By the fifth, he was smiling.
+
+Mia told him about an old Japanese story: anyone who folds a thousand paper cranes is granted a wish. "That's a lot," said Theo. "Better get started," said Mia.
+
+Over the next weeks, the nurses joined in. So did the boy in the next bed and Theo's doctor, who folded neat green cranes during her lunch breaks. The cranes were strung on threads and hung from the ceiling until the room looked like a flock was flying over the bed.
+
+When Theo went home, there were six hundred and twelve. He never reached a thousand. But he said he didn't need to anymore. His wish had already come true.
+
+@q I-01 1 | How was Theo feeling at the start of the story?
++ low and bored
+- excited ~O
+- angry with Mia ~N
+- happy to be in hospital ~O
+= He "had stopped asking when he could go home" and stared at the ceiling.
+@q L-02 1 | What did Mia do first when she arrived on Saturday?
++ said she would teach Theo something
+- hung cranes from the ceiling ~S
+- told a Japanese story ~S
+- folded green cranes ~S
+= She sat down and said, "I'm going to teach you something."
+@q W-02 2 | His first crane "looked more like a crumpled sock". This means it
++ was messy and badly folded
+- was made of cloth ~L
+- was very colourful ~N
+- was perfect ~O
+= Comparing it to a crumpled sock shows it was a poor first try.
+@q I-01 2 | What shows that Theo's mood improved?
++ By the fifth crane, he was smiling.
+- He stared at the ceiling. ~O
+- He shrugged. ~O
+- He asked to go home. ~N
+= "By the fifth, he was smiling."
+@q L-01 2 | According to the story, what happens to someone who folds a thousand cranes?
++ They are granted a wish.
+- They become a doctor. ~N
+- They can go home. ~D
+- They learn Japanese. ~N
+= "Anyone who folds a thousand paper cranes is granted a wish."
+@q I-04 2 | Who folded green cranes?
++ Theo's doctor
+- Mia ~D
+- the nurses ~D
+- the boy in the next bed ~D
+= The doctor "folded neat green cranes during her lunch breaks".
+@q W-02 3 | The room "looked like a flock was flying over the bed". This creates an image of
++ many paper birds hanging overhead
+- real birds in the hospital ~L
+- an open window ~N
+- a storm ~N
+= Hundreds of cranes on threads looked like birds flying.
+@q I-03 3 | What was Theo's wish that had "already come true"?
++ to get better and go home
+- to fold a thousand cranes ~O
+- to visit Japan ~N
+- to become a nurse ~N
+= He went home without reaching a thousand, so his wish (to go home) came true.
+
+@passage 9 | The Tide Clock | Poem | A1
+My grandmother never owned a watch.
+She told the time by the sea:
+the low tide when the rock pools bloomed,
+the high tide lapping at the tree.
+
+She knew the moon was pulling strings
+that made the ocean rise and fall,
+and when the tide was halfway in,
+she'd say, "It's time to make a call."
+
+She'd ring her sister down the coast,
+two hundred kilometres away,
+who watched the same sea, kept the same clock,
+and talked the same way every day.
+
+Now Gran is gone. I have a phone
+that tells me minutes, seconds, years.
+But when the tide is halfway in,
+I ring my mother. No one hears
+
+the way the water shapes the hours,
+how far apart, how close we stand,
+two women on a turning shore,
+the moon still pulling at the sand.
+
+@q L-01 2 | How did the grandmother tell the time?
++ by watching the tides
+- by looking at a watch ~O
+- by the position of the sun ~N
+- by the bells of a church ~N
+= "She told the time by the sea."
+@q W-02 2 | "The moon was pulling strings" refers to
++ the moon's pull causing the tides
+- a puppet show ~L
+- the grandmother sewing ~L
+- fishing lines ~N
+= The moon's gravity pulls the ocean, like pulling strings to make it rise and fall.
+@q L-01 2 | Who did the grandmother ring when the tide was halfway in?
++ her sister
+- her mother ~D
+- the narrator ~N
+- a fisherman ~N
+= "She'd ring her sister down the coast."
+@q I-04 3 | What tradition does the speaker continue?
++ phoning a family member when the tide is halfway in
+- living by the sea ~G
+- refusing to own a watch ~O
+- visiting rock pools ~N
+= "When the tide is halfway in, I ring my mother."
+@q I-01 3 | How does the speaker seem to feel about Gran?
++ They remember her with love and keep her habit alive.
+- They are angry with her. ~O
+- They have forgotten her. ~O
+- They found her habits silly. ~O
+= Continuing Gran's ritual shows love and connection.
+@q T-02 2 | How is the poem organised?
++ in five verses of four lines that rhyme
+- as one long paragraph ~N
+- as a list of instructions ~P
+- in two-line verses with no rhyme ~N
+= The poem has five four-line verses with rhyming lines.
+@q W-01 3 | In the last verse, "how far apart, how close we stand" suggests the women are
++ far away in distance but close in feeling
+- standing next to each other ~L
+- arguing ~N
+- strangers ~O
+= They are kilometres apart but connected by the tide and their calls.
+@q I-03 3 | What is the main idea of the poem?
++ Family connections can be passed down and kept through shared rituals.
+- Phones are better than watches. ~G
+- The sea is dangerous. ~N
+- Tides happen twice a day. ~D
+= The tide-call habit links generations of women.
+
+@passage 10 | Should Schools Ban Mobile Phones? | Persuasive | A1
+From the first bell to the last, phones should be switched off and locked away. Banning mobile phones during school hours is the best decision for students' learning, wellbeing and safety.
+
+First, phones are a constant distraction. A single notification can pull a student's attention away from a lesson, and research suggests it can take several minutes to fully refocus. Over a school day, those minutes add up. Teachers in schools that have introduced bans report calmer classrooms and better concentration.
+
+Second, phones affect how students treat each other. Cyberbullying often happens during school hours, when students are in the same building but hidden behind screens. Without phones, recess and lunch become times to talk, play and actually be together. Many students in schools with bans say they feel less pressure to be online all the time.
+
+Some parents worry that they will not be able to contact their child in an emergency. However, every school has an office phone, and messages can be passed on within minutes. Before mobiles existed, families managed perfectly well.
+
+Others argue that phones are useful learning tools. But schools already provide computers and tablets for research, without the social media and games that come with personal phones.
+
+The evidence is clear. When phones go into lockers, learning and friendships come out. It is time every school made the switch.
+
+@q T-01 1 | What is the writer's main purpose?
++ to persuade readers that schools should ban phones
+- to explain how phones work ~P
+- to present both sides equally ~P
+- to tell a story about a student ~P
+= The writer argues for a ban and ends with "It is time every school made the switch."
+@q L-01 2 | What do teachers in schools with bans report?
++ calmer classrooms and better concentration
+- more cyberbullying ~O
+- more phone use at home ~N
+- lower marks ~O
+= "Teachers in schools that have introduced bans report calmer classrooms and better concentration."
+@q I-02 2 | Why does the writer say phones affect how students treat each other?
++ Cyberbullying can happen during school hours.
+- Students lend each other phones. ~N
+- Phones are expensive. ~N
+- Phones help students make friends. ~O
+= "Cyberbullying often happens during school hours."
+@q T-02 3 | What is the job of paragraphs 4 and 5?
++ to answer arguments against a phone ban
+- to give more reasons for phones ~O
+- to tell a personal story ~N
+- to summarise the text ~D
+= They raise parents' worries and the learning-tool argument, then reply to each.
+@q W-02 3 | "When phones go into lockers, learning and friendships come out." This sentence uses
++ a contrast between going in and coming out to make a memorable point
+- a simile ~N
+- a question ~N
+- a list of facts ~N
+= The balanced pattern "go into... come out" makes the conclusion memorable.
+@q T-03 3 | Which sentence is the writer's opinion rather than a fact?
++ Banning mobile phones during school hours is the best decision.
+- Every school has an office phone. ~D
+- Schools provide computers and tablets. ~D
+- Cyberbullying often happens during school hours. ~D
+= "The best decision" is a judgement, so it is an opinion.
+@q I-04 3 | How does the writer respond to the idea that phones are learning tools?
++ Schools already have computers without the distractions of phones.
+- Phones are too slow for research. ~N
+- Students don't like learning on phones. ~N
+- Teachers can't use phones. ~N
+= "Schools already provide computers and tablets for research, without the social media and games."
+@q T-03 4 | Which statement would a reader who disagrees most likely challenge?
++ "Before mobiles existed, families managed perfectly well."
+- "Every school has an office phone." ~D
+- "Phones should be switched off." ~G
+- "Schools provide computers." ~D
+= It is a broad claim that ignores how life and safety concerns have changed, so it is open to challenge.
+
+@passage 11 | The Girl Who Mapped the Ocean Floor | Biography | A2
+In the 1950s, most people believed the bottom of the ocean was flat and featureless, like a muddy plain. Marie Tharp proved them wrong.
+
+Tharp was born in the United States in 1920. She studied geology, but at the time women were not allowed on research ships. So while her male colleagues sailed the Atlantic, measuring the depth of the sea with sound waves, Tharp stayed in an office in New York, turning their thousands of measurements into maps.
+
+As she plotted the numbers by hand, a pattern appeared. Running down the middle of the Atlantic Ocean was a long chain of mountains, and in the centre of the chain was a deep valley, or rift. Tharp realised that the valley might be where the Earth's crust was splitting apart. This supported a controversial idea: that the continents were slowly moving.
+
+When she showed her colleague Bruce Heezen, he dismissed it as "girl talk". It took nearly a year, and more evidence, before he and other scientists accepted that she was right.
+
+In 1977, Tharp and Heezen published the first map of the entire ocean floor. It revealed a hidden world of ridges, trenches and underwater mountains longer than any on land.
+
+For many years, Tharp received little credit. Today she is recognised as one of the most important scientists of the twentieth century. As she later said, "I had a blank canvas to fill with extraordinary possibilities."
+
+@q L-01 1 | What did people in the 1950s believe about the ocean floor?
++ that it was flat and featureless
+- that it had huge mountains ~O
+- that it was full of volcanoes ~N
+- that it was made of rock ~N
+= Most believed it was "flat and featureless, like a muddy plain".
+@q I-02 2 | Why did Tharp work in an office instead of on ships?
++ Women were not allowed on research ships.
+- She was afraid of the sea. ~N
+- She preferred drawing. ~N
+- The ships were full. ~N
+= "At the time women were not allowed on research ships."
+@q L-01 2 | What did Tharp discover in the middle of the Atlantic?
++ a chain of mountains with a valley in the centre
+- a flat muddy plain ~O
+- a sunken ship ~N
+- a new island ~N
+= She found "a long chain of mountains" with "a deep valley, or rift".
+@q W-01 3 | "This supported a controversial idea." Controversial means
++ causing strong disagreement
+- proven long ago ~O
+- simple ~N
+- popular with everyone ~O
+= At the time, many scientists disagreed that continents moved.
+@q I-01 3 | Heezen dismissed her idea as "girl talk". This shows
++ he did not take her seriously because she was a woman
+- he agreed with her ~O
+- she was talking too much ~L
+- the idea was a joke ~N
+= The phrase shows prejudice against her as a woman scientist.
+@q L-02 2 order | Put these events in order.
+1 Tharp studies geology.
+2 Tharp plots measurements and sees a pattern.
+3 Heezen eventually accepts her idea.
+4 The first map of the whole ocean floor is published.
+= The biography follows her life in time order.
+@q I-04 3 | Which detail shows Tharp's work was not valued at first?
++ For many years she received little credit.
+- She was born in 1920. ~D
+- She studied geology. ~D
+- She drew maps by hand. ~D
+= "For many years, Tharp received little credit."
+@q W-02 4 | Tharp said she "had a blank canvas to fill". She meant
++ the ocean floor was unknown, so she could discover new things
+- she was also a painter ~L
+- she had no work to do ~O
+- her maps were blank ~L
+= Like an empty canvas, the unmapped ocean was full of possibilities.
+
+@passage 12 | Making Sourdough | Procedure | A2
+Sourdough bread does not use packet yeast. Instead, it rises using a "starter": a living mixture of flour and water full of wild yeasts and bacteria. Making a starter takes about a week, but once it is active, it can be kept for years.
+
+## Making a starter
+- Day 1: In a clean jar, mix 50 grams of wholemeal flour with 50 grams of lukewarm water. Cover loosely and leave at room temperature.
+- Days 2 to 6: Each day, throw away half of the mixture, then feed it with another 50 grams of flour and 50 grams of water. Stir well.
+- Your starter is ready when it doubles in size within six to eight hours of feeding and smells pleasantly sour, like yoghurt.
+
+## Troubleshooting
+- No bubbles after three days? Move the jar somewhere warmer. Yeasts are slow in the cold.
+- Grey liquid on top? This is called "hooch". It means your starter is hungry. Pour it off and feed it.
+- Pink or orange streaks? Throw it out and start again. These are signs of harmful bacteria.
+
+## Why throw half away?
+If you kept every bit, the starter would grow enormous, and the yeasts would run out of food faster. Removing half keeps the mixture balanced and manageable. Many bakers use the "discard" to make pancakes or crackers, so nothing is wasted.
+
+@q T-01 1 | What is the main purpose of this text?
++ to explain how to make and care for a sourdough starter
+- to argue that sourdough is healthier ~P
+- to tell the history of bread ~N
+- to sell flour ~P
+= It gives steps, troubleshooting and reasons for making a starter.
+@q W-01 2 | What is a "starter"?
++ a living mix of flour and water that makes bread rise
+- the first slice of bread ~L
+- a type of oven ~N
+- packet yeast ~O
+= The text defines it as "a living mixture of flour and water full of wild yeasts and bacteria".
+@q L-02 2 | What should you do each day from Day 2 to Day 6?
++ throw away half, then feed it flour and water
+- add packet yeast ~O
+- bake a loaf ~N
+- put it in the fridge ~N
+= "Throw away half of the mixture, then feed it with another 50 grams of flour and 50 grams of water."
+@q L-01 2 | How can you tell the starter is ready?
++ It doubles in size within six to eight hours and smells sour.
+- It turns pink. ~O
+- It has grey liquid on top. ~D
+- It has no bubbles. ~O
+= The text gives these two signs.
+@q grid I-02 3 | What should you do about each problem?
+cols Keep and fix it | Throw it out
+r No bubbles after three days | 0
+r Grey liquid on top | 0
+r Pink or orange streaks | 1
+= Move it somewhere warmer or pour off the hooch, but throw it out if it has pink or orange streaks.
+@q I-02 3 | Why does grey liquid appear on the starter?
++ The starter is hungry.
+- It is too cold. ~D
+- It has harmful bacteria. ~D
+- It is ready to use. ~N
+= "It means your starter is hungry."
+@q T-02 2 | Why are the headings useful?
++ They let readers quickly find steps, problems or explanations.
+- They show how long each step takes. ~N
+- They list the ingredients. ~N
+- They make the recipe longer. ~N
+= Headings separate making, troubleshooting and the reason for discarding.
+@q I-04 3 | What does the last section suggest bakers do with the "discard"?
++ use it to make pancakes or crackers
+- throw it in the bin ~O
+- feed it to pets ~N
+- add it back to the jar ~O
+= "Many bakers use the 'discard' to make pancakes or crackers."
+
+@passage 13 | The Understudy | Narrative | E1
+For six weeks, Nadia had learnt every line of the lead role in the school play, knowing she would never say them on stage. She was the understudy: the person who learns a part in case the real actor can't perform. Her job was to be ready for something that almost never happened.
+
+Rehearsals were lonely. While Jasmine, who played the lead, stood in the spotlight, Nadia sat in the dark at the back of the hall, mouthing the words along with her. Sometimes she wondered why she bothered.
+
+On opening night, forty minutes before curtain, Mr Kovac burst into the dressing room. Jasmine had a fever. She had gone home.
+
+Every face turned to Nadia.
+
+Her mouth went dry. Her hands were suddenly cold. For a terrible second, every line she knew seemed to drain out of her head, like water from a bath. Then, quietly, the first line came back. Then the second.
+
+"I can do it," she said, surprising herself.
+
+The costume was too long and the shoes pinched. Under the lights, she couldn't see the audience, only a dark sea with the occasional cough. But the words were there when she needed them. When she forgot a move, the boy playing her father nudged her gently into place, as if it were part of the scene.
+
+At the curtain call, the applause rolled over her like a warm wave.
+
+Afterwards, Jasmine sent a text: "Heard you were amazing. Knew you would be."
+
+Nadia read it three times. All those weeks in the dark, she realised, hadn't been wasted at all. They had been the whole point.
+
+@q W-01 2 | What is an understudy?
++ someone who learns a part in case the main actor can't perform
+- the director of the play ~N
+- a person who works backstage ~D
+- the actor playing the lead ~O
+= The text explains: "the person who learns a part in case the real actor can't perform".
+@q I-01 3 | How did Nadia feel during rehearsals?
++ lonely and unsure it was worth it
+- excited and confident ~O
+- angry with Jasmine ~N
+- bored with acting ~G
+= "Rehearsals were lonely... Sometimes she wondered why she bothered."
+@q I-02 2 | Why did Nadia have to perform on opening night?
++ Jasmine had a fever and went home.
+- Jasmine forgot her lines. ~N
+- Mr Kovac changed the cast. ~N
+- Nadia asked to swap. ~N
+= "Jasmine had a fever. She had gone home."
+@q W-02 3 | Her lines seemed "to drain out of her head, like water from a bath". This shows
++ she suddenly felt she had forgotten everything
+- she was washing her hair ~L
+- she was very thirsty ~L
+- she remembered every word ~O
+= The simile shows the panic of her mind going blank.
+@q I-01 3 | Why did saying "I can do it" surprise Nadia?
++ A moment earlier she had felt panicked and unsure.
+- She had never acted before. ~N
+- She didn't want the role. ~O
+- Mr Kovac said she couldn't. ~N
+= After her dry mouth and blank mind, her own confidence surprised her.
+@q I-02 3 | How did the boy playing her father help?
++ He nudged her into place when she forgot a move.
+- He told her the lines. ~N
+- He fixed her costume. ~N
+- He stood in for Jasmine. ~N
+= He "nudged her gently into place, as if it were part of the scene".
+@q W-02 4 | "The applause rolled over her like a warm wave" suggests the applause was
++ loud and comforting
+- cold and quiet ~O
+- splashing water ~L
+- short and polite ~O
+= A warm wave rolling over someone suggests something big, enveloping and pleasant.
+@q I-03 4 | What does Nadia realise at the end?
++ Her quiet preparation made her success possible.
+- She should never be an understudy again. ~O
+- Jasmine is a better actor. ~N
+- Acting is lonely. ~G
+= The weeks of practice "had been the whole point".
+
+@passage 14 | The Return of the Thylacine? | Discussion | E1
+The thylacine, or Tasmanian tiger, was a striped, dog-like marsupial that once lived across mainland Australia and Tasmania. Hunted as a pest and pushed out by farming, it disappeared from the mainland thousands of years ago and from Tasmania in the twentieth century. The last known thylacine died in Hobart Zoo in 1936.
+
+Now, a team of scientists says it may be possible to bring the thylacine back. Using DNA from preserved specimens, they hope to edit the genes of a living relative, the fat-tailed dunnart, a mouse-sized marsupial, to create an animal that is very close to a thylacine. This process is sometimes called "de-extinction".
+
+Supporters argue that the thylacine was a top predator, and returning it could help restore balance to Tasmanian ecosystems, for example by controlling numbers of other animals. They say the research will also produce new tools that could help save endangered species that still exist, such as the Tasmanian devil.
+
+Critics are less enthusiastic. Some argue the money would be better spent protecting the habitats of animals that are still alive. Others question whether a laboratory-made animal would truly be a thylacine, since no one knows exactly how the original animals behaved or what their young learned from their mothers. There are also concerns about where such animals would live, and whether the habitat they once used still exists.
+
+The project is likely to take many years, and success is far from certain. But the debate raises a bigger question: if we caused a species to disappear, do we have a responsibility to bring it back, or a responsibility to make sure it never happens again?
+
+@q L-01 2 | When did the last known thylacine die?
++ 1936
+- thousands of years ago ~D
+- in the twenty-first century ~N
+- 1963 ~N
+= "The last known thylacine died in Hobart Zoo in 1936."
+@q I-02 3 | What caused the thylacine's disappearance?
++ hunting and farming
+- disease from dunnarts ~N
+- climate change only ~N
+- zoos ~N
+= It was "hunted as a pest and pushed out by farming".
+@q W-01 3 | What does "de-extinction" mean in this text?
++ creating an animal close to one that has died out
+- making a species extinct ~O
+- protecting living animals ~D
+- moving animals to a zoo ~N
+= It describes using DNA to recreate something very close to a thylacine.
+@q L-01 2 | Which living animal would be used in the process?
++ the fat-tailed dunnart
+- the Tasmanian devil ~D
+- a dog ~N
+- a tiger ~L
+= They hope to edit the genes of "a living relative, the fat-tailed dunnart".
+@q I-04 3 | Which is an argument FOR the project?
++ It could produce tools to help endangered species.
+- The money could protect existing habitats. ~O
+- No one knows how thylacines behaved. ~O
+- Their habitat may no longer exist. ~O
+= Supporters say the research "will also produce new tools" to save species like the Tasmanian devil.
+@q I-02 4 | Why do some critics doubt a lab-made animal would truly be a thylacine?
++ Its behaviour, learned from mothers, can't be recreated from DNA.
+- It would be the wrong colour. ~N
+- It would be too small. ~N
+- Thylacines never existed. ~O
+= No one knows "what their young learned from their mothers".
+@q T-01 3 | What kind of text is this?
++ a discussion presenting different views
+- a persuasive text for one side only ~P
+- a narrative ~P
+- an advertisement ~P
+= It explains the plan, then gives supporters' and critics' views.
+@q T-03 4 | What is the purpose of the final question?
++ to make readers think about our responsibility for extinction
+- to show the writer has decided ~O
+- to give a scientific fact ~N
+- to end the story ~P
+= The question asks readers to consider a "bigger question" about responsibility.
+
+@passage 15 | The Lift | Narrative | E2
+The lift shuddered, groaned and stopped between the ninth and tenth floors.
+
+For a moment nobody moved. There were four of them: a delivery driver with a stack of parcels, an elderly man in a tweed jacket, a woman in a hospital uniform, and Sami, who was fourteen and already late for his violin lesson.
+
+The woman pressed the alarm button. A crackly voice said help was on its way, probably twenty minutes, maybe more.
+
+The silence that followed was thick. The delivery driver sighed loudly. The old man studied the ceiling. Sami stared at his shoes and counted the seconds.
+
+Then the lights flickered off, and the emergency light came on, dim and orange.
+
+"Well," said the old man into the gloom, "this is cosier."
+
+The woman laughed. It was a tired laugh, but a real one. "I've just finished a twelve-hour shift," she said. "This is the first time I've sat down all day." She slid down the wall and sat on the floor.
+
+One by one, they joined her. The driver, whose name was Dev, handed around a packet of biscuits he'd been saving for lunch. The old man, Mr Ferreira, told them he had been a lift engineer for forty years, "so I know exactly how long we'll be here." The nurse, Joy, talked about the baby she'd helped deliver that morning.
+
+When they asked Sami about his violin, he shrugged. Then, because Mr Ferreira asked so kindly, he opened the case and played a short piece in the orange half-light. In the small metal box, the notes sounded huge.
+
+When the doors finally opened, thirty-five minutes later, the four of them stepped out blinking into the bright corridor. They said goodbye like old friends.
+
+Sami was very late for his lesson. He didn't mind at all.
+
+@q L-01 2 | Where did the lift stop?
++ between the ninth and tenth floors
+- on the ground floor ~N
+- at the top floor ~N
+- between the fourth and fifth floors ~N
+= "Stopped between the ninth and tenth floors."
+@q W-02 3 | "The silence that followed was thick." This means the silence felt
++ heavy and uncomfortable
+- loud ~O
+- funny ~N
+- short ~N
+= "Thick" silence describes awkward, tense quiet.
+@q I-01 3 | How did the old man's comment "this is cosier" change the mood?
++ It lightened the tension and made people laugh.
+- It made everyone angrier. ~O
+- It frightened Sami. ~O
+- It made no difference. ~O
+= Joy laughed, and people began to talk and relax.
+@q I-02 3 | Why did Joy say this was the first time she had sat down all day?
++ She had just finished a twelve-hour shift.
+- She was hurt. ~N
+- She was waiting for a delivery. ~N
+- The lift had no seats. ~L
+= "I've just finished a twelve-hour shift."
+@q W-02 4 | Mr Ferreira says he knows "exactly how long we'll be here". This is
++ a joke, because he was a lift engineer
+- a threat ~N
+- a sign he caused the breakdown ~N
+- a scientific fact ~L
+= It is humorous because of his job, not because he really knows.
+@q I-04 3 | Which detail shows the strangers started to trust each other?
++ Dev shared his biscuits.
+- The woman pressed the alarm. ~D
+- The driver sighed loudly. ~O
+- Sami stared at his shoes. ~O
+= Sharing food shows the group becoming friendly.
+@q W-02 4 | "In the small metal box, the notes sounded huge." The writer contrasts
++ the small space with the big, rich sound of the violin
+- a box and a violin case ~L
+- loud and quiet passengers ~N
+- light and dark ~D
+= The tiny lift made the music seem even bigger.
+@q I-03 4 | What is a main idea of the story?
++ An unexpected problem can bring strangers together.
+- Lifts are dangerous. ~G
+- Music lessons are important. ~D
+- You should never be late. ~O
+= The four strangers part "like old friends".
+
+@passage 16 | The Science of Sleep | Information report | E2
+Teenagers are often accused of being lazy for sleeping in. But science suggests that their late nights and late mornings are not just a bad habit. They are biology.
+
+## The body clock
+Everyone has an internal "body clock" that controls when we feel sleepy and alert. In the evening, the brain releases a hormone called melatonin, which signals that it is time to sleep. During puberty, this release shifts later, often by around two hours. As a result, many teenagers do not feel sleepy until 11 pm or later, even if they are tired.
+
+## How much sleep?
+Experts recommend that teenagers get between eight and ten hours of sleep a night. However, surveys show that many get much less, especially on school nights. If a student falls asleep at 11 pm and must wake at 6.30 am, they are getting only seven and a half hours.
+
+## Why it matters
+Sleep is not wasted time. During deep sleep, the brain sorts and stores memories, which helps learning. Lack of sleep is linked to poorer concentration, low mood, more accidents and a weaker immune system.
+
+## Screens and sleep
+The light from phones and tablets can delay the release of melatonin even further. Experts suggest switching off screens at least an hour before bed and keeping devices out of the bedroom.
+
+## Later school starts?
+Some schools around the world have experimented with starting classes later, at 9 or 9.30 am. Several studies found students slept longer, attended more often and achieved slightly better results. Critics, however, point to the cost of changing bus timetables and the impact on parents' working hours.
+
+@q T-01 2 | What is the main purpose of the first paragraph?
++ to challenge the idea that teenagers are lazy
+- to describe melatonin ~D
+- to list sleep tips ~D
+- to argue for later school starts ~G
+= It says sleeping in is "biology", not laziness.
+@q W-01 3 | What is melatonin?
++ a hormone that signals it is time to sleep
+- a type of screen light ~N
+- a part of the brain ~N
+- a sleep disorder ~N
+= The brain releases "a hormone called melatonin, which signals that it is time to sleep".
+@q I-02 3 | Why do many teenagers not feel sleepy until late?
++ Their melatonin release shifts later during puberty.
+- They are not tired. ~O
+- They drink too much water. ~N
+- Their school starts late. ~N
+= During puberty, the release "shifts later, often by around two hours".
+@q L-01 3 | How much sleep do experts recommend for teenagers?
++ eight to ten hours
+- seven and a half hours ~D
+- six hours ~N
+- twelve hours ~N
+= "Between eight and ten hours of sleep a night."
+@q I-04 4 | Why does the writer include the example of sleeping from 11 pm to 6.30 am?
++ to show how a teenager might get less sleep than recommended
+- to suggest the best bedtime ~N
+- to show school starts too late ~O
+- to explain melatonin ~N
+= It works out to seven and a half hours, below the recommended amount.
+@q multi I-02 3 | Which two effects of too little sleep are mentioned? Choose two.
++ poorer concentration
++ a weaker immune system
+- faster growth ~N
+- better memory ~O
+- more energy ~O
+= The text lists poorer concentration, low mood, more accidents and a weaker immune system.
+@q T-02 3 | Why does the writer use headings?
++ to divide the information into clear topics
+- to show the order of a story ~P
+- to list experts' names ~N
+- to ask the reader questions ~N
+= Each heading introduces one aspect of sleep.
+@q T-03 4 | How does the writer treat the idea of later school starts?
++ gives evidence for it and mentions critics' concerns
+- strongly argues against it ~O
+- ignores the evidence ~O
+- says it has been rejected everywhere ~O
+= The section reports positive studies and then the critics' points about cost and parents.
+
+@passage 17 | The Lighthouse Keeper's Logbook | Narrative | D1
+The logbook was bound in cracked green leather, and it smelt of salt and dust. Ella found it in a box of her great-uncle's things, wedged between a broken barometer and a tin of buttons.
+
+Most entries were short and practical. "Wind NE, strong. Lamp lit 6.14 pm. Oil delivered." Day after day, for eleven years, Uncle Thomas had recorded the weather, the ships, the small repairs. Ella turned the pages quickly, looking for something interesting.
+
+Then, in the winter of 1952, the handwriting changed. It grew larger and messier, as if written in a hurry.
+
+"Storm. Lamp failed 2.10 am. Climbed tower. Hand-cranked the light for four hours. Ship sighted 3.45, turned safely south."
+
+The next entry, a day later, said only: "Slept."
+
+Ella read it again. Four hours. She tried to imagine it: the tower shaking, the wind screaming at the glass, her great-uncle turning a heavy handle in the dark, arms burning, not knowing whether anyone out there could even see the light.
+
+There was no mention of the ship's name, no mention of any thanks. Ella searched through the rest of the book. The entries went back to wind and oil and repairs as if nothing had happened.
+
+At dinner, she asked her grandmother about it.
+
+"Oh, Tom never talked about that," Gran said. "Someone from the shipping company came to give him a medal once. He told them he was only doing his job and sent them away." She smiled. "He kept the logbook, though. I always thought that was telling."
+
+That night, Ella opened the logbook to the storm page and read the words one more time. It seemed to her that the most important things were sometimes written in the fewest words.
+
+@q L-01 2 | Where did Ella find the logbook?
++ in a box of her great-uncle's things
+- in a lighthouse ~N
+- in a library ~N
+- at her grandmother's dinner table ~D
+= "She found it in a box of her great-uncle's things."
+@q I-01 3 | Why did Ella turn the pages quickly at first?
++ The entries seemed short and boring.
+- She was in a hurry for dinner. ~N
+- The book was falling apart. ~N
+- She was afraid of what she'd find. ~O
+= Most entries were "short and practical", and she was looking for something interesting.
+@q I-02 4 | Why did the handwriting change in the 1952 entry?
++ Thomas was writing in a hurry after a frightening night.
+- Someone else wrote it. ~N
+- He had a new pen. ~N
+- He was learning to write. ~N
+= Larger, messier writing "as if written in a hurry" suggests exhaustion and urgency after the storm.
+@q W-02 4 | What does the one-word entry "Slept." suggest?
++ Thomas was completely exhausted after the night.
+- Nothing happened that day. ~L
+- He was bored with his job. ~O
+- He forgot to write. ~N
+= After cranking the light for four hours, he needed to sleep.
+@q I-01 4 | What do Thomas's actions after the storm show about him?
++ He was modest and did not want praise.
+- He wanted to be famous. ~O
+- He did not care about the ship. ~O
+- He was angry with the shipping company. ~N
+= He "never talked about that" and sent away the people with the medal.
+@q I-04 4 | Gran says keeping the logbook "was telling". She means
++ it showed the night mattered to him, even if he never spoke of it
+- he told everyone about it ~L
+- the logbook told a lie ~N
+- he was a good storyteller ~N
+= Keeping it suggests he valued the memory privately.
+@q T-02 3 | Why does the writer include the exact entry from the storm?
++ to let readers see the event in Thomas's own brief words
+- to explain how lighthouses work ~P
+- to describe the weather in detail ~N
+- to list all his entries ~N
+= The real entry shows how plainly he recorded something heroic.
+@q I-03 5 | What is the main idea of the story?
++ Important actions are sometimes recorded quietly, without fuss.
+- Lighthouses are no longer needed. ~N
+- Old books smell of dust. ~D
+- Medals are the best reward. ~O
+= Ella realises "the most important things were sometimes written in the fewest words".
+
+@passage 18 | Microplastics: Small Pieces, Big Problem | Information report | D1
+When we think of plastic pollution, we often picture floating bottles or bags tangled around turtles. But some of the most widespread plastic pollution is almost invisible. Microplastics are pieces of plastic smaller than five millimetres, about the size of a sesame seed or smaller.
+
+## Where do they come from?
+Some microplastics are made small on purpose, such as the tiny beads once added to face scrubs and toothpaste. Australia phased these out voluntarily from 2016. Most, however, come from larger items breaking down. Sunlight, waves and wind gradually crack plastic into smaller and smaller fragments. Clothes made from synthetic fabrics, like polyester, shed tiny fibres every time they are washed. Car tyres release particles as they wear down on roads.
+
+## Where are they found?
+Microplastics have been found almost everywhere scientists have looked: in deep-sea mud, Antarctic ice, mountain air, tap water and table salt. They have also been found inside fish, seabirds and even people.
+
+## Why are they a concern?
+Marine animals can mistake microplastics for food. This can fill their stomachs without giving them nutrients. Plastics can also absorb harmful chemicals from the water, which may then pass up the food chain. Scientists are still studying what effect microplastics have on human health. So far, the evidence is incomplete.
+
+## What can be done?
+Because microplastics are so small, removing them from the environment is nearly impossible. The most effective solution is to stop them forming. Using less single-use plastic, choosing natural fabrics, washing clothes in full loads and fitting filters to washing machines can all help. Some countries are now considering laws requiring filters in all new machines.
+
+@q W-01 2 | According to the text, what are microplastics?
++ pieces of plastic smaller than five millimetres
+- plastic bags and bottles ~O
+- a type of sesame seed ~L
+- chemicals in the water ~N
+= The text defines them as "pieces of plastic smaller than five millimetres".
+@q L-01 3 | Where do MOST microplastics come from?
++ larger plastic items breaking down
+- face scrubs ~D
+- toothpaste ~D
+- table salt ~O
+= "Most, however, come from larger items breaking down."
+@q multi L-01 3 | Which two are named as sources of microplastics? Choose two.
++ washing synthetic clothes
++ car tyres wearing down
+- cotton fabrics ~O
+- glass bottles ~N
+- Antarctic ice ~D
+= Synthetic fabrics shed fibres and tyres release particles.
+@q I-02 4 | Why can eating microplastics harm marine animals?
++ They fill the animals' stomachs without giving nutrients.
+- They are too big to swallow. ~O
+- They make the water too warm. ~N
+- They are poisonous to touch. ~N
+= Microplastics "fill their stomachs without giving them nutrients".
+@q T-03 4 | What does the writer say about microplastics and human health?
++ Scientists are not yet sure of the effects.
+- They are proven to cause disease. ~O
+- They are completely safe. ~O
+- They are not found in people. ~O
+= "Scientists are still studying... So far, the evidence is incomplete."
+@q I-04 4 | Why does the writer say stopping microplastics forming is the best solution?
++ Once formed, they are almost impossible to remove.
+- Filters are too expensive. ~N
+- Laws already ban plastic. ~N
+- Animals can digest them. ~O
+= "Removing them from the environment is nearly impossible."
+@q T-02 3 | How is the information organised?
++ under headings that each answer a question
+- as a story in time order ~P
+- as an argument with a conclusion ~P
+- as a list of instructions only ~P
+= Each heading is a question that the section answers.
+@q I-03 4 | Which sentence best sums up the text?
++ Tiny plastic pieces are everywhere, and preventing them is the key solution.
+- Face scrubs are the biggest cause of pollution. ~D
+- Turtles get tangled in bags. ~D
+- Plastic is useful in many ways. ~N
+= The text explains how widespread microplastics are and ends with prevention.
+
+@passage 19 | A Dog Named Patch | Recount | D2
+The year I turned twelve, my family adopted a dog from the shelter. The staff called him "Patch" because of the black circle around one eye. They warned us he was nervous. He had been found tied to a fence near the highway, thin and frightened, and nobody knew his story.
+
+For the first week, Patch lived under the kitchen table. He ate only when no one was watching. If anyone moved too fast, he flinched and pressed himself against the wall. My little brother cried because Patch wouldn't play with him.
+
+Mum said we needed to let him come to us. So every afternoon after school, I sat on the kitchen floor with a book, not looking at him, just reading aloud. I read adventure stories, poems, even my science homework. I left a small piece of cheese beside my knee.
+
+On the fourth day, the cheese disappeared. On the ninth day, I felt a nose brush my hand. On the fifteenth day, Patch came out and rested his chin on my shoe.
+
+I didn't move. I kept reading, even though my voice had gone wobbly.
+
+It took months before Patch would go for walks without trembling, and he never liked loud noises. Thunderstorms still sent him under the table. But slowly, he became part of our family. He followed Mum around the garden. He let my brother dress him in a cape. He slept at the end of my bed.
+
+People sometimes say we rescued Patch. I'm not sure that's quite right. Those afternoons on the kitchen floor taught me something about patience that I still think about. Some things can't be rushed, no matter how much you want them. You have to wait, and keep showing up, until the other person, or the other dog, is ready.
+
+@q L-01 2 | Why was the dog called Patch?
++ He had a black circle around one eye.
+- He was found in a vegetable patch. ~N
+- He had a patch of missing fur. ~N
+- The narrator named him after a book. ~N
+= The staff named him "because of the black circle around one eye".
+@q I-02 3 | Why was Patch so nervous at first?
++ He had probably been treated badly before.
+- He did not like cheese. ~N
+- The house was too noisy. ~G
+- He missed the shelter staff. ~N
+= He was found "tied to a fence near the highway, thin and frightened".
+@q I-01 4 | Why did the narrator read aloud without looking at Patch?
++ to let Patch get used to them without feeling threatened
+- because they had lots of homework ~D
+- because Patch liked stories ~L
+- to ignore the dog ~O
+= Mum said to "let him come to us", so the narrator stayed calm and quiet.
+@q L-02 3 order | Put these events in the order they happened.
+1 Patch lived under the kitchen table.
+2 The cheese disappeared.
+3 Patch rested his chin on the narrator's shoe.
+4 Patch slept at the end of the narrator's bed.
+= Days 4 and 15 come before he settled into the family months later.
+@q W-02 4 | "My voice had gone wobbly." This suggests the narrator was
++ feeling emotional
+- getting a cold ~L
+- reading a hard word ~N
+- bored ~O
+= The moment Patch trusted them was moving, so their voice shook.
+@q I-04 4 | Which detail shows Patch never fully forgot his past?
++ Thunderstorms still sent him under the table.
+- He let the brother dress him in a cape. ~O
+- He followed Mum around the garden. ~O
+- He slept at the end of the bed. ~O
+= Loud noises still frightened him.
+@q T-03 4 | Why is the narrator "not sure" it is right to say they rescued Patch?
++ Patch also taught them an important lesson.
+- Patch rescued himself from the fence. ~N
+- The shelter did all the work. ~N
+- Patch was never really scared. ~O
+= The narrator learned about patience, so both of them gained something.
+@q I-03 5 | What lesson does the narrator draw from the experience?
++ Trust takes patience and cannot be rushed.
+- Dogs should not live inside. ~N
+- Adopting pets is easy. ~O
+- Reading is the best hobby. ~D
+= "Some things can't be rushed... You have to wait, and keep showing up."
+
+@passage 20 | Who Owns a Joke? | Discussion | D2
+A comedian performs a brilliant joke. A week later, another comedian tells almost the same joke on a popular show and gets famous for it. Has something been stolen?
+
+The question is surprisingly hard to answer. In many countries, copyright law protects the exact words of a script, a song or a book. But it does not protect ideas. A joke is often just an idea: a funny observation about airports, or a clever twist on a familiar phrase. Two comedians could easily think of the same idea separately.
+
+Comedians themselves have long had unwritten rules. Stealing material is considered one of the worst things a comic can do. Performers who are caught can lose bookings and respect. In this world, reputation does the work that the law cannot.
+
+The internet has made the problem more complicated. Jokes are shared on social media millions of times, often without the name of the person who wrote them. Some popular accounts copy jokes from smaller creators and earn money from advertising. When challenged, they sometimes say the joke was "going around" and they didn't know who wrote it.
+
+Some people argue that jokes have always been shared. Folk jokes have been passed from person to person for centuries, changing as they go. No one knows who invented the first "knock-knock" joke, and no one owns it.
+
+Others say there is a difference between a folk joke and a carefully written piece of comedy. A professional comedian may spend months testing and polishing a single minute of material. Taking that without credit, they argue, is taking someone's work.
+
+Perhaps the simplest answer is the one many comedians give: if it isn't yours, say who wrote it. Credit costs nothing.
+
+@q L-01 2 | What does copyright law usually protect, according to the text?
++ the exact words of a script, song or book
+- ideas ~O
+- jokes about airports ~D
+- a comedian's reputation ~N
+= "Copyright law protects the exact words... But it does not protect ideas."
+@q I-02 3 | Why is it hard to say a joke has been stolen?
++ Jokes are often ideas that two people could think of separately.
+- Jokes are always written down. ~O
+- Comedians never tell the same jokes. ~O
+- The law protects all jokes. ~O
+= "Two comedians could easily think of the same idea separately."
+@q W-02 4 | "Reputation does the work that the law cannot." This means
++ the fear of losing respect stops comedians stealing
+- comedians become lawyers ~L
+- laws are made by comedians ~N
+- reputation is a type of law ~L
+= Losing bookings and respect acts as a punishment instead of the law.
+@q I-04 4 | How has the internet made the problem worse?
++ Jokes are shared widely without the writer's name.
+- Comedians can't perform online. ~N
+- The internet has banned jokes. ~N
+- Jokes are less funny online. ~N
+= Jokes are shared "often without the name of the person who wrote them".
+@q I-02 4 | Why does the writer mention the "knock-knock" joke?
++ as an example of a joke that belongs to no one
+- to show the writer's favourite joke ~N
+- to prove jokes should be copyrighted ~O
+- to show comedians are dishonest ~N
+= No one knows who invented it, and no one owns it, like other folk jokes.
+@q T-01 4 | What kind of text is this?
++ a discussion that explores different views on a question
+- a story about a famous comedian ~P
+- a set of instructions for writing jokes ~P
+- a news report on a court case ~P
+= It raises a question, presents several viewpoints, and gives a simple suggestion.
+@q I-01 4 | Why do some people think taking a professional's joke is wrong?
++ The comedian spent a lot of time and effort creating it.
+- Professional jokes are funnier. ~N
+- The law forbids it. ~O
+- Folk jokes are better. ~N
+= They may spend "months testing and polishing a single minute of material".
+@q T-03 5 | What is the writer's own view by the end?
++ People should give credit for jokes that aren't theirs.
+- All jokes should be protected by law. ~O
+- Copying jokes is fine. ~O
+- The writer gives no opinion. ~O
+= "If it isn't yours, say who wrote it. Credit costs nothing."
+
+@passage 21 | The Clockmaker's Apprentice | Narrative | F1
+Master Albrecht did not believe in praise. In three years, Leni had heard him say "adequate" twice and "acceptable" once, and she had treasured all three like coins.
+
+The workshop was narrow and dim, crowded with clocks that ticked in slightly different rhythms, so that the room seemed to breathe unevenly. Leni's task that winter was the town hall clock, which had stopped at seventeen minutes past four on the night of the great frost and refused to start again.
+
+She took it apart piece by piece, laying each wheel and spring on a velvet cloth in the order it came out. She cleaned every tooth of every gear. She found nothing wrong. She put it back together. It did not start.
+
+For a week she worked late, long after Albrecht had gone upstairs. She began to dream in cogs. On the eighth night, exhausted, she sat staring at the escapement, the small rocking piece that lets a clock's energy out one tick at a time, and noticed something she had looked at a hundred times without seeing: a hairline crack, finer than an eyelash, running through the pallet.
+
+She made a new one by hand, filing the brass by lamplight until her fingers ached.
+
+When she fitted it, the clock gave a small cough and began to tick.
+
+In the morning, Albrecht came down, listened for a long moment, and examined the new pallet through his glass. Leni waited.
+
+"The crack," he said at last. "I saw it on the first day."
+
+Leni stared at him. "Then why didn't you tell me?"
+
+He put down the glass. "Because then you would have learned to listen to me. Now you have learned to look." He turned away to his bench. Over his shoulder he added, quietly, "Good."
+
+It was the first time she had ever heard him use the word.
+
+@q L-01 3 | When had the town hall clock stopped?
++ on the night of the great frost
+- three years earlier ~D
+- on the eighth night ~D
+- in summer ~N
+= It "stopped at seventeen minutes past four on the night of the great frost".
+@q W-02 4 | The room "seemed to breathe unevenly". This describes
++ the many clocks ticking at slightly different rhythms
+- a draught through the window ~N
+- Albrecht's heavy breathing ~L
+- a broken clock ~D
+= Clocks "ticked in slightly different rhythms, so that the room seemed to breathe unevenly".
+@q I-01 4 | Why did Leni treasure the words "adequate" and "acceptable"?
++ Albrecht so rarely praised her that even mild approval meant a lot.
+- She liked unusual words. ~N
+- They were her favourite clock names. ~N
+- He said them every day. ~O
+= In three years he had said them only three times; "Master Albrecht did not believe in praise."
+@q W-02 4 | "She began to dream in cogs" suggests that Leni
++ was thinking about the clock constantly
+- wanted to stop working ~O
+- had nightmares about the workshop ~L
+- was building a dream machine ~L
+= The problem filled her mind even while she slept.
+@q I-02 4 | Why had Leni not found the fault earlier?
++ The crack was so fine she overlooked it many times.
+- The escapement was missing. ~N
+- Albrecht had hidden it. ~N
+- She had not taken the clock apart. ~O
+= It was "finer than an eyelash" and she had looked at it "a hundred times without seeing".
+@q I-01 5 | Why didn't Albrecht tell Leni about the crack?
++ He wanted her to learn to find problems by observing carefully herself.
+- He hadn't noticed it. ~O
+- He wanted her to fail. ~O
+- He was too busy. ~N
+= "Then you would have learned to listen to me. Now you have learned to look."
+@q I-04 5 | Why is the final word "Good" so significant?
++ It is the highest praise Leni has ever had from him.
+- It shows he is happy with the price. ~N
+- He is saying goodbye. ~N
+- It means the clock is good, not Leni. ~O
+= It was "the first time she had ever heard him use the word", after only "adequate" and "acceptable".
+@q I-03 5 | What is the main idea of the story?
++ Learning to solve problems yourself can be more valuable than being told answers.
+- Clocks are difficult to repair. ~D
+- Teachers should always praise students. ~O
+- Working late is unhealthy. ~N
+= Albrecht let Leni struggle so she would learn to look for herself.
+
+@passage 22 | The Invention of the Printing Press | Explanation | F1
+Before the fifteenth century, every book in Europe was copied by hand. A single Bible could take a scribe more than a year to complete. Books were rare and expensive, owned mostly by churches, universities and wealthy families. Most people never held one.
+
+Around 1440, a goldsmith in the German city of Mainz named Johannes Gutenberg developed a new way to make books. Printing itself was not new: in China and Korea, printers had used carved wooden blocks and even movable metal type centuries earlier. Gutenberg's achievement was to combine several technologies into a system suited to the European alphabet, which has relatively few letters.
+
+His system had three key parts. First, he cast individual metal letters in a hand-held mould, allowing thousands of identical pieces to be produced quickly. These could be arranged into lines and pages, then reused. Second, he developed an oil-based ink that stuck to metal far better than the water-based inks used for wood. Third, he adapted the screw press, a machine already used for squeezing grapes and olives, to press paper evenly against the inked type.
+
+The results were dramatic. By 1500, printing presses were operating in more than 250 European cities, and an estimated twenty million books had been printed. Prices fell, and more people learned to read.
+
+Historians argue that the press helped transform European society. Scientists could share discoveries accurately and quickly, rather than relying on hand copies full of errors. New ideas, including challenges to powerful institutions, spread faster than authorities could control them. Some historians caution, however, that change was gradual: many people remained unable to read for centuries.
+
+Today, information spreads at a speed Gutenberg could never have imagined. Yet the questions his invention raised remain familiar. Who controls information? And what happens when anyone can publish?
+
+@q L-01 3 | Before printing, how were books in Europe made?
++ copied by hand
+- carved from wood ~O
+- printed in China ~N
+- typed on machines ~N
+= "Every book in Europe was copied by hand."
+@q I-04 4 | What point does the writer make about printing in China and Korea?
++ Printing existed there before Gutenberg's system.
+- Gutenberg learned printing in China. ~N
+- They never used metal type. ~O
+- Their books were more expensive. ~N
+= "Printing itself was not new" because they had used blocks and movable type "centuries earlier".
+@q W-01 4 | In this text, "movable type" means
++ individual letters that can be arranged and reused
+- a book that can be carried ~L
+- a printing press on wheels ~L
+- letters that change shape ~N
+= Gutenberg's letters "could be arranged into lines and pages, then reused".
+@q grid L-01 4 | Which part of Gutenberg's system solved each problem?
+cols Metal letters | Oil-based ink | Screw press
+r Needing thousands of identical pieces | 0
+r Ink not sticking to metal | 1
+r Pressing paper evenly | 2
+= Each of the three parts solved a different problem.
+@q I-02 4 | Why was the European alphabet well suited to Gutenberg's system?
++ It has relatively few letters, so fewer pieces of type were needed.
+- It was easy to carve in wood. ~N
+- Europeans liked metal. ~N
+- It used pictures instead of letters. ~O
+= The text notes the alphabet "has relatively few letters".
+@q I-04 5 | Why did printing help scientists?
++ They could share accurate copies of discoveries quickly.
+- They could stop writing by hand. ~G
+- Books became more expensive. ~O
+- Authorities controlled their ideas. ~O
+= Printed copies avoided "hand copies full of errors".
+@q T-03 5 | Why does the writer include the view of "some historians" in paragraph 5?
++ to show that the change may have been slower than it sounds
+- to prove the press was a failure ~O
+- to criticise Gutenberg ~N
+- to give a fact about prices ~D
+= They "caution" that change was gradual, balancing the dramatic claims.
+@q T-02 5 | What is the purpose of the questions in the final paragraph?
++ to connect Gutenberg's invention to issues people face today
+- to test the reader's knowledge ~N
+- to summarise the three parts of the system ~D
+- to explain how ink was made ~N
+= They link the past to modern debates about publishing and control of information.
+
+@passage 23 | The Weight of Water | Poem | F2
+In the drought year, the creek forgot itself.
+First the singing stopped,
+then the shine,
+then the long brown spine of it lay bare
+like something that had died in its sleep.
+
+My father walked the paddocks every dawn,
+counting what was left:
+the sheep, the dams, the days.
+He spoke less each week,
+as if words, too, were something to be saved.
+
+At night I heard the radio
+reading out the rainfall:
+nil, nil, a trace, nil.
+A list of nothing,
+read in a careful voice.
+
+And then, in March, the sky remembered.
+It came at midnight, heavy and sudden,
+hammering the tin roof
+until the whole house drummed
+and my father stood at the open door
+in his pyjamas, not saying anything,
+just holding out his hands.
+
+In the morning, the creek was talking again,
+brown and rushing, full of sticks and news.
+My father laughed at breakfast.
+I had forgotten the sound of it.
+
+@q W-02 4 | "The creek forgot itself" suggests the creek
++ stopped being its usual flowing self
+- was confused about where it was ~L
+- flooded the farm ~O
+- was a person who lost their memory ~L
+= Personification shows the creek losing what made it a creek: its water and song.
+@q W-02 4 | The dry creek bed is compared to
++ something that had died in its sleep
+- a singing bird ~N
+- a brown snake ~N
+- a sleeping child ~D
+= "Like something that had died in its sleep."
+@q I-01 4 | Why did the father speak less each week?
++ The worry of the drought was weighing on him.
+- He was angry with the speaker. ~N
+- He had a sore throat. ~N
+- He was listening to the radio. ~D
+= He was counting "what was left", and "words, too, were something to be saved".
+@q W-01 5 | "A list of nothing, read in a careful voice" refers to
++ the radio reports of no rainfall
+- a shopping list ~L
+- the father counting sheep ~D
+- a poem read aloud ~N
+= "Nil, nil, a trace, nil" is the rainfall report.
+@q I-02 4 | Why did the father hold out his hands at the door?
++ to feel the rain he had been longing for
+- to stop the rain coming in ~O
+- to wave to a neighbour ~N
+- to check if it was cold ~N
+= After months of drought, he silently welcomes the rain.
+@q W-02 5 | "The creek was talking again... full of sticks and news." This suggests
++ the creek was alive and lively again after the rain
+- people were talking by the creek ~L
+- a newspaper had been thrown in ~L
+- the creek was dangerous ~N
+= The creek "talking" contrasts with its silence in the drought.
+@q T-02 4 | How does the poem's structure follow the story?
++ It moves from the drought, through the waiting, to the rain and relief.
+- It describes the rain first, then the drought. ~O
+- Each verse describes a different farm. ~N
+- It is a list of rainfall figures. ~D
+= The verses move through time: drought, waiting, storm, morning.
+@q I-03 5 | What does the last line, "I had forgotten the sound of it", reveal?
++ The drought had taken away the family's happiness for a long time.
+- The speaker had never heard their father laugh. ~O
+- The creek was too loud to hear. ~N
+- The speaker was deaf. ~L
+= The father's laughter returning shows how long the hardship had lasted.
+
+@passage 24 | Should We Colonise Mars? | Persuasive | F2
+Every few months, another headline promises that humans will soon be living on Mars. Billionaires describe gleaming domed cities; artists paint families gazing at a red horizon. It is a thrilling vision. It is also, for the foreseeable future, a dangerous distraction.
+
+Consider the environment that settlers would face. Mars has an atmosphere about one per cent as thick as Earth's, made almost entirely of carbon dioxide. Average temperatures sit around minus sixty degrees Celsius. With no global magnetic field, the surface is bombarded by radiation that would steadily damage human cells. The soil contains chemicals toxic to people. Every breath of air, every drop of water and every calorie of food would have to be manufactured or shipped across hundreds of millions of kilometres.
+
+Supporters argue that becoming a "multi-planet species" would protect humanity from disasters on Earth. Yet no disaster we might face, not even severe climate change, would leave Earth less habitable than Mars is today. A damaged Earth would still have breathable air, liquid water and protection from radiation. It would be far easier to defend and repair our own planet than to build a new one from nothing.
+
+None of this means space exploration is worthless. Robotic missions to Mars have taught us enormous amounts about planetary science, including how Earth's own climate works. Telescopes and satellites help us track storms and monitor forests. These investments deserve support.
+
+But the dream of a Martian escape hatch risks encouraging a dangerous complacency, the idea that if we ruin this planet, we can simply move to another. There is no Planet B. The most ambitious, inspiring and urgent project available to humanity is not leaving Earth. It is learning to look after it.
+
+@q T-01 3 | What is the writer's main argument?
++ Colonising Mars is a distraction from looking after Earth.
+- Humans should move to Mars soon. ~O
+- Space exploration is worthless. ~O
+- Mars is easy to live on. ~O
+= The writer calls Mars colonisation "a dangerous distraction" and urges caring for Earth.
+@q L-01 4 | Which is NOT described as a danger on Mars?
++ strong winds that destroy buildings
+- radiation ~D
+- toxic soil ~D
+- very low temperatures ~D
+= The text mentions thin air, cold, radiation and toxic soil, but not winds.
+@q I-02 4 | Why does the writer mention that resources would be shipped "across hundreds of millions of kilometres"?
++ to show how hard it would be to supply settlers
+- to explain how rockets work ~N
+- to show Mars is close ~O
+- to argue for faster rockets ~N
+= It stresses that everything needed for life would be difficult to provide.
+@q I-04 5 | How does the writer respond to the "multi-planet species" argument?
++ Even a damaged Earth would be more liveable than Mars.
+- Disasters on Earth will never happen. ~O
+- Humans could survive anywhere. ~O
+- Mars will soon be repaired. ~N
+= "No disaster... would leave Earth less habitable than Mars is today."
+@q T-03 5 | Why does the writer include paragraph 4 about robotic missions and satellites?
++ to show they are not against all space research, which makes the argument seem fair
+- to change their mind about Mars ~O
+- to argue that robots should live on Mars ~N
+- to describe how satellites are built ~N
+= Acknowledging the value of space science makes the writer seem reasonable.
+@q W-01 5 | In the final paragraph, "complacency" means
++ feeling too comfortable to take a problem seriously
+- strong worry about the future ~O
+- excitement about space ~N
+- careful planning ~O
+= The writer warns against assuming we can "simply move to another" planet.
+@q W-02 5 | What does the phrase "escape hatch" suggest about Mars?
++ It is seen as an easy way out of Earth's problems.
+- It is a real door on a spaceship. ~L
+- It is a safe and pleasant place. ~O
+- It is where astronauts train. ~N
+= An escape hatch is an emergency exit, implying people treat Mars as an easy exit.
+@q T-02 4 | How does the writer open the text to engage readers?
++ by describing the exciting vision before challenging it
+- by listing scientific facts ~D
+- by telling a personal story ~N
+- by asking a series of questions ~N
+= The "thrilling vision" of domed cities is set up, then called "a dangerous distraction".
+
+@passage 25 | Community Garden Open Day | Notice | P
+## Greenfield Community Garden: Open Day
+Saturday 14 March, 9 am to 1 pm
+Corner of Wattle Street and Bell Road
+
+Come and see what grows when neighbours work together!
+
+- 9.30 am: Composting for beginners (free)
+- 10.30 am: Kids' seed planting, ages 5 to 12 (bring a hat)
+- 11.30 am: Native bees talk with local beekeeper Ana Ruiz
+- All morning: Seedling sale ($2 a pot), sausage sizzle and lemonade
+
+Plots are available for new members. Annual membership costs $40 per household or $20 for students and pensioners. Members share tools, water and the harvest from the fruit trees.
+
+No dogs please, except assistance animals. Parking is limited, so please walk or ride if you can.
+
+Questions? Visit the garden shed on the day or email the volunteers through our website.
+
+@q L-01 1 | When does the open day finish?
++ 1 pm
+- 9 am ~D
+- 11.30 am ~D
+- 10.30 am ~D
+= "9 am to 1 pm."
+@q L-01 2 | What should children bring to the seed planting?
++ a hat
+- seeds ~N
+- $2 ~D
+- a pot ~D
+= "Kids' seed planting... (bring a hat)."
+@q L-01 2 | How much does membership cost for a student?
++ $20
+- $40 ~D
+- $2 ~D
+- nothing ~N
+= "$20 for students and pensioners."
+@q I-02 3 | Why are visitors asked to walk or ride?
++ Parking is limited.
+- Cars scare the bees. ~N
+- The garden is a long way away. ~N
+- Dogs are not allowed. ~D
+= "Parking is limited, so please walk or ride if you can."
+@q T-01 2 | What is the main purpose of this notice?
++ to invite people to the garden's open day
+- to sell sausages ~D
+- to explain how to compost ~D
+- to report on last year's harvest ~N
+= It gives the date, events and details of the open day.
+@q I-04 3 | Which benefit of membership is mentioned?
++ sharing tools, water and fruit
+- free sausages ~N
+- a free beehive ~N
+- parking spaces ~N
+= "Members share tools, water and the harvest from the fruit trees."
+
+@passage 26 | The Great Wall of Wind | Information report | P
+In parts of northern China, the desert has been creeping closer to farms and cities for decades. Strong winds carry sand and dust from the Gobi Desert, burying fields and causing storms that turn the sky orange.
+
+To fight back, China began a project in 1978 that has been nicknamed the "Great Green Wall". The plan is to plant a belt of trees, shrubs and grasses thousands of kilometres long by 2050. Roots hold the soil in place, and leaves slow the wind.
+
+Billions of trees have been planted. Satellite images show that some areas are greener than they were forty years ago, and dust storms in Beijing have become less frequent.
+
+However, the project has critics. In some places, the trees planted were not suited to the dry climate and died within a few years. Others drew up so much groundwater that nearby grasslands dried out. Scientists now recommend planting more native shrubs and grasses, which need less water.
+
+The project shows both the power and the difficulty of large-scale environmental change. Planting is only the start. The right plants, in the right places, must be cared for over many years.
+
+@q L-01 2 | What problem is the Great Green Wall meant to solve?
++ the desert spreading towards farms and cities
+- flooding rivers ~N
+- too many trees ~O
+- cold winters ~N
+= The desert "has been creeping closer to farms and cities".
+@q I-02 3 | How do plants help stop the desert spreading?
++ Roots hold soil and leaves slow the wind.
+- They make it rain every day. ~N
+- They make the sand heavier. ~N
+- They block the sun. ~N
+= "Roots hold the soil in place, and leaves slow the wind."
+@q L-01 2 | When did the project begin?
++ 1978
+- 2050 ~D
+- forty years from now ~N
+- 1987 ~N
+= "China began a project in 1978."
+@q I-04 3 | Which evidence suggests the project has had some success?
++ Dust storms in Beijing have become less frequent.
+- Some trees died. ~O
+- Grasslands dried out. ~O
+- The desert is in the north. ~D
+= Satellite images and fewer dust storms suggest improvement.
+@q W-01 3 | "Large-scale" in the final paragraph means
++ very big, covering a large area
+- measured with scales ~L
+- expensive ~N
+- quick ~N
+= The project covers thousands of kilometres.
+@q T-03 4 | What is the writer's overall view of the project?
++ It has had some success but also shows the challenges of such projects.
+- It is a complete failure. ~O
+- It has solved the problem entirely. ~O
+- It should be stopped. ~O
+= The text reports successes, then critics, then concludes it shows "both the power and the difficulty".
+
+@passage 27 | The Last Bus | Narrative | P
+Kai watched the red tail-lights of the last bus shrink and disappear around the corner. He had missed it by ten seconds. His phone showed four per cent battery.
+
+The bus stop was on a country road, and it was getting dark. He called home. No answer. He sent a text, "missed bus, at Miller's Rd stop", and watched the battery drop to two per cent.
+
+The road was silent apart from the crickets. Kai tried to remember what his dad always said: stay where people expect you to be. So he stayed, sitting on the bench under the single streetlight, his school bag on his knees.
+
+Twenty minutes later, headlights swung around the bend. A ute pulled over. It was Mrs Patel from the farm next door, a box of eggs on the seat beside her.
+
+"Your mum rang everyone she knows," she said, opening the door. "You did the right thing, staying put."
+
+As they drove home, Kai's phone gave a final buzz and went black. He didn't care.
+
+@q L-01 1 | Why was Kai at the bus stop alone?
++ He had just missed the last bus.
+- He was waiting for a friend. ~N
+- He lived at the bus stop. ~N
+- His dad told him to wait there. ~D
+= "He had missed it by ten seconds."
+@q I-01 3 | How was Kai probably feeling while he waited?
++ worried but trying to stay calm
+- excited ~O
+- bored and sleepy ~N
+- angry with Mrs Patel ~N
+= Darkness, low battery and silence would be worrying, but he remembered his dad's advice.
+@q I-02 3 | Why did Kai stay at the bus stop instead of walking home?
++ He followed his dad's advice to stay where people expected him to be.
+- He was too tired to walk. ~N
+- He was waiting for another bus. ~O
+- Mrs Patel told him to wait. ~D
+= He remembered: "stay where people expect you to be."
+@q I-04 3 | How did Mrs Patel know where to find Kai?
++ Kai's mum had phoned people and he had texted where he was.
+- She saw him from her farm. ~N
+- She drove the bus. ~N
+- Kai rang her. ~D
+= His text said "at Miller's Rd stop" and his mum "rang everyone she knows".
+@q W-02 3 | Why does the writer mention the phone battery several times?
++ to build tension as Kai's way of contacting home runs out
+- to advertise phones ~N
+- to show Kai plays games too much ~N
+- to explain the bus timetable ~N
+= The battery falling from four to two per cent increases the tension.
+@q I-01 3 | "He didn't care" at the end shows Kai
++ felt safe and relieved now that he was going home
+- was angry about his phone ~O
+- didn't like his phone ~N
+- was too tired to notice ~N
+= Once he was safe, the dead phone no longer mattered.
