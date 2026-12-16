@@ -1,0 +1,1354 @@
+# Year 5 reading: original passages and questions written for ReadySet.
+# Test sets: two passages each, 7 questions per passage. P = practice pool.
+# C1 and C2 reuse the hardest Year 3 passages (link items), each with one extra Year 5 question.
+
+@link R3-P21 | C1
+@q T-02 2 | Why does the writer put "Behold!" and "The Toastomatic 3000!" in speech marks?
++ They are the exact words Professor Plum says.
+- They are the names of chapters. ~N
+- They are words the writer is unsure about. ~N
+- They are the title of the story. ~D
+= Speech marks show the exact words a character says aloud.
+
+@link R3-P22 | C1
+@q I-04 2 | Which reason does the writer give that is about helping students learn?
++ Looking after a pet teaches responsibility.
+- Stroking an animal can lower stress. ~D
+- A guinea pig is small and gentle. ~D
+- Families could take it home. ~D
+= The first reason says caring for the pet helps students "learn to care for others".
+
+@link R3-P23 | C2
+@q T-01 2 | What kind of text is "The Snail Race"?
++ a narrative
+- a report ~P
+- a set of instructions ~P
+- a persuasive letter ~P
+= It tells a story with characters, a problem and an ending.
+
+@link R3-P24 | C2
+@q W-01 2 | In the text, "rubbish" is written in quotation marks ("rubbish" instruments). This shows the instruments
++ are made from rubbish but are not bad at all
+- sound terrible ~L
+- belong to someone called Rubbish ~N
+- should be thrown away ~O
+= The quotation marks show the word is used in a special way: the instruments are made from rubbish, but they still make good music.
+
+@passage 1 | The Night Train | Narrative | A1
+Freya had never been on a train at night before. The carriage hummed and rocked as it left the city behind, and the lights of houses flicked past the window like fireflies.
+
+Her little brother, Kit, pressed his nose to the glass. "Where are all the people going?" he asked.
+
+"Home, probably," said Freya. "Or somewhere new, like us."
+
+The family was moving to Broken Hill, where Dad had a new job. Freya hadn't wanted to leave her school or her best friend, Priya. She had cried when they hugged goodbye at the station, and she had promised to write every week.
+
+As the night grew darker, the houses disappeared. There was only the outline of hills and, above them, more stars than Freya had ever seen. Kit fell asleep with his head on her shoulder.
+
+Freya pulled out her notebook and began her first letter. Dear Priya, she wrote. You won't believe how many stars there are out here.
+
+She looked out at the enormous sky and, for the first time that day, she smiled.
+
+@q L-01 1 | Where is Freya's family moving to?
++ Broken Hill
+- the city ~D
+- Priya's house ~N
+- a farm ~N
+= "The family was moving to Broken Hill, where Dad had a new job."
+@q W-02 2 | The lights of houses "flicked past the window like fireflies". This suggests the lights were
++ small, bright and quickly gone
+- very large and still ~O
+- flashing red and blue ~N
+- insects flying in the carriage ~L
+= Fireflies are tiny moving lights, so the house lights looked small and passed quickly.
+@q I-01 2 | How did Freya feel about moving at first?
++ unhappy
+- excited ~O
+- angry with Kit ~N
+- relieved ~O
+= She "hadn't wanted to leave" and "had cried" when saying goodbye.
+@q I-02 3 | Why are there more stars visible as the night goes on?
++ They have left the city lights behind.
+- The train has gone up a mountain. ~N
+- It is a special night for stars. ~N
+- Freya is looking more carefully. ~N
+= As "the houses disappeared", there were fewer lights, so more stars could be seen.
+@q L-02 3 | What did Freya do after Kit fell asleep?
++ She started writing a letter to Priya.
+- She hugged Priya goodbye. ~S
+- She asked where the people were going. ~S
+- She cried at the station. ~S
+= "Kit fell asleep... Freya pulled out her notebook and began her first letter."
+@q I-01 4 | Why does Freya smile at the end?
++ She begins to feel hopeful about her new life.
+- She has finished her letter. ~D
+- Kit is asleep and quiet. ~D
+- She is going back home. ~O
+= The amazing sky gives her something exciting to share, and "for the first time that day" she feels happier.
+@q I-03 3 | What is the story mostly about?
++ a girl's feelings as she moves to a new place
+- how trains work at night ~N
+- two friends who write letters ~G
+- stars in the outback ~D
+= The story follows Freya's feelings about leaving home and starting somewhere new.
+
+@passage 2 | Honey Bees at Work | Information report | A1
+## A busy colony
+A single beehive can hold up to 60,000 honey bees. Each colony has one queen, a few hundred male bees called drones, and thousands of female worker bees.
+
+## Jobs for life
+A worker bee's job changes as she gets older. Young workers clean the cells of the hive and feed the baby bees, called larvae. Older workers build wax comb and guard the entrance. In the last weeks of their lives, workers become foragers. They fly out to collect nectar and pollen from flowers.
+
+## The waggle dance
+When a forager finds a good patch of flowers, she returns to the hive and performs a "waggle dance". She moves in a figure-eight pattern, shaking her body. The direction of the dance tells the other bees which way to fly, and the length of the waggle tells them how far to go.
+
+## Why bees matter
+As bees move from flower to flower, pollen sticks to their hairy bodies and is carried to other flowers. This is called pollination. Without it, many fruits and vegetables could not grow. About one-third of the food we eat depends on pollinators like bees.
+
+@q T-02 2 | Under which heading would you find out how bees share directions?
++ The waggle dance
+- A busy colony ~D
+- Jobs for life ~D
+- Why bees matter ~D
+= The "waggle dance" section explains how a forager tells other bees where flowers are.
+@q L-01 2 | What are baby bees called?
++ larvae
+- drones ~D
+- foragers ~D
+- workers ~D
+= "Feed the baby bees, called larvae."
+@q L-02 3 order | Put a worker bee's jobs in order, from youngest to oldest.
+1 cleaning cells and feeding larvae
+2 building comb and guarding the entrance
+3 collecting nectar and pollen
+= Young workers clean and feed, older workers build and guard, and in their last weeks they forage.
+@q I-04 3 | What does the length of the waggle tell other bees?
++ how far away the flowers are
+- which way to fly ~D
+- how many flowers there are ~N
+- what colour the flowers are ~N
+= "The length of the waggle tells them how far to go."
+@q W-01 3 | In the last section, "pollination" means
++ carrying pollen from flower to flower
+- making honey ~N
+- building a hive ~N
+- collecting water ~N
+= The text explains that pollen carried to other flowers "is called pollination".
+@q I-02 4 | Why might fewer bees mean less food for people?
++ Many crops need bees to pollinate them.
+- Bees eat a lot of our food. ~O
+- Honey is our main food. ~N
+- Bees protect crops from birds. ~N
+= "Without it, many fruits and vegetables could not grow."
+@q I-03 2 | What is the main purpose of the first section?
++ to describe who lives in a colony
+- to explain the waggle dance ~D
+- to explain why bees matter ~D
+- to describe a worker's jobs ~D
+= "A busy colony" names the queen, drones and workers.
+
+@passage 3 | The Forgotten Lighthouse | Narrative | A2
+Nobody had lived in the lighthouse on Gull Point for forty years. Its paint was peeling, its windows were cracked, and seabirds nested on the railings.
+
+Anika visited it every day after school. She would climb the rusty spiral staircase, all ninety-two steps, and sit at the top where the great lamp used to turn. From there she could see the whole bay: fishing boats, the long white beach, and the dark rocks where ships had once been wrecked.
+
+One afternoon, she found a man in a hi-vis vest measuring the doorway.
+
+"What are you doing?" she asked, more sharply than she meant to.
+
+"Checking if it's safe," he said. "The council might pull it down. Too expensive to fix."
+
+Anika's stomach dropped. That night she wrote a letter to the local paper. She explained how the lighthouse had saved sailors' lives, how it was part of the town's history, and how it could become a museum. Her teacher helped her send it.
+
+Three weeks later, a photo appeared on the front page. It showed the lighthouse and, beneath it, the headline: "Local Student Shines a Light on Old Tower."
+
+@q L-01 2 | How many steps does the staircase have?
++ ninety-two
+- forty ~D
+- twenty ~N
+- one hundred ~N
+= She climbs "the rusty spiral staircase, all ninety-two steps".
+@q W-02 2 | "Anika's stomach dropped." This means Anika
++ suddenly felt shocked and upset
+- felt sick from climbing ~L
+- was hungry ~L
+- fell down the stairs ~L
+= The phrase describes the sinking feeling of hearing bad news.
+@q I-01 3 | Why did Anika speak "more sharply than she meant to"?
++ She felt protective of the lighthouse.
+- She was scared of the man. ~N
+- She was tired after school. ~N
+- She knew the man. ~N
+= The lighthouse was special to her, so finding a stranger there made her defensive.
+@q I-02 3 | Why might the council pull the lighthouse down?
++ It would cost too much to fix.
+- Nobody visits it. ~D
+- The seabirds were damaging it. ~D
+- They needed the land for houses. ~N
+= The man says, "Too expensive to fix."
+@q I-04 4 | Which reason did Anika NOT give in her letter?
++ It was a good place to fish from.
+- It had saved sailors' lives. ~D
+- It was part of the town's history. ~D
+- It could become a museum. ~D
+= Her letter mentioned lives saved, history and a museum, but not fishing.
+@q W-02 4 | The headline says Anika "Shines a Light on Old Tower". This is clever because
++ it links the lighthouse's light with drawing attention to a problem
+- Anika fixed the lamp ~L
+- the photo was taken at night ~N
+- it is the lighthouse's new name ~N
+= "Shine a light on" means to draw attention to something, and lighthouses shine lights.
+@q I-01 1 | Where did Anika like to sit in the lighthouse?
++ at the top where the lamp used to turn
+- on the beach ~N
+- by the front door ~D
+- on the rocks ~D
+= She would "sit at the top where the great lamp used to turn".
+
+@passage 4 | Plastic-Free Lunch Challenge | Persuasive | A2
+Every school day, thousands of plastic wrappers, bags and straws end up in our school bins. Many of them will never break down. That is why our Student Council is asking every class to join the Plastic-Free Lunch Challenge next month.
+
+The challenge is simple. For four weeks, try to bring lunch with no single-use plastic. Use a lunchbox instead of cling wrap. Bring a refillable water bottle. Choose whole fruit, which comes in its own natural wrapper!
+
+Why should you take part? Plastic that escapes from bins can wash into creeks and the ocean. Turtles mistake plastic bags for jellyfish. Seabirds feed bits of plastic to their chicks. When we use less plastic, less of it ends up hurting animals.
+
+You might think one person can't make a difference. But if 500 students each avoid just two pieces of plastic a day, that is 1,000 pieces saved every school day. Over a term, that adds up to around 50,000 pieces!
+
+The class with the lowest plastic count at the end of the challenge will win a pizza party (served on reusable plates, of course).
+
+Sign up with your teacher by Friday. Let's show that our school cares.
+
+@q T-01 2 | What is the main purpose of this text?
++ to persuade students to join a challenge
+- to explain how plastic is made ~P
+- to tell a story about a turtle ~P
+- to give the rules of a pizza party ~D
+= It gives reasons to join and asks readers to "sign up".
+@q L-01 2 | How long does the challenge last?
++ four weeks
+- one day ~N
+- a whole term ~D
+- until Friday ~D
+= "For four weeks, try to bring lunch with no single-use plastic."
+@q I-02 3 | Why do some turtles eat plastic bags?
++ They think the bags are jellyfish.
+- They are very hungry. ~N
+- The bags taste like fish. ~N
+- Seabirds feed it to them. ~D
+= "Turtles mistake plastic bags for jellyfish."
+@q W-02 3 | Whole fruit "comes in its own natural wrapper". The "wrapper" is the fruit's
++ skin or peel
+- plastic bag ~O
+- lunchbox ~N
+- label ~N
+= The writer jokes that fruit skin is a natural wrapping.
+@q T-03 4 | Why does the writer include numbers like "1,000 pieces" and "50,000 pieces"?
++ to show that small actions add up to a big difference
+- to show how many students are in the school ~D
+- to show the cost of plastic ~N
+- to explain how to count plastic ~P
+= The numbers answer the worry that "one person can't make a difference".
+@q T-03 4 | Why does the writer add "(served on reusable plates, of course)"?
++ to show the prize also follows the plastic-free idea, in a fun way
+- to complain about the canteen ~N
+- because the pizza is free ~N
+- to describe what reusable plates are ~P
+= The brackets add a playful note that even the prize avoids single-use plastic.
+@q I-04 3 | Which action does the writer suggest instead of using cling wrap?
++ using a lunchbox
+- buying lunch ~N
+- using a paper bag ~N
+- eating less ~N
+= "Use a lunchbox instead of cling wrap."
+
+@passage 5 | Camp Diary | Diary | B1
+Monday
+We arrived at Camp Kookaburra at lunchtime. Our cabin has six bunk beds and smells like old socks. I got a top bunk next to the window, which is the best spot. Tonight we had spaghetti for dinner, then a night walk. Mr Okafor showed us a possum sitting in a gum tree. Its eyes glowed in the torchlight.
+
+Tuesday
+Today was the flying fox. I was so nervous that my hands were sweating. I almost let Tran go in front of me, but then I thought, "If I don't do it now, I never will." I clipped in, stepped off the platform and WHOOSH! It was the fastest thing I've ever done. I screamed the whole way, but it was a happy scream. I went three more times.
+
+Wednesday
+Canoeing on the lake. Lily and I kept going in circles because we were both paddling on the same side. We laughed so much that we nearly tipped over. In the afternoon we made damper on sticks over the campfire. Mine was burnt on the outside and gooey in the middle, but it still tasted amazing with golden syrup.
+
+Thursday
+Last night at camp. Everyone is sad to go home. I'm not sad about leaving the sock smell, though.
+
+@q L-01 1 | What was for dinner on Monday?
++ spaghetti
+- damper ~D
+- pizza ~N
+- sausages ~N
+= "Tonight we had spaghetti for dinner."
+@q I-01 2 | How did the writer feel before going on the flying fox?
++ nervous
+- bored ~O
+- angry ~N
+- sleepy ~N
+= "I was so nervous that my hands were sweating."
+@q I-01 2 | "It was a happy scream." This tells you the writer
++ enjoyed the flying fox
+- was hurt ~O
+- wanted to stop ~O
+- was scared of Tran ~N
+= The writer says the scream was happy and then went "three more times".
+@q I-02 2 | Why did Lily and the writer keep going in circles?
++ They were both paddling on the same side.
+- The lake was windy. ~N
+- They didn't have paddles. ~N
+- They were racing. ~N
+= "We kept going in circles because we were both paddling on the same side."
+@q T-02 1 | How is the diary organised?
++ by day of the week
+- by activity ~G
+- by person ~N
+- in alphabetical order ~N
+= Each entry starts with a day: Monday, Tuesday, Wednesday, Thursday.
+@q W-01 3 | The damper was "gooey in the middle". Gooey means
++ soft and sticky
+- hard and dry ~O
+- burnt ~D
+- hollow ~N
+= The outside was burnt but the inside was not cooked through, so it was soft and sticky.
+@q I-01 3 | What does the last sentence show about the writer?
++ They have a sense of humour.
+- They want to stay at camp forever. ~O
+- They are angry about the cabin. ~N
+- They will miss the cabin smell. ~O
+= The joke about not missing "the sock smell" is humorous.
+
+@passage 6 | The Great Wall of China | Information report | B1
+The Great Wall of China is one of the most famous structures in the world. It stretches across mountains, deserts and grasslands in northern China.
+
+The wall was not built all at once. Different rulers built and joined sections over about 2,000 years. The parts that most tourists visit today were built around 500 years ago, using bricks and stone.
+
+The wall was built to protect China from invaders from the north. Soldiers kept watch from towers along the wall. If they saw an enemy, they lit fires or sent smoke signals. The message could travel from tower to tower very quickly.
+
+Building the wall was dangerous and difficult. Millions of workers, including soldiers, farmers and prisoners, carried heavy materials up steep slopes.
+
+If you measure all its sections and branches, the Great Wall is more than 20,000 kilometres long. Some people believe the wall can be seen from space with the naked eye, but astronauts say this is a myth. The wall is very long, but it is quite narrow.
+
+@q L-01 1 | Where is the Great Wall?
++ northern China
+- southern China ~O
+- Japan ~N
+- India ~N
+= It "stretches across mountains, deserts and grasslands in northern China".
+@q L-01 2 | Why was the wall built?
++ to protect China from invaders
+- to mark a road ~N
+- to attract tourists ~D
+- to keep animals out ~N
+= "The wall was built to protect China from invaders from the north."
+@q L-02 2 | How did soldiers warn others that an enemy was coming?
++ by lighting fires or sending smoke signals
+- by ringing bells ~N
+- by riding horses to the city ~N
+- by writing letters ~N
+= "They lit fires or sent smoke signals."
+@q I-03 2 | Paragraph 2 is mainly about
++ how the wall was built over a long time
+- who visits the wall ~D
+- what the wall is made of today ~G
+- the soldiers on the wall ~D
+= It explains that different rulers built sections over about 2,000 years.
+@q W-01 3 | "Astronauts say this is a myth." A myth here means
++ something many people believe that is not true
+- an old story about gods ~L
+- a scientific fact ~O
+- a type of photograph ~N
+= The writer explains the wall cannot be seen from space, so the belief is untrue.
+@q I-02 3 | Why can't the wall be seen from space with the naked eye?
++ It is quite narrow.
+- It is too short. ~O
+- It is hidden by clouds. ~N
+- It is the same colour as the sky. ~N
+= "The wall is very long, but it is quite narrow."
+@q L-01 1 | About how long is the Great Wall, counting all its sections?
++ more than 20,000 kilometres
+- 2,000 kilometres ~D
+- 500 kilometres ~D
+- 200 kilometres ~N
+= "The Great Wall is more than 20,000 kilometres long."
+
+@passage 7 | Two Left Feet | Narrative | B2
+Marco could kick a soccer ball further than anyone in Year 5. He could run the 100 metres in fourteen seconds. But when Ms Russo announced the school dance concert, his face went pale.
+
+"Everyone performs," she said. "No exceptions."
+
+At the first rehearsal, Marco trod on his partner's toes four times. Her name was Bea, and she was the best dancer in the class.
+
+"Sorry," Marco mumbled for the fourth time. "I've got two left feet."
+
+Bea thought for a moment. "You play soccer, right? Dancing's just like footwork drills. Step, step, turn. Pretend the music is the whistle."
+
+Marco wasn't sure, but he tried it. Step, step, turn. Dribble left, dribble right. Slowly, his feet started to listen.
+
+On concert night, the hall was packed. Marco's heart thudded as the music began, but he heard it like a whistle and his feet knew what to do. When the song finished, the audience clapped and cheered. Marco grinned at Bea.
+
+"Same time next year?" she asked.
+
+"Only if we can do a goal celebration at the end," he said.
+
+@q L-01 1 | What sport does Marco play?
++ soccer
+- basketball ~N
+- tennis ~N
+- cricket ~N
+= Marco "could kick a soccer ball further than anyone in Year 5".
+@q I-01 2 | Why did Marco's face go pale when the concert was announced?
++ He was worried about dancing.
+- He was sick. ~N
+- He was excited. ~O
+- He did not like Ms Russo. ~N
+= He was good at sport but nervous about dancing in front of people.
+@q W-02 2 | Marco says, "I've got two left feet." He means
++ he is clumsy at dancing
+- he has hurt his foot ~L
+- his shoes are on the wrong feet ~L
+- he can only kick with his left foot ~L
+= "Two left feet" is a saying that means someone is clumsy.
+@q I-02 3 | How did Bea help Marco?
++ She compared dancing to soccer drills.
+- She taught him a new soccer trick. ~N
+- She danced by herself. ~N
+- She asked Ms Russo to let him skip it. ~N
+= She said dancing is "just like footwork drills" and to pretend the music is the whistle.
+@q W-02 3 | "Slowly, his feet started to listen." This means
++ his feet began to move the way he wanted
+- his feet grew ears ~L
+- he stopped dancing ~O
+- the music got quieter ~N
+= The writer gives his feet human qualities to show they were learning the steps.
+@q I-01 3 | How did Marco feel at the end of the concert?
++ proud and happy
+- embarrassed ~O
+- angry with Bea ~N
+- bored ~O
+= He "grinned at Bea" after the audience cheered.
+@q L-02 2 | What happened at the first rehearsal?
++ Marco trod on Bea's toes.
+- Marco scored a goal. ~N
+- The audience cheered. ~S
+- Bea fell over. ~N
+= "At the first rehearsal, Marco trod on his partner's toes four times."
+
+@passage 8 | How to Make a Paper Plane | Procedure | B2
+## Materials
+- one sheet of A4 paper
+
+## Steps
+- Fold the paper in half lengthwise, then open it out again. This makes a centre crease.
+- Fold the top two corners in so they meet at the centre crease. The top now looks like a pointed roof.
+- Fold the slanted edges in to the centre crease again. This makes the point sharper.
+- Fold the whole plane in half along the centre crease, with the folds on the outside.
+- Fold each side down to make the wings. Line the edge of each wing up with the bottom of the plane.
+- Hold the plane underneath and throw it gently forward, a little upwards.
+
+## Tips
+If your plane dives straight into the ground, bend the back edges of the wings up slightly. If it swoops up and then stalls, bend them down a little. Try different throws: a soft, level throw often works better than a hard one.
+
+@q T-01 1 | The main purpose of this text is to
++ explain how to make something
+- tell a story ~P
+- describe paper ~N
+- persuade people to fly ~P
+= It lists materials and steps for making a paper plane.
+@q L-01 1 | What do you need?
++ one sheet of A4 paper
+- scissors and glue ~N
+- two sheets of paper ~N
+- tape ~N
+= The materials list has only "one sheet of A4 paper".
+@q L-02 2 | What do you do straight after folding the top corners in?
++ fold the slanted edges in to the centre crease
+- fold the paper in half lengthwise ~S
+- make the wings ~S
+- throw the plane ~S
+= After the corners, "Fold the slanted edges in to the centre crease again."
+@q W-01 2 | "Fold the paper in half lengthwise." Lengthwise means
++ along the long side
+- along the short side ~O
+- from corner to corner ~N
+- in small pieces ~N
+= Lengthwise means along the length, the longer side.
+@q I-02 3 | What should you do if the plane dives into the ground?
++ bend the back edges of the wings up
+- bend the wings down ~O
+- throw it harder ~O
+- use heavier paper ~N
+= "If your plane dives straight into the ground, bend the back edges of the wings up slightly."
+@q T-02 2 | Why is the text split into "Materials", "Steps" and "Tips"?
++ so readers can quickly find each kind of information
+- because they are written by different people ~N
+- to show the order of planes ~N
+- to make the text longer ~N
+= The headings separate what you need, what to do and how to fix problems.
+@q W-01 3 | "If it swoops up and then stalls..." Stalls means it
++ stops moving forward and drops
+- flies faster ~O
+- turns in a circle ~N
+- lands perfectly ~O
+= The plane rises, then loses speed and drops; that is stalling.
+
+@passage 9 | The Clockmaker's Apprentice | Narrative | E1
+In the narrow street behind the market, there was a shop full of clocks. Hundreds of them ticked on the walls, each one slightly out of time with the next, so the whole room sounded like rain on a tin roof.
+
+The clockmaker, Mr Varga, was old and his hands shook. He needed help, so he put a sign in the window: APPRENTICE WANTED. PATIENCE ESSENTIAL.
+
+Lena was the only one who applied. She was twelve and had never fixed anything more complicated than a bike chain.
+
+"Why do you want to learn?" Mr Varga asked, peering over his glasses.
+
+"Because I want to know what's inside," Lena said. "How a few little wheels can count every second."
+
+For the first month, he let her do nothing but sort screws into tiny jars. Lena's fingers ached and she often wondered if she'd made a mistake. But she noticed things. Some screws were brass and some were steel. Some had threads as fine as a hair.
+
+One rainy afternoon, Mr Varga handed her a pocket watch that had stopped. "Your turn," he said.
+
+It took Lena three days. When the watch finally ticked in her palm, she held it to her ear for a long time. Mr Varga said nothing. He simply took down the sign from the window.
+
+@q W-02 3 | The clocks sounded "like rain on a tin roof". This suggests the ticking was
++ many small, quick sounds all at once
+- one loud bang ~O
+- completely silent ~O
+- coming from outside ~L
+= Rain on a tin roof is a pattering of many small sounds, like hundreds of clocks ticking at different times.
+@q L-01 2 | What did the sign in the window say was essential?
++ patience
+- strength ~N
+- experience ~N
+- a bike ~D
+= The sign said "PATIENCE ESSENTIAL".
+@q I-01 3 | Why did Lena want to be an apprentice?
++ She was curious about how clocks work.
+- She needed money. ~N
+- Her parents made her. ~N
+- She liked Mr Varga's shop. ~G
+= She said, "I want to know what's inside."
+@q I-02 4 | Why did Mr Varga make Lena sort screws for a month?
++ to test her patience and teach her to notice details
+- because he didn't trust her with clocks ever ~O
+- because the shop was untidy ~N
+- to punish her ~N
+= The sign said patience was essential, and sorting taught her to notice small differences.
+@q W-01 3 | "Some had threads as fine as a hair." Fine means
++ very thin
+- good ~L
+- expensive ~N
+- shiny ~N
+= Comparing the threads to a hair shows they were very thin.
+@q I-01 4 | How did Lena feel when the watch began to tick?
++ amazed and proud
+- disappointed ~O
+- bored ~O
+- worried ~N
+= She "held it to her ear for a long time", showing wonder at her success.
+@q I-04 4 | What does Mr Varga taking down the sign show?
++ He had decided Lena was the right apprentice.
+- He was closing the shop. ~N
+- He no longer needed help. ~D
+- He was angry with Lena. ~O
+= Taking down the sign shows he did not need to look for anyone else.
+
+@passage 10 | Life in a Coral Reef | Explanation | E1
+Coral reefs are sometimes called the "rainforests of the sea". They cover less than one per cent of the ocean floor, yet about a quarter of all ocean animals depend on them.
+
+A coral reef may look like rock, but it is made by living animals. Each coral is a colony of tiny creatures called polyps. A polyp is soft, like a jellyfish, but it builds a hard skeleton of limestone around itself. Over thousands of years, millions of these skeletons pile up to form a reef.
+
+Corals get most of their food from tiny algae that live inside them. The algae use sunlight to make food, and they share it with the coral. In return, the coral gives the algae a safe home. The algae also give coral its bright colours.
+
+When the sea becomes too warm, the coral becomes stressed and pushes the algae out. Without the algae, the coral turns white. This is called coral bleaching. If the water cools quickly, the algae can return. If it stays warm for too long, the coral may starve and die.
+
+Scientists are working on ways to help reefs survive, such as growing heat-tolerant corals and reducing pollution that runs into the sea from rivers.
+
+@q W-02 3 | Why are coral reefs called the "rainforests of the sea"?
++ They are home to a huge variety of living things.
+- They have trees growing on them. ~L
+- It rains a lot over reefs. ~L
+- They are green. ~N
+= Like rainforests, reefs support a great many kinds of animals.
+@q L-01 2 | What is a coral reef made of?
++ the skeletons of tiny animals called polyps
+- rocks from the sea floor ~O
+- seaweed ~N
+- sand and shells ~N
+= Polyps build limestone skeletons that pile up to form a reef.
+@q I-02 3 | How do the coral and algae help each other?
++ The algae make food and the coral gives them a home.
+- The coral eats the algae. ~O
+- The algae protect the coral from sharks. ~N
+- They both make limestone. ~N
+= The algae share food made from sunlight; the coral gives "a safe home".
+@q I-02 4 | Why does bleached coral turn white?
++ It has pushed out the coloured algae.
+- It has been painted by scientists. ~N
+- The sun has burnt it. ~N
+- It is covered in sand. ~N
+= "The algae also give coral its bright colours" and bleached coral has lost its algae.
+@q L-02 4 order | Put these stages of coral bleaching in order.
+1 The sea becomes too warm.
+2 The coral pushes out the algae.
+3 The coral turns white.
+4 The coral may starve if the water stays warm.
+= The text describes warming, then the algae being pushed out, then whitening, then possible starving.
+@q W-01 3 | "Heat-tolerant corals" are corals that
++ can survive in warmer water
+- live only in cold water ~O
+- are coloured red ~N
+- grow very fast ~N
+= Tolerant means able to put up with something, here heat.
+@q T-02 3 | What is the purpose of the last paragraph?
++ to describe what is being done to help reefs
+- to explain what coral is made of ~D
+- to describe coral colours ~D
+- to say that reefs cannot be saved ~O
+= It mentions ways scientists are helping reefs survive.
+
+@passage 11 | The Market Stall Problem | Narrative | E2
+Josie and her cousin Ahmed had a stall at the school fete. They had baked forty lemon cupcakes and decorated them with yellow icing and tiny sugar flowers.
+
+By eleven o'clock they had sold only five.
+
+"I don't get it," said Ahmed. "They look great."
+
+Across the hall, a long queue snaked from the chocolate brownie stall. Josie watched a boy walk away with three brownies stacked in his hands.
+
+"Maybe people don't like lemon," she said.
+
+Ahmed shook his head. "My nan's lemon cupcakes are famous. People just don't know what they're missing."
+
+Josie had an idea. She cut two cupcakes into small pieces and put them on a plate with a sign: FREE TASTE. Then she walked around the hall offering them to people.
+
+A woman took a piece, chewed, and her eyebrows shot up. "These are delicious!" she said, and bought four. Her friend bought two more.
+
+By lunchtime, the tray was empty. Ahmed counted the money twice. "We sold everything," he said, amazed. "Even after giving some away."
+
+Josie grinned. "Sometimes you have to give a little to get a lot."
+
+@q L-01 2 | How many cupcakes had they sold by eleven o'clock?
++ five
+- forty ~D
+- four ~D
+- two ~D
+= "By eleven o'clock they had sold only five."
+@q W-02 3 | "A long queue snaked from the chocolate brownie stall." This tells you the queue was
++ long and winding
+- moving very fast ~N
+- dangerous ~L
+- very short ~O
+= "Snaked" describes a line that bends and winds like a snake.
+@q I-02 3 | Why did Josie offer free tastes?
++ so people would find out how good the cupcakes were
+- because the cupcakes were stale ~N
+- to get rid of leftovers ~N
+- because Ahmed told her to ~N
+= Ahmed said people "don't know what they're missing", so tasting would show them.
+@q I-01 3 | The woman's "eyebrows shot up". This shows she was
++ pleasantly surprised
+- angry ~O
+- confused ~N
+- bored ~O
+= Raised eyebrows show surprise, and she then says they are delicious.
+@q I-04 4 | How did the free tastes affect sales?
++ They led to all the cupcakes being sold.
+- They made sales go down. ~O
+- They made no difference. ~O
+- They only sold two more. ~D
+= After the tastes, people bought several cupcakes and "the tray was empty".
+@q I-03 4 | What does Josie mean by "Sometimes you have to give a little to get a lot"?
++ Giving something away can lead to a bigger reward.
+- You should always give everything away. ~G
+- Cupcakes should be smaller. ~L
+- Selling is easy. ~N
+= Giving away two cupcakes helped sell the rest.
+@q I-01 2 | How did Ahmed feel at the end?
++ amazed
+- disappointed ~O
+- angry ~N
+- worried ~N
+= Ahmed counted the money twice and said "We sold everything," amazed.
+
+@passage 12 | Should Kids Have Homework? | Discussion | E2
+Homework is one of the most argued-about topics in schools. Some people think it is essential; others think young students would be better off without it. Here are both sides.
+
+## For homework
+Supporters say homework helps students practise what they learn in class. Reading every night, for example, can improve vocabulary and fluency. Homework can also teach students to manage their time and work independently. Some parents like homework because it shows them what their child is learning.
+
+## Against homework
+Critics argue that, for primary students, homework does not make much difference to results. They say children need time to play outside, join sport and spend time with family, which also helps them learn. Homework can cause arguments at home and stress for children who find it hard. Not all families have the time, space or resources to help.
+
+## A middle path
+Many schools now choose a balance: short, simple tasks such as nightly reading, with no long projects. Some let students choose from a list of activities. The goal is for homework to be useful, not a burden.
+
+What do you think? The best answer may depend on the age of the student and the type of homework.
+
+@q T-01 3 | What kind of text is this?
++ a discussion giving more than one point of view
+- a persuasive text for one side only ~P
+- a story about a student ~P
+- a set of homework instructions ~P
+= It presents arguments "for", "against" and "a middle path".
+@q L-01 2 | According to supporters, how can reading every night help?
++ It can improve vocabulary and fluency.
+- It can make students tired. ~O
+- It can replace sport. ~N
+- It can stop arguments at home. ~O
+= "Reading every night... can improve vocabulary and fluency."
+@q I-04 3 | Which is an argument AGAINST homework?
++ Children need time to play and be with family.
+- It teaches time management. ~O
+- It shows parents what children learn. ~O
+- It helps students practise. ~O
+= Critics say children need time "to play outside... and spend time with family".
+@q W-01 3 | "The goal is for homework to be useful, not a burden." A burden is
++ something heavy or hard to cope with
+- a type of reward ~O
+- a school subject ~N
+- a long holiday ~N
+= The sentence contrasts useful with burden, meaning something that weighs you down.
+@q T-02 4 | Why does the writer use headings?
++ to separate the different points of view
+- to show the most important word ~N
+- to list the names of experts ~N
+- to tell the order of homework tasks ~N
+= The headings show where each side's arguments begin.
+@q I-03 4 | What is the "middle path" the writer describes?
++ short, simple homework tasks instead of none or lots
+- no homework at all ~D
+- long projects every week ~O
+- homework only for parents ~N
+= Schools choose "short, simple tasks such as nightly reading, with no long projects".
+@q T-03 4 | What is the writer's own position?
++ The writer does not choose a side and asks readers to decide.
+- The writer strongly supports homework. ~P
+- The writer strongly opposes homework. ~P
+- The writer thinks parents should do homework. ~N
+= The writer ends with "What do you think?" and says the answer "may depend".
+
+@passage 13 | The Drought Year | Narrative | D1
+The dam on the Morrisons' farm had shrunk to a brown puddle. Cracks spread across the dry mud around it like the lines on an old map. Every morning, Jack's dad stood at the edge with his hands in his pockets and said nothing.
+
+It had not rained properly for eleven months. The paddocks, once green, were the colour of cardboard. The sheep crowded around the feeder when Jack's mum drove out with hay, pushing and bleating.
+
+"We'll have to sell some of the flock," Dad said one night at dinner. He said it quietly, but Jack heard the crack in his voice.
+
+Jack lay awake that night listening to the roof creak in the wind. He thought about Patch, the lamb he had raised by hand when its mother died. Would Patch be sold?
+
+In the morning, Jack found his dad at the shed. "Can Patch stay?" he asked. "I'll give him my pocket money for feed. I'll do extra jobs."
+
+Dad looked at him for a long moment. Then he put a heavy hand on Jack's shoulder. "Patch stays," he said. "We look after our own."
+
+Two weeks later, Jack woke to a strange sound drumming on the iron roof. He ran outside in his pyjamas. Rain. Real, heavy rain, soaking the thirsty ground. Dad was already standing in the yard, his face turned up to the sky, laughing.
+
+@q W-02 3 | Cracks spread "like the lines on an old map". This image shows the mud was
++ very dry and split in many places
+- covered in water ~O
+- marked with roads ~L
+- brown and smooth ~O
+= The cracks branching across the dried mud look like lines on a map.
+@q I-01 3 | Why did Dad stand at the dam "with his hands in his pockets and said nothing"?
++ He was worried about the drought.
+- He was bored. ~N
+- He was cold. ~N
+- He was waiting for Jack. ~N
+= The dam was almost dry, and his silence shows how worried he was.
+@q W-01 3 | Jack heard "the crack in his voice". This means Dad's voice
++ showed he was upset
+- was very loud ~O
+- had a cold ~L
+- was angry ~N
+= A voice that cracks shows strong emotion, such as sadness.
+@q I-02 4 | Why might the family have to sell some sheep?
++ There was not enough grass or water to feed them.
+- The sheep were sick. ~N
+- They wanted to buy cows. ~N
+- Jack asked them to. ~O
+= The paddocks were dry and the sheep relied on hay, so feeding them all was hard.
+@q I-01 4 | What does Jack's offer to pay for feed show about him?
++ He cares deeply about Patch and is willing to sacrifice.
+- He wants more pocket money. ~O
+- He does not understand the drought. ~N
+- He is trying to get out of jobs. ~O
+= He offers his own money and extra work to keep Patch.
+@q W-02 4 | Why does the writer call the ground "thirsty"?
++ to show how badly the land needed water
+- because the ground was drinking ~L
+- because the sheep were thirsty ~D
+- to show it was flooded ~O
+= Giving the ground a human feeling shows how dry it was.
+@q I-04 5 | How does Dad's behaviour at the end contrast with the beginning?
++ He goes from silent and worried to laughing with relief.
+- He goes from happy to sad. ~O
+- He is worried the whole time. ~O
+- He stays silent the whole time. ~O
+= At first he "said nothing" at the dam; at the end he stands in the rain "laughing".
+
+@passage 14 | The Platypus Puzzle | Information report | D1
+When a preserved platypus was first sent from Australia to England in 1799, scientists thought it was a joke. It had the bill of a duck, the tail of a beaver and the feet of an otter. Some believed a trickster had sewn different animals together. One scientist even tried to cut off the bill with scissors to find the stitches.
+
+The platypus is real, of course, and it is even stranger than those scientists knew. It is a mammal, because it has fur and feeds its young on milk. Yet it lays eggs, like a bird or reptile. The mother does not have nipples; instead, milk oozes from patches on her skin, and the babies lap it up.
+
+A platypus hunts underwater with its eyes, ears and nose shut tight. So how does it find food? Its rubbery bill is packed with tens of thousands of sensors. These can detect the tiny electric signals given off by the muscles of shrimps, worms and insect larvae hiding in the mud.
+
+Male platypuses have a sharp spur on each back ankle that can deliver venom. The venom is not deadly to humans, but it causes terrible pain that can last for weeks.
+
+Platypuses live only in eastern Australia, in rivers and lakes. Because they are shy and active mostly at dawn and dusk, many Australians have never seen one in the wild.
+
+@q I-02 3 | Why did scientists in England think the platypus was a joke?
++ It looked like parts of different animals joined together.
+- It was very small. ~N
+- It arrived without a bill. ~N
+- It was alive and escaped. ~N
+= It had "the bill of a duck, the tail of a beaver and the feet of an otter".
+@q I-04 4 | Which features make the platypus a mammal?
++ It has fur and feeds its young milk.
+- It lays eggs. ~O
+- It has a bill and webbed feet. ~D
+- It has venom. ~D
+= "It is a mammal, because it has fur and feeds its young on milk."
+@q L-01 3 | How does a platypus find food underwater?
++ Its bill senses tiny electric signals.
+- It uses its excellent eyesight. ~O
+- It listens for prey. ~O
+- It smells the mud. ~O
+= Its eyes, ears and nose are shut; its bill detects electric signals.
+@q W-01 4 | "Milk oozes from patches on her skin." Oozes means
++ flows out slowly
+- sprays out quickly ~O
+- dries up ~N
+- freezes ~N
+= Ooze describes a slow, thick flow.
+@q I-02 4 | Why did one scientist try to cut the bill with scissors?
++ He wanted to find stitches to prove it was fake.
+- He wanted to study the sensors. ~N
+- The bill was damaged. ~N
+- He wanted to make it look like a duck. ~N
+= He thought it had been sewn together and looked for "the stitches".
+@q I-02 4 | Why have many Australians never seen a platypus in the wild?
++ They are shy and active mainly at dawn and dusk.
+- They live only in zoos. ~N
+- They are extinct. ~O
+- They live in the ocean. ~O
+= "Because they are shy and active mostly at dawn and dusk..."
+@q I-03 5 | What is the main idea of the whole text?
++ The platypus is a real animal with many unusual features.
+- Scientists in 1799 made many mistakes. ~G
+- Platypus venom is dangerous. ~G
+- Platypuses live in eastern Australia. ~G
+= Each paragraph describes another surprising feature of this real animal.
+
+@passage 15 | A Letter to the Council | Persuasive letter | D2
+Dear Councillors,
+
+I am writing about the empty block on Banksia Street, beside the train station. At the moment it is fenced off and full of weeds and broken glass. I would like to suggest that it be turned into a community garden.
+
+A community garden would bring our neighbourhood together. Many people in our area live in flats and units without backyards. A shared garden would give them somewhere to grow vegetables, meet neighbours and spend time outdoors. My grandmother, who lives alone, says she would visit every day.
+
+The garden would also make the street safer and more attractive. Right now, people avoid walking past the block at night. Gardens with paths and lights would bring more people to the area, and busy places are safer places.
+
+Some councillors may worry about the cost. However, community gardens are usually run by volunteers. Our school's environment club has already offered to help build garden beds, and the hardware store on Main Road has offered to donate soil and tools.
+
+Finally, a garden would be good for the environment. Plants provide food and shelter for birds and bees, and they help keep the area cool in summer.
+
+I hope you will consider my idea. I have attached a petition with 214 signatures from local residents who agree.
+
+Yours sincerely,
+Talia Nguyen, Year 5
+
+@q T-01 3 | What does Talia want the council to do?
++ turn the empty block into a community garden
+- build a new train station ~N
+- clean up the broken glass only ~G
+- give her grandmother a backyard ~D
+= She suggests the block "be turned into a community garden".
+@q L-01 3 | Why does Talia say many locals need a shared garden?
++ Many live in flats and units without backyards.
+- They want to sell vegetables. ~N
+- The council asked them. ~N
+- They don't like the station. ~N
+= "Many people in our area live in flats and units without backyards."
+@q T-02 4 | What is the job of the word "However" in paragraph 4?
++ It introduces Talia's answer to a worry.
+- It adds another reason for the garden. ~D
+- It ends the letter. ~N
+- It shows a change of time. ~N
+= After the worry about cost, "However" introduces her reply: volunteers will run it.
+@q T-03 4 | Why does Talia mention her grandmother?
++ to give a real example of someone who would benefit
+- because her grandmother wrote the letter ~N
+- to complain about her grandmother ~N
+- to show her grandmother is a councillor ~N
+= A personal example makes her argument more convincing.
+@q I-04 4 | Which people or groups have offered to help?
++ the school environment club and a hardware store
+- the train station staff ~N
+- the councillors ~O
+- the police ~N
+= The environment club will build beds and the hardware store will donate soil and tools.
+@q T-03 5 | Why does Talia include the petition at the end?
++ to show that many local people support her idea
+- to ask for money ~N
+- to list her friends' names ~N
+- to prove she wrote the letter ~N
+= 214 signatures show wide support, which strengthens her argument.
+@q W-01 4 | "Busy places are safer places." What does Talia mean?
++ When more people are around, crime is less likely.
+- Busy people are safer drivers. ~L
+- The garden should only open in the day. ~N
+- Places with lots of traffic are dangerous. ~O
+= She argues that more people walking by would make the area safer.
+
+@passage 16 | The River Spirit | Myth | D2
+Long ago, before there were roads or towns, a great river wound through the valley. The people who lived beside it believed it was guarded by a spirit named Mirri, who took the form of a silver fish.
+
+Mirri gave the people everything they needed: fish to eat, water to drink and reeds to weave baskets. In return, she asked only one thing. "Take what you need," she told them, "and never more."
+
+For many years, the people kept this promise. But one summer, a man named Tolek grew greedy. He built a great net that stretched from one bank to the other. In a single morning he caught more fish than his family could eat in a month. He laughed and said, "Why should I share with a fish?"
+
+That night, the river grew quiet. By morning, the water had sunk so low that the fish lay gasping on the mud. The reeds turned brown. The people were frightened. They went to Tolek and demanded that he make things right.
+
+Ashamed, Tolek cut his net and threw every fish he still had back into the shallow water. He knelt on the bank and asked Mirri for forgiveness.
+
+For three days nothing happened. On the fourth, a silver flash appeared in the shallows. Then the rain began, and the river rose until it ran full and clear once more.
+
+From that day, the people never took more than they needed, and they told the story of Tolek to every child.
+
+@q L-01 3 | What form did the river spirit take?
++ a silver fish
+- a bird ~N
+- an old woman ~N
+- a river reed ~D
+= Mirri "took the form of a silver fish".
+@q L-01 3 | What was the one thing Mirri asked of the people?
++ to take what they needed and never more
+- to give her fish ~O
+- to build nets ~O
+- to leave the valley ~N
+= "Take what you need, and never more."
+@q I-01 4 | What does Tolek's comment "Why should I share with a fish?" show about him?
++ He did not respect the river spirit.
+- He was afraid of Mirri. ~O
+- He wanted to make friends with the fish. ~O
+- He was very hungry. ~N
+= He mocks the idea of sharing with the spirit, showing disrespect.
+@q I-02 4 | According to the myth, why did the river sink low?
++ Mirri was angry that Tolek had broken the promise.
+- It was a very hot summer. ~D
+- Tolek's net blocked the water. ~N
+- The people drank too much. ~N
+= The river changed the night after Tolek's greed, as a punishment.
+@q L-02 4 order | Put these events in order.
+1 Tolek builds a net across the river.
+2 The river sinks low.
+3 Tolek cuts his net and asks forgiveness.
+4 Rain falls and the river fills again.
+= The myth moves from greed, to punishment, to apology, to the river's return.
+@q I-03 5 | What lesson does this myth teach?
++ Do not take more from nature than you need.
+- Fishing is wrong. ~G
+- Rivers are dangerous. ~N
+- Always build strong nets. ~O
+= The people learned to never take more than they needed.
+@q T-01 5 | Why did the people "tell the story of Tolek to every child"?
++ so each new generation would learn the lesson
+- because Tolek was a hero ~O
+- to frighten children away from the river ~G
+- because it was a funny story ~N
+= Myths are passed down to teach important values.
+
+@passage 17 | Inside a Volcano | Explanation | F1
+Deep beneath the Earth's surface, temperatures are hot enough to melt rock. This melted rock is called magma. Because magma is lighter than the solid rock around it, it slowly rises, collecting in pools called magma chambers a few kilometres underground.
+
+Magma contains dissolved gases, such as water vapour and carbon dioxide, a little like the bubbles in a fizzy drink. While the magma is deep and under great pressure, the gases stay dissolved. As it rises and the pressure drops, the gases form bubbles. If the magma is thick and sticky, the bubbles cannot escape easily. Pressure builds and builds until the rock above gives way, and the volcano erupts explosively, blasting ash and rock high into the air.
+
+If the magma is runny, the gas escapes more gently. Instead of exploding, the volcano oozes rivers of lava, the name for magma once it reaches the surface. The volcanoes of Hawaii are famous for these slow, glowing lava flows, which can be watched from a safe distance.
+
+Over many eruptions, layers of ash and cooled lava build up around the opening, or vent. This is how the familiar cone shape of a volcano forms. Some volcanoes are still growing today.
+
+Although volcanoes can be destructive, they also create. The ash breaks down into some of the most fertile soil on Earth, and many islands, including Hawaii and Iceland, were built entirely by volcanic eruptions.
+
+@q W-01 4 | What is the difference between magma and lava?
++ Magma is underground; lava is magma that has reached the surface.
+- Magma is hot; lava is cold. ~N
+- Magma is runny; lava is sticky. ~N
+- They are two different kinds of rock. ~G
+= Lava is "the name for magma once it reaches the surface".
+@q I-02 4 | Why does magma rise?
++ It is lighter than the solid rock around it.
+- It is pushed up by water. ~N
+- It is pulled by the Moon. ~N
+- It is heavier than rock. ~O
+= "Because magma is lighter than the solid rock around it, it slowly rises."
+@q W-02 4 | Why does the writer compare magma to "a fizzy drink"?
++ to help explain how gases are held in a liquid and form bubbles
+- because magma tastes sweet ~L
+- because volcanoes are fun ~N
+- to show that magma is cold ~L
+= Like a fizzy drink, magma holds gases that bubble out when pressure drops.
+@q I-04 5 | What makes an eruption explosive rather than gentle?
++ thick, sticky magma that traps gas bubbles
+- runny magma that lets gas escape ~O
+- magma that has no gases in it ~N
+- a volcano with a wide cone ~N
+= Sticky magma traps gas so pressure builds until the rock "gives way".
+@q L-02 5 order | Put these stages in the order they happen in an explosive eruption.
+1 Magma rises from deep underground.
+2 Gases form bubbles as the pressure drops.
+3 Pressure builds under the rock.
+4 Ash and rock blast into the air.
+= Magma rises, bubbles form, pressure builds, and then the eruption happens.
+@q I-03 5 | What is the main point of the final paragraph?
++ Volcanoes can be useful as well as destructive.
+- Volcanoes destroy islands. ~O
+- Hawaii has the best soil. ~G
+- All volcanoes are still growing. ~D
+= It says volcanoes "also create": fertile soil and new islands.
+@q T-02 4 | How does the writer help readers understand the words "magma chambers" and "vent"?
++ by explaining or naming them right next to where they are used
+- by putting them in a glossary at the end ~N
+- by using pictures ~N
+- by leaving readers to guess ~O
+= Each term is explained in the same sentence ("pools called magma chambers", "the opening, or vent").
+
+@passage 18 | The New Kid | Narrative | F1
+On her first day at Cedar Park Primary, Amara's mum told her to "just be yourself". The trouble was that Amara wasn't sure who that was in a place where nobody knew her.
+
+At her old school she had been the girl who knew every dinosaur, who could hold her breath for forty seconds, who laughed so loudly that the teacher sometimes had to pause. Here, she felt like a blank page.
+
+At recess she sat on the edge of a bench and pretended to be very interested in her apple. A group of girls nearby were arguing about whether a Spinosaurus could beat a T. rex.
+
+"T. rex, obviously," said one girl with a long plait. "It's the king."
+
+Amara bit her lip. She knew the answer. She knew it so well that her words were practically climbing up her throat. But what if they thought she was a know-it-all?
+
+"Actually," she heard herself say, "Spinosaurus was longer. But it mostly ate fish, so a T. rex would probably win on land. In water, though, I'd bet on Spinosaurus."
+
+The girls turned. For a terrible second, nobody spoke.
+
+Then the girl with the plait grinned. "Okay, dinosaur expert. Which one would win: Triceratops or Stegosaurus?"
+
+By the end of recess, Amara was sitting in the middle of the bench. And when someone made a joke about a Stegosaurus's tiny brain, she laughed so loudly that a teacher on duty looked over.
+
+She was beginning to remember exactly who she was.
+
+@q W-02 4 | Amara "felt like a blank page". This means she felt
++ as though nobody knew anything about her yet
+- bored ~N
+- clever ~N
+- ready to draw ~L
+= A blank page has nothing written on it, like her new identity at the school.
+@q I-01 4 | Why did Amara pretend to be very interested in her apple?
++ She felt shy and didn't know anyone.
+- She was very hungry. ~L
+- She did not like dinosaurs. ~O
+- She was waiting for her mum. ~N
+= She sat on the edge of the bench feeling unsure, so she pretended to be busy.
+@q W-02 4 | "Her words were practically climbing up her throat." This shows Amara
++ really wanted to say what she knew
+- felt sick ~L
+- had a sore throat ~L
+- was about to cry ~N
+= The image shows how hard it was to hold the words in.
+@q I-01 5 | Why did Amara hesitate before speaking?
++ She was worried the girls would think she was a know-it-all.
+- She wasn't sure of the answer. ~O
+- She didn't like the girls. ~N
+- A teacher was watching. ~D
+= "But what if they thought she was a know-it-all?"
+@q I-04 5 | How do the details about Amara's old school connect to the ending?
++ The loud laugh and dinosaur knowledge return, showing she is herself again.
+- They show she should go back to her old school. ~N
+- They show she has changed into someone new. ~O
+- They are not connected to the ending. ~O
+= At the end she shares dinosaur facts and laughs loudly, just as she did before.
+@q W-01 4 | "For a terrible second, nobody spoke." Why does the writer use the word "terrible"?
++ to show how long and worrying the silence felt to Amara
+- because something bad happened ~L
+- because the girls were angry ~N
+- because the bell rang ~N
+= It was only a second, but Amara was anxious about how they'd react.
+@q I-03 5 | What is the main message of the story?
++ Being true to yourself can help you make friends.
+- Dinosaur facts are important. ~G
+- New schools are always scary. ~G
+- You should never correct people. ~O
+= Amara made friends by sharing what she loved and acting like herself.
+
+@passage 19 | Sir Douglas Mawson's Journey | Biography | F2
+In 1912, the Australian geologist Douglas Mawson led an expedition to explore an unknown part of Antarctica. With two companions, Belgrave Ninnis and Xavier Mertz, he set out with dog sledges to map the frozen coast.
+
+For five weeks the journey went well. Then, on 14 December, disaster struck. Ninnis, his sledge and his team of dogs vanished into a deep crevasse, a crack in the ice hidden beneath a crust of snow. Mawson and Mertz peered over the edge but could see only darkness. Ninnis was gone, and with him most of their food and their tent.
+
+The two survivors turned back. They were more than 500 kilometres from their base hut. With almost no supplies, they were forced to eat their remaining dogs. Mertz grew weaker and weaker, and on 8 January 1913 he died.
+
+Mawson was alone. His feet were so damaged that the soles came away; he tied them back on with strips of cloth. He fell into a crevasse himself and dangled on his rope above the void. Exhausted, he considered giving up, but he used every last bit of strength to haul himself out.
+
+Mawson struggled on for another month. When he finally reached the hut on 8 February, he saw the ship that was meant to carry the expedition home sailing away on the horizon. He had missed it by a matter of hours. Six men had stayed behind to look for him, and Mawson had to spend another long winter in Antarctica.
+
+He returned to Australia in 1914 as a hero. His scientific work, including some of the first detailed maps and studies of the region, is still valued today. His face once appeared on the Australian $100 note.
+
+@q W-01 4 | What is a crevasse?
++ a deep crack in the ice
+- a frozen lake ~N
+- a type of sledge ~N
+- a snowstorm ~N
+= The text explains it as "a crack in the ice hidden beneath a crust of snow".
+@q I-02 4 | Why was losing Ninnis's sledge such a disaster for the others?
++ It carried most of their food and their tent.
+- It carried their maps. ~N
+- It had the fastest dogs. ~N
+- It was the only way back to the ship. ~N
+= "With him most of their food and their tent" were lost.
+@q L-02 5 order | Put these events in the order they happened.
+1 Ninnis falls into a crevasse.
+2 Mertz dies.
+3 Mawson falls into a crevasse and climbs out.
+4 Mawson sees the ship sailing away.
+= The dates and sequence in the text give this order.
+@q I-01 5 | What does the detail about Mawson tying the soles of his feet back on show?
++ how determined he was to survive
+- that he was a doctor ~N
+- that his boots were broken ~L
+- that he was careless ~O
+= Continuing despite such injuries shows great determination.
+@q I-04 5 | Why did Mawson have to stay in Antarctica for another winter?
++ He missed the ship home by a few hours.
+- He wanted to finish his maps. ~N
+- The six men refused to leave. ~O
+- His hut was destroyed. ~N
+= He saw the ship "sailing away"; he "had missed it by a matter of hours".
+@q T-01 5 | Why does the writer end with information about Mawson's scientific work and the $100 note?
++ to show how he was honoured and remembered
+- to explain how money is made ~N
+- to argue that he was not a hero ~O
+- to describe the weather in Antarctica ~N
+= The last paragraph shows his lasting importance after the journey.
+@q T-02 4 | How is this biography mainly organised?
++ in time order, using dates
+- by comparing explorers ~N
+- as a list of facts in no order ~N
+- as a set of instructions ~P
+= Dates like 1912, 14 December and 8 January 1913 move the account forward in time.
+
+@passage 20 | Robots in Our Future | Discussion | F2
+Robots are no longer just characters in science-fiction movies. They vacuum floors, build cars, help surgeons and even deliver parcels. As robots become smarter and cheaper, people are asking an important question: will they make our lives better or worse?
+
+Supporters point out that robots can do jobs that are dangerous, dirty or dull. Robots already explore deep oceans, defuse bombs and work inside damaged nuclear power stations where it is too risky for people. In hospitals, robotic arms allow surgeons to make tiny, precise cuts, which can help patients recover faster.
+
+Others are more cautious. If robots can do many jobs more cheaply than people, some workers may lose their jobs. Truck drivers, factory workers and checkout staff are among those whose work could change. Critics also worry about privacy, since many robots collect information using cameras and microphones.
+
+There is a further question about responsibility. If a self-driving car causes an accident, who is to blame: the owner, the company that built it, or the person who wrote its computer program? Our laws were written for a world without thinking machines, and they may need to change.
+
+Most experts agree that robots will become a bigger part of everyday life. The real choice may not be whether to use robots, but how to use them fairly and safely. That decision belongs to all of us.
+
+@q T-01 4 | What is the main purpose of this text?
++ to explore different views about robots
+- to persuade readers to buy a robot ~P
+- to explain how to build a robot ~P
+- to tell a story about a robot ~P
+= It presents supporters' and critics' views, then a conclusion.
+@q I-04 4 | Which is a benefit of robots mentioned in the text?
++ They can work in places too dangerous for people.
+- They will create more jobs for truck drivers. ~O
+- They protect people's privacy. ~O
+- They make laws easier to write. ~N
+= Robots can work in "damaged nuclear power stations where it is too risky for people".
+@q W-01 4 | "Others are more cautious." Cautious means
++ careful and concerned about possible problems
+- excited ~O
+- angry ~N
+- uninterested ~N
+= The paragraph that follows describes their worries.
+@q I-02 5 | Why do critics worry about privacy?
++ Many robots collect information with cameras and microphones.
+- Robots can talk to strangers. ~N
+- Robots are very expensive. ~N
+- Robots work in hospitals. ~D
+= "Many robots collect information using cameras and microphones."
+@q I-02 5 | Why might laws need to change, according to the writer?
++ They were written before thinking machines existed.
+- Robots have asked for new laws. ~N
+- Too many people break the law. ~N
+- Robots cannot read laws. ~L
+= "Our laws were written for a world without thinking machines."
+@q T-03 5 | What does the writer suggest in the final paragraph?
++ The important question is how to use robots fairly and safely.
+- Robots should be banned. ~O
+- Robots will never be common. ~O
+- Only experts should decide about robots. ~O
+= "The real choice may not be whether to use robots, but how to use them fairly and safely."
+@q T-02 4 | Why does the writer use a question in the first paragraph?
++ to introduce the issue the text will discuss
+- because the writer does not know anything about robots ~N
+- to start a story ~P
+- to give an instruction ~N
+= The question "will they make our lives better or worse?" sets up the discussion.
+
+@passage 21 | The Lost Puppy Poster | Notice | P
+## LOST DOG: Please Help!
+
+Name: Pepper
+Breed: Kelpie cross
+Colour: Black with a white chest and white front paws
+Age: 2 years
+
+Pepper went missing from Wattle Grove Park on Sunday afternoon at about 4 pm. She was frightened by fireworks and slipped her collar.
+
+Pepper is very friendly but may be scared. Please do not chase her. If you see her, call her name gently and offer food.
+
+She has a microchip. Any vet can scan it.
+
+REWARD offered for her safe return.
+Call Mia on 0400 000 000.
+
+@q T-01 1 | What is the purpose of this poster?
++ to help find a lost dog
+- to sell a puppy ~N
+- to advertise a park ~N
+- to tell a story ~P
+= The heading says "LOST DOG: Please Help!"
+@q L-01 1 | What colour is Pepper's chest?
++ white
+- black ~D
+- brown ~N
+- grey ~N
+= She is "Black with a white chest and white front paws".
+@q I-02 2 | Why did Pepper run away?
++ She was frightened by fireworks.
+- She was chasing a cat. ~N
+- Someone left the gate open. ~N
+- She was hungry. ~N
+= "She was frightened by fireworks and slipped her collar."
+@q I-02 3 | Why does the poster say "Please do not chase her"?
++ Chasing might scare her away.
+- She bites. ~O
+- She is very fast. ~N
+- She belongs to someone else. ~N
+= Pepper "may be scared", so chasing could make her run.
+@q W-01 2 | "She slipped her collar" means
++ she got out of her collar
+- she tripped over ~L
+- she lost her lead ~N
+- she broke her collar on purpose ~N
+= Slipping a collar means pulling free from it.
+@q L-01 2 | How can a vet help identify Pepper?
++ by scanning her microchip
+- by reading her name tag ~N
+- by checking her colour ~D
+- by calling Mia ~D
+= "She has a microchip. Any vet can scan it."
+@q T-02 3 | Why are some words, like "REWARD", in capitals?
++ to catch the reader's attention
+- because they are names ~N
+- to show they are less important ~O
+- because the poster is old ~N
+= Capitals make important information stand out.
+
+@passage 22 | Saving the Bilby | Information report | P
+The bilby is a small marsupial with long rabbit-like ears and silky grey fur. It lives in the deserts of Australia and digs spiral burrows up to two metres deep, where it shelters from the heat during the day.
+
+Bilbies were once found across most of Australia. Today they survive in only a few areas. Their numbers dropped because of foxes and feral cats, which hunt them, and rabbits, which compete with them for food and burrows.
+
+To protect bilbies, conservation groups have built large fenced areas that keep predators out. Inside these safe zones, bilby numbers are growing again.
+
+Many Australians now celebrate the Easter Bilby instead of the Easter Bunny, and some chocolate makers give part of their profits to bilby recovery.
+
+@q L-01 1 | What does the bilby look like?
++ It has long ears and silky grey fur.
+- It has short ears and spiky fur. ~O
+- It looks like a small kangaroo. ~N
+- It has a long tail and wings. ~N
+= "Long rabbit-like ears and silky grey fur."
+@q L-01 2 | Why does the bilby stay in its burrow during the day?
++ to shelter from the heat
+- to hide from rabbits ~D
+- to sleep through winter ~N
+- to store food ~N
+= It shelters "from the heat during the day".
+@q I-02 2 | What has caused bilby numbers to drop?
++ foxes, feral cats and rabbits
+- bushfires only ~N
+- too much rain ~N
+- people keeping them as pets ~N
+= Foxes and cats hunt them, and rabbits compete for food and burrows.
+@q I-02 3 | How do fenced areas help bilbies?
++ They keep predators out.
+- They keep bilbies warm. ~N
+- They give bilbies more food. ~N
+- They keep tourists away. ~N
+= Fences "keep predators out" so numbers can grow.
+@q W-01 3 | Rabbits "compete with them for food". Compete means
++ try to get the same thing
+- share kindly ~O
+- play games ~N
+- protect ~N
+= Rabbits and bilbies both want the same food and burrows.
+@q I-04 3 | How are some chocolate makers helping bilbies?
++ by giving part of their profits to bilby recovery
+- by building fences ~D
+- by feeding bilbies chocolate ~N
+- by selling bunnies ~O
+= "Some chocolate makers give part of their profits to bilby recovery."
+@q I-03 2 | What is the text mostly about?
++ bilbies and how people are helping them survive
+- the Easter Bunny ~D
+- rabbits in the desert ~D
+- how to dig a burrow ~N
+= It describes the bilby, why it declined and how it is being protected.
+
+@passage 23 | The Talent Show | Narrative | P
+Leo had practised his magic trick for three weeks. On the night of the talent show, he walked onto the stage holding a top hat and a red scarf.
+
+"For my first trick," he announced, "I will make this scarf disappear."
+
+He pushed the scarf into the hat and waved his hand. But when he tipped the hat over, the scarf flopped out onto the floor. A few people giggled.
+
+Leo's cheeks burned. For a moment he wanted to run off the stage. Then he picked up the scarf, looked at it, and said, "That's strange. It was meant to disappear. Maybe it's shy."
+
+The whole audience laughed, and this time it was a warm laugh. Leo tried again. This time the scarf vanished perfectly.
+
+He didn't win first prize, but the judges gave him a special award for "best recovery".
+
+@q L-01 1 | What was Leo's magic trick?
++ making a scarf disappear
+- pulling a rabbit from a hat ~N
+- card tricks ~N
+- making himself disappear ~N
+= "I will make this scarf disappear."
+@q L-02 2 | What happened the first time Leo tried the trick?
++ The scarf fell out onto the floor.
+- The scarf disappeared. ~S
+- The hat fell over. ~D
+- The audience left. ~N
+= "The scarf flopped out onto the floor."
+@q W-02 2 | "Leo's cheeks burned." This shows he felt
++ embarrassed
+- hot from the lights ~L
+- angry ~N
+- happy ~O
+= Burning cheeks are a sign of embarrassment.
+@q I-01 3 | Why did Leo joke that the scarf was "shy"?
++ to turn his mistake into something funny
+- because the scarf was really shy ~L
+- to blame the audience ~N
+- because he forgot his lines ~N
+= The joke helped him recover and made the audience laugh with him.
+@q W-01 3 | "This time it was a warm laugh." A warm laugh is
++ friendly and kind
+- loud and rude ~O
+- quiet and nervous ~N
+- laughing at someone ~O
+= Warm here means friendly, unlike the earlier giggles.
+@q I-02 3 | Why did Leo get the "best recovery" award?
++ He handled his mistake well and kept going.
+- His trick was the best. ~N
+- He won first prize. ~O
+- He practised the longest. ~D
+= He made a joke and tried again after the trick went wrong.
+@q I-03 3 | What is the main message of the story?
++ It's how you handle a mistake that matters.
+- Magic tricks are easy. ~O
+- You should never perform in public. ~O
+- Always practise for three weeks. ~D
+= Leo turned a mistake into a success.

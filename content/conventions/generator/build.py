@@ -1,0 +1,198 @@
+"""Build the Language Conventions question bank from the source files.
+
+Usage:  python3 -I build.py <out.json> <out.xlsx>
+
+Reads ../source/spelling-y*.txt and ../source/gp-y*.txt (original ReadySet items),
+turns them into questions, assembles test sets A1..F2 per year and puts the rest
+in the practice pool. Output JSON has the same shape as public/data/numeracy.json.
+"""
+import sys, os, re, json, random, collections
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from skills import SKILLS, STRANDS, HINTS, LABELS  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, "..", "..", "shared"))
+from assemble import assemble, write_xlsx, STATUS  # noqa: E402
+
+SRC = os.path.join(HERE, "..", "source")
+YEARS = ["3", "5", "7", "9"]
+VERSIONS = 2
+SET_SIZE = {"3": 12, "5": 14, "7": 16, "9": 16}
+R = random.Random(2027)
+
+
+def lines(path):
+    if not os.path.exists(path):
+        return []
+    out = []
+    for n, raw in enumerate(open(path, encoding="utf-8"), 1):
+        s = raw.rstrip("\n")
+        if not s.strip() or s.lstrip().startswith("#"):
+            continue
+        out.append((n, s))
+    return out
+
+
+# ---------- spelling ----------
+VOW = "aeiou"
+# Real English words are never used as "misspellings" (word lists from the wbritish/wamerican packages, if installed).
+REAL = set()
+for _f in ("/usr/share/dict/british-english-large", "/usr/share/dict/american-english-large", "/usr/share/dict/words"):
+    if os.path.exists(_f):
+        REAL |= {x.strip().lower() for x in open(_f, encoding="utf-8", errors="ignore")}
+
+
+def misspellings(w):
+    """Plausible wrong spellings of w, made by common error patterns."""
+    c = set()
+    lw = w
+    for i in range(1, len(lw) - 1):
+        a = lw[i]
+        if a.isalpha() and a not in VOW and lw[i - 1] in VOW and lw[i + 1] in VOW + "l":
+            c.add(lw[:i] + a + lw[i:])  # double a single consonant
+        if a == lw[i + 1] and a not in VOW:
+            c.add(lw[:i] + lw[i + 1:])  # drop a double
+    pairs = [("ie", "ei"), ("ei", "ie"), ("ea", "ee"), ("ee", "ea"), ("ou", "ow"), ("ai", "ay"), ("ay", "ai"),
+             ("oa", "o"), ("ck", "k"), ("ph", "f"), ("tion", "sion"), ("sion", "tion"), ("cian", "tion"),
+             ("le", "el"), ("el", "le"), ("ous", "us"), ("ible", "able"), ("able", "ible"), ("ance", "ence"),
+             ("ence", "ance"), ("ant", "ent"), ("ent", "ant"), ("ary", "ery"), ("ery", "ary"), ("c", "s"),
+             ("y", "ey"), ("igh", "ie"), ("ture", "cher"), ("er", "ur"), ("or", "er"), ("our", "or"),
+             ("ch", "tch"), ("tch", "ch"), ("dge", "ge"), ("wh", "w"), ("kn", "n"), ("wr", "r"), ("mb", "m"),
+             ("gu", "g"), ("qu", "kw"), ("x", "cks"), ("ies", "ys"), ("ied", "yed"), ("ful", "full"), ("ly", "ley")]
+    for a, b in pairs:
+        i = lw.find(a, 1 if a in ("c", "s", "y") else 0)
+        if i >= 0:
+            c.add(lw[:i] + b + lw[i + len(a):])
+    if lw.endswith("e"):
+        c.add(lw[:-1])
+    if len(lw) >= 7:
+        for i in range(3, len(lw) - 2):
+            if lw[i] in VOW and lw[i - 1] not in VOW and lw[i + 1] not in VOW and lw[i - 2] in VOW:
+                c.add(lw[:i] + lw[i + 1:])  # drop an unstressed vowel
+    c.discard(w)
+    prim = sorted(x for x in c if len(x) >= 3 and x != w and x not in REAL)
+    misspellings.last_prim = prim
+    if len(prim) >= 3:
+        return prim
+    f = set()  # simpler slips, only when the patterns above found too few
+    swap = {"a": ["e", "u"], "e": ["i", "a"], "i": ["e", "y", "ee"], "o": ["u"], "u": ["o", "a"]}
+    for i in range(1, len(lw)):
+        for b in swap.get(lw[i], []):
+            f.add(lw[:i] + b + lw[i + 1:])
+    if lw[-1] not in VOW + "y":
+        f.add(lw + "e")
+        f.add(lw + lw[-1])
+    return prim + sorted(x for x in f if x != w and x not in REAL and x not in prim)
+
+
+def spelling_items(y):
+    out = []
+    for n, s in lines(os.path.join(SRC, f"spelling-y{y}.txt")):
+        p = [x.strip() for x in s.split("|")]
+        if len(p) != 5:
+            raise SystemExit(f"spelling-y{y}.txt line {n}: expected 5 fields, got {len(p)}")
+        w, d, sk, miss, sent = p
+        if sent.count("_") != 1:
+            raise SystemExit(f"spelling-y{y}.txt line {n}: sentence needs exactly one _")
+        if miss == w:
+            raise SystemExit(f"spelling-y{y}.txt line {n}: misspelling equals the word")
+        out.append(dict(w=w, d=int(d), sk=f"C{y}-{sk}", miss=miss, sent=sent, line=n))
+    seen = set()
+    for it in out:
+        if it["w"].lower() in seen:
+            raise SystemExit(f"spelling-y{y}: duplicate word {it['w']}")
+        seen.add(it["w"].lower())
+    return out
+
+
+def spell_q(y, it, kind):
+    w, sent, sk = it["w"], it["sent"], it["sk"]
+    lab = LABELS.get(sk, "spelling pattern not known yet")
+    blank = sent.replace("_", "_____")
+    full = sent.replace("_", w)
+    q = dict(y=int(y), sk=sk, d=it["d"], dg="", tw=[[it["miss"], lab]], h=HINTS[sk], ex="", o=[], a=w)
+    if kind == "dictate":
+        q.update(fmt="text", t="Listen to the word, then type it in the box.", ln=blank,
+                 say=f"{w}. {full} {w}.", ex=f'The word is spelt "{w}". {HINTS[sk]}', th="Spelling: write")
+    elif kind == "proof":
+        q.update(fmt="text", t="The highlighted word is spelt incorrectly. Type the correct spelling.",
+                 ln=sent.replace("_", f"**{it['miss']}**"),
+                 ex=f'"{it["miss"]}" should be spelt "{w}". {HINTS[sk]}', th="Spelling: proofread")
+    else:
+        ms = [m for m in misspellings(w.lower()) if m != it["miss"].lower()]
+        npat = len(misspellings.last_prim) if hasattr(misspellings, "last_prim") else len(ms)
+        head = ms[:npat]
+        R.shuffle(head)
+        extra = head + ms[npat:]
+        if len(extra) < 2:
+            raise SystemExit(f"not enough misspellings for {w}")
+        if w[0].isupper():
+            extra = [m.capitalize() for m in extra]
+        opts = [[w, ""], [it["miss"], lab], [extra[0], lab], [extra[1], lab]]
+        R.shuffle(opts)
+        q.update(fmt="mc", t="Which word correctly completes the sentence?", ln=blank, o=opts,
+                 ex=f'The correct spelling is "{w}". {HINTS[sk]}', th="Spelling: recognise")
+    return q
+
+
+# ---------- grammar and punctuation ----------
+def gp_items(y):
+    out = []
+    for n, s in lines(os.path.join(SRC, f"gp-y{y}.txt")):
+        p = [x.strip() for x in s.split("|")]
+        if len(p) != 9:
+            raise SystemExit(f"gp-y{y}.txt line {n}: expected 9 fields, got {len(p)}: {s[:60]}")
+        sk, d, t, ln, a, w1, w2, w3, ex = p
+        sk = f"C{y}-{sk}"
+        if sk not in SKILLS:
+            raise SystemExit(f"gp-y{y}.txt line {n}: unknown skill {sk}")
+        default = LABELS.get(sk, "")
+        opts = [[a, ""]]
+        for w in (w1, w2, w3):
+            txt, _, lab = w.partition("~")
+            opts.append([txt.strip(), lab.strip() or default])
+        if len({o[0] for o in opts}) != 4:
+            raise SystemExit(f"gp-y{y}.txt line {n}: repeated option")
+        R.shuffle(opts)
+        th = "Punctuation" if "-P-" in sk else "Grammar"
+        out.append(dict(y=int(y), sk=sk, d=int(d), fmt="mc", t=t, ln=ln, dg="", o=opts, a=a, tw=[],
+                        ex=ex, h=HINTS[sk], th=th, line=n))
+    return out
+
+
+def main(out_json, out_xlsx):
+    questions, sets = [], {}
+    for y in YEARS:
+        sp = spelling_items(y)
+        gp = gp_items(y)
+        if not sp and not gp:
+            continue
+        kinds = ["dictate", "proof", "choose", "dictate", "proof"]
+        sq = []
+        for i, it in enumerate(sp):
+            q = spell_q(y, it, kinds[i % len(kinds)])
+            q["_kind"] = "S"
+            sq.append(q)
+        for q in gp:
+            q["_kind"] = "G"
+        test, practice, ysets = assemble(sq + gp, y, SET_SIZE[y], VERSIONS, R, prefix=f"C{y}",
+                                         split={"S": 0.5, "G": 0.5})
+        questions += test + practice
+        sets[y] = ysets
+        print(f"Year {y}: {len(sp)} spelling + {len(gp)} grammar/punctuation -> {len(test)} test, {len(practice)} practice")
+    for q in questions:
+        q.pop("_kind", None)
+        q.pop("line", None)
+        q["st"] = STATUS
+        if not q.get("ln"):
+            q.pop("ln", None)
+    bank = dict(domain="conventions", strands=STRANDS,
+                skills={k: v for k, v in SKILLS.items() if any(q["sk"] == k for q in questions)},
+                questions=questions, sets=sets)
+    json.dump(bank, open(out_json, "w"), ensure_ascii=False, separators=(",", ":"))
+    write_xlsx(bank, out_xlsx, "Language conventions")
+    print("wrote", out_json, len(questions), "questions")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])
