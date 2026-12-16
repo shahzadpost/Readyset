@@ -2649,3 +2649,772 @@ Schools should review their homework policies, listen to students and families, 
 - to argue for more homework ~O
 - to give homework tips ~P
 = The writer argues for change.
+
+# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+
+@passage 70 | The Science Fair | Narrative | C6
+Mia's science fair project was about which paper towel soaked up the most water. It was not exciting. Next to her, Dylan had built a working volcano that erupted every ten minutes, and a crowd had gathered around it all morning.
+
+Mia had tested five brands of paper towel, three times each. She had measured the water with a syringe and recorded every result in a neat table. She had even made a graph.
+
+Nobody stopped at her table. They walked past to watch the volcano.
+
+Then the judges arrived. They watched Dylan's volcano erupt. "How does it work?" one asked. Dylan shrugged. "My uncle helped. Something with vinegar."
+
+The judges came to Mia's table. They looked at her table and her graph. "Why did you test each brand three times?" one asked.
+
+"In case one test went wrong," said Mia. "Then I took the average."
+
+The judges looked at each other and smiled.
+
+At the end of the day, Mia's project won first prize. The certificate said: "For excellent scientific method."
+
+@q L-01 1 | What was Mia's project about?
++ which paper towel soaked up the most water
+- how volcanoes erupt ~D
+- how to make vinegar ~N
+- how plants grow ~N
+= The first sentence says this.
+@q L-01 1 | How many brands did Mia test?
++ five
+- three ~D
+- ten ~D
+- one ~N
+= "Mia had tested five brands of paper towel."
+@q L-02 2 | What did Mia use to measure the water?
++ a syringe
+- a cup ~N
+- a ruler ~N
+- a scale ~N
+= "She had measured the water with a syringe."
+@q I-02 2 | Why did people crowd around Dylan's table?
++ His volcano erupted and was exciting to watch.
+- He was giving out food. ~N
+- He had won the prize. ~O
+- Mia's table was closed. ~N
+= It erupted every ten minutes.
+@q I-01 2 | What does Dylan's answer "Something with vinegar" show?
++ He did not really understand how his project worked.
+- He is an expert in chemistry. ~O
+- He did not like vinegar. ~N
+- His uncle won the prize. ~N
+= He could not explain it.
+@q I-02 2 | Why did Mia test each brand three times?
++ in case one test went wrong
+- because the judges told her to ~N
+- because she had extra towels ~N
+- to make her table longer ~N
+= She then took the average.
+@q W-01 2 | In the text, "average" means
++ a typical value worked out from several results
+- the lowest score ~O
+- the best result ~O
+- a guess ~N
+= She combined three results into one fair figure.
+@q I-03 2 | What is the main message of the story?
++ Careful, honest work can matter more than a flashy show.
+- Volcanoes are dangerous. ~N
+- Paper towels are boring. ~O
+- Uncles should help with projects. ~N
+= Mia won for her scientific method.
+
+@passage 71 | Recycling Soft Plastics | Information report | C6
+Soft plastics are plastics that can be scrunched into a ball. They include bread bags, chip packets, pasta bags, plastic wrap and the film on fruit packs.
+
+In most Australian councils, soft plastics cannot go in the yellow recycling bin. They tangle around the machines at sorting centres and can stop them working. Some councils now accept them in special bags or separate collections, so it is important to check the local rules.
+
+When soft plastics are recycled, they can be turned into new products such as outdoor furniture, garden edging and even road surfaces.
+
+But recycling is not the whole answer. Only a small amount of the world's plastic is recycled. The best way to reduce soft plastic waste is to use less of it in the first place: choosing products with less packaging, using reusable bags and beeswax wraps, and buying loose fruit and vegetables.
+
+@q L-01 1 | How can you tell if something is a soft plastic?
++ It can be scrunched into a ball.
+- It is hard and clear. ~O
+- It is made of paper. ~N
+- It is coloured. ~N
+= "Plastics that can be scrunched into a ball."
+@q L-01 1 | Which is an example of a soft plastic?
++ a bread bag
+- a glass jar ~N
+- a milk bottle ~O
+- a cardboard box ~N
+= Bread bags are listed.
+@q I-02 2 | Why can't soft plastics go in most yellow bins?
++ They tangle around sorting machines.
+- They are too heavy. ~N
+- They smell. ~N
+- They are not plastic. ~O
+= They can stop machines working.
+@q I-04 2 | What can recycled soft plastics be turned into?
++ outdoor furniture and road surfaces
+- new bread ~L
+- glass bottles ~N
+- clothes ~N
+= The third paragraph lists products.
+@q T-02 2 | What is the purpose of the last paragraph?
++ to suggest reducing soft plastic use
+- to explain what soft plastics are ~D
+- to describe sorting machines ~D
+- to list recycled products ~D
+= "Use less of it in the first place."
+@q W-01 2 | In the text, "reusable" means
++ able to be used again
+- thrown away after one use ~O
+- made of plastic ~N
+- very small ~N
+= Reusable bags can be used many times.
+@q I-02 2 | Why is it important to check local rules?
++ Councils differ in what they accept.
+- Rules never change. ~O
+- All councils accept soft plastics. ~O
+- It is against the law not to check. ~N
+= Some councils accept them and some do not.
+@q I-03 1 | What is the main idea of the text?
++ Soft plastics need special recycling, but using less is best.
+- Soft plastics go in any bin. ~O
+- Plastic is always recycled. ~O
+- Road surfaces are made of bread bags. ~L
+= The text explains recycling and reducing.
+
+@passage 72 | The Promise | Narrative | B6
+Nico had promised to walk his neighbour's dog, Rufus, every afternoon while Mrs Tran was in hospital. Mrs Tran was eighty-two and had broken her hip. Rufus was a large, enthusiastic labrador who pulled on the lead like a train.
+
+The first few days were fine. Then Nico's friends invited him to the skate park on Thursday afternoon. Everyone was going.
+
+He thought about it. Rufus could miss one day. Mrs Tran would never know.
+
+But when Nico walked past her house, Rufus was at the gate, tail thumping against the fence, holding his lead in his mouth.
+
+Nico sighed and texted his friends: "Can't. Next week."
+
+He and Rufus walked the long way around the lake. Rufus chased ducks, rolled in something smelly and fell asleep on the doormat afterwards with his paws twitching.
+
+Two weeks later, Mrs Tran came home. She sat on her verandah with a walking frame and called Nico over. "Rufus looks very happy," she said. "Thank you for keeping your word." She gave him an envelope. Inside was a skate park voucher.
+
+@q L-01 1 | Why was Mrs Tran in hospital?
++ She had broken her hip.
+- She had a cold. ~N
+- Rufus had bitten her. ~N
+- She was visiting someone. ~N
+= "Had broken her hip."
+@q L-01 2 | What kind of dog was Rufus?
++ a labrador
+- a poodle ~N
+- a terrier ~N
+- a kelpie ~N
+= "A large, enthusiastic labrador."
+@q W-02 2 | Rufus "pulled on the lead like a train". This suggests he
++ pulled very strongly
+- made train noises ~L
+- was very slow ~O
+- liked trains ~L
+= Trains are powerful.
+@q I-02 2 | Why did Nico decide not to go to the skate park?
++ Seeing Rufus waiting reminded him of his promise.
+- His friends cancelled. ~N
+- It was raining. ~N
+- Mrs Tran called him. ~N
+= Rufus was at the gate with his lead.
+@q I-01 3 | What does Rufus holding his lead in his mouth suggest?
++ He was eager and expecting his walk.
+- He was hungry. ~N
+- He wanted to stay home. ~O
+- He was hurt. ~N
+= He was ready to go.
+@q I-01 3 | Why is the skate park voucher a fitting gift?
++ Nico gave up the skate park to keep his promise.
+- Mrs Tran likes skating. ~N
+- Rufus likes skate parks. ~L
+- It was the cheapest gift. ~N
+= It rewards his sacrifice.
+@q I-03 3 | What is the main message of the story?
++ Keeping your word matters, even when it is inconvenient.
+- Dogs should not be walked every day. ~O
+- Skate parks are dangerous. ~N
+- Neighbours are annoying. ~O
+= Nico kept his promise.
+@q T-01 2 | What kind of text is this?
++ a narrative
+- an information report ~P
+- a persuasive text ~P
+- a procedure ~P
+= It is a story.
+
+@passage 73 | The Human Heart | Explanation | B6
+The heart is a muscle about the size of your fist. It beats around 100 000 times a day, pumping blood through about 100 000 kilometres of blood vessels: enough to wrap around the Earth more than twice.
+
+The heart has four chambers. The two upper chambers, called atria, receive blood. The two lower chambers, called ventricles, pump blood out.
+
+Blood that has delivered oxygen to the body returns to the right side of the heart. The right ventricle pumps this blood to the lungs, where it picks up fresh oxygen. The oxygen-rich blood then flows to the left side of the heart. The left ventricle, the strongest chamber, pumps it out to the rest of the body.
+
+Valves inside the heart act like one-way doors, stopping blood from flowing backwards. The "lub-dub" sound of a heartbeat is the sound of these valves closing.
+
+Regular exercise, a healthy diet and not smoking all help keep the heart strong.
+
+@q L-01 1 | How big is the heart?
++ about the size of your fist
+- about the size of your head ~N
+- about the size of a pea ~N
+- about the size of your foot ~N
+= "About the size of your fist."
+@q L-01 2 | What are the two lower chambers called?
++ ventricles
+- atria ~D
+- valves ~D
+- vessels ~D
+= "The two lower chambers, called ventricles."
+@q L-02 2 | Where does blood go after the right ventricle?
++ to the lungs
+- to the brain ~N
+- to the left ventricle directly ~S
+- to the stomach ~N
+= "The right ventricle pumps this blood to the lungs."
+@q W-02 2 | Valves are described as "one-way doors". This means they
++ let blood flow only in one direction
+- open and close every hour ~N
+- are made of wood ~L
+- let blood flow both ways ~O
+= They stop blood flowing backwards.
+@q I-02 3 | Why is the left ventricle the strongest chamber?
++ It pumps blood out to the whole body.
+- It is the biggest muscle in the body. ~N
+- It pumps blood to the lungs only. ~D
+- It receives blood. ~D
+= It has the biggest job.
+@q I-04 3 | What causes the "lub-dub" sound?
++ valves closing
+- blood entering the lungs ~D
+- the heart moving ~N
+- breathing ~N
+= The text explains this.
+@q T-02 2 | Why does the writer compare blood vessels to wrapping around the Earth?
++ to help readers imagine how long they are
+- to suggest blood vessels are outside the body ~L
+- to talk about travel ~N
+- to describe the Earth ~N
+= The comparison makes the length easier to picture.
+@q I-03 3 | What is the main purpose of the text?
++ to explain how the heart works
+- to persuade people to become doctors ~P
+- to tell a story about exercise ~P
+- to describe the lungs ~D
+= It explains the heart's structure and function.
+
+@passage 74 | The Overdue Book | Narrative | A6
+The library notice said the book was fifty-two years overdue.
+
+Mrs Ellis, the school librarian, laughed when she read it. The book, "Australian Birds of the Bush", had been posted back in a padded envelope with no return address. Inside the cover was the stamp: DUE 14 MARCH 1974.
+
+There was also a letter.
+
+"Dear Librarian,
+
+I borrowed this book when I was in Year 7. I loved it so much I couldn't bear to give it back. I told my mother I'd lost it. I have kept it on my shelf my whole life, and it has made me a lifelong birdwatcher. I have seen 412 species of Australian bird. I recently became a grandmother, and I thought it was time to return the book so another child could fall in love with birds.
+
+Enclosed is $20 for the fine. I hope it covers it.
+
+From a former student"
+
+Mrs Ellis did the sum. At five cents a day, the fine would have been nearly $950. She smiled, put the money in the library donation tin, and placed the book on the display table with a new sign: "Borrow me. I change lives."
+
+@q L-01 1 | How overdue was the book?
++ fifty-two years
+- fifty-two days ~N
+- twenty years ~N
+- 1974 years ~L
+= "Fifty-two years overdue."
+@q L-01 2 | What was the book about?
++ Australian birds
+- Australian history ~N
+- how to be a librarian ~N
+- grandmothers ~N
+= "Australian Birds of the Bush."
+@q I-02 2 | Why did the former student keep the book?
++ She loved it too much to give it back.
+- She forgot about it. ~O
+- Her mother would not let her return it. ~N
+- The library was closed. ~N
+= "I loved it so much I couldn't bear to give it back."
+@q I-02 3 | Why did she decide to return the book now?
++ so another child could fall in love with birds
+- because the fine was too high ~O
+- because the library asked ~N
+- because she no longer liked birds ~O
+= She says it was time for another child to enjoy it.
+@q I-01 3 | Why might the student have sent no return address?
++ She wanted to stay anonymous, perhaps from embarrassment.
+- She had no home. ~N
+- She forgot her address. ~N
+- She wanted the book back. ~O
+= She signs only "a former student".
+@q I-04 3 | How did the book affect the former student's life?
++ It made her a lifelong birdwatcher.
+- It made her a librarian. ~N
+- It made her rich. ~N
+- It made her move overseas. ~N
+= She has seen 412 species.
+@q T-03 3 | Why does Mrs Ellis's new sign say "I change lives"?
++ The letter showed how much the book had affected someone.
+- The book is magic. ~L
+- It is a joke about the fine. ~O
+- She wants it returned quickly. ~N
+= The book shaped the student's life.
+@q I-03 3 | What is a theme of the story?
++ A book can have a lasting effect on a person's life.
+- Library fines are too expensive. ~O
+- Never borrow library books. ~O
+- Birdwatching is boring. ~O
+= The book inspired a lifelong passion.
+
+@passage 75 | Guide to Planning a Bushwalk | Procedure | A6
+Bushwalking is a great way to explore Australia's natural places. But even short walks can become dangerous if you are not prepared. Follow these steps for a safe and enjoyable walk.
+
+1. Choose the right track.
+Pick a walk that suits the fitness and experience of everyone in your group. Track grades, usually from 1 (easy) to 5 (very difficult), are shown on park websites and signs.
+
+2. Check the conditions.
+Look at the weather forecast and the park's website for closures, fire danger or flooding. Avoid walking on days of extreme heat or catastrophic fire danger.
+
+3. Tell someone your plan.
+Leave details with a friend or family member: where you are going, who is with you and when you expect to return.
+
+4. Pack the essentials.
+Carry plenty of water, snacks, sun protection, a first-aid kit, a map and a fully charged phone. A torch and a warm layer are useful even on day walks.
+
+5. Stay on the track.
+Getting lost often begins with taking a shortcut. Staying on marked tracks also protects plants and animals.
+
+If you become lost, stay where you are, keep warm, and use your phone to call Triple Zero (000).
+
+@q L-01 1 | What does a track grade of 5 mean?
++ very difficult
+- easy ~O
+- medium ~N
+- closed ~N
+= "1 (easy) to 5 (very difficult)."
+@q L-01 2 | What should you tell someone before you go?
++ where you are going, who is with you and when you'll return
+- your favourite snack ~N
+- your phone password ~N
+- the weather forecast ~D
+= Step 3 explains this.
+@q I-02 2 | Why should you stay on the track?
++ to avoid getting lost and to protect plants and animals
+- because it is faster ~N
+- to find shortcuts ~O
+- because the track is shady ~N
+= Step 5 gives these reasons.
+@q I-02 3 | Why might you carry a torch on a day walk?
++ in case the walk takes longer than expected and it gets dark
+- to scare animals ~N
+- to cook food ~N
+- because it is required by law ~N
+= Unexpected delays could leave you in the dark.
+@q W-01 3 | In the text, "essentials" means
++ things you really need
+- luxury items ~O
+- heavy items ~N
+- food only ~G
+= Step 4 lists necessary items.
+@q T-02 2 | Why are the steps numbered and given headings?
++ to make the procedure clear and easy to follow
+- to tell a story ~P
+- to show the walk's distance ~N
+- to rank the walks ~N
+= Procedures use numbered steps.
+@q I-04 3 | What should you do if you become lost?
++ stay where you are, keep warm and call 000
+- keep walking until you find the road ~O
+- take a shortcut ~O
+- wait until night ~N
+= The final paragraph gives this advice.
+@q T-01 3 | What is the purpose of this text?
++ to explain how to plan a safe bushwalk
+- to describe a famous walk ~P
+- to persuade people to stay home ~O
+- to sell hiking gear ~P
+= It gives safety steps.
+
+@passage 76 | Ode to an Old Bicycle | Poem | E6
+You've lost your bell, your seat is cracked,
+your paint is mostly rust,
+your chain complains on every hill,
+your tyres are full of dust.
+
+But you took me to my first day at school,
+you carried me through rain,
+you bore me home the day I fell
+and taught me to try again.
+
+You knew the shortcut through the park,
+the hill behind the shop,
+the dip that made my stomach fly,
+the corner where I'd stop.
+
+Now I'm too tall, my knees hit bars,
+you lean against the shed,
+but I can't let them take you to the tip.
+I'll fix you up instead.
+
+@q L-01 2 | What has the bicycle lost?
++ its bell
+- its chain ~D
+- its tyres ~D
+- its seat ~D
+= "You've lost your bell."
+@q W-02 3 | "Your chain complains on every hill" means the chain
++ makes noises when working hard
+- talks to the rider ~L
+- breaks on hills ~O
+- is very quiet ~O
+= The squeaking chain sounds like complaining.
+@q I-02 3 | What important memories does the speaker have with the bicycle?
++ the first day at school and learning to try again after falling
+- winning a race ~N
+- a holiday overseas ~N
+- buying the bicycle ~N
+= The second stanza lists these memories.
+@q W-02 4 | "The dip that made my stomach fly" describes
++ the exciting feeling of going down a dip quickly
+- feeling sick from food ~L
+- flying through the air ~L
+- a painful fall ~O
+= It describes a thrilling sensation.
+@q I-01 4 | Why does the speaker refuse to let the bicycle go to the tip?
++ The bicycle holds precious memories.
+- It is worth a lot of money. ~N
+- The speaker still rides it every day. ~O
+- The tip is closed. ~N
+= The memories make it valuable.
+@q T-02 3 | How does the poem's structure develop?
++ It moves from the bike's present state to memories and then a decision.
+- It tells events in reverse. ~O
+- It describes only the bike's faults. ~O
+- It is a list of bike parts. ~N
+= Each stanza has a different focus.
+@q T-03 4 | Why does the speaker talk directly to the bicycle ("you")?
++ to show the bicycle is like a close friend
+- because the bicycle can hear ~L
+- to give instructions ~P
+- because the speaker is lonely ~N
+= Addressing it creates closeness.
+@q I-03 4 | What is the main idea of the poem?
++ Objects can hold deep meaning because of shared memories.
+- Bicycles should be thrown away when old. ~O
+- Rust is dangerous. ~D
+- Riding bikes is hard. ~D
+= The speaker values the bike for its memories.
+
+@passage 77 | Should Schools Have Longer Lunch Breaks? | Discussion | E6
+In many Australian schools, lunch breaks last between 40 and 60 minutes. Some students and teachers argue that this is not long enough. Should schools extend lunchtime?
+
+Supporters say longer breaks would give students more time to eat properly, rather than rushing through their food to get to play. More play time could improve physical fitness and help students make friends and develop social skills. Some research suggests that students concentrate better in class after a proper break.
+
+Opponents worry that a longer lunch would mean a longer school day or less time for lessons. Teachers already have limited time to cover the curriculum. Others note that longer unstructured time can lead to more conflict in the playground, and that some students, particularly those who find social situations difficult, may not enjoy extra free time.
+
+Some schools have tried a different approach: two shorter breaks of equal length, or "play before you eat", where students play first and then eat when they are calmer and hungrier.
+
+Changes to the school day affect everyone, so schools are likely to keep experimenting to find the best balance.
+
+@q L-01 2 | How long are lunch breaks in many Australian schools?
++ between 40 and 60 minutes
+- 10 minutes ~N
+- two hours ~N
+- 90 minutes ~N
+= The first paragraph gives this.
+@q I-04 3 | Which is an argument FOR longer lunch breaks?
++ Students could eat properly and concentrate better afterwards.
+- Lessons would be shorter. ~O
+- It may lead to more conflict. ~O
+- Some students dislike free time. ~O
+= Supporters make these points.
+@q I-02 3 | Why might some students not enjoy extra free time?
++ They find social situations difficult.
+- They do not like food. ~N
+- They are always in trouble. ~N
+- They prefer longer lessons. ~N
+= Opponents mention this.
+@q W-01 3 | In the text, "unstructured" time means
++ time without organised activities
+- time in class ~O
+- time spent eating ~N
+- time on buses ~N
+= Free play is unstructured.
+@q I-02 4 | Why might "play before you eat" help?
++ Students eat when they are calmer and hungrier.
+- It makes lunch shorter. ~N
+- Teachers can eat first. ~N
+- Students do not need to eat. ~O
+= The text explains this.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe alternative approaches
+- to argue for longer lunch ~O
+- to argue against longer lunch ~O
+- to introduce the issue ~D
+= It describes other approaches.
+@q T-03 4 | What is the writer's attitude?
++ neutral, presenting both sides and alternatives
+- strongly in favour of longer lunch ~O
+- strongly against longer lunch ~O
+- uninterested ~N
+= The conclusion is balanced.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a narrative ~P
+- a procedure ~P
+- a poem ~P
+= It presents several viewpoints.
+
+@passage 78 | The Silent Orchestra | Narrative | D6
+The Year 8 orchestra had practised for months for the regional competition. On the night, as they walked on stage, the power went out.
+
+The hall plunged into darkness. Someone gasped. Phones lit up in the audience. The organiser's voice came through the gloom: "We'll have to postpone. I'm very sorry."
+
+Ms Nkosi, the conductor, did not move. In the faint glow, the students could just see her raise her baton.
+
+"We don't need lights," she said quietly. "We know this piece."
+
+For a moment, nobody played. Then the cellist, Oscar, drew his bow across the strings. The first note rose into the dark. The violins joined, then the flutes, uncertain at first, then stronger.
+
+They could not see their music. They could barely see each other. So they listened, harder than they had ever listened before, to every breath and every bow stroke.
+
+When the last note faded, there was silence. Then the audience began to clap, and kept clapping, a sound that seemed to come from everywhere at once.
+
+The lights came back on twenty minutes later. The orchestra did not win the competition. But years later, it was the only performance any of them remembered.
+
+@q L-01 3 | What happened as the orchestra walked on stage?
++ The power went out.
+- A string broke. ~N
+- The conductor fell. ~N
+- The audience left. ~N
+= "The power went out."
+@q I-02 3 | Why could the orchestra play without lights?
++ They knew the piece by heart.
+- They had torches. ~O
+- The audience held up phones for them. ~O
+- They played a simpler song. ~N
+= "We know this piece."
+@q W-01 4 | In the story, "postpone" means
++ put off until later
+- cancel forever ~O
+- start immediately ~O
+- speed up ~N
+= The organiser wanted to delay the performance.
+@q I-01 4 | Why did the students listen "harder than they had ever listened before"?
++ Without seeing, they relied on sound to stay together.
+- They could not hear the music. ~O
+- The audience was noisy. ~N
+- They were bored. ~N
+= Listening replaced reading the music and watching the conductor.
+@q I-01 4 | What does Ms Nkosi's calm response show about her?
++ She is confident in her students and steady under pressure.
+- She is angry about the power. ~O
+- She does not care about the competition. ~O
+- She is afraid of the dark. ~O
+= She quietly encourages them to play.
+@q T-03 5 | Why does the writer mention the orchestra did not win?
++ to show that the experience mattered more than the result
+- to show they played badly ~O
+- to criticise the judges ~N
+- to explain the competition rules ~N
+= It was "the only performance any of them remembered".
+@q T-02 4 | How does the writer build tension in the middle of the story?
++ with a pause before the first note and a gradual build-up of instruments
+- with a long description of the hall ~N
+- with a list of prizes ~N
+- by changing to another story ~N
+= "For a moment, nobody played. Then ..."
+@q I-03 5 | What is a theme of the story?
++ Facing difficulty together can create something memorable.
+- Orchestras need lights. ~O
+- Competitions are unfair. ~O
+- Power cuts are common. ~G
+= The orchestra's shared effort made the night special.
+
+@passage 79 | Cane Toads | Information report | D6
+In 1935, around 100 cane toads were brought from Hawaii to Queensland. Farmers hoped the toads would eat beetles that were damaging sugar cane crops. It was one of the worst decisions in Australia's environmental history.
+
+The toads did not control the beetles, which lived high on the cane stalks where toads could not reach. Instead, the toads bred rapidly. A single female can lay more than 30 000 eggs at a time. With few predators and a warm climate, cane toads spread across Queensland, into New South Wales and the Northern Territory, and as far as Western Australia. Today there may be more than 200 million of them.
+
+Cane toads are poisonous at every stage of life. Native animals that try to eat them, such as quolls, goannas, snakes and freshwater crocodiles, can die within minutes. In some areas, quoll populations have crashed after toads arrived.
+
+Scientists and communities are fighting back. "Toad busting" groups collect toads at night. Researchers have trained some quolls to avoid toads by feeding them small, harmless pieces of toad that make them feel sick. Others are studying ways to stop toads breeding.
+
+The cane toad story is now used around the world as a warning about introducing species without understanding the consequences.
+
+@q L-01 3 | Why were cane toads brought to Australia?
++ to eat beetles damaging sugar cane crops
+- as pets ~N
+- for food ~N
+- to eat mosquitoes ~N
+= Farmers hoped they would eat the beetles.
+@q I-02 3 | Why didn't the toads control the beetles?
++ The beetles lived high on the cane stalks where toads could not reach.
+- The toads did not like beetles. ~O
+- The beetles were poisonous. ~N
+- There were too few toads. ~O
+= The text explains this.
+@q I-04 4 | Which factors helped cane toads spread?
++ fast breeding, few predators and a warm climate
+- farmers moving them ~N
+- cold weather ~O
+- lots of beetles to eat ~O
+= The second paragraph lists these.
+@q W-01 4 | In the text, "crashed" means
++ fell sharply
+- collided with something ~L
+- increased ~O
+- stayed the same ~O
+= Quoll numbers dropped dramatically.
+@q I-02 4 | How are scientists teaching quolls to avoid toads?
++ by feeding them harmless pieces that make them feel sick
+- by keeping them in cages ~N
+- by moving them to islands ~N
+- by spraying toads ~N
+= The fourth paragraph explains this.
+@q T-02 4 | What is the purpose of the final paragraph?
++ to show the wider lesson the story teaches
+- to describe toad busting ~D
+- to explain how toads breed ~D
+- to describe where toads came from ~D
+= It presents the story as a global warning.
+@q T-03 5 | Why does the writer call it "one of the worst decisions"?
++ to signal early how harmful the introduction turned out to be
+- to criticise all farmers ~O
+- to make the text funny ~N
+- because it was illegal ~N
+= It sets the tone for the rest of the report.
+@q I-03 5 | What is the main idea of the text?
++ Introducing cane toads caused serious environmental harm that people are still dealing with.
+- Cane toads are good for farms. ~O
+- Quolls eat beetles. ~N
+- Toads live only in Queensland. ~O
+= The text covers the cause, spread, harm and response.
+
+@passage 80 | The Bystander | Narrative | F6
+It started as a joke. That's what everyone said afterwards.
+
+Someone made a group chat called "Sam's Fan Club". At first it was just a photo of Sam tripping in PE. Then edited pictures. Then comments, dozens of them, piling up through the night. Laughing emojis. People who had never spoken to Sam joined in.
+
+Eva didn't post anything. She just read. Every night she told herself she would leave the chat, and every night she didn't. Leaving would be noticed.
+
+On Thursday, Sam wasn't at school. Or Friday.
+
+On Monday, the principal came to their class. She didn't name anyone. She said a student had been badly hurt by online messages and that anyone who had been in the chat, even if they never posted, should think very carefully about what that meant.
+
+Eva felt sick. Never posting had felt like being innocent. Now it felt like something else.
+
+That afternoon, she found Sam's address on the class list and walked there. She stood at the door for a long time. When Sam's mum answered, Eva said, "I was in the chat. I didn't say anything. That was the problem. I'm sorry."
+
+Sam appeared behind his mother, pale and thin. He didn't say anything either. But he didn't close the door.
+
+@q I-02 4 | How did the group chat get worse over time?
++ It moved from one photo to edited pictures and many mocking comments.
+- It was deleted quickly. ~O
+- It became kind. ~O
+- It stayed the same. ~O
+= The second paragraph shows the escalation.
+@q I-01 4 | Why didn't Eva leave the chat?
++ She was afraid her leaving would be noticed.
+- She enjoyed the comments. ~O
+- She did not know how. ~N
+- She wanted to post later. ~N
+= "Leaving would be noticed."
+@q W-01 5 | In the context of this story, a "bystander" is
++ someone who sees harm happening but does not act
+- someone who starts the bullying ~O
+- a teacher ~N
+- someone who stands at a bus stop ~L
+= Eva watched without acting.
+@q I-01 5 | What does "Never posting had felt like being innocent. Now it felt like something else" show?
++ Eva realises that staying silent also contributed to the harm.
+- Eva thinks she did nothing wrong. ~O
+- Eva wants to post now. ~O
+- Eva is angry at the principal. ~N
+= Her view of her role changes.
+@q I-02 5 | Why didn't the principal name anyone?
++ to make every person in the chat reflect on their role
+- because she did not know who was involved ~O
+- because Sam asked her not to ~N
+- because it was not serious ~O
+= She wants all members to think about it.
+@q T-03 5 | Why does the story end with "But he didn't close the door"?
++ to suggest a small possibility of repair between them
+- to show Sam forgave Eva completely ~O
+- to show Sam was too weak to move ~L
+- to show the door was broken ~L
+= It leaves a hopeful but uncertain ending.
+@q T-02 4 | Why does the story begin with "It started as a joke"?
++ to show how harmful behaviour can be excused as harmless
+- to show the story is funny ~O
+- to describe the weather ~N
+- to introduce the principal ~D
+= The phrase shows how people excuse bullying.
+@q I-03 5 | What is a central idea of the story?
++ Staying silent while someone is bullied can be part of the harm.
+- Group chats are always fun. ~O
+- Principals should not talk to classes. ~O
+- PE is embarrassing. ~D
+= Eva learns her silence mattered.
+
+@passage 81 | Why Australia Should Celebrate Its Scientists | Persuasive | F6
+Ask most Australians to name a famous sportsperson and they will list a dozen without stopping. Ask them to name a famous Australian scientist, and many will struggle to name one. That needs to change.
+
+Australian scientists have shaped the modern world. Wi-Fi technology was developed partly by Australian scientists at CSIRO. The cochlear implant, which has helped hundreds of thousands of deaf people around the world hear, was pioneered by Graeme Clark in Melbourne. Penicillin, the first widely used antibiotic, was developed into a life-saving medicine by a team led by Adelaide-born Howard Florey. And Australian researchers helped develop a vaccine that protects against the virus that causes most cervical cancer.
+
+Yet these achievements rarely receive the attention we give to a grand final or a gold medal. Our scientists do not appear on cereal boxes or billboards. Children grow up dreaming of becoming athletes, but rarely of becoming researchers.
+
+This matters. Australia faces enormous challenges, from climate change to new diseases, and we will need the next generation of scientists to solve them. Young people cannot aspire to be what they never see.
+
+Celebrating scientists does not mean celebrating sport less. It means widening our idea of what a national hero looks like. Schools could invite researchers to speak. Media could profile scientists alongside athletes. Towns could name streets and parks after them.
+
+Let's give our scientists the recognition they deserve, and inspire the next generation to follow them.
+
+@q L-01 4 | Who pioneered the cochlear implant?
++ Graeme Clark
+- Howard Florey ~D
+- CSIRO ~D
+- an athlete ~N
+= "Pioneered by Graeme Clark in Melbourne."
+@q I-04 4 | Which achievement is linked to Howard Florey?
++ developing penicillin into a life-saving medicine
+- inventing Wi-Fi ~D
+- the cochlear implant ~D
+- a cancer vaccine ~D
+= The second paragraph says this.
+@q I-02 5 | Why does the writer begin by comparing sportspeople and scientists?
++ to highlight that scientists are less recognised than athletes
+- to argue that sport is bad ~O
+- to list famous athletes ~G
+- to explain how science works ~N
+= The comparison exposes an imbalance.
+@q W-02 5 | What does "Young people cannot aspire to be what they never see" mean?
++ Children need visible role models to imagine careers for themselves.
+- Children cannot see well. ~L
+- Scientists are invisible. ~L
+- Young people should watch more TV. ~N
+= Without seeing scientists, children don't dream of science.
+@q T-03 5 | Why does the writer say "Celebrating scientists does not mean celebrating sport less"?
++ to anticipate and answer an objection
+- to argue against sport ~O
+- to change the topic ~N
+- to praise athletes most ~O
+= It reassures sport lovers.
+@q T-02 4 | What is the role of the fifth paragraph?
++ to suggest practical ways to celebrate scientists
+- to list scientific achievements ~D
+- to describe challenges facing Australia ~D
+- to introduce the topic ~D
+= Schools, media, towns.
+@q T-01 5 | What is the writer's main purpose?
++ to persuade Australians to give scientists more recognition
+- to teach how vaccines work ~P
+- to criticise sportspeople ~O
+- to give a history of CSIRO ~D
+= The text argues for recognition.
+@q I-03 5 | Which statement best sums up the argument?
++ Australian scientists deserve greater recognition to inspire future generations.
+- Sport should be banned. ~O
+- Only scientists are heroes. ~O
+- Wi-Fi was invented overseas. ~O
+= The conclusion states this.
