@@ -149,6 +149,8 @@ The council says the pool is too expensive to repair. It is true that the change
 
 The council also says the shopping centre needs more parking. Yet there is already a multi-storey car park two hundred metres away that is rarely more than half full.
 
+The pool is also one of the few places in town where people of every age meet. Retirees swim laps at dawn, the swimming club trains after school, and teenagers who have nowhere else to go spend their summer afternoons there, safely supervised by qualified lifeguards. A car park offers none of this.
+
 Australia has one of the highest rates of drowning in the developed world, and learning to swim saves lives. Closing an affordable pool sends the wrong message about what this community values.
 
 I urge readers to attend the public meeting at the town hall on 3 February at 7 pm, and to make their voices heard.
@@ -156,7 +158,6 @@ I urge readers to attend the public meeting at the town hall on 3 February at 7 
 Yours sincerely,
 Margaret Doyle
 Riverside
-
 @q T-01 1 | What is the main purpose of this letter?
 + to argue against closing the pool
 - to advertise the shopping centre ~O
@@ -1068,6 +1069,8 @@ He worked for the city planning office, and his job was to draw the future: the 
 
 When I was small, I thought he was a kind of magician. I would point to an empty square on his map and ask, "What's that going to be?" and he would say, "A park," or "A school," or, once, "Your future house, maybe," and I would believe him completely.
 
+On Saturday mornings he sometimes took me with him to the edge of town, where the sealed roads gave way to gravel and then to grass. He would stand with his plans spread on the bonnet of the car, looking from the paper to the land and back again, as if he were trying to see through one to the other.
+
 It was only later that I understood that his maps also erased things. The freeway went through the paddock where my friend Joel's family kept horses. The shopping centre took the drive-in where my parents had had their first date. The fern-shaped suburbs covered a wetland where, every spring, the frogs had been so loud you could hear them from our back step.
 
 I asked him about it once, when I was fourteen and full of righteous anger. "Doesn't it bother you?" I said. "Drawing over everything?"
@@ -1077,7 +1080,6 @@ He was quiet for a long time. Then he went to the cupboard and came back with a 
 "Before I draw what's coming," he said, "I draw what was."
 
 I have that folder now. Some evenings I unroll a modern street map beside it and try to see both at once: the city as it is, and the ghost of the city underneath, quietly singing.
-
 @q W-02 4 | "My father made maps of places that did not yet exist" means he
 + drew plans for future developments
 - drew imaginary fantasy lands ~L
@@ -1138,8 +1140,9 @@ There is also evidence that voting early builds a lifelong habit. In Austria, wh
 
 Some worry that young voters would simply copy their parents, or be swayed by social media. Yet adults are influenced by family, friends and media too. If influence disqualified voters, no one would vote.
 
-Lowering the voting age would not hand power to the young. It would simply recognise that they are already part of our democracy, and deserve to be heard within it.
+Australia would not be alone in making this change. Scotland and Wales already allow sixteen-year-olds to vote in some elections, as do Brazil, Argentina and several other countries. None of these democracies has collapsed; in Scotland, turnout among sixteen- and seventeen-year-olds in the 2014 independence referendum was higher than among voters in their early twenties.
 
+Lowering the voting age would not hand power to the young. It would simply recognise that they are already part of our democracy, and deserve to be heard within it.
 @q T-01 3 | What is the writer's main contention?
 + The voting age should be lowered to 16.
 - Voting should not be compulsory. ~N
@@ -1200,8 +1203,9 @@ There is a further irony that Shelley could not have foreseen. Ramesses' monumen
 
 The poem's warning feels especially relevant in an age when leaders, companies and individuals compete to build bigger towers, richer brands and larger followings. Shelley does not say that ambition is wrong. But he invites us to ask what will remain when the noise fades, and whether the things we build to impress others are the things truly worth leaving behind.
 
-Perhaps that is why the image endures: the proud face half buried, the empty desert, and the words that meant one thing when they were carved and mean something entirely different now.
+Shelley wrote the poem as part of a friendly competition. His friend Horace Smith wrote a sonnet on the same subject in the same weeks, and both poems were published within a month of each other. Smith's poem is now almost entirely forgotten, which is perhaps one more small lesson about what lasts.
 
+Perhaps that is why the image endures: the proud face half buried, the empty desert, and the words that meant one thing when they were carved and mean something entirely different now.
 @q L-01 3 | What remains of the statue in Shelley's poem?
 + two stone legs and a shattered face
 - the king's palace ~O
@@ -1331,10 +1335,11 @@ Every summer, thousands of volunteers protect homes, farms and bushland across t
 ## What's involved?
 Most brigades train one evening a week and one weekend a month. During the fire season, you may be called out at short notice. Employers are encouraged, but not required, to give leave to volunteers.
 
+All equipment is provided, including protective clothing, boots and helmets. Volunteers are covered by insurance while training and on duty, and brigades reimburse the cost of travel to training courses.
+
 Volunteering builds skills, friendships and a stronger, safer community.
 
 Information night: Wednesday 5 June, 7 pm, at the brigade station, 22 Gum Road.
-
 @q L-01 2 | What is the minimum age to join?
 + 16
 - 18 ~D
@@ -1377,6 +1382,8 @@ On the corner of Albert Street there was a tree with a box nailed to its trunk, 
 
 Jun walked past it every day on the way to school and never stopped. Reading was for people with time, he thought, and he had none: training, homework, his part-time job at the supermarket.
 
+His mother noticed him walking past it once and said, "You used to read under the table at dinner." Jun shrugged. That was years ago, before the job and the training, when he still had afternoons with nothing in them.
+
 Then one afternoon, waiting for rain to ease, he opened the glass door. Most of the books were old paperbacks, but one had a note tucked inside: "This book got me through a hard year. I hope it helps you too."
 
 He took it home. He read it in snatches, on the bus, between shifts, in bed with his phone torch. It was about a boy who walked across a country to find his father. Jun did not cry, exactly, but he did have to stop reading at one point and look at the ceiling for a while.
@@ -1384,7 +1391,6 @@ He took it home. He read it in snatches, on the bus, between shifts, in bed with
 When he finished, he wrote his own note and tucked it inside: "It did."
 
 Then he put the book back in the box, for whoever needed it next.
-
 @q L-01 2 | What did the sign on the box say?
 + Take one. Leave one. Or just take one.
 - Books for sale. ~N
@@ -1427,12 +1433,13 @@ Brain-training apps promise to make you smarter with a few minutes of puzzles a 
 
 Research shows that people who practise a game usually get much better at that game. The harder question is whether those improvements "transfer" to other skills, such as memory at school, attention at work, or reasoning in everyday life.
 
+To test transfer properly, researchers divide volunteers into two groups. One group uses the brain-training game; the other spends the same amount of time on an ordinary activity, such as watching documentaries or doing crosswords. Both groups then sit the same tests of memory and reasoning, which are different from the games themselves. Only if the training group improves more can the game take credit.
+
 In 2014, a group of around 70 scientists signed a statement saying there was little convincing evidence that brain games improve general thinking. Some studies had found small benefits, but many had weaknesses: few participants, no proper comparison group, or results that could not be repeated. In 2016, one company in the United States was fined for advertising claims that were not backed by science.
 
 That does not mean the brain cannot change. Learning a language or a musical instrument, regular physical exercise, good sleep and social connection are all linked to healthy thinking. These activities challenge the brain in varied, real-world ways.
 
 So, enjoy brain games if you like them. Just don't expect them to make you a genius.
-
 @q L-01 2 | What does research show people get better at when they practise a game?
 + that particular game
 - every school subject ~O

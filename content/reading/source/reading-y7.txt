@@ -783,6 +783,8 @@ For six weeks, Nadia had learnt every line of the lead role in the school play, 
 
 Rehearsals were lonely. While Jasmine, who played the lead, stood in the spotlight, Nadia sat in the dark at the back of the hall, mouthing the words along with her. Sometimes she wondered why she bothered.
 
+At home, she practised in front of the bathroom mirror, then for the dog, then for her little brother, who fell asleep halfway through Act Two. She learnt where Jasmine stood in every scene, when she turned, when she paused. She knew the play so well that she sometimes heard the lines in her sleep.
+
 On opening night, forty minutes before curtain, Mr Kovac burst into the dressing room. Jasmine had a fever. She had gone home.
 
 Every face turned to Nadia.
@@ -798,7 +800,6 @@ At the curtain call, the applause rolled over her like a warm wave.
 Afterwards, Jasmine sent a text: "Heard you were amazing. Knew you would be."
 
 Nadia read it three times. All those weeks in the dark, she realised, hadn't been wasted at all. They had been the whole point.
-
 @q W-01 2 | What is an understudy?
 + someone who learns a part in case the main actor can't perform
 - the director of the play ~N
@@ -851,6 +852,8 @@ Nadia read it three times. All those weeks in the dark, she realised, hadn't bee
 @passage 14 | The Return of the Thylacine? | Discussion | E1
 The thylacine, or Tasmanian tiger, was a striped, dog-like marsupial that once lived across mainland Australia and Tasmania. Hunted as a pest and pushed out by farming, it disappeared from the mainland thousands of years ago and from Tasmania in the twentieth century. The last known thylacine died in Hobart Zoo in 1936.
 
+Thylacines were about the size of a large dog, with sandy-brown fur and dark stripes across the back. Despite the name "tiger", they were not related to cats at all. Females carried their young in a pouch, like kangaroos. Old film footage shows the last thylacine pacing its enclosure and opening its jaws remarkably wide.
+
 Now, a team of scientists says it may be possible to bring the thylacine back. Using DNA from preserved specimens, they hope to edit the genes of a living relative, the fat-tailed dunnart, a mouse-sized marsupial, to create an animal that is very close to a thylacine. This process is sometimes called "de-extinction".
 
 Supporters argue that the thylacine was a top predator, and returning it could help restore balance to Tasmanian ecosystems, for example by controlling numbers of other animals. They say the research will also produce new tools that could help save endangered species that still exist, such as the Tasmanian devil.
@@ -858,7 +861,6 @@ Supporters argue that the thylacine was a top predator, and returning it could h
 Critics are less enthusiastic. Some argue the money would be better spent protecting the habitats of animals that are still alive. Others question whether a laboratory-made animal would truly be a thylacine, since no one knows exactly how the original animals behaved or what their young learned from their mothers. There are also concerns about where such animals would live, and whether the habitat they once used still exists.
 
 The project is likely to take many years, and success is far from certain. But the debate raises a bigger question: if we caused a species to disappear, do we have a responsibility to bring it back, or a responsibility to make sure it never happens again?
-
 @q L-01 2 | When did the last known thylacine die?
 + 1936
 - thousands of years ago ~D
@@ -1053,6 +1055,8 @@ The logbook was bound in cracked green leather, and it smelt of salt and dust. E
 
 Most entries were short and practical. "Wind NE, strong. Lamp lit 6.14 pm. Oil delivered." Day after day, for eleven years, Uncle Thomas had recorded the weather, the ships, the small repairs. Ella turned the pages quickly, looking for something interesting.
 
+There were drawings, too, in the margins: a gull with a crooked wing, the outline of a cargo ship, a sketch of the lamp's brass workings with tiny arrows and labels. Once, Thomas had pressed a dried sea-pink flower between the pages. Ella smiled at that, but kept turning.
+
 Then, in the winter of 1952, the handwriting changed. It grew larger and messier, as if written in a hurry.
 
 "Storm. Lamp failed 2.10 am. Climbed tower. Hand-cranked the light for four hours. Ship sighted 3.45, turned safely south."
@@ -1068,7 +1072,6 @@ At dinner, she asked her grandmother about it.
 "Oh, Tom never talked about that," Gran said. "Someone from the shipping company came to give him a medal once. He told them he was only doing his job and sent them away." She smiled. "He kept the logbook, though. I always thought that was telling."
 
 That night, Ella opened the logbook to the storm page and read the words one more time. It seemed to her that the most important things were sometimes written in the fewest words.
-
 @q L-01 2 | Where did Ella find the logbook?
 + in a box of her great-uncle's things
 - in a lighthouse ~N
@@ -1127,12 +1130,13 @@ Some microplastics are made small on purpose, such as the tiny beads once added 
 ## Where are they found?
 Microplastics have been found almost everywhere scientists have looked: in deep-sea mud, Antarctic ice, mountain air, tap water and table salt. They have also been found inside fish, seabirds and even people.
 
+In 2019, Australian researchers sampling beaches found microplastics on every single one they tested, including remote beaches hundreds of kilometres from the nearest town. Currents carry the particles across whole oceans, so pollution from one country can wash up on another's coast.
+
 ## Why are they a concern?
 Marine animals can mistake microplastics for food. This can fill their stomachs without giving them nutrients. Plastics can also absorb harmful chemicals from the water, which may then pass up the food chain. Scientists are still studying what effect microplastics have on human health. So far, the evidence is incomplete.
 
 ## What can be done?
 Because microplastics are so small, removing them from the environment is nearly impossible. The most effective solution is to stop them forming. Using less single-use plastic, choosing natural fabrics, washing clothes in full loads and fitting filters to washing machines can all help. Some countries are now considering laws requiring filters in all new machines.
-
 @q W-01 2 | According to the text, what are microplastics?
 + pieces of plastic smaller than five millimetres
 - plastic bags and bottles ~O
@@ -1316,6 +1320,8 @@ Master Albrecht did not believe in praise. In three years, Leni had heard him sa
 
 The workshop was narrow and dim, crowded with clocks that ticked in slightly different rhythms, so that the room seemed to breathe unevenly. Leni's task that winter was the town hall clock, which had stopped at seventeen minutes past four on the night of the great frost and refused to start again.
 
+The town council had already tried two other clockmakers. Both had taken the clock apart, shrugged and sent a large bill. Now the councillors wanted it working before the spring festival, and Albrecht, without even looking up from his own bench, had said, "Leni will do it."
+
 She took it apart piece by piece, laying each wheel and spring on a velvet cloth in the order it came out. She cleaned every tooth of every gear. She found nothing wrong. She put it back together. It did not start.
 
 For a week she worked late, long after Albrecht had gone upstairs. She began to dream in cogs. On the eighth night, exhausted, she sat staring at the escapement, the small rocking piece that lets a clock's energy out one tick at a time, and noticed something she had looked at a hundred times without seeing: a hairline crack, finer than an eyelash, running through the pallet.
@@ -1333,7 +1339,6 @@ Leni stared at him. "Then why didn't you tell me?"
 He put down the glass. "Because then you would have learned to listen to me. Now you have learned to look." He turned away to his bench. Over his shoulder he added, quietly, "Good."
 
 It was the first time she had ever heard him use the word.
-
 @q L-01 3 | When had the town hall clock stopped?
 + on the night of the great frost
 - three years earlier ~D
@@ -1394,8 +1399,9 @@ The results were dramatic. By 1500, printing presses were operating in more than
 
 Historians argue that the press helped transform European society. Scientists could share discoveries accurately and quickly, rather than relying on hand copies full of errors. New ideas, including challenges to powerful institutions, spread faster than authorities could control them. Some historians caution, however, that change was gradual: many people remained unable to read for centuries.
 
-Today, information spreads at a speed Gutenberg could never have imagined. Yet the questions his invention raised remain familiar. Who controls information? And what happens when anyone can publish?
+The press also changed language itself. Printers needed to sell books to as many readers as possible, so they tended to choose one common form of spelling and grammar rather than local dialects. Over time, this helped to standardise languages such as English, French and German, shaping the way they are written today.
 
+Today, information spreads at a speed Gutenberg could never have imagined. Yet the questions his invention raised remain familiar. Who controls information? And what happens when anyone can publish?
 @q L-01 3 | Before printing, how were books in Europe made?
 + copied by hand
 - carved from wood ~O
@@ -1535,8 +1541,9 @@ Supporters argue that becoming a "multi-planet species" would protect humanity f
 
 None of this means space exploration is worthless. Robotic missions to Mars have taught us enormous amounts about planetary science, including how Earth's own climate works. Telescopes and satellites help us track storms and monitor forests. These investments deserve support.
 
-But the dream of a Martian escape hatch risks encouraging a dangerous complacency, the idea that if we ruin this planet, we can simply move to another. There is no Planet B. The most ambitious, inspiring and urgent project available to humanity is not leaving Earth. It is learning to look after it.
+Then there is the question of cost. Estimates for a permanent settlement on Mars run into the trillions of dollars. That money could fund renewable energy, clean water, disease research and the protection of forests and oceans, projects that would benefit billions of people within our lifetimes rather than a handful of settlers in the distant future.
 
+But the dream of a Martian escape hatch risks encouraging a dangerous complacency, the idea that if we ruin this planet, we can simply move to another. There is no Planet B. The most ambitious, inspiring and urgent project available to humanity is not leaving Earth. It is learning to look after it.
 @q T-01 3 | What is the writer's main argument?
 + Colonising Mars is a distraction from looking after Earth.
 - Humans should move to Mars soon. ~O
@@ -1600,10 +1607,11 @@ Come and see what grows when neighbours work together!
 
 Plots are available for new members. Annual membership costs $40 per household or $20 for students and pensioners. Members share tools, water and the harvest from the fruit trees.
 
+All gardeners are asked to follow three simple rules: use no chemical sprays, keep paths clear, and return tools to the shed after use. A roster for watering the shared beds is pinned to the shed door.
+
 No dogs please, except assistance animals. Parking is limited, so please walk or ride if you can.
 
 Questions? Visit the garden shed on the day or email the volunteers through our website.
-
 @q L-01 1 | When does the open day finish?
 + 1 pm
 - 9 am ~D
@@ -1648,10 +1656,11 @@ To fight back, China began a project in 1978 that has been nicknamed the "Great 
 
 Billions of trees have been planted. Satellite images show that some areas are greener than they were forty years ago, and dust storms in Beijing have become less frequent.
 
+The planting has been done in many ways. Farmers and volunteers have dug millions of holes by hand, while in remote areas planes have dropped seeds from the air. Straw grids, laid out in checkerboard patterns across the sand, help stop the dunes from moving while young plants take root.
+
 However, the project has critics. In some places, the trees planted were not suited to the dry climate and died within a few years. Others drew up so much groundwater that nearby grasslands dried out. Scientists now recommend planting more native shrubs and grasses, which need less water.
 
 The project shows both the power and the difficulty of large-scale environmental change. Planting is only the start. The right plants, in the right places, must be cared for over many years.
-
 @q L-01 2 | What problem is the Great Green Wall meant to solve?
 + the desert spreading towards farms and cities
 - flooding rivers ~N
@@ -1696,12 +1705,13 @@ The bus stop was on a country road, and it was getting dark. He called home. No 
 
 The road was silent apart from the crickets. Kai tried to remember what his dad always said: stay where people expect you to be. So he stayed, sitting on the bench under the single streetlight, his school bag on his knees.
 
+A car passed, then another, their lights sweeping over him and away. Kai thought about knocking on the door of the nearest farmhouse, but its windows were dark and a dog was barking somewhere behind the fence. He pulled his jacket tighter and counted the stars to keep his mind busy.
+
 Twenty minutes later, headlights swung around the bend. A ute pulled over. It was Mrs Patel from the farm next door, a box of eggs on the seat beside her.
 
 "Your mum rang everyone she knows," she said, opening the door. "You did the right thing, staying put."
 
 As they drove home, Kai's phone gave a final buzz and went black. He didn't care.
-
 @q L-01 1 | Why was Kai at the bus stop alone?
 + He had just missed the last bus.
 - He was waiting for a friend. ~N
