@@ -1,0 +1,258 @@
+# Year 7 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
+# S-01 -tion/-sion/-cian/-ous, S-02 -able/-ible/-ance/-ence/-ant/-ent, S-03 doubling,
+# S-04 Greek and Latin parts, S-05 silent letters and unstressed vowels, S-06 homophones, S-07 prefixes
+# --- difficulty 1
+motion|1|S-01|moshun|The gentle _ of the boat made me sleepy.
+station|1|S-01|stashun|We waited at the train _ for twenty minutes.
+joyous|1|S-01|joyus|The final whistle started a _ celebration.
+fiction|1|S-01|fikshun|My favourite kind of _ is fantasy.
+lotion|1|S-01|loshun|Rub some sun _ on your arms.
+washable|1|S-02|washible|The new school jumpers are fully _.
+student|1|S-02|studant|Every _ received a timetable on the first day.
+distance|1|S-02|distence|The _ from home to school is two kilometres.
+silent|1|S-02|silant|The hall fell _ when the principal walked in.
+stopped|1|S-03|stoped|The rain _ just before the race began.
+running|1|S-03|runing|She has been _ every morning to train for the carnival.
+hottest|1|S-03|hotest|January is usually the _ month in Perth.
+thinner|1|S-03|thiner|The ice was _ near the edge of the pond.
+bicycle|1|S-04|bycicle|He rode his _ along the bike path.
+television|1|S-04|televison|We watched the match on the big _ at the club.
+microphone|1|S-04|microfone|The singer tapped the _ to check it was on.
+autumn|1|S-05|autum|The maple leaves turn red in _.
+climb|1|S-05|clime|It took three hours to _ to the summit.
+knife|1|S-05|nife|Use a blunt _ to spread the butter.
+wrong|1|S-05|rong|I took a _ turn and ended up at the river.
+their|1|S-06|there|The players left _ boots by the door.
+your|1|S-06|you're|Please hand in _ permission note by Friday.
+peace|1|S-06|piece|After the noisy party, the house was finally at _.
+where|1|S-06|wear|Do you know _ the first-aid kit is kept?
+unkind|1|S-07|unkine|It was _ to laugh when he fell over.
+replay|1|S-07|reeplay|The referee watched the _ on the big screen.
+disagree|1|S-07|disagre|I _ with the umpire's decision.
+preschool|1|S-07|prescool|My little brother started _ this year.
+courageous|1|S-01|couragous|The _ lifeguard swam out in huge surf.
+careless|1|S-02|careles|A _ mistake cost us the game.
+spacious|1|S-01|spaceous|The new classroom is bright and _.
+digging|1|S-03|diging|The dog has been _ holes in the lawn again.
+heard|1|S-06|herd|I _ a strange noise in the roof last night.
+whistle|1|S-05|wistle|The coach blew her _ to start the drill.
+misbehave|1|S-07|missbehave|Please don't _ on the excursion.
+greatest|1|S-02|gratest|It was the _ goal of the season.
+lightning|1|S-06|lightening|The _ struck a tall tree in the park.
+graphic|1|S-04|grafic|The poster had a bold _ of a whale.
+# --- difficulty 2
+caution|2|S-01|cawshun|Drive with _ on wet roads.
+invention|2|S-01|invension|The printing press was an important _.
+tension|2|S-01|tention|You could feel the _ in the room before the results.
+nervously|2|S-01|nervusly|She _ waited for her name to be called.
+politician|2|S-01|politision|The _ answered questions from the students.
+enjoyable|2|S-02|enjoyible|The camp was more _ than I expected.
+excellent|2|S-02|excellant|Your essay is _.
+assistant|2|S-02|assistent|The shop _ helped me find my size.
+entrance|2|S-02|entrence|Meet me at the main _ of the stadium.
+absence|2|S-02|absense|Her _ from training was noticed.
+forgetting|2|S-03|forgeting|I keep _ my calculator at home.
+regretted|2|S-03|regreted|He _ not bringing a jumper.
+admitted|2|S-03|admited|The patient was _ to hospital overnight.
+quitting|2|S-03|quiting|She thought about _ the team but stayed on.
+geography|2|S-04|jeography|In _ we studied rivers and mountains.
+biology|2|S-04|biolojy|We dissected a flower in _.
+aquatic|2|S-04|acquatic|The centre has an _ program for toddlers.
+portable|2|S-04|portible|We took a _ speaker to the beach.
+island|2|S-05|iland|The ferry to the _ leaves every hour.
+answer|2|S-05|anser|Show your working as well as your _.
+doubtful|2|S-05|doutful|It is _ that the game will go ahead in this rain.
+February|2|S-05|Febuary|School starts in late January or early _.
+chocolate|2|S-05|choclate|We made _ crackles for the fundraiser.
+weather|2|S-06|whether|The _ forecast says it will be sunny.
+piece|2|S-06|peace|Can I have a _ of cake?
+allowed|2|S-06|aloud|Phones are not _ in the exam room.
+past|2|S-06|passed|We drove _ the old farmhouse.
+misshapen|2|S-07|mishapen|The potter threw away the _ bowl.
+overreact|2|S-07|overeact|Try not to _ when things go wrong.
+uncertain|2|S-07|unsertain|I was _ which bus to catch.
+interact|2|S-07|interract|Visitors can _ with the exhibits.
+supermarket|2|S-07|supamarket|We buy our groceries at the local _.
+dangerous|2|S-01|dangerus|The cliff path is _ in strong wind.
+inspection|2|S-01|inspecsion|The building passed its safety _.
+honest|2|S-05|onest|Thank you for being _ with me.
+breakable|2|S-02|breakible|Pack the _ plates carefully.
+preference|2|S-02|preferance|Do you have a _ for tea or coffee?
+shipping|2|S-03|shiping|The _ cost more than the book itself.
+photocopy|2|S-04|fotocopy|Please _ this page for the class.
+guess|2|S-05|gess|Can you _ how many jellybeans are in the jar?
+weight|2|S-06|wait|The _ of the parcel was two kilograms.
+redo|2|S-07|redoo|You will need to _ the last question.
+nutrition|2|S-01|nutrision|Good _ helps athletes recover.
+reference|2|S-02|referance|Add a _ list at the end of your report.
+audition|2|S-01|audision|She sang at the _ for the school musical.
+# --- difficulty 3
+confusion|3|S-01|confution|There was _ about which room the test was in.
+ambition|3|S-01|ambision|Her _ is to become a vet.
+obvious|3|S-01|obvius|The answer was _ once I saw the diagram.
+technician|3|S-01|technition|A _ came to fix the projector.
+nutritious|3|S-01|nutritous|A _ breakfast helps you concentrate.
+glamorous|3|S-01|glamourous|The actor arrived in a _ gown.
+valuable|3|S-02|valuble|The museum keeps its most _ items in a safe.
+sensible|3|S-02|sensable|Wearing sunscreen is a _ idea.
+ignorance|3|S-02|ignorence|His _ of the rules got him a penalty.
+confident|3|S-02|confidant|She felt _ before her speech.
+occurrence|3|S-03|occurence|Floods are a rare _ in this town.
+committed|3|S-03|commited|The team is _ to playing fair.
+equipped|3|S-03|equiped|The lab is _ with new microscopes.
+compelling|3|S-03|compeling|The detective found _ evidence.
+transmit|3|S-04|transmitt|Radios _ signals through the air.
+chronological|3|S-04|cronological|List the events in _ order.
+hydrant|3|S-04|hidrant|The firefighters connected the hose to the _.
+autobiography|3|S-04|autobiografy|The athlete wrote an _ about her life.
+benefit|3|S-04|benifit|One _ of exercise is better sleep.
+interesting|3|S-05|intresting|The documentary was very _.
+temperature|3|S-05|temprature|The _ dropped to two degrees overnight.
+mortgage|3|S-05|morgage|My parents pay off the _ every month.
+solemn|3|S-05|solem|The Anzac Day service was _ and moving.
+category|3|S-05|catagory|Which _ does this book belong to?
+principle|3|S-06|principal|Honesty is an important _ to live by.
+breach|3|S-06|breech|The sea wall had a _ after the storm.
+council|3|S-06|counsel|The local _ voted to build a skate park.
+morning|3|S-06|mourning|We leave early in the _.
+dissimilar|3|S-07|disimilar|The two plans are not _.
+unnecessary|3|S-07|unnecessery|It is _ to bring a pillow to camp.
+overrule|3|S-07|overule|The judge decided to _ the objection.
+illogical|3|S-07|ilogical|His argument was completely _.
+underrated|3|S-07|underated|That band is very _.
+irregular|3|S-07|iregular|The shape had five _ sides.
+impatient|3|S-07|inpatient|The _ crowd began to chant.
+persuasion|3|S-01|persuation|It took a lot of _ to get Dad to agree.
+suspicion|3|S-01|suspision|The detective had a _ about the gardener.
+collapsible|3|S-02|collapsable|We took a _ chair to the concert.
+attendant|3|S-02|attendent|The flight _ showed us the exits.
+forbidden|3|S-03|forbiden|Swimming is _ when the red flag is up.
+trekking|3|S-03|treking|We went _ through the rainforest.
+pedestrian|3|S-04|pedestrain|The car stopped for a _ at the crossing.
+psychology|3|S-04|sychology|She wants to study _ at university.
+vegetable|3|S-05|vegtable|Pumpkin is my favourite roast _.
+Saturday|3|S-05|Saterday|The final is on _ afternoon.
+stationary|3|S-06|stationery|The bus was _ at the lights.
+aisle|3|S-06|isle|Walk down the middle _ to find your seat.
+interstate|3|S-07|innerstate|We drove _ to visit our cousins.
+unaware|3|S-07|unawear|I was _ that the shop had closed.
+residence|3|S-02|residance|The mayor's official _ is on the hill.
+grammar|3|S-05|grammer|We revised _ before the test.
+labelled|3|S-03|labeled|Each jar was _ with the date.
+# --- difficulty 4
+coalition|4|S-01|coalision|The two parties formed a _.
+ferocious|4|S-01|ferocius|The _ storm tore the roof off the shed.
+optician|4|S-01|optition|The _ checked my eyesight.
+tremendous|4|S-01|tremendus|The volunteers did a _ job after the fire.
+precious|4|S-01|preshus|The ring was very _ to my grandmother.
+mansion|4|S-01|mantion|The old _ had twenty bedrooms.
+dependable|4|S-02|dependible|We need a _ goalkeeper.
+incredible|4|S-02|incredable|The view from the lookout was _.
+relevance|4|S-02|relevence|Explain the _ of this quote to the novel.
+tolerant|4|S-02|tolerent|Be _ of other people's opinions.
+permanent|4|S-02|permanant|The marker left a _ stain.
+compatible|4|S-02|compatable|Is this charger _ with my phone?
+controlled|4|S-03|controled|The fire was _ by Tuesday morning.
+propeller|4|S-03|propellor|The boat's _ was tangled in seaweed.
+omitted|4|S-03|omited|Two names were _ from the list.
+traveller|4|S-03|traveler|Every _ must show a passport.
+programme|4|S-03|programe|The concert _ listed every song.
+hemisphere|4|S-04|hemesphere|Australia is in the southern _.
+telescope|4|S-04|telascope|Through the _ we could see Saturn's rings.
+manuscript|4|S-04|manuskript|The author's original _ is kept in the library.
+spectator|4|S-04|spectater|Each _ received a free cap.
+dialogue|4|S-04|dialog|The play is mostly _ between two friends.
+lightening|4|S-06|lightning|Bleach is used for _ the colour of fabric.
+temporary|4|S-05|temperary|The classroom is in a _ building.
+parliament|4|S-05|parlament|The bill was debated in _.
+business|4|S-05|buisness|Her family runs a small _.
+vegetarian|4|S-05|vegeterian|My sister has been _ since she was ten.
+desperate|4|S-05|desparate|The lost hikers were _ for water.
+effect|4|S-06|affect|The new rule had a big _ on lunchtime.
+bough|4|S-06|bow|A heavy _ broke off the gum tree.
+draught|4|S-06|draft|A cold _ came under the door.
+loose|4|S-06|lose|My tooth is _.
+disapprove|4|S-07|dissapprove|Many parents _ of the new bell times.
+irresponsible|4|S-07|iresponsible|Leaving the gate open was _.
+interrelated|4|S-07|interelated|The two problems are _.
+misinterpret|4|S-07|missinterpret|It is easy to _ a short text message.
+transatlantic|4|S-07|transatlantik|The first _ flight was a famous event.
+superstition|4|S-01|superstision|It is a _ that walking under a ladder is unlucky.
+inheritance|4|S-02|inheritence|The farm was her _ from her grandfather.
+humorous|4|S-01|humourous|He gave a _ speech at the farewell.
+fulfilled|4|S-03|fulfiled|She _ her dream of playing for Australia.
+pharmacy|4|S-04|farmacy|Pick up the medicine from the _.
+foreign|4|S-05|forein|Learning a _ language takes practice.
+cemetery|4|S-05|cemetary|The old _ is on the edge of town.
+counsellor|4|S-06|councillor|The school _ helps students with problems.
+uneventful|4|S-07|uneventfull|The flight was long but _.
+# --- difficulty 5
+conscientious|5|S-01|consciencious|A _ student checks every answer.
+expedition|5|S-01|expidition|The _ reached the South Pole in January.
+indispensable|5|S-02|indispensible|Water is _ on a desert trek.
+convenient|5|S-02|convienient|Is Tuesday a _ time for the meeting?
+acquaintance|5|S-02|aquaintance|He is an _, not a close friend.
+embarrassment|5|S-03|embarassment|Her face went red with _.
+accommodate|5|S-03|accomodate|The hall can _ five hundred people.
+committing|5|S-03|commiting|She is _ to a year of training.
+harassment|5|S-03|harrassment|The school has strict rules against _.
+bibliography|5|S-04|bibliografy|List your sources in a _.
+synonym|5|S-04|synonim|"Huge" is a _ for "enormous".
+hypothesis|5|S-04|hypothisis|Write your _ before you begin the experiment.
+rhinoceros|5|S-04|rhinocerous|The _ charged through the long grass.
+lieutenant|5|S-05|leutenant|The _ led the soldiers across the river.
+miscellaneous|5|S-05|miscellanious|The drawer was full of _ items.
+altar|5|S-06|alter|The bride walked slowly to the _.
+allusion|5|S-06|illusion|The poem makes an _ to a famous myth.
+discreet|5|S-06|discrete|Please be _ about the surprise party.
+irreplaceable|5|S-07|ireplaceable|The old photos are _.
+unmistakable|5|S-07|unmistakeable|The smell of the bakery was _.
+intermittent|5|S-07|intermitent|There will be _ showers this afternoon.
+pronunciation|5|S-01|pronounciation|Check the _ of the word in a dictionary.
+perseverance|5|S-02|perseverence|Learning the violin takes _.
+occasion|5|S-03|occassion|A wedding is a special _.
+mnemonic|5|S-05|neumonic|A _ helps you remember the planets.
+liaison|5|S-05|liason|The teacher is the _ between the school and the club.
+questionnaire|5|S-03|questionaire|Please fill in the _ about the canteen.
+amateur|5|S-02|amatuer|He is an _ photographer, not a professional.
+# --- extra difficulty 2 to 4
+pollution|2|S-01|polution|Air _ is worse on hot, still days.
+celebration|2|S-01|celebrasion|The town held a _ for its centenary.
+reasonable|2|S-02|reasonible|That is a _ price for a second-hand bike.
+fragrance|2|S-02|fragrence|The _ of the roses filled the garden.
+equipment|2|S-03|equiptment|Return all sports _ to the shed.
+upsetting|2|S-03|upseting|The news was very _.
+telegram|2|S-04|telegramme|Long ago, people sent a _ for urgent news.
+autopilot|2|S-04|autopylot|The plane flew on _ for most of the trip.
+knowledge|2|S-05|nowledge|Her _ of history is impressive.
+wrestling|2|S-05|restling|The puppies were _ on the rug.
+scene|2|S-06|seen|The detective arrived at the _ of the crime.
+misfortune|2|S-07|missfortune|The family had the _ to lose their home in the fire.
+discussion|3|S-01|discusion|We had a class _ about screen time.
+infectious|3|S-01|infecshus|Her laughter was _.
+magician|3|S-01|magision|The _ pulled a scarf from his sleeve.
+disposable|3|S-02|disposible|We use plates that are not _ at the canteen.
+annoyance|3|S-02|annoyence|To my _, the bus left without me.
+appealing|3|S-03|appeeling|The menu was very _.
+beginner|3|S-03|begginer|This trail is suitable for a _.
+thermal|3|S-04|thermle|Bring _ underwear for the snow trip.
+aerobics|3|S-04|airobics|Mum goes to _ on Monday nights.
+handkerchief|3|S-05|hankerchief|Grandpa always carries a cotton _.
+plumber|3|S-05|plummer|The _ fixed the burst pipe.
+bored|3|S-06|board|I was _ during the long drive.
+overseas|3|S-07|oversees|My aunt is working _ this year.
+antisocial|3|S-07|anti-socal|Being on your phone at dinner can seem _.
+ambitious|4|S-01|ambitous|The council has an _ plan for the beachfront.
+suspension|4|S-01|suspention|The bridge is a _ bridge.
+negligent|4|S-02|negligant|The driver was found to be _.
+eligible|4|S-02|eligable|Students in Years 7 and 8 are _ for the award.
+transferred|4|S-03|transfered|She _ to a new school in Term 2.
+compelled|4|S-03|compeled|I felt _ to help.
+chronicle|4|S-04|cronicle|The book is a _ of the gold rush.
+rhyme|4|S-05|ryme|Find a word that will _ with "orange".
+receipt|4|S-05|reciept|Keep the _ for the warranty.
+practice|4|S-06|practise|Netball _ is on Thursday afternoon.
+practise|4|S-06|practice|You need to _ your scales every day.
+illegible|4|S-07|ilegible|The doctor's handwriting was _.
+outrageous|4|S-01|outragous|The price of the tickets was _.

@@ -259,6 +259,52 @@ def batch(y, sp, gp, R):
     return sq + gp
 
 
+def rebalance(test, practice, sets, size, R, prefix, n0, q0):
+    """Batch 2 only: swap questions of the same difficulty between sets (and with the practice pool)
+    so every set is about half spelling and doesn't repeat a skill, then renumber the batch."""
+    byid = {q["id"]: q for q in test + practice}
+    groups = {sid: [byid[i] for i in ids] for sid, ids in sets.items()}
+    groups["P"] = practice[:]
+
+    def cost(k):
+        if k == "P":
+            return 0
+        qs = groups[k]
+        sp = sum(q["_kind"] == "S" for q in qs)
+        sk = collections.Counter(q["sk"] for q in qs)
+        return (sp - size / 2) ** 2 + 2 * sum(v - 1 for v in sk.values() if v > 1)
+    keys = list(groups)
+    for _ in range(60000):
+        a, b = R.sample(keys, 2)
+        if a == "P":
+            a, b = b, a
+        ia, ib = R.randrange(len(groups[a])), R.randrange(len(groups[b]))
+        qa, qb = groups[a][ia], groups[b][ib]
+        if qa["d"] != qb["d"] or qa["_kind"] == qb["_kind"]:
+            continue
+        before = cost(a) + cost(b)
+        groups[a][ia], groups[b][ib] = qb, qa
+        if cost(a) + cost(b) > before:
+            groups[a][ia], groups[b][ib] = qa, qb
+    order = list(dict.fromkeys(k[0] for k in SPLIT))
+    test, out_sets, n = [], {}, n0
+    for sid in sorted((k for k in groups if k != "P"), key=lambda k: (k[0], int(k[1:]))):
+        qs = sorted(groups[sid], key=lambda q: (order.index(q["_kind"][0]), q["d"], q["sk"]))
+        ids = []
+        for q in qs:
+            n += 1
+            q["id"] = f"{prefix}-T-{n:04d}"
+            q["pool"] = "test"
+            ids.append(q["id"])
+            test.append(q)
+        out_sets[sid] = ids
+    practice = sorted(groups["P"], key=lambda q: (q["sk"], q["d"]))
+    for i, q in enumerate(practice, q0 + 1):
+        q["id"] = f"{prefix}-Q-{i:04d}"
+        q["pool"] = "practice"
+    return test, practice, out_sets
+
+
 def main(out_json, out_xlsx):
     questions, sets = [], {}
     for y in YEARS:
@@ -279,6 +325,7 @@ def main(out_json, out_xlsx):
         if sp2 or gp2:
             test2, practice2, ysets2 = assemble(batch(y, sp2, gp2, R2), y, SET_SIZE[y], VERSIONS2, R2, prefix=f"C{y}",
                                                 split=SPLIT, v0=VERSIONS + 1, n0=len(test), q0=len(practice))
+            test2, practice2, ysets2 = rebalance(test2, practice2, ysets2, SET_SIZE[y], R2, f"C{y}", len(test), len(practice))
         questions += test + practice + test2 + practice2
         sets[y] = dict(sorted({**ysets, **ysets2}.items(), key=lambda kv: (kv[0][0], int(kv[0][1:]))))
         print(f"Year {y}: batch 1 {len(sp)} spelling + {len(gp)} grammar/punctuation -> {len(test)} test, {len(practice)} practice; "

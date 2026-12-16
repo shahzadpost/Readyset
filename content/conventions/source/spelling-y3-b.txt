@@ -31,7 +31,7 @@ home|1|S-02|hoam|We walked _ after school.
 tree|1|S-02|trea|A koala slept in the _.
 day|1|S-02|dai|It was a hot _ at the beach.
 cats|1|S-04|catz|The two _ slept on the mat.
-the|1|S-06|teh|We fed _ ducks at the lake.
+the|1|S-06|teh|We fed _ ducks some bread.
 you|1|S-06|yoo|Can _ help me carry this box?
 are|1|S-06|ar|We _ going to the zoo.
 here|1|S-06|hear|Come _ and look at this shell.

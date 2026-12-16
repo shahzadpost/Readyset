@@ -1,0 +1,10 @@
+# Year 9 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+P-01|3|Where should the semicolon go?|The~ shops were closed^ the~ town was~ silent.|A semicolon joins the two closely linked sentences.
+P-01|4|Where should the colon go?|The~ expedition faced one major~ obstacle^ the~ weather.|A colon introduces the explanation after the complete clause.
+P-02|3|Where should the missing comma go?|Despite~ the heat^ the~ match went~ ahead.|A comma follows the opening phrase "Despite the heat".
+P-02|4|Where should the missing comma go?|The~ author^ who grew up in Broome, writes~ about the~ coast.|"Who grew up in Broome" is extra information, so it needs commas on both sides.
+P-03|3|Which word needs an apostrophe?|The +principal praised the *teams +effort in the +finals.|The effort belongs to the team: "team's".
+P-03|5|Which word needs an apostrophe?|Both +families had +parked outside the *Smiths +gate.|The gate belongs to the Smith family: "Smiths'".
+P-04|4|Where should the missing quotation mark go?|"The~ results," said the~ minister,^ speak for~ themselves."|The minister's words resume at "speak".
+P-05|3|Where should the hyphen go?|She~ wrote a~ well^ researched~ essay.|"Well-researched" is a compound adjective before the noun.
+P-05|4|Where should the missing dash go?|The~ storm – the worst in~ decades^ flattened~ the town.|The second dash closes the interruption after "decades".

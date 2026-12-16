@@ -30,9 +30,11 @@ describe.each([
     expect(DOMAINS.find((d) => d.id === name)?.ready).toBe(true);
     expect(bank.domain).toBe(name);
   });
-  it('every year present has sets A1..F2 of the right size, from the test pool', () => {
+  it('every year present has sets A1..F2 (or more versions) of the right size, from the test pool', () => {
     for (const [y, sets] of Object.entries(bank.sets)) {
       for (const n of 'ABCDEF') for (const v of [1, 2]) expect(sets[`${n}${v}`], `Y${y} ${n}${v}`).toHaveLength(SIZE[y]);
+      for (const [sid, ids] of Object.entries(sets)) expect(ids, `Y${y} ${sid}`).toHaveLength(SIZE[y]);
+      if (name === 'conventions') expect(Object.keys(sets), `Y${y}`).toHaveLength(36);
       for (const ids of Object.values(sets)) for (const id of ids) expect(byId[id]?.pool, id).toBe('test');
     }
   });
