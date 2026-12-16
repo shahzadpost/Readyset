@@ -11,6 +11,7 @@ import { fmtDate } from '@/lib/util';
 import { useApp } from './AppProvider';
 import { Overlay, Shell } from './Shell';
 import { usePractice } from './usePractice';
+import { WritingHome } from './writing/WritingHome';
 
 export function Dashboard({ attemptId }: { attemptId?: string }) {
   const app = useApp();
@@ -211,6 +212,14 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
           ))}
         </div>
       </div>
+      {domain === 'writing' ? (
+        <section className="band">
+          <div className="wrap">
+            <WritingHome />
+          </div>
+        </section>
+      ) : (
+      <>
       <section className="band">
         <div className="wrap">
           {paused && (
@@ -269,16 +278,22 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
           );
         })}
         {set.pricing.show && <Pricing />}
-        <h2 style={{ marginTop: 36 }}>More tests are on the way</h2>
-        <div className="soon">
-          {DOMAINS.filter((d) => !d.ready).map((d) => (
-            <div className="card" key={d.id}>
-              <h3>{d.name}</h3>
-              <p className="note">{d.when}. Same test player and dashboard.</p>
+        {DOMAINS.some((d) => !d.ready) && (
+          <>
+            <h2 style={{ marginTop: 36 }}>More tests are on the way</h2>
+            <div className="soon">
+              {DOMAINS.filter((d) => !d.ready).map((d) => (
+                <div className="card" key={d.id}>
+                  <h3>{d.name}</h3>
+                  <p className="note">{d.when}. Same test player and dashboard.</p>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
+          </>
+        )}
       </section>
+      </>
+      )}
       {dom && (
         <Overlay>
           <h2>{dom.name}</h2>

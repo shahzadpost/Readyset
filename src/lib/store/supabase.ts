@@ -59,7 +59,9 @@ function attemptRow(a: Attempt) {
     id: a.id,
     child_id: a.childId,
     domain: a.domain,
-    type: a.type,
+    // Writing rows are stored with type 'practice' (domain 'writing' tells them apart), so the
+    // live database needs no change; the full attempt, with its real type, is kept in "data".
+    type: a.type === 'writing' ? 'practice' : a.type,
     done: a.done,
     pathway: t?.pathway ?? null,
     started_at: iso(a.start),

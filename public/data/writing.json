@@ -1,0 +1,1048 @@
+{
+ "domain": "writing",
+ "plan": {
+  "narrative": {
+   "35": [
+    [
+     "Beginning",
+     "Who is in the story? Where and when does it happen?"
+    ],
+    [
+     "Problem",
+     "What goes wrong, or what does the character want?"
+    ],
+    [
+     "Middle",
+     "Two or three things that happen as they try to fix it."
+    ],
+    [
+     "Ending",
+     "How is the problem solved? How does the character feel?"
+    ]
+   ],
+   "79": [
+    [
+     "Orientation",
+     "Character, setting and mood. Start close to the action."
+    ],
+    [
+     "Complication",
+     "What disrupts things? What is at stake for the character?"
+    ],
+    [
+     "Rising action",
+     "Two or three events that build tension. Show, don't tell."
+    ],
+    [
+     "Climax",
+     "The turning point or hardest moment."
+    ],
+    [
+     "Resolution",
+     "How it ends, and what has changed for the character."
+    ]
+   ]
+  },
+  "persuasive": {
+   "35": [
+    [
+     "Introduction",
+     "Say what the topic is and what you think."
+    ],
+    [
+     "Reason 1",
+     "Your strongest reason, and an example."
+    ],
+    [
+     "Reason 2",
+     "Another reason, and why it matters."
+    ],
+    [
+     "Reason 3",
+     "One more reason (or answer the other side)."
+    ],
+    [
+     "Conclusion",
+     "Say your opinion again and sum up your reasons."
+    ]
+   ],
+   "79": [
+    [
+     "Introduction",
+     "Hook the reader, give some background, state your position clearly."
+    ],
+    [
+     "Argument 1",
+     "Strongest point + evidence or example + why it matters."
+    ],
+    [
+     "Argument 2",
+     "Second point, developed the same way."
+    ],
+    [
+     "Counter-argument",
+     "What the other side says, and why it is weaker."
+    ],
+    [
+     "Conclusion",
+     "Restate your position, sum up, end with a strong final thought."
+    ]
+   ]
+  }
+ },
+ "prompts": [
+  {
+   "id": "W35-N-01",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "The door in the tree",
+   "lead": [
+    "At the bottom of an old tree, half hidden by leaves, there is a tiny door. It has never been there before."
+   ],
+   "task": "Write a story about a character who finds a door where no door should be.",
+   "ideas": {
+    "Characters": [
+     "a curious girl",
+     "a nervous boy",
+     "a grandparent",
+     "a lost puppy"
+    ],
+    "Things they might find": [
+     "a tiny key",
+     "a talking bird",
+     "a staircase going down",
+     "a note with their name on it"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-N-02",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "Swap",
+   "lead": [
+    "What would happen if you woke up one morning and you had swapped places with someone, or something, else?"
+   ],
+   "task": "Write a story about a character who swaps places with someone or something for one day.",
+   "ideas": {
+    "Who or what to swap with": [
+     "a pet",
+     "a teacher",
+     "a big brother or sister",
+     "a superhero",
+     "a goldfish"
+    ],
+    "Where the day could go": [
+     "school",
+     "a busy kitchen",
+     "a football final",
+     "the vet"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-N-03",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "The invention",
+   "lead": [
+    "Some inventions help people. Some inventions do things nobody expected."
+   ],
+   "task": "Write a story about an invention that does not work the way it should.",
+   "ideas": {
+    "Inventions": [
+     "a homework robot",
+     "a shoe that can fly",
+     "a machine that makes anything you draw",
+     "a remote that pauses time"
+    ],
+    "Characters": [
+     "a young inventor",
+     "a best friend",
+     "a cranky neighbour"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-N-04",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "The big storm",
+   "lead": [
+    "The sky turned dark. The wind began to howl. Everyone hurried inside, except for one person."
+   ],
+   "task": "Write a story about what happens to a character during a big storm.",
+   "ideas": {
+    "Places": [
+     "a farm",
+     "a camping trip",
+     "a boat",
+     "a town by the sea"
+    ],
+    "Ideas": [
+     "someone needs help",
+     "a strange light in the sky",
+     "the power goes out",
+     "an animal is lost"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-N-05",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "Just one more day",
+   "lead": [
+    "It is the last day of the school holidays. Nothing exciting has happened all break. Then something changes everything."
+   ],
+   "task": "Write a story about an unexpected adventure on the last day of the holidays.",
+   "ideas": {
+    "Characters": [
+     "twins who never agree",
+     "a new kid in the street",
+     "a grandparent with a secret"
+    ],
+    "Things that could happen": [
+     "a mysterious parcel arrives",
+     "a hot-air balloon lands nearby",
+     "the family car breaks down somewhere strange"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-N-06",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "narrative",
+   "title": "Tiny",
+   "lead": [
+    "Imagine you were suddenly as small as an ant. Ordinary places would become huge and exciting, and maybe dangerous."
+   ],
+   "task": "Write a story about a character who becomes very small.",
+   "ideas": {
+    "Places": [
+     "the backyard",
+     "a kitchen table",
+     "a school bag",
+     "a garden pond"
+    ],
+    "Problems": [
+     "a hungry cat",
+     "getting home again",
+     "nobody can hear them",
+     "a rain shower"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-01",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "Every family should have a pet",
+   "lead": [
+    "Lots of families have a pet: a dog, a cat, a fish or even a lizard. Other families do not.",
+    "Some people think every family should have a pet. Others think pets are too much work."
+   ],
+   "task": "Write to convince a reader of your opinion. Should every family have a pet?",
+   "ideas": {
+    "Some people say": [
+     "pets teach children to be responsible",
+     "pets are good company"
+    ],
+    "Other people say": [
+     "pets cost a lot of money",
+     "some homes are too small for pets"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-02",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "No more homework",
+   "lead": [
+    "Many children do homework after school. Some people think homework helps you learn. Others think children should have their afternoons free."
+   ],
+   "task": "Should homework for primary school children be stopped? Write to convince a reader of your opinion.",
+   "ideas": {
+    "Some people say": [
+     "homework helps you practise",
+     "it shows parents what you are learning"
+    ],
+    "Other people say": [
+     "children need time to play and rest",
+     "families are busy after school"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-03",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "Longer lunch breaks",
+   "lead": [
+    "At most schools, lunch break is about 40 minutes. Some students think it should be much longer."
+   ],
+   "task": "Should schools have longer lunch breaks? Write to convince a reader of your opinion.",
+   "ideas": {
+    "Some people say": [
+     "children need time to run around",
+     "there is not enough time to eat and play"
+    ],
+    "Other people say": [
+     "there would be less time for learning",
+     "the school day would finish later"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-04",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "A garden at every school",
+   "lead": [
+    "Some schools have a vegetable garden where students grow food and look after plants."
+   ],
+   "task": "Every school should have a vegetable garden. Do you agree or disagree? Write to convince a reader.",
+   "ideas": {
+    "Some people say": [
+     "students learn where food comes from",
+     "gardening is healthy and fun"
+    ],
+    "Other people say": [
+     "gardens need a lot of care in the holidays",
+     "the money could be spent on other things"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-05",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "Zoos",
+   "lead": [
+    "Zoos let people see animals from all over the world. Some people love zoos. Other people think animals belong in the wild."
+   ],
+   "task": "Are zoos a good thing? Write to convince a reader of your opinion.",
+   "ideas": {
+    "Some people say": [
+     "zoos help protect animals that are in danger",
+     "people learn about animals"
+    ],
+    "Other people say": [
+     "animals need space to roam",
+     "wild animals should live in the wild"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W35-P-06",
+   "band": "35",
+   "years": [
+    3,
+    5
+   ],
+   "genre": "persuasive",
+   "title": "Paid for chores",
+   "lead": [
+    "In some homes, children get pocket money for doing jobs like washing up or tidying their room. In other homes, everyone helps for free."
+   ],
+   "task": "Should children be paid for doing jobs at home? Write to convince a reader of your opinion.",
+   "ideas": {
+    "Some people say": [
+     "it teaches children about money",
+     "it rewards hard work"
+    ],
+    "Other people say": [
+     "everyone in a family should help",
+     "children might only help when they are paid"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-01",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "Twenty years late",
+   "lead": [
+    "A letter arrives. The envelope is yellowed and the stamp is twenty years old. It was posted long ago, but it has only just been delivered."
+   ],
+   "task": "Write a narrative about a character who receives a message that arrives many years too late.",
+   "ideas": {
+    "Who it might be from": [
+     "a parent",
+     "a stranger",
+     "the character's younger self",
+     "a friend who moved away"
+    ],
+    "What it might change": [
+     "a family secret",
+     "a missed chance",
+     "an old promise",
+     "a mystery solved"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-02",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "No signal",
+   "lead": [
+    "The screen shows two words: No signal. There is no way to call anyone, check a map or ask for help."
+   ],
+   "task": "Write a narrative about a character who is cut off from the outside world.",
+   "ideas": {
+    "Settings": [
+     "a hiking trail at dusk",
+     "a broken-down bus on an outback road",
+     "a lift stuck between floors",
+     "an island after a storm"
+    ],
+    "Things to think about": [
+     "who they are with",
+     "what they must decide",
+     "what they learn about themselves"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-03",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "The photograph",
+   "lead": [
+    "A photograph falls out of an old book. In the background of the picture is something that should not be there."
+   ],
+   "task": "Write a narrative that begins with the discovery of a photograph.",
+   "ideas": {
+    "What it could show": [
+     "a familiar face in an impossible place",
+     "a house that no longer exists",
+     "the character themselves, years before they were born"
+    ],
+    "Moods": [
+     "mysterious",
+     "funny",
+     "sad",
+     "tense"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-04",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "The crossroads",
+   "lead": [
+    "Some choices are small. Others change everything that comes after them."
+   ],
+   "task": "Write a narrative about a character who must make a difficult choice.",
+   "ideas": {
+    "Choices": [
+     "tell the truth or protect a friend",
+     "stay or leave",
+     "take a risk or play it safe",
+     "follow the rules or do what is right"
+    ],
+    "Settings": [
+     "a sports final",
+     "a family business",
+     "a city at night",
+     "a remote country town"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-05",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "Beneath the surface",
+   "lead": [
+    "Things are not always what they seem. Under the calm surface of a lake, a town or a person, something else may be waiting."
+   ],
+   "task": "Write a narrative about something hidden beneath the surface.",
+   "ideas": {
+    "Ideas": [
+     "a frozen lake",
+     "a quiet neighbour",
+     "an old shipwreck",
+     "a perfect-looking school",
+     "a smile that hides worry"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-N-06",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "narrative",
+   "title": "The night shift",
+   "lead": [
+    "When most people are asleep, a different world wakes up: hospitals, bakeries, trains, security guards and animals that only come out in the dark."
+   ],
+   "task": "Write a narrative set during one night, while most people are asleep.",
+   "ideas": {
+    "Characters": [
+     "a nurse",
+     "a baker's apprentice",
+     "a lost tourist",
+     "a teenager who cannot sleep",
+     "a night-time animal"
+    ],
+    "Settings": [
+     "an empty train station",
+     "a hospital ward",
+     "a city rooftop",
+     "a wildlife park"
+    ]
+   },
+   "think": [
+    "who your characters are and where they are",
+    "the problem or complication that makes the story interesting",
+    "what your characters do about the problem",
+    "how your story ends"
+   ],
+   "remember": [
+    "plan your story before you start",
+    "choose your words carefully",
+    "write in sentences",
+    "pay attention to your spelling, punctuation and paragraphs",
+    "check and edit your writing when you finish"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-01",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "Start school later",
+   "lead": [
+    "Most high schools start at about 8.45 am. Some sleep researchers say teenagers would learn better if school started later in the morning."
+   ],
+   "task": "Should high schools start at 10 am? Write to persuade a reader of your point of view.",
+   "ideas": {
+    "Some people say": [
+     "teenagers need more sleep",
+     "students would concentrate better"
+    ],
+    "Other people say": [
+     "parents need to get to work",
+     "the day would finish too late for sport and part-time jobs"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-02",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "Social media at 16",
+   "lead": [
+    "In Australia, people under 16 cannot have accounts on many social media platforms. The rule is meant to protect young people."
+   ],
+   "task": "Is a minimum age of 16 for social media a good idea? Write to persuade a reader of your point of view.",
+   "ideas": {
+    "Some people say": [
+     "it protects young people from bullying and harmful content",
+     "teenagers will spend more time with friends in person"
+    ],
+    "Other people say": [
+     "young people use social media to stay connected and learn",
+     "the rule is easy to get around"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-03",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "A four-day school week",
+   "lead": [
+    "Some schools overseas have trialled a four-day week, with slightly longer school days."
+   ],
+   "task": "Should Australian schools move to a four-day week? Write to persuade a reader of your point of view.",
+   "ideas": {
+    "Some people say": [
+     "students and teachers would be less tired",
+     "families would have more time together"
+    ],
+    "Other people say": [
+     "working parents would need care for an extra day",
+     "longer days would be hard for younger students"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-04",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "Voting at 16",
+   "lead": [
+    "In Australia, people must be 18 to vote in elections. In some countries, 16-year-olds can vote."
+   ],
+   "task": "Should 16-year-olds be allowed to vote? Write to persuade a reader of your point of view.",
+   "ideas": {
+    "Some people say": [
+     "decisions made today affect young people the most",
+     "16-year-olds can work and pay tax"
+    ],
+    "Other people say": [
+     "most 16-year-olds are not ready",
+     "young people could be easily influenced"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-05",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "A second language for everyone",
+   "lead": [
+    "Australia is home to people who speak hundreds of languages. Yet many students stop learning a second language early in high school."
+   ],
+   "task": "Every student should learn a second language until the end of Year 10. Do you agree? Write to persuade a reader.",
+   "ideas": {
+    "Some people say": [
+     "it opens doors to jobs and travel",
+     "it helps you understand other cultures"
+    ],
+    "Other people say": [
+     "students should choose their own subjects",
+     "time is better spent on other skills"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  },
+  {
+   "id": "W79-P-06",
+   "band": "79",
+   "years": [
+    7,
+    9
+   ],
+   "genre": "persuasive",
+   "title": "Game on",
+   "lead": [
+    "Many young people spend hours playing video games. Some adults worry about this. Others say games are good for you."
+   ],
+   "task": "Are video games good for young people? Write to persuade a reader of your point of view.",
+   "ideas": {
+    "Some people say": [
+     "games build problem-solving and teamwork",
+     "games are a way to relax and connect with friends"
+    ],
+    "Other people say": [
+     "games take time away from exercise and sleep",
+     "some games are designed to be hard to stop playing"
+    ]
+   },
+   "think": [
+    "what you believe about the topic",
+    "your best reasons, and how you can explain each one",
+    "what someone who disagrees might say, and how you would answer them"
+   ],
+   "remember": [
+    "plan your writing before you start",
+    "start with an introduction that tells the reader your opinion",
+    "give a new paragraph to each reason",
+    "finish with a conclusion that sums up your reasons",
+    "choose words that will convince your reader",
+    "check and edit your spelling and punctuation"
+   ],
+   "st": "Draft: awaiting teacher review"
+  }
+ ]
+}

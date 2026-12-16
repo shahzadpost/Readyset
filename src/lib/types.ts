@@ -1,3 +1,5 @@
+import type { WritingAttempt } from './writing';
+
 // Shared types for ReadySet. Field names in Question match the question bank JSON
 // (built from the spreadsheets and source files in content/), so keep them short.
 
@@ -150,7 +152,9 @@ export interface PracticeAttempt {
   th?: undefined;
 }
 
-export type Attempt = TestAttempt | PracticeAttempt;
+export type Attempt = TestAttempt | PracticeAttempt | WritingAttempt;
+
+export const isWriting = (a: Attempt): a is WritingAttempt => a.type === 'writing';
 
 export const isTest = (a: Attempt): a is TestAttempt => a.type === 'full' || a.type === 'check';
 
