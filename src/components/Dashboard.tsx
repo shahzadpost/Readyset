@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { DOMAINS, LEVELS, NOT_OFFICIAL, SET_SIZE, STATUS_LABEL, STRANDS } from '@/lib/config';
+import { DOMAINS, domainInfo, LEVELS, NOT_OFFICIAL, SET_SIZE, STATUS_LABEL, STRANDS, testMinutes } from '@/lib/config';
 import { order } from '@/lib/engine/adaptive';
 import { levelOf, progressScore } from '@/lib/engine/scoring';
 import { skillMap, topMistake, type SkillEstimate } from '@/lib/engine/skills';
@@ -14,21 +14,29 @@ import { usePractice } from './usePractice';
 
 export function Dashboard({ attemptId }: { attemptId?: string }) {
   const app = useApp();
-  const { state, bank, child: c, q } = app;
+  const { state, bank, child: c, q, domain, setDomain } = app;
   const router = useRouter();
   const startPractice = usePractice();
   const [soon, setSoon] = useState<string | null>(null);
+  // A results link opens the dashboard on that test's own area (Numeracy, Reading ...).
+  const linked = attemptId ? state.attempts.find((a) => a.id === attemptId) : undefined;
+  useEffect(() => {
+    if (linked && linked.domain !== domain) setDomain(linked.domain);
+  }, [linked, domain, setDomain]);
 
   useEffect(() => {
     if (!c) router.replace('/add-child');
   }, [c, router]);
   if (!c) return null;
 
+  const domName = domainInfo(domain).name;
   const tests = state.attempts.filter(
-    (a): a is TestAttempt => a.childId === c.id && a.done && isTest(a),
+    (a): a is TestAttempt => a.childId === c.id && a.done && isTest(a) && a.domain === domain,
   );
   const last = (attemptId && tests.find((a) => a.id === attemptId)) || tests[tests.length - 1];
-  const paused = state.attempts.find((a): a is TestAttempt => a.childId === c.id && !a.done && isTest(a));
+  const paused = state.attempts.find(
+    (a): a is TestAttempt => a.childId === c.id && !a.done && isTest(a) && a.domain === domain,
+  );
   const m = skillMap(state, bank, c);
   const set = state.settings;
   const dom = DOMAINS.find((d) => d.id === soon);
@@ -37,10 +45,12 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
   if (!last) {
     lastCard = (
       <div className="card empty">
-        <h1>Let&apos;s see where {c.name} is at</h1>
+        <h1>
+          Let&apos;s see where {c.name} is at in {domName}
+        </h1>
         <p>
-          Start with the free quick check-up: {(SET_SIZE[c.year] / 2) * 3} questions, about {set.minutes.check[c.year]}{' '}
-          minutes. It adapts to {c.name} as they go, like the real online test.
+          Start with the free quick check-up: {(SET_SIZE[c.year] / 2) * 3} questions, about{' '}
+          {testMinutes(set, domain, 'check', c.year)} minutes. It adapts to {c.name} as they go, like the real online test.
         </p>
         <div className="actions" style={{ justifyContent: 'center' }}>
           <Link className="btn yl" href="/test/check">
@@ -64,7 +74,7 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
         <div className="card">
           <p className="note">
             {fmtDate(last.end)} · {last.type === 'full' ? 'Full practice test' : 'Quick check-up'} · Year {last.year}{' '}
-            Numeracy
+            {domName}
           </p>
           <div className="score">
             <div className="big">
@@ -90,7 +100,7 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
               </b>
               <p style={{ margin: '6px 0 0' }}>
                 {lv.lo === lv.hi
-                  ? `Based on this practice test, ${c.name} is working at about the level NAPLAN describes as ${lv.text} for Year ${last.year} numeracy.`
+                  ? `Based on this practice test, ${c.name} is working at about the level NAPLAN describes as ${lv.text} for Year ${last.year} ${domName.toLowerCase()}.`
                   : `${c.name} is close to the ${LEVELS[lv.hi]} boundary. A few more correct answers on harder questions would move them up.`}
               </p>
               <p className="note" style={{ margin: '8px 0 0' }}>
@@ -191,8 +201,9 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
               key={d.id}
               className="dom"
               role="tab"
-              aria-current={d.ready ? 'true' : undefined}
-              onClick={() => !d.ready && setSoon(d.id)}
+              aria-selected={d.id === domain}
+              aria-current={d.id === domain ? 'true' : undefined}
+              onClick={() => (d.ready ? setDomain(d.id) : setSoon(d.id))}
             >
               {d.name}
               {!d.ready && <small>{d.when}</small>}
@@ -230,8 +241,8 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
           Every answer from tests and practice counts. A skill gets a colour only after at least {set.skill.min} answers,
           so one slip never marks a weakness.
         </p>
-        {STRANDS.map((st) => {
-          const ids = Object.keys(bank.skills).filter((id) => id.startsWith('Y' + c.year) && bank.skills[id].strand === st);
+        {(bank.strands ?? STRANDS).map((st) => {
+          const ids = Object.keys(bank.skills).filter((id) => skillYear(id) === String(c.year) && bank.skills[id].strand === st);
           if (!ids.length) return null;
           return (
             <div key={st}>
@@ -272,8 +283,8 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
         <Overlay>
           <h2>{dom.name}</h2>
           <p>
-            {dom.name} practice is {dom.when?.toLowerCase()}. It will use the same test player, results dashboard and skill
-            map as Numeracy.
+            {dom.name} practice is coming {dom.when?.toLowerCase()}. It will use the same test player, results dashboard and
+            skill map as the other tests.
           </p>
           <button className="fb go" onClick={() => setSoon(null)}>
             OK
@@ -283,6 +294,9 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
     </Shell>
   );
 }
+
+/** Year of a skill id: Y3-N-01 (numeracy), C5-S-02 (conventions), R7-L-01 (reading) */
+const skillYear = (id: string) => id.match(/^[A-Z](\d)-/)?.[1];
 
 function SkillRow({ s, weak }: { s: SkillEstimate; weak: boolean }) {
   const { bank } = useApp();

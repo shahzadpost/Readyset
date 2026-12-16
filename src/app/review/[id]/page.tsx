@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useApp } from '@/components/AppProvider';
-import { QuestionFigure } from '@/components/QuestionFigure';
+import { PassageView, QuestionFigure } from '@/components/QuestionFigure';
 import { Shell } from '@/components/Shell';
 import { order } from '@/lib/engine/adaptive';
 import { answerText, isRight, mistakeOf } from '@/lib/engine/scoring';
@@ -12,9 +12,10 @@ import { fmtDate } from '@/lib/util';
 // Every question from a test, with the child's answer, the right answer and a worked explanation.
 export default function Review() {
   const { id } = useParams<{ id: string }>();
-  const { state, bank, q, child } = useApp();
+  const { state, bankOf, q, child } = useApp();
   const a = state.attempts.find((x) => x.id === id);
   if (!a || !isTest(a) || !a.done) return null;
+  const bank = bankOf(a.domain);
   const ids = order(a);
   return (
     <Shell>
@@ -53,6 +54,12 @@ export default function Review() {
                         </span>
                       </summary>
                       <div className="qbody">
+                        {qq.p && bank.passages?.[qq.p] && (
+                          <details className="ptext">
+                            <summary>Show the text: {bank.passages[qq.p].title}</summary>
+                            <PassageView p={bank.passages[qq.p]} />
+                          </details>
+                        )}
                         <p>{qq.t}</p>
                         <QuestionFigure q={qq} />
                         <p>
@@ -66,7 +73,7 @@ export default function Review() {
                         </p>
                         {mk && <p className="note">Likely mistake: {mk}</p>}
                         <div className="ex">
-                          <b>How to solve it</b>
+                          <b>{bank.domain === 'numeracy' ? 'How to solve it' : 'Why'}</b>
                           <br />
                           {qq.ex}
                         </div>

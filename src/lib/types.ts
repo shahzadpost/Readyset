@@ -1,5 +1,5 @@
 // Shared types for ReadySet. Field names in Question match the question bank JSON
-// (built from the spreadsheets in content/numeracy), so keep them short.
+// (built from the spreadsheets and source files in content/), so keep them short.
 
 export type DomainId = 'numeracy' | 'conventions' | 'reading' | 'writing';
 export type YearLevel = 3 | 5 | 7 | 9;
@@ -16,7 +16,8 @@ export interface Question {
    * mc = pick one, typed = type a number, multi = pick more than one (answer "x|y"),
    * grid = one tick per table row (answer = column number per row, "0|2|1"),
    * order = drag cards into slots (answer = cards in order, "a|b|c"),
-   * match = drag a right-hand card next to each left item (answer = card per row, "a|b|c").
+   * match = drag a right-hand card next to each left item (answer = card per row, "a|b|c"),
+   * text = type a word (spelling, reading); compared without case or end punctuation.
    */
   fmt: 'mc' | 'typed' | 'multi' | 'grid' | 'order' | 'match' | string;
   t: string; // question text
@@ -39,6 +40,21 @@ export interface Question {
   calc?: 'nc' | 'calc' | 'any';
   /** Year 9 link item: the Year 7 skill this question type also appears under */
   link?: string;
+  /** Reading: id of the passage the question is about (bank.passages) */
+  p?: string;
+  /** A sentence shown in a box under the question. **word** is highlighted, ___ is a gap. */
+  ln?: string;
+  /** Spelling: what the audio says (the word, a sentence using it, the word again) */
+  say?: string;
+}
+
+export interface Passage {
+  id: string;
+  y: YearLevel;
+  title: string;
+  kind: string; // text type, e.g. Narrative
+  /** Paragraphs split by a blank line. A line starting "## " is a subheading, "- " a dot point. */
+  body: string;
 }
 
 export interface Skill {
@@ -49,7 +65,11 @@ export interface Skill {
 export interface QuestionBank {
   domain: DomainId;
   skills: Record<string, Skill>;
+  /** Skill map groups, in order (numeracy uses STRANDS from config) */
+  strands?: string[];
   questions: Question[];
+  /** Reading texts by id */
+  passages?: Record<string, Passage>;
   /** sets[year][setId] = ordered question ids, setId like "A1".."F3" */
   sets: Record<string, Record<string, string[]>>;
 }

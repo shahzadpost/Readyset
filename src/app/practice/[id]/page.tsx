@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useApp } from '@/components/AppProvider';
-import { QuestionFigure, speak } from '@/components/QuestionFigure';
+import { PassageView, QuestionFigure, speak } from '@/components/QuestionFigure';
 import { Shell } from '@/components/Shell';
 import { usePractice } from '@/components/usePractice';
 import { CalcIcon } from '@/components/player/icons';
@@ -15,12 +15,14 @@ import type { PracticeAttempt } from '@/lib/types';
 // Targeted practice: right/wrong straight away, a hint on the first miss, then the worked explanation.
 export default function Practice() {
   const { id } = useParams<{ id: string }>();
-  const { state, bank, q, child: c, update } = useApp();
+  const { state, bankOf, q, child: c, update } = useApp();
   const router = useRouter();
   const startPractice = usePractice();
   const [typed, setTyped] = useState('');
   const [calcOn, setCalcOn] = useState(false);
   const p = state.attempts.find((x) => x.id === id && 'items' in x) as PracticeAttempt | undefined;
+  const bank = bankOf(p?.domain ?? 'numeracy');
+  const calcOk = !!c && hasCalculator(c.year, bank.domain);
 
   useEffect(() => {
     if (!p || !c) router.replace('/');
@@ -56,6 +58,7 @@ export default function Practice() {
 
   const cur = p.items[p.items.length - 1];
   const qq = q(cur.id);
+  const passage = qq.p ? bank.passages?.[qq.p] : undefined;
   const lock = cur.state === 'right' || cur.state === 'wrong';
   const answer = (v: string) => update(() => answerPractice(bank, p, v));
   const next = () => {
@@ -86,7 +89,7 @@ export default function Practice() {
           {p.type === 'focus' ? 'Focus check' : 'Practice'} · {p.items.length} of {p.n}
         </div>
         <div className="r">
-          {hasCalculator(c.year) && qq.calc !== 'nc' && (
+          {calcOk && qq.calc !== 'nc' && (
             <button className="ib" aria-pressed={calcOn} aria-label="Calculator" onClick={() => setCalcOn((v) => !v)}>
               <CalcIcon size={30} />
             </button>
@@ -94,16 +97,27 @@ export default function Practice() {
         </div>
       </div>
       <div className="pmain" id="qmain" tabIndex={-1}>
-        <div className="qwrap">
+        <div className={passage ? 'qsplit' : undefined}>
+        {passage && (
+          <div className="qsplit-text" key={passage.id}>
+            <PassageView p={passage} />
+          </div>
+        )}
+        <div className={passage ? 'qsplit-q qwrap' : 'qwrap'}>
           <p className="note" style={{ color: '#3d5654' }}>
             {bank.skills[qq.sk]?.name}
           </p>
-          {c.year == 3 && (
+          {c.year == 3 && bank.domain === 'numeracy' && (
             <button className="say" onClick={() => speak(qq.t)}>
               ▶ Read to me
             </button>
           )}
-          {hasCalculator(c.year) && qq.calc === 'nc' && <p className="ncnote">Try this one without a calculator.</p>}
+          {qq.say && (
+            <button className="say" onClick={() => speak(qq.say!, 0.8)}>
+              ▶ Hear the word
+            </button>
+          )}
+          {calcOk && qq.calc === 'nc' && <p className="ncnote">Try this one without a calculator.</p>}
           <p className="qt">{qq.t}</p>
           <QuestionFigure q={qq} />
           {qq.o.length ? (
@@ -135,8 +149,11 @@ export default function Practice() {
               <input
                 id="typed"
                 type="text"
-                inputMode="decimal"
+                inputMode={qq.fmt === 'text' ? 'text' : 'decimal'}
                 autoComplete="off"
+                spellCheck={false}
+                autoCorrect="off"
+                autoCapitalize="off"
                 disabled={lock}
                 value={lock ? (cur.v ?? '') : typed}
                 onChange={(e) => setTyped(e.target.value)}
@@ -164,6 +181,7 @@ export default function Practice() {
             </div>
           )}
         </div>
+        </div>
       </div>
       <div className="foot">
         <span />
@@ -175,7 +193,7 @@ export default function Practice() {
           )}
         </div>
       </div>
-      {calcOn && hasCalculator(c.year) && qq.calc !== 'nc' && <Calculator onClose={() => setCalcOn(false)} />}
+      {calcOn && calcOk && qq.calc !== 'nc' && <Calculator onClose={() => setCalcOn(false)} />}
     </div>
   );
 }

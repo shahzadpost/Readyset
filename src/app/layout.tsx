@@ -7,7 +7,7 @@ const lexend = Lexend({ subsets: ['latin'], weight: ['400', '600', '700'], varia
 
 export const metadata: Metadata = {
   title: 'ReadySet: NAPLAN-style practice for Years 3, 5, 7 and 9',
-  description: 'Adaptive numeracy practice tests with clear results and targeted practice.',
+  description: 'Adaptive NAPLAN-style practice tests (Numeracy, Language conventions, Reading) with clear results and targeted practice.',
 };
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };

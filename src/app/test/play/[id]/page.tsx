@@ -11,12 +11,14 @@ import { isTest, type TestAttempt } from '@/lib/types';
 // A real practice test: the adaptive engine and saved answers around the shared test player.
 export default function Player() {
   const { id } = useParams<{ id: string }>();
-  const { state, bank, q, child: c, update } = useApp();
+  const { state, bankOf, q, child: c, update } = useApp();
   const router = useRouter();
   const [timeUp, setTimeUp] = useState(false);
   const found = state.attempts.find((x) => x.id === id);
   const a = found && isTest(found) ? (found as TestAttempt) : null;
   const finished = !!a?.done;
+  // every test is scored with its own domain's questions
+  const bank = bankOf(a?.domain ?? 'numeracy');
 
   useEffect(() => {
     if (!a || !c) router.replace('/');
@@ -89,6 +91,8 @@ export default function Player() {
       year={c.year}
       bg={THEMES[c.theme || 0][1]}
       getQ={q}
+      domain={a.domain}
+      getPassage={(pid) => bank.passages?.[pid]}
       onGo={(i) => update(() => void (a.i = i))}
       onAnswer={(v) => update(() => void (a.answers[qid] = { ...a.answers[qid], v }))}
       onFlag={() => update(() => void (a.answers[qid] = { ...a.answers[qid], f: !a.answers[qid]?.f }))}

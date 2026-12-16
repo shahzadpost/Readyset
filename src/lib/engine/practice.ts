@@ -8,7 +8,7 @@ import { childTheta, skillMap } from './skills';
  * The practice screen shows one-choice and typed answers, so other formats are kept for tests. */
 const practicePool = (bank: QuestionBank, year: string) =>
   bank.questions.filter(
-    (q) => q.pool === 'practice' && String(q.y) === year && !/needs/i.test(q.st) && (q.fmt === 'mc' || q.fmt === 'typed'),
+    (q) => q.pool === 'practice' && String(q.y) === year && !/needs/i.test(q.st) && ['mc', 'typed', 'text'].includes(q.fmt),
   );
 
 export function practiceSkills(state: AppState, bank: QuestionBank, child: Child, only?: string | null) {
@@ -37,7 +37,7 @@ export function newPractice(
     year: String(child.year),
     skills: practiceSkills(state, bank, child, only),
     n: focus ? 5 : 10,
-    lvl: Math.max(1, levelFromTheta(childTheta(state, child.id)) - 1),
+    lvl: Math.max(1, levelFromTheta(childTheta(state, child.id, bank.domain)) - 1),
     run: 0,
     items: [],
     start: Date.now(),

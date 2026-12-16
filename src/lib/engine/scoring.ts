@@ -10,6 +10,15 @@ const norm = (s: unknown) =>
     .toLowerCase()
     .replace(/[\s,$]/g, '');
 
+/** Typed words: case, extra spaces and a full stop or quote marks at either end don't matter */
+const word = (s: unknown) =>
+  String(s ?? '')
+    .trim()
+    .toLowerCase()
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/^["'\u201c\u201d]+|["'\u201c\u201d.!?,]+$/g, '')
+    .replace(/\s+/g, ' ');
+
 /** A number with an optional unit, e.g. "1,250", "$8.75", "-3", "22 cm", "35%", "48°" */
 const TYPED_NUMBER = /^\s*(-?\$?-?[\d,]+(\.\d+)?)\s*(cm|mm|m|km|g|kg|t|L|mL|cm²|m²|cm³|m³|km²|°|%)?\s*$/;
 
@@ -31,6 +40,9 @@ export function isRight(q: Question, v: string | undefined | null): boolean {
     }
     return got.length === want.length && got.every((x, i) => x === want[i]);
   }
+  // A picked option must match exactly: punctuation and capital-letter questions differ only in commas or case.
+  if (q.fmt === 'mc' && q.o.length) return String(v) === String(q.a);
+  if (q.fmt === 'text') return word(v) === word(q.a);
   if (norm(v) === norm(q.a)) return true;
   // Typed numbers: the child may leave out (or add) "$", commas and the unit, e.g. "22" for "22 cm".
   const unit = String(q.a).match(TYPED_NUMBER);
@@ -62,7 +74,7 @@ export function mistakeOf(q: Question, v: string | undefined | null): string {
   if (v == null || v === '' || isRight(q, v)) return '';
   const o = q.o.find((o) => o[0] === v);
   if (o) return o[1] || '';
-  const t = q.tw.find((t) => norm(t[0]) === norm(v));
+  const t = q.tw.find((t) => (q.fmt === 'text' ? word(t[0]) === word(v) : norm(t[0]) === norm(v)));
   return t ? t[1] : '';
 }
 

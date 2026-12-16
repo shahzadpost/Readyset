@@ -157,7 +157,7 @@ function AuthScreen({ mode, setMode, linkError }: { mode: Mode; setMode: (m: Mod
         <section className="band">
           <div className="wrap" style={{ maxWidth: 560 }}>
             <h1>{titles[mode]}</h1>
-            {mode === 'signin' && <p>NAPLAN-style numeracy practice for Years 3, 5, 7 and 9. Parents sign in here.</p>}
+            {mode === 'signin' && <p>NAPLAN-style practice for Years 3, 5, 7 and 9: Numeracy, Language conventions and Reading. Parents sign in here.</p>}
             {mode === 'signup' && (
               <p>
                 Accounts are for parents and carers. Children don&apos;t need an email: you add them inside your account
