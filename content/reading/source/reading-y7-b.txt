@@ -385,3 +385,758 @@ On the bus home, she took the silver medal out of her bag and turned it over in 
 - A swimming coach's training methods. ~N
 - Why outdoor pools are cold. ~D
 = The focus is Jasmine's feelings about coming second to Zoe.
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+
+@passage 34 | The Fishing Trip | Narrative | C3
+Jai had never been fishing before. When his uncle picked him up at five in the morning, it was still dark and the air smelled of salt.
+
+They drove to the jetty and walked to the very end. Uncle Ravi showed Jai how to put the bait on the hook and how to cast the line far out into the water.
+
+Then they waited. And waited. The sun came up, pink and gold, over the bay. Pelicans floated past. A seal popped its head up, looked at them, and disappeared.
+
+"When do we catch something?" Jai asked.
+
+"Maybe soon. Maybe never," said Uncle Ravi. "That's fishing."
+
+Just before nine, Jai's rod bent sharply. He wound the reel as fast as he could, and a silver fish flapped onto the jetty. It was small, but Jai thought it was the most beautiful fish he had ever seen.
+
+Uncle Ravi measured it. "Too small to keep," he said. Jai gently put it back in the water and watched it dart away.
+
+"Next time," Jai said, "we'll catch its big brother."
+
+@q L-01 1 | What time did Uncle Ravi pick Jai up?
++ five in the morning
+- nine in the morning ~D
+- at sunset ~N
+- at lunchtime ~N
+= "His uncle picked him up at five in the morning."
+@q L-01 1 | Which animal popped its head up?
++ a seal
+- a pelican ~D
+- a dolphin ~N
+- a fish ~D
+= "A seal popped its head up."
+@q L-02 2 | What happened just before Jai wound the reel?
++ His rod bent sharply.
+- He put the fish back. ~S
+- Uncle Ravi measured the fish. ~S
+- The sun came up. ~S
+= The rod bent, then he wound the reel.
+@q I-02 2 | Why did Jai put the fish back?
++ It was too small to keep.
+- He did not like fish. ~N
+- It bit him. ~N
+- Uncle Ravi wanted it. ~O
+= Uncle Ravi said it was "too small to keep".
+@q W-01 2 | In the story, "dart" means
++ move quickly
+- sink slowly ~O
+- a small arrow ~L
+- jump out of the water ~N
+= The fish swam away quickly.
+@q I-01 2 | What does Uncle Ravi's answer "Maybe soon. Maybe never" show about fishing?
++ It takes patience and you can't be sure of catching anything.
+- It is always easy. ~O
+- Uncle Ravi is grumpy. ~N
+- They are in the wrong place. ~N
+= Fishing involves waiting with no guarantee.
+@q I-01 2 | How does Jai feel about his first catch?
++ proud and delighted
+- disappointed ~O
+- scared ~N
+- bored ~N
+= He thought it was "the most beautiful fish he had ever seen".
+@q T-01 2 | What kind of text is this?
++ a narrative
+- a procedure for fishing ~P
+- an information report about fish ~P
+- a persuasive text ~P
+= It tells a story with characters and events.
+
+@passage 35 | How Sunscreen Works | Explanation | C3
+Sunlight contains invisible ultraviolet (UV) rays. These rays can damage skin cells, causing sunburn and, over many years, skin cancer. Australia has one of the highest rates of skin cancer in the world, so protecting skin from UV is very important.
+
+Sunscreen works in two main ways. Some sunscreens contain minerals, such as zinc oxide, that sit on top of the skin and reflect UV rays away, like a mirror. Others contain chemicals that soak up UV rays and turn them into a small amount of heat.
+
+The SPF number on a bottle tells you how much protection it gives against sunburn. Doctors in Australia recommend SPF 50+ for everyday use.
+
+Sunscreen only works if it is used properly. You should apply it 20 minutes before going outside, use plenty, and reapply it every two hours, or after swimming or sweating.
+
+Sunscreen is just one part of sun safety. Hats, shirts, shade and sunglasses help too.
+
+@q L-01 1 | What kind of rays in sunlight can damage skin?
++ ultraviolet (UV) rays
+- light rays ~N
+- heat rays ~N
+- X-rays ~N
+= "Invisible ultraviolet (UV) rays."
+@q L-01 1 | What SPF do doctors in Australia recommend?
++ SPF 50+
+- SPF 15 ~N
+- SPF 30 ~N
+- SPF 100 ~N
+= "Doctors in Australia recommend SPF 50+."
+@q L-01 2 | How often should sunscreen be reapplied?
++ every two hours
+- every 20 minutes ~D
+- once a day ~N
+- only after swimming ~O
+= "Reapply it every two hours, or after swimming or sweating."
+@q I-02 2 | How do mineral sunscreens protect skin?
++ They reflect UV rays away.
+- They soak up UV rays and make heat. ~D
+- They cool the skin. ~N
+- They make skin darker. ~N
+= Minerals "reflect UV rays away, like a mirror".
+@q W-01 2 | In the text, "apply" means
++ put on
+- ask for a job ~L
+- take off ~O
+- buy ~N
+= You put sunscreen on your skin.
+@q I-02 2 | Why is sun protection especially important in Australia?
++ Australia has one of the highest rates of skin cancer.
+- Australia has no shade. ~N
+- Sunscreen is cheap in Australia. ~N
+- It rains a lot in Australia. ~N
+= The first paragraph explains this.
+@q T-01 2 | What is the purpose of this text?
++ to explain how sunscreen works and how to use it
+- to tell a story about the beach ~P
+- to sell a brand of sunscreen ~P
+- to argue against going outside ~P
+= It explains a process and gives advice.
+@q I-03 1 | What is the main message of the last paragraph?
++ Use other sun protection as well as sunscreen.
+- Sunscreen is all you need. ~O
+- Hats are not useful. ~O
+- Sunglasses cause sunburn. ~N
+= "Sunscreen is just one part of sun safety."
+
+@passage 36 | The Last Bus | Narrative | B3
+The 10:40 bus was the last one, and Mia missed it by about four seconds.
+
+She stood at the stop watching its red tail lights shrink down the hill. Her phone was on two per cent. The street was empty except for a man walking a very old dog.
+
+She typed a message to Mum, "Missed bus," and the screen went black.
+
+Mia thought about her options. Walking home would take an hour, through the park. Too dark. The petrol station on the corner was still open, its lights buzzing. She went in.
+
+The woman behind the counter looked up. "You right, love?"
+
+Mia explained. The woman nodded, picked up the shop phone and slid it across the counter. "Go on. Ring your mum."
+
+Twenty minutes later, headlights swung into the forecourt. Mum got out of the car in her pyjamas and a raincoat.
+
+Mia expected a lecture. Instead, Mum hugged her, then turned to the woman behind the counter. "Thank you," she said. "Can I buy you a chocolate bar? Can I buy you ten?"
+
+@q L-01 1 | Which bus did Mia miss?
++ the 10:40 bus
+- the first bus ~N
+- the 10:20 bus ~N
+- the school bus ~N
+= "The 10:40 bus was the last one."
+@q L-01 2 | How much charge was left on Mia's phone?
++ two per cent
+- ten per cent ~N
+- forty per cent ~N
+- none ~D
+= "Her phone was on two per cent."
+@q I-02 2 | Why did Mia decide not to walk home?
++ The route went through the dark park.
+- It was raining. ~N
+- She was too tired. ~N
+- She had no shoes. ~N
+= "Walking home would take an hour, through the park. Too dark."
+@q L-02 2 | What did Mia do straight after her phone went black?
++ She thought about her options.
+- She rang her mum. ~S
+- She caught a taxi. ~N
+- She started walking home. ~O
+= She then "thought about her options".
+@q I-01 3 | What does Mum wearing pyjamas and a raincoat suggest?
++ She left in a hurry to get Mia.
+- She was going to a party. ~N
+- It was very hot. ~O
+- She works at night. ~N
+= She came straight away without getting dressed.
+@q I-01 3 | Why did Mia expect a lecture?
++ She thought Mum would be cross that she missed the bus.
+- Mum is a teacher. ~L
+- She had broken her phone. ~N
+- She was late for school. ~N
+= She expected to be told off.
+@q W-02 3 | Why does Mum ask "Can I buy you ten?"
++ to show how very grateful she is
+- because she is hungry ~N
+- because chocolate is cheap ~N
+- because she misheard ~N
+= The exaggeration shows her strong thanks.
+@q I-03 3 | Which idea best fits the story?
++ Small acts of kindness from strangers can make a big difference.
+- Buses are always late. ~O
+- Phones should always be charged. ~G
+- Petrol stations are dangerous. ~O
+= The woman's help solved Mia's problem.
+
+@passage 37 | Coral Bleaching | Information report | B3
+Coral reefs look like colourful underwater gardens, but corals are actually animals. Each coral is made of thousands of tiny creatures called polyps. Inside the polyps live even tinier algae. The algae make food from sunlight and share it with the coral. They also give the coral its bright colours.
+
+When the ocean becomes too warm, this partnership breaks down. Stressed corals push out their algae. Without them, the corals turn white, because you can see their pale skeletons through their clear bodies. This is called coral bleaching.
+
+Bleached corals are not dead, but they are starving. If the water cools down within a few weeks, the algae can return and the coral can recover. If the heat lasts too long, the coral dies.
+
+Australia's Great Barrier Reef has suffered several mass bleaching events since 1998. Scientists say rising ocean temperatures, caused by climate change, are the main reason. They are working on ways to help reefs, such as breeding heat-tolerant corals, but say that reducing greenhouse gases is the most important step.
+
+@q L-01 1 | What are corals made of?
++ tiny creatures called polyps
+- rocks ~O
+- plants ~O
+- sand ~N
+= "Each coral is made of thousands of tiny creatures called polyps."
+@q L-01 2 | What gives coral its bright colours?
++ the algae living inside it
+- the sunlight ~D
+- its skeleton ~D
+- the water ~N
+= The algae "give the coral its bright colours".
+@q I-02 2 | Why do bleached corals turn white?
++ Their pale skeletons show through their clear bodies.
+- They are painted by the sun. ~N
+- They are covered in sand. ~N
+- They have died. ~O
+= Without algae, the pale skeletons show through.
+@q I-02 3 | Why are bleached corals described as "starving"?
++ The algae that made food for them have gone.
+- Fish eat their food. ~N
+- They cannot catch prey. ~N
+- The water has no food. ~N
+= The algae shared food with the coral.
+@q W-01 3 | In the text, "partnership" refers to
++ the coral and algae helping each other
+- two scientists working together ~N
+- two reefs joined together ~N
+- a business ~L
+= Coral and algae share benefits.
+@q I-04 2 | What decides whether a bleached coral recovers?
++ whether the water cools within a few weeks
+- whether it is touched ~N
+- how big it is ~N
+- whether it is on the Great Barrier Reef ~N
+= If the water cools quickly, algae return.
+@q T-02 3 | How is the information in the second and third paragraphs organised?
++ cause and effect
+- a list of steps ~P
+- a story in time order ~P
+- arguments for and against ~P
+= Warm water causes bleaching, which leads to starvation or recovery.
+@q I-03 3 | According to scientists, what is the most important way to protect reefs?
++ reducing greenhouse gases
+- breeding new corals ~O
+- stopping people swimming ~N
+- painting corals ~N
+= They say this is "the most important step".
+
+@passage 38 | The Interview | Narrative | A3
+Tavita had practised the answers in the mirror. Why do you want this job? What are your strengths? Tell us about a time you solved a problem.
+
+The cafe was small and noisy. The owner, a tall woman named Bec, sat across from her with a clipboard and a coffee she never drank.
+
+"So," said Bec, "why do you want to work here?"
+
+Tavita opened her mouth, and every practised answer fell out of her head. What came out instead was: "Because your banana bread is the best thing I have ever eaten, and I want to know how you make it."
+
+There was a pause. Tavita felt her face burn. That wasn't professional. That wasn't any of the answers.
+
+Then Bec laughed, a real laugh, loud enough that two customers looked up. "That," she said, putting down the clipboard, "is the best answer I've heard all week. Most people tell me they're a team player."
+
+She stood up. "Come on. I'll show you the oven. Can you start Saturday?"
+
+@q L-01 1 | Where was the interview?
++ in a small, noisy cafe
+- in an office ~N
+- at a bakery factory ~N
+- at Tavita's school ~N
+= "The cafe was small and noisy."
+@q L-01 2 | How had Tavita prepared?
++ by practising answers in the mirror
+- by baking banana bread ~N
+- by visiting the cafe every day ~N
+- by asking her friends ~N
+= "Tavita had practised the answers in the mirror."
+@q W-02 3 | "Every practised answer fell out of her head" means
++ she suddenly forgot everything she had planned to say
+- she said all her answers at once ~O
+- she hurt her head ~L
+- she dropped her notes ~L
+= Nerves made her forget her answers.
+@q I-01 2 | Why did Tavita's face "burn"?
++ She felt embarrassed by her answer.
+- The cafe was hot. ~L
+- She had a temperature. ~N
+- She was angry with Bec. ~N
+= She thought her answer was unprofessional.
+@q I-01 3 | Why did Bec like Tavita's answer?
++ It was honest and showed real enthusiasm.
+- It was the answer she had written down. ~O
+- It was very short. ~N
+- It flattered the customers. ~N
+= Bec says most people give the same rehearsed answer.
+@q I-02 3 | What does Bec's comment about "team player" suggest?
++ Many applicants give the same rehearsed answers.
+- She wants to hire a sports player. ~L
+- She dislikes teamwork. ~O
+- Tavita is not good with others. ~N
+= Bec is tired of hearing the same answer.
+@q T-03 4 | Why does the writer mention the coffee Bec "never drank"?
++ to show Bec is busy and focused on the interviews
+- to show the coffee was bad ~N
+- to show Bec does not like coffee ~O
+- to describe the cafe menu ~D
+= It is a small detail suggesting a busy, distracted owner.
+@q I-03 3 | What message does the story suggest?
++ Being genuine can be more impressive than a perfect, rehearsed answer.
+- Always practise in a mirror. ~O
+- Banana bread is easy to make. ~N
+- Never apply for jobs in cafes. ~N
+= Tavita's honest answer won her the job.
+
+@passage 39 | The Great Emu "War" | Recount | A3
+In late 1932, farmers in Western Australia had a problem. About 20 000 emus had moved into the wheat-growing area around Campion, eating crops and trampling fences. Many of the farmers were former soldiers, and they asked the government for help.
+
+The government sent a small group of soldiers armed with two machine guns and 10 000 bullets. The plan seemed simple. It was not.
+
+The emus were fast and unpredictable. When the soldiers approached, the flocks split up and scattered in all directions. On one occasion, the soldiers set up an ambush near a dam, but the gun jammed after only a few shots. Another time, they mounted a gun on a truck, but the ground was so rough that the gunner could not aim.
+
+After about a month, the soldiers were withdrawn. Newspapers around the world reported on the "Emu War", often with amusement. Some writers joked that the emus had won.
+
+In the end, the problem was managed more successfully by giving farmers ammunition and, later, by building better fences.
+
+@q L-01 1 | Where did the events take place?
++ around Campion, Western Australia
+- in Sydney ~N
+- in Queensland ~N
+- in New Zealand ~N
+= "The wheat-growing area around Campion."
+@q L-01 2 | Why did the farmers want help?
++ Emus were eating crops and trampling fences.
+- Emus were attacking people. ~O
+- They wanted emu meat. ~N
+- The emus were sick. ~N
+= The emus were "eating crops and trampling fences".
+@q I-02 2 | Why was the plan less simple than expected?
++ The emus were fast and scattered when approached.
+- The soldiers refused to go. ~N
+- It rained every day. ~N
+- The farmers changed their minds. ~N
+= "The emus were fast and unpredictable."
+@q W-01 3 | In the text, "ambush" means
++ a surprise attack from a hidden position
+- a type of bush ~L
+- a long walk ~N
+- a peace meeting ~O
+= The soldiers hid near a dam to surprise the emus.
+@q T-03 3 | Why does the writer put "War" in inverted commas in the title?
++ to suggest it was not a real war
+- because it is a quote from a soldier ~N
+- to show it was very serious ~O
+- because it is a name of a place ~N
+= The commas signal the word is used jokingly.
+@q I-04 3 | What finally helped solve the problem?
++ giving farmers ammunition and building better fences
+- the machine guns ~O
+- sending more soldiers ~N
+- moving the farms ~N
+= The last paragraph explains this.
+@q T-02 3 | How is the text mainly organised?
++ in time order
+- as a list of arguments ~P
+- as a set of instructions ~P
+- as a comparison of two animals ~P
+= It recounts events from 1932 onwards.
+@q I-01 4 | Why did newspapers report the event "with amusement"?
++ It seemed funny that soldiers struggled to defeat birds.
+- They supported the emus. ~N
+- They did not believe it happened. ~N
+- The soldiers were comedians. ~L
+= The idea that emus "won" was amusing.
+
+@passage 40 | Night Shift | Poem | E3
+At 3 a.m. the city doesn't sleep,
+it simply lowers its voice.
+
+A baker kneads tomorrow's bread
+with flour up to her elbows.
+A nurse walks the long white corridor,
+counting breaths like coins.
+A cleaner polishes a lobby floor
+until the moon looks back at him.
+
+Somewhere, a taxi idles at a light
+that changes for no one.
+
+By morning they will pass us on the street,
+yawning, coats pulled close,
+going home as we go out,
+the city's secret keepers,
+handing the day across.
+
+@q L-01 2 | What time is it at the start of the poem?
++ 3 a.m.
+- midnight ~N
+- dawn ~N
+- 9 p.m. ~N
+= "At 3 a.m. the city doesn't sleep."
+@q W-02 3 | "The city ... simply lowers its voice" suggests the city at night is
++ quieter but still active
+- completely silent ~O
+- very loud ~O
+- empty ~O
+= It does not sleep; it is just quieter.
+@q W-02 4 | The nurse counts "breaths like coins". This suggests she
++ treats each patient's breathing as precious
+- is counting money ~L
+- is bored ~N
+- is out of breath ~L
+= Coins are counted carefully because they are valuable.
+@q I-02 3 | "Until the moon looks back at him" suggests the floor is
++ so shiny it reflects the moon
+- dirty ~O
+- outside ~N
+- broken ~N
+= The polished floor shines like a mirror.
+@q I-01 3 | Why does the light change "for no one"?
++ There is no other traffic at that time.
+- The light is broken. ~N
+- No one is allowed to drive. ~N
+- The taxi is invisible. ~L
+= The streets are empty at 3 a.m.
+@q I-03 4 | What is the poem mainly about?
++ the people who work through the night while others sleep
+- a busy morning in the city ~O
+- how to bake bread ~D
+- a taxi driver's journey ~G
+= Each verse describes a night worker.
+@q W-02 4 | Why are the workers called "the city's secret keepers"?
++ They quietly keep the city running while most people do not see them.
+- They keep secrets for others. ~L
+- They work for the government. ~N
+- They hide from the public. ~N
+= Their work is important but unseen.
+@q T-02 3 | How is the poem organised?
++ It moves from night-time work to the workers going home in the morning.
+- It goes from morning to night. ~O
+- It tells one worker's whole life. ~G
+- It lists city streets. ~N
+= It begins at 3 a.m. and ends "by morning".
+
+@passage 41 | Should Schools Teach Cooking? | Discussion | E3
+Many adults admit they can barely cook. Some rely on takeaway several nights a week. Should schools make cooking a compulsory subject?
+
+Supporters say cooking is a basic life skill, as important as reading a timetable or managing money. Students who learn to cook are more likely to eat fresh food and less likely to depend on processed meals, which are often high in salt, sugar and fat. Cooking also teaches maths, science and teamwork: measuring ingredients, understanding how heat changes food and sharing a kitchen.
+
+Critics agree that cooking is useful but question whether schools are the right place. The timetable is already crowded, and adding cooking might mean less time for other subjects. Kitchens are expensive to build and run, and some schools have no space. Others argue that cooking is best learned at home, where families can share their own traditions.
+
+Some schools have found a middle ground. They run cooking as part of science or health classes, or partner with community kitchens. These programs show that students can learn to cook without a dedicated kitchen in every school.
+
+Whether or not it becomes compulsory, most people agree that young people should leave school able to make at least a few healthy meals.
+
+@q L-01 2 | According to supporters, what other subjects does cooking teach?
++ maths, science and teamwork
+- history and geography ~N
+- music and art ~N
+- languages ~N
+= Measuring, heat and sharing a kitchen.
+@q W-01 3 | In the text, "compulsory" means
++ required for everyone
+- optional ~O
+- expensive ~N
+- popular ~N
+= A compulsory subject must be taken by all students.
+@q I-04 3 | Which is a reason critics give against cooking classes?
++ The timetable is already crowded.
+- Cooking is not a useful skill. ~O
+- Students eat too much fresh food. ~O
+- Cooking teaches maths. ~O
+= Critics worry about less time for other subjects.
+@q I-02 4 | Why might students who learn to cook eat more healthily?
++ They rely less on processed meals high in salt, sugar and fat.
+- They only eat at school. ~N
+- They stop eating takeaway completely. ~O
+- They grow their own vegetables. ~N
+= The second paragraph explains this.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe a compromise between the two views
+- to argue strongly for cooking ~O
+- to argue strongly against cooking ~O
+- to tell a personal story ~P
+= It describes "a middle ground".
+@q T-03 4 | Why does the writer open with the fact that many adults can barely cook?
++ to show the issue matters and hook the reader
+- to criticise adults ~N
+- to sell cookbooks ~N
+- to give the writer's conclusion ~D
+= It introduces why the question is important.
+@q I-03 4 | What point does the conclusion make?
++ Most people agree young people should leave school able to cook some healthy meals.
+- Cooking must become compulsory. ~O
+- Schools should not teach cooking. ~O
+- Takeaway is healthy. ~O
+= It finds common ground between both sides.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a narrative ~P
+- a recipe ~P
+- an advertisement ~P
+= It presents both sides of an issue.
+
+@passage 42 | The Ice Man | Information report | D3
+In 1991, two hikers in the Ötztal Alps, on the border of Austria and Italy, noticed something brown sticking out of a melting glacier. At first they thought it was rubbish, then perhaps a lost climber. It was a body, but not a recent one. Scientists later discovered the man had died about 5300 years ago.
+
+Nicknamed Ötzi, he is the oldest naturally preserved human body ever found in Europe. The ice had kept his skin, organs and even the contents of his stomach. His clothes and equipment survived too: a coat of goat and sheep skin, a bearskin cap, grass-lined shoes, a bow, arrows and a copper axe.
+
+These finds have given researchers a rare glimpse of everyday life in the Copper Age. Analysis of his stomach showed that his last meal included wild goat meat and an early type of wheat. Pollen in his gut even revealed that he died in late spring or early summer.
+
+For years, Ötzi was thought to have died from cold. But in 2001, an X-ray revealed an arrowhead lodged in his left shoulder. He had been shot from behind. Who killed him, and why, remains a mystery.
+
+Today Ötzi is kept in a museum in northern Italy, in a cold room that recreates the conditions of the glacier.
+
+@q L-01 3 | Who found Ötzi?
++ two hikers
+- a team of scientists ~O
+- a climber ~D
+- a farmer ~N
+= "Two hikers ... noticed something brown."
+@q I-02 3 | Why was Ötzi's body so well preserved?
++ It had been frozen in a glacier.
+- It was kept in a museum for thousands of years. ~O
+- It was buried in sand. ~N
+- It was treated with chemicals. ~N
+= "The ice had kept his skin, organs and even the contents of his stomach."
+@q W-01 3 | In the text, "a rare glimpse" means
++ an unusual short look
+- a long study ~O
+- a cold place ~N
+- a type of tool ~N
+= The finds let researchers briefly see into the past.
+@q I-04 4 | How did scientists work out the season Ötzi died in?
++ from pollen found in his gut
+- from his clothes ~D
+- from the X-ray ~D
+- from the weather report ~N
+= "Pollen in his gut even revealed that he died in late spring or early summer."
+@q I-02 4 | What changed scientists' minds about how Ötzi died?
++ An X-ray showed an arrowhead in his shoulder.
+- They found frostbite on his toes. ~N
+- His axe was broken. ~N
+- Hikers reported a fight. ~N
+= The arrowhead showed he was shot.
+@q T-03 4 | Why does the writer describe the hikers first thinking it was rubbish?
++ to build interest before revealing the amazing discovery
+- to criticise the hikers ~N
+- to explain how glaciers form ~N
+- to show the body was unimportant ~O
+= It creates a sense of surprise.
+@q T-02 4 | What is the main purpose of the third paragraph?
++ to explain what Ötzi's body revealed about life at the time
+- to explain how he died ~D
+- to describe where he was found ~D
+- to describe the museum ~D
+= It covers his last meal and the season.
+@q I-03 5 | Which statement best sums up the text?
++ Ötzi's discovery revealed much about ancient life, though some mysteries remain.
+- Ötzi died from the cold. ~O
+- Hikers often find bodies in glaciers. ~N
+- Copper Age people only ate goat. ~O
+= The text covers what was learned and what is still unknown.
+
+@passage 43 | The Gardener's Apprentice | Narrative | D3
+Mr Okafor did not talk much. For the first three weeks of Zane's community service at the botanic gardens, the old man spoke perhaps twenty words to him, most of them "No" and "Again".
+
+Zane had been sent there after spray-painting a wall behind the shopping centre. He expected to pick up litter. Instead, Mr Okafor handed him a trowel and pointed at a bed of weeds.
+
+"Which ones are weeds?" Zane asked.
+
+Mr Okafor pulled one plant and held it up, then pointed to another and shook his head. That was the whole lesson.
+
+By the fifth week, Zane could tell a weed from a seedling at a glance. By the eighth, he had started noticing things: the way bees preferred the purple flowers, how the soil smelled after rain.
+
+On his last day, Mr Okafor led him to a wall at the back of the nursery. It was old brick, cracked and bare. He handed Zane a box of climbing plants.
+
+"Make it beautiful," he said. It was the longest sentence he had ever spoken.
+
+Zane looked at the wall for a long time. Then he knelt and began to dig.
+
+@q L-01 3 | Why was Zane doing community service?
++ He had spray-painted a wall.
+- He had stolen plants. ~N
+- He wanted to be a gardener. ~O
+- His school sent him. ~N
+= "Zane had been sent there after spray-painting a wall."
+@q I-01 3 | What does Mr Okafor mostly saying "No" and "Again" suggest about his teaching?
++ He teaches by having Zane practise until he gets it right.
+- He is rude and dislikes Zane. ~O
+- He cannot speak English. ~N
+- He gives long explanations. ~O
+= He corrects and makes Zane repeat.
+@q I-01 4 | How did Zane change over the weeks?
++ He began to notice and care about the garden.
+- He became angrier. ~O
+- He stopped coming. ~N
+- He started spray-painting again. ~O
+= He started noticing bees, flowers and the smell of soil.
+@q W-02 4 | Why does the writer say "That was the whole lesson"?
++ to show how little Mr Okafor explained
+- to show the lesson was long ~O
+- to show Zane learned nothing ~O
+- to end the story ~N
+= The lesson was one example, no words.
+@q I-02 4 | Why does Mr Okafor give Zane a bare wall to make beautiful?
++ It mirrors the wall Zane damaged, giving him a chance to create rather than spoil.
+- He wants Zane to paint it. ~O
+- The wall is falling down. ~N
+- It is a punishment. ~O
+= It links back to Zane's spray-painting.
+@q T-03 5 | Why is "Make it beautiful" described as "the longest sentence he had ever spoken"?
++ to show how important the moment is
+- to show Mr Okafor is tired ~N
+- to show he is learning to talk ~N
+- to show the sentence is complicated ~L
+= Mr Okafor's rare words give the moment weight.
+@q I-01 4 | What does Zane looking "at the wall for a long time" suggest?
++ He is thinking seriously about the task and what it means.
+- He does not want to do it. ~O
+- He cannot see well. ~L
+- He is waiting to be paid. ~N
+= He then kneels and begins to dig.
+@q I-03 5 | What is a theme of the story?
++ Patience and responsibility can change a person.
+- Gardening is boring. ~O
+- Spray-painting is art. ~N
+- Old people are unfriendly. ~O
+= Zane grows through patient work.
+
+@passage 44 | Who Owns the Moon? | Discussion | F3
+In 1969, astronauts planted an American flag on the Moon. But that did not make the Moon American. Under the Outer Space Treaty of 1967, signed by more than 100 countries, no nation can claim the Moon or any other celestial body. Space is meant to be "the province of all mankind".
+
+For decades, this rule raised few problems, because getting to the Moon was so expensive that hardly anyone went. That is changing. Several countries and private companies now plan to land on the Moon, and some hope to mine it for water ice, metals and helium-3, a rare substance that might one day fuel power stations.
+
+This raises difficult questions. The treaty says no country can own the Moon, but does it allow companies to own what they dig up? In 2015, the United States passed a law saying its citizens can keep resources they extract from space. Luxembourg and the United Arab Emirates have passed similar laws. Critics argue these laws break the spirit, if not the letter, of the treaty. They fear a "gold rush" in which the richest nations and companies take the best sites.
+
+Supporters reply that without the chance to profit, no one will invest the enormous sums needed to explore space. They compare it to fishing in international waters: no one owns the ocean, but you may keep the fish you catch.
+
+As more missions head to the Moon, the world may need new rules. The question is whether they will be shared fairly, or decided by whoever gets there first.
+
+@q W-01 4 | In the text, "celestial body" means
++ an object in space, such as a moon or planet
+- an astronaut ~N
+- a famous person ~L
+- a space station ~N
+= The treaty covers the Moon and other objects in space.
+@q I-02 4 | Why did the treaty cause few problems for decades?
++ Very few missions went to the Moon because it was so expensive.
+- Everyone agreed to share the Moon. ~O
+- The Moon had no resources. ~O
+- Only one country signed it. ~O
+= "Getting to the Moon was so expensive that hardly anyone went."
+@q W-02 5 | What does "the spirit, if not the letter, of the treaty" mean?
++ The laws may not break the exact words, but go against the treaty's purpose.
+- The laws are written on paper. ~L
+- The treaty is a ghost story. ~L
+- The laws break every word of the treaty. ~O
+= "Letter" = exact words; "spirit" = intention.
+@q W-02 4 | Critics fear a "gold rush". This means
++ a rush to grab valuable resources, benefiting those who get there first
+- mining gold on the Moon ~L
+- a quick trip to the Moon ~N
+- a celebration ~N
+= Like historical gold rushes, people race to claim riches.
+@q T-03 5 | Why do supporters compare space mining to fishing in international waters?
++ to show you can keep what you take without owning the area
+- to suggest there are fish on the Moon ~L
+- to argue the ocean should be mined ~N
+- to criticise fishing ~O
+= The comparison supports keeping extracted resources.
+@q I-04 5 | Which view would critics most likely agree with?
++ Moon resources should be shared fairly among all nations.
+- Whoever arrives first should take the best sites. ~O
+- Companies need profit to explore space. ~O
+- The treaty should be ignored. ~O
+= Critics fear the richest will take the best sites.
+@q T-02 4 | What is the role of the final paragraph?
++ to raise the key question for the future
+- to summarise the history of moon landings ~D
+- to give the supporters' argument ~D
+- to describe helium-3 ~D
+= It asks whether new rules will be fair.
+@q I-03 5 | What is the central issue discussed in the text?
++ whether countries and companies should be allowed to profit from Moon resources
+- whether the 1969 Moon landing really happened ~N
+- how to build a power station ~N
+- which country planted the first flag ~D
+= The text debates ownership of Moon resources.
+
+@passage 45 | The Translator | Narrative | F3
+At the hospital, Ana's mother squeezed her hand so hard it hurt.
+
+The doctor was young and spoke quickly. Ana listened, then turned to her mother and repeated it in Portuguese, choosing gentler words where she could. A small operation. Nothing to be frightened of. Two nights in hospital.
+
+Ana was twelve. She had been translating for her parents since she was seven: at the bank, at the real estate agent, at parent-teacher interviews where she had to tell her mother what her teachers said about her. She had become very good at it. She had also become very good at hiding how tired it made her.
+
+The doctor paused and looked at Ana properly for the first time. "You're doing a great job," she said. "But you shouldn't have to. We have interpreters. Let me call one."
+
+Ana opened her mouth to say she was fine. Then she found she couldn't say anything at all.
+
+Twenty minutes later, a woman with a lanyard and a calm voice sat down beside her mother and began to speak in quick, warm Portuguese. Her mother's shoulders dropped. She even laughed at something.
+
+Ana sat back in her plastic chair. For the first time all day, nobody needed her to be anyone but a twelve-year-old girl. She closed her eyes.
+
+@q L-01 4 | What language does Ana's mother speak?
++ Portuguese
+- Spanish ~N
+- Italian ~N
+- English ~O
+= Ana "repeated it in Portuguese".
+@q I-02 4 | Why did Ana choose "gentler words" when translating?
++ to avoid frightening her mother
+- because she did not understand the doctor ~O
+- because Portuguese has no strong words ~N
+- to make the doctor happy ~N
+= She softened the news to reassure her mother.
+@q I-01 5 | Why couldn't Ana "say anything at all" when the doctor offered an interpreter?
++ She was overwhelmed with relief and emotion.
+- She did not know the word in English. ~N
+- She was angry with the doctor. ~O
+- She had lost her voice. ~L
+= Someone finally recognised her burden.
+@q I-04 5 | What detail suggests translating had been hard for Ana for a long time?
++ She had become very good at hiding how tired it made her.
+- She was twelve. ~D
+- The doctor spoke quickly. ~D
+- Her mother squeezed her hand. ~D
+= This shows ongoing strain.
+@q W-02 4 | "Her mother's shoulders dropped" suggests her mother
++ relaxed
+- fell over ~L
+- became sad ~O
+- was injured ~N
+= Lowered shoulders show tension leaving.
+@q T-03 5 | Why does the writer list places Ana has translated, such as parent-teacher interviews?
++ to show how much adult responsibility she has carried
+- to describe the town ~N
+- to show she likes going out ~N
+- to explain how banks work ~N
+= The list shows years of burden.
+@q I-03 5 | What does the final paragraph suggest?
++ Ana is finally able to rest and just be a child.
+- Ana is falling asleep because she is ill. ~O
+- Ana is angry about being ignored. ~O
+- Ana wants to become an interpreter. ~N
+= "Nobody needed her to be anyone but a twelve-year-old girl."
+@q T-03 4 | Why is the doctor's action important to the story?
++ She notices Ana's burden and gives her support.
+- She performs the operation. ~N
+- She speaks Portuguese. ~O
+- She tells Ana off. ~O
+= Her offer changes Ana's day.
