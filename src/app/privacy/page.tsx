@@ -43,6 +43,11 @@ export default function Privacy() {
             <li>No advertising and no tracking pixels.</li>
             <li>We don&apos;t sell or share your child&apos;s information.</li>
             <li>We don&apos;t send your child&apos;s name or details to any AI service.</li>
+            <li>
+              If you ask for AI feedback, we send only what it needs (the year, the score, skill names, missed questions
+              and the answers given, or the piece of writing) to Anthropic&apos;s Claude AI to write the feedback. No
+              name, account or contact details go with it.
+            </li>
           </ul>
 
           <h2>Where it is kept</h2>

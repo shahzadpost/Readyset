@@ -8,6 +8,7 @@ import { levelOf, progressScore } from '@/lib/engine/scoring';
 import { skillMap, topMistake, type SkillEstimate } from '@/lib/engine/skills';
 import { isTest, type TestAttempt } from '@/lib/types';
 import { fmtDate } from '@/lib/util';
+import { AiFeedback } from './AiFeedback';
 import { useApp } from './AppProvider';
 import { Overlay, Shell } from './Shell';
 import { usePractice } from './usePractice';
@@ -205,10 +206,13 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
       ) : view === 'history' ? (
         historyCard
       ) : (
-        <div className="grid2">
-          {scoreCard}
-          {startCard}
-        </div>
+        <>
+          <div className="grid2">
+            {scoreCard}
+            {startCard}
+          </div>
+          <AiFeedback a={last} />
+        </>
       );
   }
 

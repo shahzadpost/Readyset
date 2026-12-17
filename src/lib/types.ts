@@ -1,3 +1,4 @@
+import type { ResultsFeedback } from './resultsFeedback';
 import type { WritingAttempt } from './writing';
 
 // Shared types for ReadySet. Field names in Question match the question bank JSON
@@ -126,6 +127,8 @@ export interface TestAttempt {
   se?: number; // standard error
   pathway?: string;
   answered?: number;
+  /** AI feedback on this test, saved so it is only asked for once */
+  aiFb?: ResultsFeedback;
 }
 
 export interface PracticeItem {
