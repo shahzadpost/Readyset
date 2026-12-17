@@ -99,6 +99,10 @@ export const STATUS_LABEL = {
 } as const;
 export type SkillStatus = keyof typeof STATUS_LABEL;
 
+/** AI feedback on test results (Get feedback card + /api/results-feedback). Off by owner's request, 17 Dec 2026.
+ *  Set to true to bring it back. The Writing AI marker is separate and not affected. */
+export const RESULTS_AI_ON = false;
+
 export const NOT_OFFICIAL =
   'This is an estimate from our practice test. It is not an official NAPLAN result.';
 export const PRIVACY_NOTICE_VERSION = 'v0.1-beta';

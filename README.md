@@ -40,6 +40,8 @@ Next.js, so no settings are needed.
 
 ## AI feedback (optional)
 
+**Results feedback is switched off** (`RESULTS_AI_ON = false` in `src/lib/config.ts`). Set it to `true` to bring it back.
+
 On the results page a parent can tap **Get feedback** for a short plain-English summary of the test,
 the skills to work on (each with a Practise button), ideas for home and a line for the child. Writing
 has its own AI marker. Both are off until the key is set:

@@ -8,6 +8,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { NextResponse } from 'next/server';
 import { aiAccess } from '@/lib/aiAccess';
+import { RESULTS_AI_ON } from '@/lib/config';
 import { cleanFeedback, cleanSummary, FEEDBACK_SCHEMA, SYSTEM_PROMPT, userPrompt } from '@/lib/resultsFeedback';
 
 export const runtime = 'nodejs';
@@ -15,6 +16,7 @@ export const runtime = 'nodejs';
 const client = new Anthropic();
 
 export async function POST(req: Request) {
+  if (!RESULTS_AI_ON) return NextResponse.json({ error: 'not-configured' }, { status: 501 });
   const access = await aiAccess(req);
   if (!access.ok) return NextResponse.json({ error: access.error }, { status: access.status });
 
