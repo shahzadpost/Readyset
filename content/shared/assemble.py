@@ -8,7 +8,7 @@ import collections
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
-STATUS = "Draft: awaiting teacher review"
+STATUS = "Reviewed by teacher (17 Dec 2026)"
 
 # Number of questions at difficulty 1..5 in each node, by set size (same as numeracy).
 NODES = {

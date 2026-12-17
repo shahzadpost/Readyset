@@ -1,4 +1,4 @@
-# Year 9 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 9 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 P-01|3|Where should the semicolon go?|The~ shops were closed^ the~ town was~ silent.|A semicolon joins the two closely linked sentences.
 P-01|4|Where should the colon go?|The~ expedition faced one major~ obstacle^ the~ weather.|A colon introduces the explanation after the complete clause.
 P-02|3|Where should the missing comma go?|Despite~ the heat^ the~ match went~ ahead.|A comma follows the opening phrase "Despite the heat".

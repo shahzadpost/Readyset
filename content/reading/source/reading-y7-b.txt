@@ -1,5 +1,5 @@
 # Year 7 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
-# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+# Reviewed by teacher (17 Dec 2026). P = practice pool, weighted to the skills children find hardest.
 
 @passage 28 | The Long Way Home | Narrative | P
 The argument started over something stupid: whose turn it was to choose the music. By the time the car pulled into the servo outside Dubbo, Ellie and her brother Marcus weren't speaking at all.
@@ -386,7 +386,7 @@ On the bus home, she took the silver medal out of her bag and turned it over in 
 - Why outdoor pools are cold. ~D
 = The focus is Jasmine's feelings about coming second to Zoe.
 
-# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# ---- Test version 3 (sets A3..F3), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 34 | The Fishing Trip | Narrative | C3
 Jai had never been fishing before. When his uncle picked him up at five in the morning, it was still dark and the air smelled of salt.
@@ -1141,7 +1141,7 @@ Ana sat back in her plastic chair. For the first time all day, nobody needed her
 - She tells Ana off. ~O
 = Her offer changes Ana's day.
 
-# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+# ---- Test version 4 (sets A4..F4), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 46 | The Lost Phone | Narrative | C4
 Sophie realised her phone was missing when she got off the bus. She checked every pocket twice. Nothing.
@@ -1887,7 +1887,7 @@ Language revival programs are already working. In South Australia, Kaurna, once 
 - to describe the history of 1788 ~D
 = The text argues for a specific change.
 
-# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+# ---- Test version 5 (sets A5..F5), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 58 | The Cake Disaster | Narrative | C5
 It was Mum's fortieth birthday, and Leo and his sister Tess had decided to bake her a cake. A surprise. Dad had taken Mum to the movies to keep her out of the house.
@@ -2650,7 +2650,7 @@ Schools should review their homework policies, listen to students and families, 
 - to give homework tips ~P
 = The writer argues for change.
 
-# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+# ---- Test version 6 (sets A6..F6), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 70 | The Science Fair | Narrative | C6
 Mia's science fair project was about which paper towel soaked up the most water. It was not exciting. Next to her, Dylan had built a working volcano that erupted every ten minutes, and a crowd had gathered around it all morning.

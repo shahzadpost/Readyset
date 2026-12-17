@@ -1,5 +1,5 @@
 # Year 3 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
-# Draft: awaiting teacher review. P = practice pool (extra practice for the skills children find hardest:
+# Reviewed by teacher (17 Dec 2026). P = practice pool (extra practice for the skills children find hardest:
 # inferring, main idea, word meaning, figurative language and the writer's purpose).
 
 @passage 28 | Milo and the Muddy Boots | Narrative | P
@@ -550,7 +550,7 @@ Mr Patel said the class will vote on Friday. Whatever they decide, he said, they
 - Yes, the writer wants a cat instead. ~N
 = The text shows both sides and leaves the choice to the class.
 
-# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# ---- Test version 3 (sets A3..F3), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 38 | Benny's Bucket | Narrative | C3
 Benny had a yellow bucket. He took it to the beach every Saturday.
@@ -1140,7 +1140,7 @@ A quiet corner would help everyone learn better and get along. Let's make one th
 - ask a question ~N
 = "Let's make one this term!" urges action.
 
-# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+# ---- Test version 4 (sets A4..F4), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 50 | Tom's Kite | Narrative | C4
 Tom had a new kite. It was red and blue, with a long tail.
@@ -1738,7 +1738,7 @@ Pocket money does not have to be a lot. Even a small amount each week can teach 
 - argues against pocket money ~O
 = It ends with a call to parents.
 
-# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+# ---- Test version 5 (sets A5..F5), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 62 | Rosie's Red Boots | Narrative | C5
 Rosie had new red boots. She loved them.
@@ -2352,7 +2352,7 @@ Planting trees is easy, cheap and good for everyone. Let's start this year!
 - a narrative ~P
 = The writer gives an opinion and reasons.
 
-# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+# ---- Test version 6 (sets A6..F6), Reviewed by teacher (17 Dec 2026) ----
 
 @passage 74 | The Big Box | Narrative | C6
 Dad got a new fridge. It came in a very big box.

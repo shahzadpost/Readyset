@@ -20,7 +20,7 @@ NODES = {"A": [3, 5, 5, 3, 0], "B": [5, 6, 5, 0, 0], "D": [0, 0, 7, 7, 2],
          "C": [9, 7, 0, 0, 0], "E": [0, 3, 8, 5, 0], "F": [0, 0, 0, 8, 8]}
 SPLIT = {"NA": .55, "MG": .30, "SP": .15}
 PRACTICE_PER_SKILL = 6
-STATUS = "Draft: awaiting teacher review"
+STATUS = "Reviewed by teacher (17 Dec 2026)"
 SN = {"NA": "Number and algebra", "MG": "Measurement and space", "SP": "Statistics and probability"}
 
 TYPABLE = re.compile(r"-?\$?[\d,]+(\.\d+)?( ?(cm|mm|m|km|g|kg|t|L|mL|cm²|m²|cm³|m³|km²|°|%))?")

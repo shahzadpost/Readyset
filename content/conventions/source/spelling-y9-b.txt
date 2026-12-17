@@ -1,4 +1,4 @@
-# Year 9 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 9 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
 # S-01 complex suffixes, S-02 Greek patterns, S-03 double consonants, S-04 assimilated prefixes,
 # S-05 unstressed vowels and silent letters, S-06 confused words, S-07 borrowed words

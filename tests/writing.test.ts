@@ -14,11 +14,11 @@ describe('writing prompts', () => {
       for (const g of ['narrative', 'persuasive'])
         expect(bank.prompts.filter((p) => p.years.includes(y) && p.genre === g).length, `Y${y} ${g}`).toBeGreaterThanOrEqual(6);
   });
-  it('ids are unique and every prompt is complete and marked draft', () => {
+  it('ids are unique and every prompt is complete and has a review status', () => {
     expect(new Set(bank.prompts.map((p) => p.id)).size).toBe(bank.prompts.length);
     for (const p of bank.prompts) {
       expect(p.title && p.task && p.lead.length && Object.keys(p.ideas).length, p.id).toBeTruthy();
-      expect(p.st).toMatch(/Draft/);
+      expect(p.st).toMatch(/Draft|Reviewed by teacher/);
     }
   });
   it('has a plan for each genre and band', () => {

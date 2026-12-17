@@ -1,4 +1,4 @@
-# Year 7 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 7 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
 # S-01 -tion/-sion/-cian/-ous, S-02 -able/-ible/-ance/-ence/-ant/-ent, S-03 doubling,
 # S-04 Greek and Latin parts, S-05 silent letters and unstressed vowels, S-06 homophones, S-07 prefixes
