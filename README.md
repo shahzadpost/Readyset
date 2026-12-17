@@ -38,6 +38,21 @@ npm run build    # production build (what Vercel runs)
 Hosted on Vercel. Every push to `main` deploys automatically; Vercel detects
 Next.js, so no settings are needed.
 
+## AI feedback (optional)
+
+On the results page a parent can tap **Get feedback** for a short plain-English summary of the test,
+the skills to work on (each with a Practise button), ideas for home and a line for the child. Writing
+has its own AI marker. Both are off until the key is set:
+
+1. Create an API key at platform.claude.com (Settings > API keys) and add some credit.
+2. In Vercel: Project > Settings > Environment Variables, add `ANTHROPIC_API_KEY` (all environments), then redeploy.
+
+What is sent: year, test area, score, skill names with right/total, and up to 10 missed questions
+with the answer given (`src/lib/resultsFeedback.ts`, checked again on the server). No name, ids, dates
+or account details. Only signed-in parents can use it (or anyone in demo mode with `AI_DEMO=on`).
+Feedback is saved with the test, so each test is sent once. Model: Claude Opus 5.5 at low effort,
+roughly 2 to 3 cents per test (change with `RESULTS_AI_MODEL`).
+
 ## Where things live
 
 | Path | What it is |

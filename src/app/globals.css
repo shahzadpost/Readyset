@@ -356,3 +356,4 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .pk.on{border:7px solid #0b7472}
 .pk.right{border-color:#1d7a3d;background:#bfe8cc}.pk.wrong{border-color:#b0322b;background:#f6c9c5}
 .pk:focus-visible{outline:3px solid #d9a400;outline-offset:2px}
+.aifb h4{margin:16px 0 6px;font-size:16px}.aifb ul{margin:0;padding-left:20px}.aifb li{margin:4px 0}.aitag{font-size:12px;vertical-align:middle}.tag.aitag::before{content:none}

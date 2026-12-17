@@ -4,10 +4,9 @@
 // (no name) to Anthropic, so update the privacy notice first.
 //   ANTHROPIC_API_KEY   required to switch it on
 //   WRITING_AI_MODEL    optional, default claude-sonnet-5-5
-//   WRITING_AI_DEMO=on  also allow it in demo mode (no parent login); otherwise a signed-in parent is required
-import { createClient } from '@supabase/supabase-js';
+//   AI_DEMO=on          also allow it in demo mode (no parent login); otherwise a signed-in parent is required
 import { NextResponse } from 'next/server';
-import { normaliseSupabaseUrl } from '@/lib/store/supabase';
+import { aiAccess } from '@/lib/aiAccess';
 import { CRITERIA, type Genre } from '@/lib/writing';
 
 export const runtime = 'nodejs';
@@ -15,20 +14,9 @@ export const runtime = 'nodejs';
 const MAX_CHARS = 15000;
 
 export async function POST(req: Request) {
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return NextResponse.json({ error: 'not-configured' }, { status: 501 });
-
-  // Only signed-in parents (or demo mode when explicitly allowed) can use it, so the key can't be spent by anyone.
-  const sbUrl = normaliseSupabaseUrl(process.env.NEXT_PUBLIC_SUPABASE_URL);
-  const sbKey = (process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '').trim();
-  if (sbUrl && sbKey) {
-    const token = req.headers.get('authorization')?.replace(/^Bearer\s+/i, '');
-    if (!token) return NextResponse.json({ error: 'sign-in' }, { status: 401 });
-    const { data, error } = await createClient(sbUrl, sbKey).auth.getUser(token);
-    if (error || !data.user) return NextResponse.json({ error: 'sign-in' }, { status: 401 });
-  } else if (process.env.WRITING_AI_DEMO !== 'on') {
-    return NextResponse.json({ error: 'not-configured' }, { status: 501 });
-  }
+  const access = await aiAccess(req);
+  if (!access.ok) return NextResponse.json({ error: access.error }, { status: access.status });
+  const key = process.env.ANTHROPIC_API_KEY!;
 
   let body: { year?: number; genre?: Genre; title?: string; task?: string; text?: string };
   try {
