@@ -1,4 +1,4 @@
-# Year 3 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 3 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # skill | difficulty | question | sentence | explanation   (word^ right gap, word~ wrong gap, *word right word, +word wrong word)
 P-01|1|Which word needs a capital letter?|My +friend *lucy has a +red +bike.|"Lucy" is a person's name, so it needs a capital letter.
 P-01|2|Which word needs a capital letter?|We +swam at the +beach in *january last +year.|Months, like "January", need a capital letter.

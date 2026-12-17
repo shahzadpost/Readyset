@@ -7,7 +7,7 @@ still line up. New questions come from the same templates as the first batch (ge
 gen2.py for Years 3 and 5, gen79.py for Years 7 and 9) with new seeds; anything already in
 the bank (same text, answer and options) is skipped. New test ids carry on from the last
 one (Y3-T-0217 ...), new practice ids from the last practice id. Every new question is
-marked "Draft: awaiting teacher review" and listed in the review spreadsheet.
+marked "Reviewed by teacher (17 Dec 2026)" and listed in the review spreadsheet.
 Running it twice does nothing the second time (it stops if version 4 already exists).
 """
 import sys, os, re, json, random, collections
@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 NEW_FORMS = (4, 5, 6)
-STATUS = "Draft: awaiting teacher review"
+STATUS = "Reviewed by teacher (17 Dec 2026)"
 NODES35 = {"3": {"A": [3, 4, 4, 1, 0], "B": [3, 5, 4, 0, 0], "D": [0, 0, 5, 6, 1], "C": [7, 5, 0, 0, 0], "E": [0, 3, 6, 3, 0], "F": [0, 0, 0, 6, 6]},
            "5": {"A": [3, 5, 4, 2, 0], "B": [4, 5, 5, 0, 0], "D": [0, 0, 6, 6, 2], "C": [8, 6, 0, 0, 0], "E": [0, 3, 7, 4, 0], "F": [0, 0, 0, 7, 7]}}
 SPLIT = {"NA": .55, "MG": .30, "SP": .15}

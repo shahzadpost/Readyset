@@ -1,4 +1,4 @@
-# Year 5 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 5 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 P-01|2|Which word needs a capital letter?|Our +class went to the +museum in *canberra last +week.|"Canberra" is the name of a city.
 P-01|3|Which word needs a capital letter?|We +watched the +parade on *anzac Day with +Grandpa.|"Anzac Day" is the name of a special day, so both words need capitals.
 P-02|2|Which word needs an apostrophe?|My +brothers *bike has a flat +tyre and a +broken bell.|The bike belongs to my brother, so it is "brother's".

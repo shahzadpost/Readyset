@@ -1,4 +1,4 @@
-# Year 9 grammar and punctuation, batch 2 (original items, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 9 grammar and punctuation, batch 2 (original items, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # skill | difficulty | question | sentence shown (** = highlighted, ___ = gap) | correct | wrong 1 | wrong 2 | wrong 3 | explanation
 G-01|1|Which is a complete sentence?||The orchestra rehearsed for three hours.|Rehearsing for three hours.|The orchestra for three hours.|While the orchestra rehearsed.~chose a dependent clause on its own|It has a subject and a finite verb and makes sense alone.
 G-01|2|Which group of words is the main clause?|Whenever the tide is low, the rock pools appear.|the rock pools appear|Whenever the tide is low~chose the clause that depends on the other|the tide is low|is low|"The rock pools appear" can stand alone.

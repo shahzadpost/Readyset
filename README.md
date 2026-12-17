@@ -82,7 +82,7 @@ punctuation in the papers' mix of question types. "Tap the place" questions (`fm
 answer `w3` = word 3 or `g3` = gap after word 3) come from `source/pick-y*.txt`.
 Spelling dictation questions are read aloud by the browser (`say`); reading questions
 point at a passage (`p`) shown beside the question. Year 5 and Year 9 reading C sets reuse
-the hardest Year 3 and Year 7 passages (F1 to F6). Everything is "Draft: awaiting teacher review".
+the hardest Year 3 and Year 7 passages (F1 to F6). Everything was checked by a teacher and marked "Reviewed by teacher (17 Dec 2026)".
 
 ## Numeracy versions 4 to 6
 
@@ -131,5 +131,5 @@ This replaces only the Year 7 and 9 questions, skills and sets in the bank and w
 review spreadsheet. Each test has 18 sets of 16 questions; the first 8 questions of every
 A set are the non-calculator part (`nc: true`). In the test, once a child moves past them
 they cannot go back, and the on-screen calculator appears in the top bar.
-New questions are marked "Draft: awaiting teacher review". Practice uses them; change the
-status once a teacher has checked them.
+All of these were checked by a teacher and marked "Reviewed by teacher (17 Dec 2026)".
+New questions you add later should start as "Draft: awaiting teacher review".

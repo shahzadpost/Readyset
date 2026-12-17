@@ -1,4 +1,4 @@
-# Year 5 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 5 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
 # S-01 vowel patterns, S-02 suffixes and changes, S-03 prefixes, S-04 silent letters, S-05 plurals,
 # S-06 homophones and confused words, S-07 longer words (-tion, -ture, -le, -ous)
