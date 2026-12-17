@@ -1,0 +1,2969 @@
+# Year 3 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool (extra practice for the skills children find hardest:
+# inferring, main idea, word meaning, figurative language and the writer's purpose).
+
+@passage 28 | Milo and the Muddy Boots | Narrative | P
+Milo had new yellow gumboots. He wore them to school, to the shops and even to bed, until Mum said no.
+
+On Saturday it rained all morning. "Puddle day!" shouted Milo. He ran outside and jumped into the biggest puddle in the yard. Splat! Mud flew everywhere. It landed on the fence, on the cat and on Dad, who was hanging out the washing.
+
+Dad looked at the brown spots on the clean sheets. He did not say anything for a long time. Milo held his breath.
+
+Then Dad took off his shoes and socks, rolled up his trousers and jumped into the puddle too.
+
+"Your turn to wash the sheets," Dad said, laughing.
+
+@q L-01 1 | What colour were Milo's new gumboots?
++ yellow
+- brown ~D
+- red ~N
+- green ~N
+= The first sentence says Milo had "new yellow gumboots".
+@q I-01 2 | Why did Milo hold his breath?
++ He was worried Dad would be cross.
+- He was about to jump in the water. ~N
+- The mud smelt bad. ~N
+- He was playing a game with Dad. ~O
+= Dad looked at the dirty sheets and said nothing, so Milo was waiting to see if he was in trouble.
+@q I-01 3 | How did Dad feel at the end of the story?
++ happy and playful
+- angry ~O
+- tired ~N
+- worried ~N
+= Dad jumped into the puddle and was laughing, so he was having fun.
+@q W-01 2 | In the story, "Splat!" is a word that
++ sounds like the noise the mud made
+- tells us Milo's name ~N
+- means Milo fell over ~L
+- tells us it stopped raining ~N
+= "Splat" copies the sound of mud hitting things.
+@q I-02 3 | Why did Dad say "Your turn to wash the sheets"?
++ because Milo's jump made the sheets muddy
+- because Milo liked washing ~N
+- because Dad was going out ~N
+- because the sheets were already clean ~O
+= Milo's splash put mud on the clean sheets, so Dad jokes that Milo should wash them.
+@q I-03 3 | What is the story mostly about?
++ a muddy puddle that turns into fun for Milo and Dad
+- how to wash sheets ~D
+- why gumboots are yellow ~D
+- a cat that gets lost ~N
+= Most of the story is about Milo's big jump and how Dad joins in.
+@q T-01 2 | The writer most likely wrote this story to
++ entertain the reader
+- teach how to make gumboots ~P
+- persuade people to buy gumboots ~P
+- give facts about rain ~P
+= It is a funny made-up story, so it was written to entertain.
+
+@passage 29 | Penguins of Phillip Island | Information report | P
+Every evening on Phillip Island in Victoria, hundreds of little penguins come home from the sea. They are the smallest kind of penguin in the world. An adult is only about 33 centimetres tall.
+
+Little penguins spend the day swimming and catching small fish. When the sun goes down, they ride the waves to the beach. They wait in groups at the edge of the water. When they feel safe, they waddle quickly up the sand to their burrows in the sand dunes.
+
+People can watch the penguins from special stands. Visitors must be quiet and are not allowed to take photos. Bright lights and noise can frighten the birds.
+
+## Fast facts
+- Colour: dark blue on top, white underneath
+- Food: small fish and squid
+- Home: burrows in sand dunes
+
+@q L-01 1 | Where do little penguins spend the day?
++ swimming in the sea
+- in their burrows ~O
+- on the viewing stands ~N
+- on the road ~N
+= The text says they spend the day "swimming and catching small fish".
+@q L-02 2 | What do the penguins do just before they waddle up the sand?
++ wait in groups at the edge of the water
+- catch fish ~S
+- go to sleep in their burrows ~S
+- swim out to sea ~S
+= They wait in groups, then waddle up when they feel safe.
+@q I-02 3 | Why are visitors not allowed to take photos?
++ The flash and noise could frighten the penguins.
+- The penguins are too small to see. ~N
+- It is too dark to take photos. ~D
+- Photos cost money. ~N
+= The text says bright lights and noise can frighten the birds.
+@q W-01 2 | The penguins "waddle" up the sand. This means they
++ walk with short steps, rocking from side to side
+- fly very fast ~N
+- slide on their tummies ~N
+- swim through the sand ~L
+= To waddle is to walk with short, rocking steps, like a duck or penguin.
+@q T-02 2 | What is the "Fast facts" part of the text for?
++ to give quick, important facts in a list
+- to tell the story of one penguin ~P
+- to give the reader instructions ~P
+- to show what visitors said ~P
+= Lists of short facts help readers find information quickly.
+@q I-03 3 | What is the main idea of the text?
++ Little penguins come home to Phillip Island each evening, and people can watch them.
+- Penguins eat fish and squid. ~G
+- Visitors must be quiet. ~G
+- Penguins are dark blue. ~G
+= The whole text is about the penguins coming home and how people watch them.
+@q T-01 3 | What kind of text is this?
++ an information report
+- a story ~P
+- a letter ~P
+- a recipe ~P
+= It gives facts about a real animal, so it is an information report.
+
+@passage 30 | The Worst Sandwich | Narrative | P
+Ruby's big brother Sam made her lunch on Monday because Mum was at work early.
+
+At lunchtime Ruby opened her lunch box. Inside was a sandwich with peanut butter, a slice of cheese, three pickles and a spoonful of jam. It was squashed flat like a pancake.
+
+Ruby's friend Ana peeked over. "What is THAT?"
+
+Ruby took a tiny bite. It was sweet, sour, salty and sticky all at once. Her face scrunched up like a sultana.
+
+Ana giggled so much she nearly fell off the bench. Then Ruby started laughing too.
+
+That afternoon, Ruby made a list on the fridge: "Sam's Rules for Sandwiches. Rule 1: No pickles with jam. EVER."
+
+Sam read it and grinned. "Fair enough," he said.
+
+@q L-01 1 | Who made Ruby's lunch on Monday?
++ her brother Sam
+- her mum ~D
+- Ruby ~N
+- Ana ~D
+= "Ruby's big brother Sam made her lunch on Monday."
+@q I-02 2 | Why did Sam make the lunch?
++ Mum was at work early.
+- Ruby asked him to. ~N
+- Sam liked cooking. ~N
+- Ruby was sick. ~N
+= The first sentence says Mum was at work early.
+@q W-02 3 | "Her face scrunched up like a sultana" means Ruby's face
++ went small and wrinkly because of the taste
+- turned brown ~L
+- became very still ~N
+- looked happy ~O
+= A sultana is small and wrinkled; Ruby pulled a face because the taste was strange.
+@q I-01 2 | How did Ana feel when she saw the sandwich?
++ amused
+- jealous ~N
+- angry ~N
+- scared ~N
+= Ana giggled so much she nearly fell off the bench.
+@q I-04 3 | What does Ruby's list tell us?
++ She wants Sam to make better sandwiches next time.
+- She wants to make all her own lunches. ~N
+- She loved the sandwich. ~O
+- She is angry with Ana. ~N
+= The rules are for Sam, so he won't put pickles and jam together again.
+@q W-01 3 | When Sam says "Fair enough", he means
++ he agrees with Ruby's rule
+- he thinks the rule is unfair ~O
+- he wants to play a game ~N
+- he is very tired ~N
+= "Fair enough" is a way of saying "I accept that".
+@q I-03 4 | Which sentence best sums up the story?
++ A strange lunch made Ruby and her friend laugh, and Ruby made a rule for next time.
+- Ruby ate pickles every day. ~N
+- Ana fell off the bench. ~G
+- Mum went to work early on Monday. ~G
+= This covers the whole story, not just one part.
+
+@passage 31 | How to Make a Bird Feeder | Procedure | P
+You will need:
+- one large pine cone
+- a piece of string
+- peanut butter or vegetable fat
+- birdseed
+- a plate
+
+Steps
+1. Tie the string tightly around the top of the pine cone.
+2. Spread peanut butter all over the pine cone with a blunt knife.
+3. Pour the birdseed onto the plate.
+4. Roll the sticky pine cone in the seed until it is covered.
+5. Hang your feeder on a tree branch where you can see it from a window.
+
+Tip: Hang the feeder high so cats cannot reach the birds.
+
+@q L-02 1 | What is the first step?
++ Tie the string around the pine cone.
+- Roll the pine cone in seed. ~S
+- Hang the feeder on a branch. ~S
+- Pour the seed onto the plate. ~S
+= Step 1 is to tie the string around the top of the pine cone.
+@q L-02 2 | What do you do just after spreading the peanut butter?
++ Pour the birdseed onto the plate.
+- Tie the string. ~S
+- Hang the feeder. ~S
+- Find a pine cone. ~S
+= Step 2 is spreading the peanut butter, and step 3 is pouring the seed.
+@q I-02 3 | Why do you spread peanut butter on the pine cone?
++ so the seeds will stick to it
+- so the birds will see it ~N
+- so it will smell nice ~N
+- so it will float ~N
+= The peanut butter is sticky, so the seed stays on the cone.
+@q T-02 2 | Why are the steps numbered?
++ to show the order to do them in
+- to show how many birds will come ~N
+- to make the text longer ~P
+- to show which step is hardest ~N
+= Numbers tell you what to do first, second and so on.
+@q I-02 4 | Why should the feeder be hung high?
++ to keep birds safe from cats
+- so it gets more sun ~N
+- so people can't take it ~N
+- so the string doesn't break ~N
+= The tip says to hang it high so cats cannot reach the birds.
+@q T-01 2 | What is the purpose of this text?
++ to tell you how to make something
+- to tell a story about birds ~P
+- to describe a forest ~P
+- to persuade you to buy birdseed ~P
+= It is a procedure: a list of things you need and steps to follow.
+
+@passage 32 | The Quiet Boy | Narrative | P
+On the first day of term, a new boy called Hamid sat at the back of the class. He did not talk to anyone. At recess he stood by the bubblers and watched the others play handball.
+
+Leila noticed him. She remembered her own first day at this school, when nobody knew her name and her stomach felt like it was full of butterflies.
+
+At lunch she walked over. "Do you want to play?" she asked. "We need one more."
+
+Hamid shrugged, but he followed her. He was not very good at handball. He missed the ball twice and went red. But on his third turn, he hit the ball so hard it flew over the fence.
+
+Everyone groaned, then cheered. "New rule," said Leila. "Hamid has to get it!"
+
+Hamid ran to fetch the ball. For the first time that day, he was smiling.
+
+@q I-01 2 | How did Hamid feel at the start of the story?
++ shy and left out
+- excited and noisy ~O
+- angry with Leila ~N
+- bored with school ~N
+= He sat at the back, talked to no one and only watched the others play.
+@q I-02 3 | Why did Leila go over to Hamid?
++ She remembered how hard her own first day was.
+- The teacher told her to. ~N
+- She wanted his lunch. ~N
+- He asked her to play. ~O
+= She remembered feeling nervous on her first day, so she understood how he felt.
+@q W-02 3 | "Her stomach felt like it was full of butterflies" means Leila
++ felt nervous
+- was hungry ~L
+- had eaten butterflies ~L
+- felt sick from food ~N
+= "Butterflies in your stomach" is a way to describe a nervous, fluttery feeling.
+@q I-01 3 | Why did Hamid go red?
++ He was embarrassed about missing the ball.
+- He was too hot. ~L
+- He was angry with Leila. ~N
+- He was very happy. ~O
+= He missed the ball twice, which made him feel embarrassed.
+@q I-04 4 | How has Hamid changed by the end of the story?
++ He feels happier and more part of the group.
+- He is now the best handball player. ~N
+- He wants to go back to his old school. ~O
+- He is still alone at the bubblers. ~O
+= At the start he was alone; at the end he is playing and smiling.
+@q I-03 4 | What is the message of the story?
++ A small act of kindness can help someone feel welcome.
+- Handball is the best game. ~D
+- New students should play by themselves. ~O
+- Balls should not go over fences. ~D
+= Leila's kindness helps Hamid go from alone to smiling.
+@q T-03 3 | How does the writer want us to feel about Leila?
++ that she is kind and thoughtful
+- that she is bossy ~O
+- that she is unfair ~O
+- that she is lazy ~N
+= Leila notices Hamid and invites him to play, which shows kindness.
+
+@passage 33 | Keep Our Beach Clean | Persuasive | P
+Our beach is one of the most beautiful places in our town. But every weekend, people leave rubbish on the sand. I think everyone should take their rubbish home.
+
+Firstly, rubbish hurts animals. Seabirds can get tangled in plastic bags, and turtles may eat plastic because it looks like jellyfish.
+
+Secondly, rubbish makes the beach ugly. Nobody wants to build a sandcastle next to a smelly chip packet.
+
+Finally, it is easy to help. Bring a bag with you and take your rubbish home. If you see other rubbish, pick it up too.
+
+If we all do a little, our beach will stay beautiful for everyone. Please do your part!
+
+By Kai, Year 3
+
+@q T-01 2 | Why did Kai write this text?
++ to persuade people to look after the beach
+- to tell a made-up story ~P
+- to explain how to build a sandcastle ~P
+- to describe a holiday ~P
+= Kai gives reasons and asks people to take their rubbish home.
+@q L-01 1 | What might turtles eat by mistake?
++ plastic
+- sand ~N
+- chips ~D
+- seaweed ~N
+= Turtles may eat plastic because it looks like jellyfish.
+@q I-02 3 | Why might a turtle eat a plastic bag?
++ It looks like a jellyfish.
+- It smells like fish. ~N
+- The turtle is very hungry. ~N
+- It is the same colour as sand. ~N
+= The text says plastic can look like jellyfish, which turtles eat.
+@q T-02 3 | Why does Kai use the words "Firstly", "Secondly" and "Finally"?
++ to show each of his reasons in order
+- to tell the time ~N
+- to count the turtles ~N
+- to show the steps of a recipe ~P
+= These words introduce Kai's three reasons one by one.
+@q T-03 3 | Which sentence shows Kai's opinion most clearly?
++ I think everyone should take their rubbish home.
+- Our beach is in our town. ~D
+- Turtles eat jellyfish. ~D
+- Bring a bag with you. ~G
+= "I think everyone should..." tells us Kai's opinion.
+@q W-01 2 | In the text, "tangled" means
++ caught and twisted up
+- cleaned ~N
+- fed ~N
+- lost at sea ~N
+= Birds get caught in plastic bags and can't get free.
+@q I-03 4 | What is the main idea of Kai's text?
++ People should take their rubbish home to keep the beach clean and safe.
+- Sandcastles are fun to build. ~D
+- Seabirds live at the beach. ~G
+- Kai is in Year 3. ~D
+= All of Kai's reasons support the idea of taking rubbish home.
+
+@passage 34 | The Fox and the Grapes Machine | Narrative | P
+Fenn the fox loved grapes. One summer he found a vine with the juiciest purple grapes he had ever seen. But they hung high on a fence, far above his nose.
+
+Fenn jumped. He missed. He jumped again. He missed again.
+
+So Fenn built a machine. He used a box, a spring and an old umbrella. He stood on the box and pressed the spring. Boing! He shot into the air, grabbed a bunch of grapes and landed in a heap.
+
+The grapes were sour. Very, very sour.
+
+Fenn sat in the dirt and laughed. "Well," he said, "at least I know my machine works."
+
+The next day he used it to rescue a kite stuck in a tree for the rabbit children. They thought it was the best machine in the world.
+
+@q L-01 1 | Where were the grapes?
++ high on a fence
+- on the ground ~O
+- in a box ~D
+- in a tree ~D
+= The grapes "hung high on a fence".
+@q L-02 2 | What did Fenn do before he built the machine?
++ He jumped for the grapes and missed.
+- He rescued a kite. ~S
+- He ate the grapes. ~S
+- He laughed in the dirt. ~S
+= He tried jumping twice first, then built the machine.
+@q W-01 3 | The word "Boing!" helps the reader
++ hear the sound of the spring
+- know Fenn's name ~N
+- see the colour of the grapes ~N
+- feel how sour the grapes were ~N
+= "Boing" sounds like a spring bouncing.
+@q I-01 3 | Fenn laughed when the grapes were sour. This shows he
++ could see the funny side of things
+- was angry ~O
+- did not care about grapes ~N
+- was scared ~N
+= Instead of being upset, he laughed and was pleased his machine worked.
+@q I-04 4 | How did the machine turn out to be useful?
++ Fenn used it to get a kite down for the rabbit children.
+- It made the grapes sweet. ~N
+- It helped Fenn build a fence. ~N
+- It caught a rabbit. ~N
+= The next day he rescued a kite with it.
+@q I-03 4 | What is a lesson in this story?
++ Something that fails at first can still be useful.
+- Grapes are always sour. ~L
+- Foxes should not eat grapes. ~N
+- Never build machines. ~O
+= The machine didn't get good grapes, but it helped the rabbits.
+@q T-03 4 | How does the writer make the story funny?
++ by showing Fenn's silly machine and his happy reaction to sour grapes
+- by giving lots of facts about foxes ~P
+- by telling the reader what to do ~P
+- by using a sad ending ~O
+= The silly machine, the "Boing!" and Fenn laughing make it funny.
+
+@passage 35 | My Grandma's Garden | Recount | P
+Last school holidays I stayed with my grandma for a week. She lives in the country and has an enormous garden.
+
+On the first morning we picked tomatoes, beans and strawberries. Grandma showed me how to tell if a strawberry is ready: it must be red all over and come off the plant easily.
+
+On Wednesday it was too hot to work outside, so we made strawberry jam in the kitchen. The whole house smelt sweet.
+
+On Friday we planted pumpkin seeds. Grandma said they would be ready by Easter. She promised to save the biggest one for me.
+
+I was sad to go home on Sunday, but I took a jar of jam with me. Every time I eat it, I think of Grandma's garden.
+
+@q L-02 1 | What did they do on Wednesday?
++ made strawberry jam
+- picked tomatoes ~S
+- planted pumpkin seeds ~S
+- went home ~S
+= On Wednesday it was too hot, so they made jam.
+@q L-01 2 | How can you tell a strawberry is ready to pick?
++ It is red all over and comes off easily.
+- It is green and hard. ~O
+- It smells like jam. ~N
+- It is bigger than a pumpkin. ~N
+= Grandma said it must be red all over and come off the plant easily.
+@q W-01 2 | "Enormous" means
++ very big
+- very small ~O
+- very old ~N
+- very tidy ~N
+= An enormous garden is a very big garden.
+@q I-01 3 | How did the writer feel about going home?
++ sad
+- excited ~O
+- angry ~N
+- scared ~N
+= The writer says, "I was sad to go home."
+@q I-02 3 | Why did they make jam on Wednesday instead of working in the garden?
++ It was too hot outside.
+- They had no strawberries. ~O
+- Grandma was sick. ~N
+- It was raining. ~N
+= "On Wednesday it was too hot to work outside."
+@q T-01 3 | This text is a recount. A recount
++ tells about things that happened, in order
+- gives instructions ~P
+- tries to persuade the reader ~P
+- is a poem ~P
+= The writer tells what happened during the week, day by day.
+@q I-04 4 | Why does the jam make the writer think of Grandma's garden?
++ The jam was made from strawberries they picked together there.
+- The jar has a picture of a garden. ~N
+- Grandma sent it in the mail. ~N
+- The writer does not like jam. ~O
+= They picked the strawberries and made the jam together.
+
+@passage 36 | The Moon Has a Job | Poem | P
+The moon has a job
+when the sun goes to bed:
+she switches on silver
+and hangs overhead.
+
+She pulls on the ocean,
+she tugs at the sea,
+she follows the car
+of my family and me.
+
+She's thin as a fingernail,
+round as a plate,
+and she never once
+turns up to work late.
+
+@q W-02 3 | "She switches on silver" means the moon
++ starts to shine
+- turns on a lamp ~L
+- changes the sea to silver ~L
+- goes to sleep ~O
+= The poet imagines the moon turning on its silvery light.
+@q W-02 3 | The poet says the moon is "thin as a fingernail". This describes
++ the moon when only a small curve can be seen
+- the moon's long fingers ~L
+- a very bright moon ~N
+- the full moon ~O
+= A thin curved moon looks like the edge of a fingernail.
+@q T-01 2 | What kind of text is this?
++ a poem
+- a report ~P
+- a letter ~P
+- a recipe ~P
+= It has short lines, rhyme and verses, so it is a poem.
+@q I-04 4 | Which two lines show the moon looks different on different nights?
++ "She's thin as a fingernail, / round as a plate"
+- "The moon has a job / when the sun goes to bed" ~G
+- "She pulls on the ocean, / she tugs at the sea" ~G
+- "and she never once / turns up to work late" ~G
+= Sometimes the moon is thin and sometimes it is round.
+@q I-01 3 | Why does the poet say the moon "follows the car"?
++ When you drive at night, the moon seems to move with you.
+- The moon is chasing the family. ~L
+- The car has a picture of the moon. ~N
+- The moon is lost. ~N
+= From a moving car, the moon seems to stay beside you.
+@q T-03 4 | How does the poet want us to think of the moon?
++ like a friendly, hard-working person
+- like a scary monster ~O
+- like a cold, empty rock ~N
+- like a broken light ~N
+= The moon "has a job" and is never late, like a reliable worker.
+
+@passage 37 | Should Our Class Have a Fish Tank? | Discussion | P
+Room 4 is voting on whether to have a fish tank in the classroom.
+
+Some students say yes. They think fish are calm and fun to watch. Looking after the fish would teach everyone to be responsible. A fish tank could also help the class learn about water animals.
+
+Other students say no. Fish need to be fed every day, even on weekends and in the holidays. The tank must be cleaned, which can be messy. If something goes wrong, the fish could die, and that would be sad.
+
+Mr Patel said the class will vote on Friday. Whatever they decide, he said, they must decide together and agree to share the jobs.
+
+@q T-01 3 | What is the purpose of this text?
++ to give reasons for and against having a fish tank
+- to tell a story about one fish ~P
+- to explain how to clean a tank ~P
+- to persuade you to buy fish ~P
+= It shows both sides: reasons for and reasons against.
+@q L-01 2 | When will the class vote?
++ on Friday
+- on the weekend ~N
+- in the holidays ~D
+- today ~N
+= "Mr Patel said the class will vote on Friday."
+@q I-02 3 | Why might a fish tank be hard to look after in the holidays?
++ Someone would still need to feed the fish every day.
+- The fish would be too noisy. ~N
+- The tank would get too cold. ~N
+- Students would forget the fish's names. ~N
+= Fish need feeding every day, even when school is closed.
+@q T-02 3 | How is this text organised?
++ reasons for in one paragraph, reasons against in another
+- as a list of steps ~P
+- as a poem ~P
+- as questions and answers ~P
+= One paragraph gives "yes" reasons, the next gives "no" reasons.
+@q W-01 3 | In the text, "responsible" means
++ able to be trusted to do your jobs
+- very noisy ~N
+- good at swimming ~N
+- scared of animals ~N
+= Looking after fish would teach students to do their jobs properly.
+@q I-03 4 | What does Mr Patel think is most important?
++ that the class decides together and shares the jobs
+- that the class gets a fish tank ~N
+- that the class does not get a fish tank ~N
+- that only he looks after the fish ~O
+= He says "they must decide together and agree to share the jobs".
+@q T-03 4 | Does the writer say whether the class should get a fish tank?
++ No, the writer gives both sides without choosing.
+- Yes, the writer says they should. ~P
+- Yes, the writer says they should not. ~P
+- Yes, the writer wants a cat instead. ~N
+= The text shows both sides and leaves the choice to the class.
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+
+@passage 38 | Benny's Bucket | Narrative | C3
+Benny had a yellow bucket. He took it to the beach every Saturday.
+
+One day Benny filled his bucket with sand. He tipped it over and made a castle. Then he made another one, and another one.
+
+"You have made a whole town!" said Dad.
+
+Benny found a feather and put it on top of the biggest castle. "That is the flag," he said.
+
+Then a big wave came. It washed over the town. Benny looked at the flat, wet sand.
+
+"Never mind," said Dad. "Tomorrow you can build a city."
+
+@q L-01 1 | What colour was Benny's bucket?
++ yellow
+- red ~N
+- blue ~N
+- green ~N
+= The first sentence says Benny had "a yellow bucket".
+@q L-01 1 | When did Benny take his bucket to the beach?
++ every Saturday
+- every Sunday ~N
+- after school ~N
+- on his birthday ~N
+= "He took it to the beach every Saturday."
+@q L-02 1 | What did Benny use as a flag?
++ a feather
+- a shell ~N
+- a stick ~N
+- a leaf ~N
+= Benny put a feather on the biggest castle and said, "That is the flag."
+@q I-02 2 | Why was the sand flat at the end?
++ A wave washed the castles away.
+- Dad stood on the castles. ~N
+- Benny knocked them down. ~N
+- The wind blew them away. ~N
+= "A big wave came. It washed over the town."
+@q W-01 2 | In the story, "tipped" means
++ turned upside down
+- filled up ~O
+- threw away ~N
+- carried ~N
+= Benny tipped the bucket over to make a castle shape.
+@q I-01 2 | How does Dad feel at the end?
++ cheerful and kind
+- angry ~O
+- bored ~N
+- scared ~N
+= He says "Never mind" and suggests building a city tomorrow.
+
+@passage 39 | Make a Paper Boat Race | Procedure | C3
+You will need:
+- two pieces of paper
+- a long tub of water
+- a friend
+
+What to do:
+1. Fold each piece of paper into a boat.
+2. Put both boats at one end of the tub.
+3. Count to three.
+4. Each person blows on their own boat.
+5. The first boat to reach the other end wins.
+
+Tip: Do not blow too hard or your boat may tip over!
+
+@q L-01 1 | How many pieces of paper do you need?
++ two
+- one ~N
+- three ~N
+- four ~N
+= The list says "two pieces of paper".
+@q L-02 1 | What do you do after you count to three?
++ blow on your boat
+- fold the paper ~S
+- fill the tub ~N
+- put the boats in the tub ~S
+= Step 4 comes after step 3: blow on your boat.
+@q L-01 1 | Who wins the race?
++ the first boat to reach the other end
+- the biggest boat ~N
+- the person who blows hardest ~O
+- the last boat ~O
+= Step 5 says the first boat to reach the other end wins.
+@q T-01 2 | What is this text mainly for?
++ to tell you how to do something
+- to tell a story ~P
+- to give facts about boats ~P
+- to tell you to buy something ~P
+= It has a list of things you need and steps to follow.
+@q I-02 2 | Why should you not blow too hard?
++ Your boat may tip over.
+- You will get tired. ~N
+- The water will spill. ~N
+- Your friend will win. ~N
+= The tip says "your boat may tip over".
+@q T-02 2 | Why are the steps numbered?
++ to show the order to do them in
+- to count the boats ~N
+- to show how many people play ~N
+- to make the page look nice ~N
+= Numbers tell you what to do first, second and so on.
+
+@passage 40 | The Shy Seahorse | Narrative | B3
+Sally the seahorse lived in the seagrass. She was very shy. When other fish swam past, she wrapped her tail around a stem of grass and hid.
+
+One day a little crab got stuck in a net. "Help!" he cried. The big fish swam away. They were too scared to go near the net.
+
+Sally was scared too. But she swam over, very slowly. She used her small, thin snout to push the knot loose. The crab wriggled free.
+
+"Thank you!" said the crab. "You are very brave."
+
+Sally's cheeks went pink. But she did not hide that afternoon. She swam with the crab all the way to the rocks.
+
+@q L-01 1 | Where did Sally live?
++ in the seagrass
+- in a cave ~N
+- under a rock ~N
+- in a net ~D
+= "Sally the seahorse lived in the seagrass."
+@q L-01 2 | What did Sally use to loosen the knot?
++ her snout
+- her tail ~D
+- her fins ~N
+- a shell ~N
+= "She used her small, thin snout to push the knot loose."
+@q I-02 2 | Why did the big fish swim away?
++ They were scared to go near the net.
+- They did not hear the crab. ~O
+- They were hungry. ~N
+- They did not like crabs. ~N
+= "They were too scared to go near the net."
+@q W-02 2 | "Sally's cheeks went pink." This shows she felt
++ a bit embarrassed but pleased
+- angry ~N
+- sick ~L
+- cold ~L
+= Pink cheeks show she was shy about being praised.
+@q I-01 3 | How did Sally change in the story?
++ She became braver.
+- She became more shy. ~O
+- She became bigger. ~L
+- She became unkind. ~N
+= At the start she hid; at the end she did not hide.
+@q I-03 3 | What is the main message of the story?
++ You can be brave even when you feel scared.
+- Crabs should stay away from nets. ~G
+- Big fish are always helpful. ~O
+- Seahorses are the best swimmers. ~N
+= Sally was scared but helped anyway.
+
+@passage 41 | Lighthouses | Information report | B3
+A lighthouse is a tall tower near the sea. At the top there is a very bright light.
+
+At night the light turns around and around. Ships far away can see it flash. The light tells sailors that there are rocks or land close by. This helps them stay safe.
+
+Long ago, a lighthouse keeper lived in a small house next to each tower. The keeper cleaned the glass and kept the light burning all night.
+
+Today most lighthouses work by themselves. Computers turn the lights on when it gets dark.
+
+@q L-01 1 | Where is a lighthouse?
++ near the sea
+- in the middle of a city ~N
+- on a ship ~D
+- in a forest ~N
+= "A lighthouse is a tall tower near the sea."
+@q L-01 2 | What did a lighthouse keeper do?
++ cleaned the glass and kept the light burning
+- sailed the ships ~N
+- built the tower ~N
+- caught fish ~N
+= "The keeper cleaned the glass and kept the light burning all night."
+@q I-02 2 | Why do sailors need a lighthouse?
++ to know when rocks or land are close
+- to find fish ~N
+- to see the stars ~N
+- to tell the time ~N
+= The light warns sailors that rocks or land are close.
+@q I-02 3 | Why don't most lighthouses need a keeper today?
++ Computers turn the lights on.
+- There are no more ships. ~N
+- The lights are not bright. ~N
+- Keepers live on the ships. ~N
+= "Computers turn the lights on when it gets dark."
+@q T-01 2 | What kind of text is this?
++ an information report
+- a story ~P
+- a poem ~P
+- a letter ~P
+= It gives facts about lighthouses.
+@q W-01 3 | In the text, "flash" means
++ shine brightly for a moment
+- move fast like a car ~L
+- stay dark ~O
+- make a loud noise ~N
+= The turning light shines, then disappears, then shines again.
+
+@passage 42 | Grandpa's Garden Gnome | Narrative | A3
+Grandpa had a garden gnome called Gus. Gus had a red hat and a white beard, and he stood by the tomatoes.
+
+One morning Gus was gone. Grandpa looked behind the shed. Mia looked under the hedge. No Gus.
+
+The next day a postcard arrived. It had a picture of a beach. On the back it said: "Having a lovely holiday. Back soon. Love, Gus."
+
+Mia laughed. "Gnomes can't write!"
+
+A week later, Gus was back by the tomatoes. He was wearing tiny sunglasses. Grandpa's neighbour, Mrs Lee, waved over the fence. She had a suntan, and she was smiling a very big smile.
+
+@q L-01 1 | Where did Gus usually stand?
++ by the tomatoes
+- behind the shed ~D
+- under the hedge ~D
+- at the beach ~D
+= "He stood by the tomatoes."
+@q L-02 2 | What happened after Gus went missing?
++ A postcard arrived.
+- Gus came back with sunglasses. ~S
+- Mrs Lee planted tomatoes. ~N
+- Mia went on holiday. ~N
+= The next day a postcard arrived.
+@q W-01 2 | In the story, "suntan" means
++ skin made darker by the sun
+- a sunhat ~N
+- a sunburn that hurts ~O
+- a beach towel ~N
+= Mrs Lee had been in the sun, so her skin was darker.
+@q I-01 3 | Why does Mia laugh at the postcard?
++ She knows a gnome could not really write it.
+- She thinks the picture is funny. ~N
+- She does not like Gus. ~N
+- She cannot read. ~N
+= She says, "Gnomes can't write!"
+@q I-02 4 | Who most likely took Gus on holiday?
++ Mrs Lee
+- Grandpa ~O
+- Mia ~O
+- the postman ~N
+= Mrs Lee has a suntan and a very big smile, so she is a clue.
+@q T-03 3 | Why does the writer give Gus tiny sunglasses?
++ to make the story funny and show he had been on holiday
+- because the sun is too bright in the garden ~L
+- because gnomes need glasses to see ~N
+- to show Gus is sad ~N
+= The sunglasses are a funny clue about the beach holiday.
+
+@passage 43 | Why Do Cats Purr? | Explanation | A3
+Most cats purr. The sound is a soft, rumbling hum that comes from the cat's throat.
+
+Cats often purr when they are happy, such as when they are being patted. A mother cat purrs to her kittens, and the kittens purr back. This helps them stay close.
+
+But cats also purr when they are hurt or scared. Scientists think purring may help cats calm down. Some scientists even think the low sound helps their bones and muscles heal.
+
+So a purr does not always mean a cat is happy. To know how a cat feels, you need to look at its ears, its tail and its eyes as well.
+
+@q L-01 1 | Where does the purring sound come from?
++ the cat's throat
+- the cat's nose ~N
+- the cat's tail ~N
+- the cat's paws ~N
+= The sound "comes from the cat's throat".
+@q L-01 2 | Why does a mother cat purr to her kittens?
++ It helps them stay close.
+- It helps them sleep. ~N
+- It tells them to eat. ~N
+- It scares other cats away. ~N
+= Purring between mother and kittens "helps them stay close".
+@q W-01 2 | In the text, "rumbling" means
++ a low, deep sound
+- a high squeak ~O
+- a loud bark ~N
+- a fast run ~N
+= The purr is a "soft, rumbling hum", a low sound.
+@q I-02 3 | Why might a hurt cat purr?
++ Purring may help it calm down and heal.
+- It is happy to be hurt. ~O
+- It wants a pat. ~N
+- It is calling its kittens. ~D
+= Scientists think purring may calm cats and help them heal.
+@q I-04 4 | What is the most important idea in the last paragraph?
++ A purr alone does not tell you how a cat feels.
+- Cats have ears and tails. ~D
+- Cats always purr when they are happy. ~O
+- Scientists study cats' bones. ~D
+= You need to look at the ears, tail and eyes as well.
+@q T-01 3 | What is the writer mainly trying to do?
++ explain the reasons cats purr
+- tell a story about a cat ~P
+- tell you to buy a cat ~P
+- teach you how to pat a cat ~P
+= The title asks "Why?" and the text gives reasons.
+
+@passage 44 | The Night Garden | Poem | E3
+When the sun goes down and the sky turns blue,
+the garden wakes up, the whole night through.
+
+The possum creeps along the fence,
+his eyes so round, his ears so tense.
+
+The moths come dancing to the light,
+like paper scraps in silver flight.
+
+The frogs begin their croaking song,
+they sing in chorus all night long.
+
+And when the morning sun comes near,
+they all go quiet. They disappear.
+
+@q L-01 2 | Which animal creeps along the fence?
++ the possum
+- the frog ~D
+- the moth ~D
+- the owl ~N
+= "The possum creeps along the fence."
+@q W-02 3 | The moths are "like paper scraps in silver flight". This means they
++ look small, light and pale as they fly
+- are made of paper ~L
+- are very heavy ~O
+- are cut up ~L
+= The poet compares the moths to light bits of paper.
+@q W-01 3 | In the poem, "chorus" means
++ singing all together
+- sleeping ~N
+- one by one ~O
+- very quietly ~N
+= The frogs sing at the same time, like a choir.
+@q I-02 4 | Why do the animals "disappear" in the morning?
++ They are night animals that rest in the day.
+- The sun scares them away forever. ~O
+- Someone catches them. ~N
+- The garden is destroyed. ~N
+= The poem is about animals that are awake at night.
+@q T-02 4 | How is the poem organised?
++ It follows the garden from evening to morning.
+- It is a list of plant names. ~N
+- It goes from morning to night. ~O
+- It tells a story about one frog. ~G
+= It starts as the sun goes down and ends as the sun comes up.
+@q T-03 4 | What do the pairs of lines in each verse have in common?
++ They rhyme.
+- They start with the same word. ~N
+- They are questions. ~N
+- They are all about frogs. ~D
+= blue/through, fence/tense, light/flight, song/long, near/disappear.
+
+@passage 45 | Lost Property | Narrative | E3
+Every Friday, Mr Nolan tipped out the lost property box. Jumpers, hats, drink bottles and one lonely shoe spilled onto the floor.
+
+"Whose is this?" he called, holding up a purple jumper. Nobody moved.
+
+Then Ava saw it. Her own green lunchbox, the one with the cracked lid. She had told Mum it was stolen. That was easier than saying she had left it on the oval again.
+
+Ava's face felt hot. Slowly she put up her hand.
+
+"Mine," she said. "And I think I owe Mum an apology."
+
+Mr Nolan smiled and handed it over. "Honesty," he said, "is the best thing anyone has found in this box all year."
+
+@q L-01 2 | What colour was Ava's lunchbox?
++ green
+- purple ~D
+- red ~N
+- blue ~N
+= "Her own green lunchbox, the one with the cracked lid."
+@q I-01 3 | Why did Ava's face feel hot?
++ She was embarrassed about not telling the truth.
+- The room was too warm. ~L
+- She was sick. ~N
+- She was angry with Mr Nolan. ~N
+= She had told Mum the lunchbox was stolen.
+@q I-02 3 | Why had Ava told Mum the lunchbox was stolen?
++ It was easier than saying she had left it on the oval again.
+- Someone really did steal it. ~O
+- Mr Nolan told her to. ~N
+- She wanted a new one. ~N
+= The story says "That was easier than saying she had left it on the oval again."
+@q W-01 3 | Why is the shoe called "lonely"?
++ It is on its own, without its pair.
+- It is sad. ~L
+- Nobody likes it. ~N
+- It is very old. ~N
+= Shoes come in pairs, and this one has no partner.
+@q I-03 4 | What does Mr Nolan mean at the end?
++ Ava's honesty is more valuable than anything lost.
+- He found a box called Honesty. ~L
+- Ava should look after her lunchbox. ~G
+- Nobody tells the truth. ~O
+= He is praising Ava for owning up.
+@q I-01 4 | What will Ava most likely do next?
++ tell Mum the truth
+- throw away the lunchbox ~N
+- hide the lunchbox ~O
+- ask for a new lunchbox ~N
+= She says, "I think I owe Mum an apology."
+
+@passage 46 | Saving the Bilby | Information report | D3
+The bilby is a small Australian animal with long, rabbit-like ears and a pointed nose. It lives in dry, sandy places and comes out at night.
+
+Bilbies dig deep, curling burrows. They can have up to twelve burrows each, and they move between them to stay safe. In the day they sleep underground, away from the heat.
+
+Long ago, bilbies lived across most of Australia. Now they are found in only a few places. Foxes and feral cats hunt them, and rabbits eat the plants they need.
+
+To help bilbies, people have built large fenced areas where foxes and cats cannot get in. Inside these areas, bilby numbers are slowly growing.
+
+@q L-01 3 | Where do bilbies sleep during the day?
++ in burrows underground
+- in trees ~N
+- in caves ~N
+- under bushes ~N
+= "In the day they sleep underground."
+@q W-01 3 | In the text, "feral" cats are cats that
++ live wild, not as pets
+- are very small ~N
+- are kept indoors ~O
+- have long ears ~D
+= Feral cats live wild and hunt animals like bilbies.
+@q I-02 4 | Why do bilbies have many burrows?
++ Moving between them helps keep them safe.
+- They forget where they live. ~N
+- Each burrow is for a different meal. ~N
+- They share them with rabbits. ~O
+= "They move between them to stay safe."
+@q I-04 4 | How do rabbits harm bilbies?
++ They eat the plants bilbies need.
+- They hunt bilbies. ~O
+- They take over the fenced areas. ~N
+- They fill in the burrows. ~N
+= "Rabbits eat the plants they need."
+@q I-04 5 | Why are bilby numbers growing inside the fences?
++ Foxes and cats cannot get in to hunt them.
+- There is more rain inside. ~N
+- People feed them every day. ~N
+- Rabbits help them dig. ~N
+= The fences keep out the animals that hunt bilbies.
+@q I-03 5 | What is the main idea of the last two paragraphs?
++ Bilbies are in danger, but people are working to help them.
+- Bilbies look like rabbits. ~D
+- Foxes are good hunters. ~D
+- Bilbies like hot weather. ~O
+= They explain the threats and what is being done.
+
+@passage 47 | A Letter to the Council | Letter | D3
+Dear Mayor Patel,
+
+My name is Ruby and I am in Year 3 at Hilltop School. I am writing about the crossing on Banksia Road.
+
+Every morning, lots of children cross Banksia Road to get to school. The cars go very fast. Last week my friend Leo nearly got hit by a ute. He was very lucky.
+
+I think we need a lollipop person at the crossing before and after school. A lollipop person holds up a stop sign so the cars must stop.
+
+My class did a survey. Twenty-three out of twenty-five children said they felt scared crossing Banksia Road.
+
+Please help keep us safe.
+
+Yours sincerely,
+Ruby Chen
+
+@q L-01 3 | What does Ruby want the council to do?
++ put a lollipop person at the crossing
+- close Banksia Road ~O
+- build a new school ~N
+- make the speed limit faster ~O
+= "I think we need a lollipop person at the crossing."
+@q I-02 3 | Why does Ruby mention Leo?
++ to show the crossing is dangerous
+- because Leo is her brother ~N
+- because Leo drives a ute ~L
+- to say Leo is lucky at games ~L
+= Leo nearly got hit, which shows the danger.
+@q T-01 4 | What is Ruby's main purpose in writing?
++ to persuade the mayor to make the crossing safer
+- to tell a story about her class ~P
+- to complain about Leo ~N
+- to explain how cars work ~P
+= She gives reasons and asks for help.
+@q I-04 4 | What does the survey show?
++ Most children in her class feel scared crossing the road.
+- All children like the crossing. ~O
+- Twenty-five cars use the road. ~L
+- Two children were hit. ~N
+= 23 out of 25 children said they felt scared.
+@q T-03 5 | Why does Ruby explain what a lollipop person does?
++ so the mayor understands how it would help
+- because she wants the job ~N
+- because lollipops are sweet ~L
+- to make the letter longer ~N
+= It shows how cars would be made to stop.
+@q T-02 5 | Why does Ruby put the survey near the end?
++ to give strong evidence just before she asks for help
+- because she forgot it earlier ~N
+- to start a new story ~P
+- because surveys always go last ~N
+= Her strongest proof comes right before "Please help keep us safe."
+
+@passage 48 | The Clever Crow | Fable | F3
+A crow was very thirsty. It had not rained for weeks, and the creek was dry.
+
+At last the crow found a tall jug with a little water at the bottom. The crow pushed its beak into the jug, but it could not reach the water. It tried to tip the jug over, but the jug was too heavy.
+
+The crow did not give up. It looked around and saw some small pebbles. One by one, it dropped the pebbles into the jug. Plop. Plop. Plop. Slowly the water rose higher and higher.
+
+At last the water was near the top. The crow drank and drank.
+
+Little by little does the trick.
+
+@q I-02 4 | Why couldn't the crow drink at first?
++ The water was too low for its beak to reach.
+- The jug was empty. ~O
+- The water was dirty. ~N
+- Another bird was in the way. ~N
+= Its beak could not reach the water at the bottom.
+@q I-02 4 | Why did the water rise?
++ The pebbles took up space at the bottom.
+- It started to rain. ~O
+- The crow added more water. ~N
+- The jug got smaller. ~N
+= Each pebble pushed the water higher.
+@q W-02 4 | Why does the writer use "Plop. Plop. Plop."?
++ to help us hear the pebbles dropping one at a time
+- to show the crow is talking ~N
+- to show the jug broke ~N
+- to name the pebbles ~L
+= The sound words show each pebble falling.
+@q I-01 5 | Which word best describes the crow?
++ patient
+- lazy ~O
+- greedy ~N
+- careless ~N
+= It kept dropping pebbles one by one until it could drink.
+@q I-03 5 | What does "Little by little does the trick" mean?
++ Small steps, kept up, can solve a big problem.
+- Drink a little water at a time. ~L
+- Small birds are clever. ~G
+- Only use little pebbles. ~L
+= The crow solved the problem by adding one pebble at a time.
+@q T-01 5 | This text is a fable. How can you tell?
++ It is a short animal story that ends with a lesson.
+- It gives facts about crows. ~P
+- It tells you how to fill a jug. ~P
+- It is written in rhyme. ~N
+= Fables are short stories, often about animals, with a moral.
+
+@passage 49 | Should Our Class Have a Quiet Corner? | Persuasive | F3
+Our classroom gets very noisy. I think we should have a quiet corner, and here is why.
+
+First, some children find it hard to think when it is loud. A quiet corner with cushions and books would give them a calm place to read or finish work.
+
+Second, everyone feels upset sometimes. If you are sad or cross, a quiet corner is a place to take a few deep breaths before you join in again. This is better than getting into an argument.
+
+Some people say a quiet corner would take up too much room. But we could use the space next to the bookshelf, which is hardly used.
+
+A quiet corner would help everyone learn better and get along. Let's make one this term!
+
+@q L-01 4 | Where does the writer suggest putting the quiet corner?
++ next to the bookshelf
+- in the playground ~N
+- near the teacher's desk ~N
+- in the library ~N
+= "We could use the space next to the bookshelf."
+@q I-04 4 | Which TWO reasons does the writer give for a quiet corner?
++ It helps children think and gives a place to calm down.
+- It is fun and has toys. ~N
+- The teacher wants one and it is cheap. ~N
+- It takes up room and is noisy. ~O
+= The first and second paragraphs give these reasons.
+@q T-03 5 | Why does the writer mention that some people say it takes too much room?
++ to answer an argument against the idea
+- because the writer agrees ~O
+- to make the classroom bigger ~N
+- to change the topic ~N
+= The writer gives the objection, then answers it.
+@q T-02 5 | Why does the writer use "First" and "Second"?
++ to show where each new reason begins
+- to number the cushions ~L
+- to tell the order of a story ~P
+- to show which child is first in line ~L
+= These words introduce each reason.
+@q W-01 4 | In the text, "cross" means
++ angry
+- a shape like an X ~L
+- to go over a road ~L
+- tired ~N
+= "If you are sad or cross" means sad or angry.
+@q T-01 5 | What does the last sentence try to do?
++ get readers to act on the idea now
+- tell a joke ~N
+- give a new fact ~P
+- ask a question ~N
+= "Let's make one this term!" urges action.
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@passage 50 | Tom's Kite | Narrative | C4
+Tom had a new kite. It was red and blue, with a long tail.
+
+He ran up the hill with Mum. The wind was strong. Tom let go of the kite and it went up, up, up into the sky.
+
+"Hold on tight!" said Mum.
+
+The kite pulled and pulled. Then the string slipped out of Tom's hand. The kite flew away over the trees.
+
+Tom was sad. But then he saw it. The kite was stuck in a tree at the bottom of the hill. Mum lifted Tom up and he grabbed the tail.
+
+"Got it!" he said. This time he held on very tight.
+
+@q L-01 1 | What colours was Tom's kite?
++ red and blue
+- red and yellow ~N
+- green and blue ~N
+- all red ~N
+= "It was red and blue."
+@q L-01 1 | Who went up the hill with Tom?
++ Mum
+- Dad ~N
+- his sister ~N
+- his friend ~N
+= "He ran up the hill with Mum."
+@q L-02 1 | What happened after the string slipped?
++ The kite flew away over the trees.
+- Tom ran up the hill. ~S
+- Mum lifted Tom up. ~S
+- The kite went up into the sky. ~S
+= The kite flew away after the string slipped.
+@q I-02 2 | Why did the kite fly away?
++ The string slipped out of Tom's hand.
+- Mum let it go. ~O
+- The tail broke. ~N
+- The wind stopped. ~O
+= "The string slipped out of Tom's hand."
+@q I-01 2 | How did Tom feel when the kite flew away?
++ sad
+- happy ~O
+- angry ~N
+- sleepy ~N
+= "Tom was sad."
+@q I-02 2 | Why did Tom hold on "very tight" at the end?
++ He did not want to lose the kite again.
+- His hands were cold. ~N
+- Mum was holding him. ~N
+- The kite was heavy. ~N
+= He had already lost it once.
+
+@passage 51 | Our Class Worm Farm | Recount | C4
+Last term, our class made a worm farm.
+
+First, we got a big box with holes in the bottom. Then we put in wet paper and soil. Next, Ms Lin tipped in hundreds of wriggly red worms.
+
+Every day we fed the worms. They ate fruit peels and old lettuce. They did not like onion or orange peel.
+
+After a few weeks, the worms had turned the scraps into dark, crumbly soil. We used it in the school garden. Our tomatoes grew very big!
+
+@q L-01 1 | What colour were the worms?
++ red
+- brown ~N
+- pink ~N
+- green ~N
+= "Hundreds of wriggly red worms."
+@q L-01 1 | What did the worms eat?
++ fruit peels and old lettuce
+- onion ~O
+- orange peel ~O
+- meat ~N
+= "They ate fruit peels and old lettuce."
+@q L-02 1 | What did the class put in the box first?
++ wet paper and soil
+- worms ~S
+- fruit peels ~S
+- tomatoes ~N
+= First the box, then wet paper and soil, then worms.
+@q W-01 2 | In the text, "crumbly" soil is soil that
++ breaks into small bits
+- is very wet ~O
+- is hard like rock ~O
+- smells bad ~N
+= Crumbly means it falls apart into small pieces.
+@q I-02 2 | Why did the tomatoes grow very big?
++ The worm soil helped them grow.
+- They were watered every hour. ~N
+- The worms ate the weeds. ~N
+- Ms Lin bought big tomatoes. ~N
+= The class used the worm soil in the garden.
+@q T-01 2 | What kind of text is this?
++ a recount of what a class did
+- a story about magic worms ~P
+- a poem ~P
+- a set of rules ~P
+= It tells what happened, in order.
+
+@passage 52 | The Missing Library Book | Narrative | B4
+Zara could not find her library book. It was called "The Brave Little Owl" and it was due back today.
+
+She looked under her bed. Only socks. She looked in her school bag. Only crumbs. She looked on the bookshelf. Only other books.
+
+"Have you looked in the car?" asked Dad.
+
+Zara ran outside. The book was not on the seats. But when she looked under the front seat, there it was, a bit squashed but safe.
+
+At the library, Zara told Mrs Hill what happened. Mrs Hill laughed. "Books like to go on adventures too," she said.
+
+@q L-01 1 | What was the name of the book?
++ The Brave Little Owl
+- The Lost Book ~N
+- The Library Car ~N
+- The Little Owl Goes Home ~N
+= It was called "The Brave Little Owl".
+@q L-01 2 | Where did Zara find the book?
++ under the front seat of the car
+- under her bed ~D
+- in her school bag ~D
+- on the bookshelf ~D
+= "When she looked under the front seat, there it was."
+@q I-02 2 | Why was Zara in a hurry to find the book?
++ It was due back today.
+- She wanted to read it again. ~N
+- Dad needed it. ~N
+- It was her favourite. ~N
+= "It was due back today."
+@q T-02 2 | Why does the writer repeat "Only ..." three times?
++ to show Zara kept looking and not finding it
+- to list Zara's favourite things ~N
+- to make the story rhyme ~N
+- to show the room was empty ~O
+= Each "Only" shows another place without the book.
+@q W-02 3 | What does Mrs Hill mean by "Books like to go on adventures too"?
++ She is joking that the book went on a trip.
+- Books can really walk. ~L
+- Zara should not take books in the car. ~O
+- She is angry the book is squashed. ~O
+= She is being playful and kind.
+@q I-01 3 | How does Mrs Hill feel about what happened?
++ amused
+- very angry ~O
+- worried ~N
+- sad ~N
+= "Mrs Hill laughed."
+
+@passage 53 | Penguins of Phillip Island | Information report | B4
+Phillip Island is near Melbourne. It is home to thousands of little penguins.
+
+Little penguins are the smallest penguins in the world. They are only about 33 centimetres tall. They have blue and white feathers.
+
+During the day, the penguins swim far out to sea to catch small fish. At sunset, they come back to the beach in groups. Then they waddle up the sand to their burrows.
+
+Many people come to watch the "penguin parade". Visitors must sit still and quiet. Cameras are not allowed, because bright flashes can hurt the penguins' eyes.
+
+@q L-01 1 | How tall are little penguins?
++ about 33 centimetres
+- about 1 metre ~N
+- about 10 centimetres ~N
+- about 50 centimetres ~N
+= "They are only about 33 centimetres tall."
+@q L-01 2 | When do the penguins come back to the beach?
++ at sunset
+- in the morning ~O
+- at lunchtime ~N
+- at midnight ~N
+= "At sunset, they come back to the beach."
+@q W-01 2 | In the text, "waddle" means
++ walk with short steps, rocking side to side
+- swim fast ~N
+- fly ~N
+- run very fast ~O
+= Penguins walk with a rocking step.
+@q I-02 2 | Why are cameras not allowed?
++ Bright flashes can hurt the penguins' eyes.
+- They scare the fish. ~N
+- They are too noisy. ~N
+- The penguins are shy of photos. ~L
+= The text gives this reason.
+@q I-04 3 | Why do the penguins swim far out to sea?
++ to catch small fish
+- to escape the visitors ~N
+- to find new burrows ~N
+- to play in the waves ~N
+= "To catch small fish."
+@q T-01 3 | What is the main purpose of this text?
++ to give facts about little penguins
+- to tell a story about one penguin ~P
+- to sell tickets ~P
+- to explain how to draw a penguin ~P
+= It informs readers about penguins.
+
+@passage 54 | The Kindness Jar | Narrative | A4
+Mr Bell put an empty jar on his desk. "Every time you see someone being kind," he said, "write it on a note and put it in the jar."
+
+At first, the jar stayed empty. Then Leo wrote, "Mia shared her pencils." Mia wrote, "Sam helped me tie my shoe."
+
+Soon the jar was half full. Children started looking for kind things to do, just so someone would write about them. Then they forgot about the notes and kept being kind anyway.
+
+On Friday, Mr Bell read the notes out loud. There were forty-two.
+
+"Our jar is full," he said. "And I think our class is full of kindness too."
+
+@q L-01 1 | Where did Mr Bell put the jar?
++ on his desk
+- on the window ~N
+- in the cupboard ~N
+- by the door ~N
+= "Mr Bell put an empty jar on his desk."
+@q L-01 2 | How many notes were in the jar on Friday?
++ forty-two
+- twenty-four ~N
+- twelve ~N
+- one hundred ~N
+= "There were forty-two."
+@q L-02 2 | What did Leo write?
++ Mia shared her pencils.
+- Sam helped me tie my shoe. ~D
+- Our jar is full. ~D
+- Mr Bell is kind. ~N
+= Leo wrote, "Mia shared her pencils."
+@q I-02 3 | Why did children start looking for kind things to do?
++ so someone would write about them
+- because Mr Bell told them off ~N
+- to win a prize ~N
+- because the jar was broken ~N
+= "Just so someone would write about them."
+@q I-01 4 | What changed about the children by the end?
++ They were kind even without thinking about the notes.
+- They stopped being kind. ~O
+- They only cared about the jar. ~O
+- They wanted a new jar. ~N
+= "Then they forgot about the notes and kept being kind anyway."
+@q W-02 3 | What does Mr Bell mean by "our class is full of kindness"?
++ The children are now very kind.
+- The classroom is crowded. ~L
+- There are too many notes. ~L
+- The class needs a bigger jar. ~L
+= He means kindness is everywhere in the class.
+
+@passage 55 | Making a Rain Gauge | Procedure | A4
+A rain gauge measures how much rain falls. You can make your own.
+
+You will need:
+- a clear plastic bottle
+- scissors (ask an adult to help)
+- a ruler
+- tape
+- some small stones
+
+Steps:
+1. Ask an adult to cut the top off the bottle.
+2. Put a few stones in the bottom so the bottle will not blow over.
+3. Tape the ruler to the side of the bottle.
+4. Turn the top upside down and put it in the bottle like a funnel.
+5. Put your rain gauge outside in an open place, away from trees.
+6. Each day, check how high the water is and write it down.
+
+@q L-01 1 | What does a rain gauge measure?
++ how much rain falls
+- how hot it is ~N
+- how strong the wind is ~N
+- how tall plants grow ~N
+= "A rain gauge measures how much rain falls."
+@q L-01 2 | Who should cut the bottle?
++ an adult
+- you, by yourself ~O
+- a friend ~N
+- a teacher only ~N
+= "Ask an adult to cut the top off the bottle."
+@q I-02 3 | Why do you put stones in the bottle?
++ so it will not blow over
+- to make the water clean ~N
+- to measure the rain ~N
+- so it looks nice ~N
+= Step 2 explains this.
+@q I-02 3 | Why should the rain gauge be away from trees?
++ so leaves do not block the rain
+- because trees are too noisy ~N
+- so birds cannot drink the water ~N
+- so it stays cold ~N
+= Trees would stop some rain falling in.
+@q W-01 3 | In the text, a "funnel" is
++ a shape that is wide at the top and narrow at the bottom
+- a type of ruler ~D
+- a lid that keeps rain out ~O
+- a cup ~N
+= The upside-down top guides rain into the bottle.
+@q T-02 4 | Why is the list under "You will need" before the steps?
++ so you can get everything ready first
+- because it is the most important part ~N
+- so you know when to stop ~N
+- because steps always go last ~N
+= You gather materials before starting.
+
+@passage 56 | The Moon and the Sea | Poem | E4
+Each night the moon looks down
+at her face in the sea.
+The waves rock her softly,
+as gentle as can be.
+
+She pulls the tide up the beach,
+then lets it slide away.
+She hums to all the fishes
+until the break of day.
+
+And when the sun comes climbing,
+all golden, bright and new,
+the moon fades like a whisper
+and leaves the sky to you.
+
+@q L-01 2 | Where does the moon see her face?
++ in the sea
+- in a mirror ~L
+- in a puddle ~N
+- in the sky ~N
+= "At her face in the sea."
+@q W-02 3 | In the poem, the moon "hums to all the fishes". This makes the moon seem
++ like a gentle, caring person
+- noisy ~O
+- scary ~O
+- hungry ~N
+= The poet gives the moon human actions.
+@q I-02 3 | What does "She pulls the tide up the beach" tell us?
++ The moon makes the sea move up and down the beach.
+- The moon swims in the sea. ~L
+- The moon builds sandcastles. ~N
+- The tide goes out at night only. ~N
+= The moon causes the tides.
+@q W-02 4 | "The moon fades like a whisper" means the moon
++ disappears quietly and slowly
+- shouts goodbye ~O
+- falls into the sea ~L
+- gets brighter ~O
+= A whisper is soft and quiet.
+@q T-02 4 | Which part of the day does the last verse describe?
++ morning
+- midnight ~O
+- evening ~O
+- lunchtime ~N
+= "When the sun comes climbing."
+@q T-03 4 | What do lines 2 and 4 of each verse do?
++ They rhyme.
+- They ask questions. ~N
+- They repeat the same words. ~N
+- They are about the sun. ~D
+= sea/be, away/day, new/you.
+
+@passage 57 | Granny's Secret Recipe | Narrative | E4
+Every Sunday, Granny made pancakes. They were the fluffiest pancakes in the whole world, and nobody knew why.
+
+"What's your secret?" Kai asked, for the hundredth time.
+
+"If I told you, it wouldn't be a secret," said Granny, flipping a pancake high into the air.
+
+One Sunday, Granny hurt her wrist. She could not hold the pan. Kai looked at her. "Could I make them?"
+
+Granny thought for a long moment. Then she pulled a chair to the bench. "Stand here and listen carefully."
+
+She told him everything: the right flour, the eggs beaten until they were bubbly, and the most important part. "You let the batter rest. Ten minutes. No peeking. Good things take time."
+
+Kai's pancakes were nearly as fluffy as Granny's. "Now you know the secret," she said. "Don't you dare tell anyone."
+
+@q L-01 2 | When did Granny make pancakes?
++ every Sunday
+- every morning ~N
+- on birthdays ~N
+- every Saturday ~N
+= "Every Sunday, Granny made pancakes."
+@q I-02 3 | Why couldn't Granny make pancakes one Sunday?
++ She had hurt her wrist.
+- She had no eggs. ~N
+- She was asleep. ~N
+- Kai wanted to do it. ~O
+= "Granny hurt her wrist. She could not hold the pan."
+@q W-02 3 | Kai asked "for the hundredth time". This means he
++ had asked many, many times
+- had asked exactly one hundred times ~L
+- was counting pancakes ~N
+- was a hundred years old ~L
+= It shows he asked again and again.
+@q I-01 3 | Why did Granny think "for a long moment" before saying yes?
++ She was deciding whether to share her secret.
+- She did not hear Kai. ~N
+- She was tired. ~N
+- She did not have a chair. ~N
+= Sharing the secret was a big decision.
+@q L-01 3 | What was the most important part of the secret?
++ letting the batter rest for ten minutes
+- using lots of eggs ~D
+- flipping the pancakes high ~D
+- using special flour ~D
+= "You let the batter rest. Ten minutes."
+@q I-03 4 | What is the story mostly about?
++ Granny trusting Kai with something special
+- how to fix a sore wrist ~N
+- a pancake competition ~N
+- Kai being naughty ~O
+= Granny passes on her secret to Kai.
+
+@passage 58 | Why Leaves Change Colour | Explanation | D4
+In autumn, the leaves on some trees turn yellow, orange and red. Why does this happen?
+
+Leaves are green because they contain chlorophyll. Chlorophyll helps the tree use sunlight to make food. But leaves also have other colours hiding inside them, like yellow and orange.
+
+In autumn, the days get shorter and colder. The tree stops making chlorophyll. As the green fades, the hidden yellow and orange colours can be seen at last. Some trees also make new red colours.
+
+Soon the leaves fall off. The tree rests through winter. In spring, new green leaves grow again.
+
+Most Australian native trees, like gum trees, keep their leaves all year. That is why autumn colours in Australia are mostly seen on trees that came from other countries.
+
+@q L-01 3 | What makes leaves green?
++ chlorophyll
+- sunlight ~D
+- water ~N
+- autumn ~N
+= "Leaves are green because they contain chlorophyll."
+@q I-02 3 | Why do yellow and orange colours appear in autumn?
++ The green fades, so the hidden colours can be seen.
+- The tree paints them. ~L
+- The sun turns them yellow. ~N
+- Rain washes the green off. ~N
+= "As the green fades, the hidden yellow and orange colours can be seen."
+@q W-01 4 | In the text, "fades" means
++ slowly disappears
+- gets brighter ~O
+- falls off ~D
+- grows ~N
+= The green colour slowly goes away.
+@q T-02 4 | How does the writer organise the information?
++ by following the tree through the seasons
+- as a list of tree names ~N
+- as a story about one leaf ~P
+- by comparing two countries only ~G
+= Autumn, winter, then spring.
+@q I-04 5 | Why are autumn colours in Australia mostly seen on trees from other countries?
++ Most native trees keep their leaves all year.
+- Native trees are always red. ~N
+- Australia has no autumn. ~O
+- Native trees grow in spring only. ~N
+= Gum trees and other natives keep their leaves.
+@q I-03 5 | What is the main idea of this text?
++ Leaves change colour because trees stop making chlorophyll in autumn.
+- Gum trees are the best trees. ~N
+- Trees rest in winter. ~D
+- Leaves fall off in spring. ~O
+= The text explains the reason for the colour change.
+
+@passage 59 | Dear Diary | Diary | D4
+Monday
+Today a new girl started in our class. Her name is Noor and she came from Iraq. She doesn't speak much English yet. At lunch she sat by herself. I wanted to sit with her, but I didn't know what to say.
+
+Tuesday
+I sat with Noor today. I still didn't know what to say, so I showed her my drawing of a horse. She smiled and drew a horse too. Hers was better than mine!
+
+Thursday
+Noor taught me how to say "horse" in Arabic. It sounds like "hissan". I taught her how to say "gallop". We laughed so much that Mr Diaz told us to settle down.
+
+Friday
+Noor asked if she could sit with me every day. I said yes before she even finished asking.
+
+@q L-01 3 | Where did Noor come from?
++ Iraq
+- India ~N
+- Italy ~N
+- Iran ~N
+= "She came from Iraq."
+@q L-02 3 | On which day did Noor teach the writer an Arabic word?
++ Thursday
+- Monday ~S
+- Tuesday ~S
+- Friday ~S
+= The Thursday entry describes this.
+@q I-01 4 | Why didn't the writer sit with Noor on Monday?
++ The writer did not know what to say.
+- The writer did not like Noor. ~O
+- Noor wanted to be alone. ~N
+- Mr Diaz said no. ~N
+= "I didn't know what to say."
+@q I-02 4 | How did the drawing help?
++ It let them share something without needing many words.
+- It was a gift for Mr Diaz. ~N
+- It showed Noor how to speak English. ~O
+- It won a prize. ~N
+= They both drew horses, which helped them connect.
+@q I-01 5 | What does "I said yes before she even finished asking" show?
++ The writer really wanted to be Noor's friend.
+- The writer was rude. ~O
+- The writer did not hear the question. ~N
+- The writer was in a hurry. ~N
+= Answering so quickly shows eagerness.
+@q T-01 4 | How can you tell this is a diary?
++ It has entries for different days written by one person.
+- It has steps to follow. ~P
+- It gives facts about Iraq. ~P
+- It rhymes. ~N
+= Diaries have dated entries about the writer's life.
+
+@passage 60 | The Tortoise Who Wanted to Fly | Fable | F4
+A tortoise watched the birds every day. "How I wish I could fly," he sighed.
+
+Two kind geese heard him. "We can help," they said. "Hold this stick in your mouth. We will each take one end and carry you into the sky. But whatever happens, do not open your mouth."
+
+The tortoise bit the stick, and up they went. Higher and higher they flew, over fields and rivers. The tortoise had never seen anything so wonderful.
+
+Below, some children looked up and pointed. "Look! A flying tortoise! How silly!"
+
+The tortoise was annoyed. He wanted to tell them that he was not silly at all. He opened his mouth to speak, and down he fell, landing with a thump in a soft pile of hay.
+
+He was not hurt, but he never flew again.
+
+Sometimes it is wiser to stay quiet than to prove a point.
+
+@q I-02 4 | How did the geese help the tortoise fly?
++ They carried a stick he held in his mouth.
+- They gave him wings. ~N
+- They taught him to flap. ~N
+- They put him on their backs. ~N
+= He bit the stick and the geese held the ends.
+@q I-02 4 | Why did the tortoise fall?
++ He opened his mouth to answer the children.
+- The geese dropped the stick. ~O
+- The stick broke. ~N
+- He fell asleep. ~N
+= "He opened his mouth to speak, and down he fell."
+@q I-01 4 | Why was the tortoise annoyed?
++ The children called him silly.
+- The geese flew too fast. ~N
+- He was hungry. ~N
+- He could not see well. ~N
+= He wanted to tell them he was not silly.
+@q W-02 5 | "Landing with a thump" helps the reader
++ hear and imagine the heavy fall
+- know the tortoise was hurt ~O
+- see the colour of the hay ~N
+- understand the geese were sad ~N
+= "Thump" is a sound word.
+@q I-03 5 | What does the last line mean?
++ It can be better to keep quiet than to argue back.
+- Tortoises should never fly. ~G
+- Children are always silly. ~O
+- Geese are wise. ~N
+= The tortoise fell because he wanted to prove he was not silly.
+@q T-01 5 | Why is this story called a fable?
++ It is a short animal story with a lesson at the end.
+- It is true. ~O
+- It has a list of facts. ~P
+- It is a poem. ~N
+= Fables teach a moral using animal characters.
+
+@passage 61 | Should Kids Have Pocket Money? | Persuasive | F4
+I believe all children should get pocket money. Here are my reasons.
+
+Pocket money teaches children how to save. If you want something special, like a book or a toy, you have to put some money away each week. This teaches patience.
+
+Pocket money also teaches children to make choices. If you spend all your money on lollies, you won't have any left for the movies. Learning this when you are young is much better than learning it when you are grown up with bills to pay.
+
+Some people say children will waste their money. But making small mistakes now helps children make better choices later.
+
+Pocket money does not have to be a lot. Even a small amount each week can teach big lessons. So, parents, please think about giving your children pocket money!
+
+@q I-04 4 | Which TWO things does the writer say pocket money teaches?
++ saving and making choices
+- cooking and cleaning ~N
+- spelling and reading ~N
+- sharing and swimming ~N
+= Paragraphs 2 and 3 give these reasons.
+@q I-02 4 | Why does the writer say learning about money is better when young?
++ Mistakes are smaller before you have bills to pay.
+- Children have more money than adults. ~O
+- Lollies are cheap. ~N
+- Adults don't like money. ~N
+= It is "much better than learning it when you are grown up with bills to pay".
+@q T-03 5 | Why does the writer mention that some people say children will waste money?
++ to answer an argument against pocket money
+- because the writer agrees with them ~O
+- to change the topic ~N
+- to tell a story ~P
+= The writer gives the other view and then responds.
+@q W-02 5 | "A small amount each week can teach big lessons" means
++ even a little money can help children learn important things
+- children should get big amounts ~O
+- lessons cost money ~L
+- money is only for school ~N
+= The contrast between small and big shows the value.
+@q T-01 5 | Who is the writer trying to persuade?
++ parents
+- children ~O
+- teachers ~N
+- shopkeepers ~N
+= "So, parents, please think about giving your children pocket money!"
+@q T-02 4 | What does the final paragraph do?
++ sums up and asks readers to act
+- gives a new reason ~D
+- tells a story ~P
+- argues against pocket money ~O
+= It ends with a call to parents.
+
+# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+
+@passage 62 | Rosie's Red Boots | Narrative | C5
+Rosie had new red boots. She loved them.
+
+It rained all night. In the morning there were big puddles everywhere.
+
+Rosie put on her red boots. She jumped in the first puddle. Splash! She jumped in the next puddle. Splash! Splash!
+
+Then she saw the biggest puddle of all. She took a big jump. SPLASH! The water went over the top of her boots. Her socks were wet and cold.
+
+Rosie laughed. "Next time," she said, "I will need taller boots!"
+
+@q L-01 1 | What colour were Rosie's boots?
++ red
+- blue ~N
+- yellow ~N
+- black ~N
+= "Rosie had new red boots."
+@q L-01 1 | When did it rain?
++ all night
+- all morning ~N
+- at lunchtime ~N
+- for a week ~N
+= "It rained all night."
+@q L-02 1 | What happened when Rosie jumped in the biggest puddle?
++ Water went over the top of her boots.
+- Her boots came off. ~N
+- She fell over. ~N
+- The puddle dried up. ~O
+= "The water went over the top of her boots."
+@q I-02 2 | Why were Rosie's socks wet?
++ Water went into her boots.
+- She forgot her boots. ~O
+- She took her boots off. ~N
+- It was raining on her feet. ~N
+= The big splash went over her boots.
+@q W-02 2 | Why is SPLASH written in capital letters?
++ to show it was the biggest, loudest splash
+- because it is a name ~N
+- because it starts a sentence ~N
+- because it is a mistake ~N
+= Capital letters show it was a very big splash.
+@q I-01 2 | How did Rosie feel about her wet socks?
++ She thought it was funny.
+- She was very angry. ~O
+- She was scared. ~N
+- She cried. ~O
+= "Rosie laughed."
+
+@passage 63 | Feeding the Ducks | Procedure | C5
+Ducks like to be fed, but bread is not good for them. Here is how to feed ducks the right way.
+
+You will need:
+- a cup of oats, peas or chopped lettuce
+- an adult to come with you
+
+What to do:
+1. Stand back from the edge of the water.
+2. Throw a small handful of food onto the water or the grass.
+3. Wait for the ducks to eat it.
+4. Throw a little more.
+5. Stop when the cup is empty.
+
+Remember to wash your hands when you get home!
+
+@q L-01 1 | What food is NOT good for ducks?
++ bread
+- oats ~O
+- peas ~O
+- lettuce ~O
+= "Bread is not good for them."
+@q L-01 1 | Who should come with you?
++ an adult
+- a dog ~N
+- a friend ~N
+- nobody ~O
+= "An adult to come with you."
+@q L-02 1 | What should you do first?
++ stand back from the edge of the water
+- throw the food ~S
+- wash your hands ~S
+- wait for the ducks ~S
+= Step 1 says to stand back from the water.
+@q I-02 2 | Why should you throw only a small handful at a time?
++ so the ducks can eat it before you throw more
+- so the cup stays full ~N
+- because ducks do not like food ~O
+- so you can eat the rest ~N
+= You wait for the ducks to eat it, then throw a little more.
+@q T-01 2 | What is this text for?
++ to tell you how to do something
+- to tell a story about a duck ~P
+- to make you laugh ~P
+- to sell oats ~P
+= It has a list and steps.
+@q I-02 2 | Why should you wash your hands?
++ to make them clean after being near ducks and food
+- because the ducks told you ~L
+- because the oats are sticky ~N
+- because it is bedtime ~N
+= It is a healthy habit after feeding animals.
+
+@passage 64 | The Sleepy Koala | Narrative | B5
+Kip the koala loved to sleep. He slept in the morning. He slept in the afternoon. He even slept through his own birthday party.
+
+"Wake up, Kip!" said his friend Wren, a little bird. "The other koalas are having a race to the top of the big gum tree!"
+
+Kip opened one eye. "Koalas don't race," he yawned. "Koalas sleep."
+
+The race started without him. The other koalas climbed and puffed and panted. Halfway up, they were so tired that they all stopped for a rest.
+
+Kip, who had slept all day, felt wide awake. He climbed slowly and steadily, all the way to the top.
+
+"You won!" chirped Wren.
+
+"Did I?" said Kip. Then he curled up on the highest branch and fell fast asleep.
+
+@q L-01 1 | What kind of animal is Wren?
++ a bird
+- a koala ~D
+- a possum ~N
+- a kangaroo ~N
+= "His friend Wren, a little bird."
+@q L-01 2 | Where was the race?
++ to the top of the big gum tree
+- across the river ~N
+- around the park ~N
+- to Wren's nest ~N
+= "A race to the top of the big gum tree."
+@q I-02 2 | Why did the other koalas stop halfway?
++ They were very tired.
+- They saw Kip. ~N
+- It started to rain. ~N
+- They were hungry. ~N
+= They "were so tired that they all stopped".
+@q W-01 2 | In the story, "panted" means
++ breathed fast because they were tired
+- painted a picture ~L
+- shouted loudly ~N
+- slept ~O
+= They climbed and puffed and panted.
+@q I-01 3 | Why could Kip climb all the way to the top?
++ He had rested all day, so he had lots of energy.
+- He was the biggest koala. ~N
+- Wren carried him. ~N
+- He started first. ~O
+= "Kip, who had slept all day, felt wide awake."
+@q T-03 3 | Why is the ending funny?
++ Kip wins and then just goes back to sleep.
+- Kip falls out of the tree. ~N
+- Wren wins the race. ~O
+- The koalas have a party. ~N
+= Kip doesn't care about winning; he just wants to sleep.
+
+@passage 65 | Australian Money | Information report | B5
+Australia uses dollars and cents. There are 100 cents in one dollar.
+
+Our coins are 5 cents, 10 cents, 20 cents, 50 cents, 1 dollar and 2 dollars. The 50 cent coin has twelve sides. The 2 dollar coin is small and gold, but it is worth more than the bigger 1 dollar coin.
+
+Our notes are 5, 10, 20, 50 and 100 dollars. Each note is a different colour. They are made of a special plastic, not paper. This makes them last longer, and they do not fall apart in the washing machine!
+
+Australia was the first country in the world to use plastic money, in 1988.
+
+@q L-01 1 | How many cents are in one dollar?
++ 100
+- 10 ~N
+- 50 ~D
+- 1000 ~N
+= "There are 100 cents in one dollar."
+@q L-01 2 | How many sides does the 50 cent coin have?
++ twelve
+- ten ~N
+- six ~N
+- fifty ~L
+= "The 50 cent coin has twelve sides."
+@q I-02 2 | Why do Australian notes last longer?
++ They are made of a special plastic.
+- They are very small. ~N
+- They are made of gold. ~N
+- People do not use them. ~N
+= Plastic notes last longer than paper.
+@q I-04 3 | Which coin is worth the most?
++ the 2 dollar coin
+- the 1 dollar coin ~O
+- the 50 cent coin ~N
+- the 20 cent coin ~N
+= The 2 dollar coin is worth more, even though it is small.
+@q T-01 2 | What kind of text is this?
++ an information report
+- a story ~P
+- a poem ~P
+- a letter ~P
+= It gives facts about money.
+@q W-02 3 | Why does the writer use an exclamation mark after "washing machine"?
++ to show it is a surprising or funny fact
+- to ask a question ~N
+- to end a list ~N
+- because it is a name ~N
+= The exclamation mark shows surprise.
+
+@passage 66 | The Lemonade Stand | Narrative | A5
+On a hot Saturday, Ivy and her brother Max set up a lemonade stand outside their house.
+
+Ivy made a sign: LEMONADE 50c. Max squeezed the lemons. Mum helped them add water and sugar.
+
+At first, nobody came. The street was quiet. Max wanted to give up.
+
+"Wait," said Ivy. She moved the stand to the corner, next to the park, where lots of people were walking their dogs.
+
+Soon there was a line. A man bought three cups. A lady bought one for herself and a bowl of water for her dog, for free.
+
+By lunchtime, the jug was empty. They had made twelve dollars.
+
+"What will we buy?" asked Max.
+
+Ivy thought. "More lemons," she said. "Tomorrow will be hot too."
+
+@q L-01 1 | How much did one cup of lemonade cost?
++ 50 cents
+- one dollar ~N
+- twelve dollars ~D
+- five cents ~N
+= The sign said "LEMONADE 50c".
+@q L-02 2 | What did Max do?
++ squeezed the lemons
+- made the sign ~D
+- moved the stand ~D
+- added the sugar ~D
+= "Max squeezed the lemons."
+@q I-02 2 | Why did nobody come at first?
++ The street was quiet.
+- The lemonade was too sour. ~N
+- It was raining. ~O
+- The sign was wrong. ~N
+= "The street was quiet."
+@q I-02 3 | Why did Ivy move the stand to the corner?
++ More people walked past there.
+- It was shady. ~N
+- Mum told her to. ~N
+- Max wanted to play in the park. ~N
+= Lots of people were walking dogs by the park.
+@q I-01 4 | What does Ivy's answer "More lemons" show about her?
++ She is thinking ahead about the business.
+- She does not like money. ~O
+- She is greedy. ~N
+- She wants to stop. ~O
+= She plans to sell again tomorrow.
+@q I-01 3 | Why did the lady get water for her dog for free?
++ The children were being kind.
+- The dog paid for it. ~L
+- The water was old. ~N
+- She asked for a discount. ~N
+= Giving water to a dog on a hot day is kind.
+
+@passage 67 | How Frogs Grow | Explanation | A5
+A frog does not start life as a frog. It changes many times as it grows.
+
+First, a mother frog lays lots of eggs in the water. The eggs are soft and look like jelly with tiny black dots.
+
+After a few days, tadpoles hatch from the eggs. A tadpole has a long tail and no legs. It lives in the water and breathes with gills, like a fish.
+
+Next, the tadpole grows back legs, then front legs. Its tail gets shorter and shorter.
+
+Finally, the young frog has four legs and no tail. It can breathe air and hop out of the water onto land.
+
+This big change is called metamorphosis.
+
+@q L-01 1 | Where does a mother frog lay her eggs?
++ in the water
+- in a tree ~N
+- under a rock ~N
+- in the grass ~N
+= "A mother frog lays lots of eggs in the water."
+@q L-01 2 | What does a tadpole have?
++ a long tail and no legs
+- four legs and no tail ~D
+- wings ~N
+- fur ~N
+= "A tadpole has a long tail and no legs."
+@q L-02 2 | Which legs grow first?
++ back legs
+- front legs ~S
+- all four at once ~N
+- no legs grow ~O
+= "The tadpole grows back legs, then front legs."
+@q W-01 3 | What does "metamorphosis" mean in this text?
++ the big change from egg to frog
+- a type of egg ~N
+- a frog's tail ~N
+- a kind of pond ~N
+= "This big change is called metamorphosis."
+@q I-04 3 | How does a tadpole breathe?
++ with gills, like a fish
+- with lungs, like a frog ~O
+- through its tail ~N
+- it does not breathe ~N
+= "Breathes with gills, like a fish."
+@q T-02 4 | Why does the writer use "First", "Next" and "Finally"?
++ to show the order of the changes
+- to show which frog is fastest ~N
+- to count the eggs ~N
+- to tell a story about one frog ~P
+= These words show the sequence.
+
+@passage 68 | My Shadow | Poem | E5
+I have a friend who follows me
+wherever I may go.
+She's tall and thin at dinnertime,
+at lunch she's short and low.
+
+She copies every jump I make,
+she copies when I run,
+but she never ever talks to me,
+and she hides when there's no sun.
+
+At night she goes away somewhere,
+I don't know where she's been,
+but every morning there she is,
+the strangest friend I've seen.
+
+@q L-01 2 | When is the shadow short and low?
++ at lunch
+- at dinnertime ~D
+- at night ~N
+- in the morning ~N
+= "At lunch she's short and low."
+@q I-02 3 | Who is the "friend" in the poem?
++ the speaker's shadow
+- a real girl ~O
+- a pet cat ~N
+- the sun ~D
+= The title is "My Shadow" and the friend copies every move.
+@q I-02 3 | Why does the friend "hide when there's no sun"?
++ A shadow needs light to be seen.
+- She is shy. ~L
+- She is scared of rain. ~N
+- She is playing a game. ~L
+= Without sunlight there is no shadow.
+@q W-02 4 | Why does the poet call the shadow "she" and a "friend"?
++ to make the shadow seem like a person
+- because the shadow is a girl ~L
+- to trick the reader into thinking it is real ~N
+- because the poet has no friends ~N
+= Giving a thing human qualities makes the poem playful.
+@q T-03 4 | How does the poet make the poem fun to read aloud?
++ with rhyme and a steady beat
+- with lots of numbers ~N
+- with long, hard words ~N
+- with questions in every line ~N
+= go/low, run/sun, been/seen, with a regular rhythm.
+@q I-03 4 | What does "the strangest friend I've seen" suggest?
++ The speaker finds the shadow puzzling and interesting.
+- The speaker dislikes the shadow. ~O
+- The shadow is scary. ~O
+- The speaker has many friends. ~N
+= The shadow behaves in odd ways the speaker wonders about.
+
+@passage 69 | The Talent Show Tears | Narrative | E5
+Leila had practised her magic trick for weeks. On the night of the talent show, she walked onto the stage with a top hat and a toy rabbit hidden in her sleeve.
+
+"For my first trick," she said, "I will pull a rabbit out of this hat!"
+
+She waved her wand. She reached into the hat. Nothing. The rabbit had slipped down to her elbow. She shook her arm. The rabbit fell out of her sleeve and bounced across the stage.
+
+Everyone laughed. Leila's eyes filled with tears.
+
+Then a small voice from the front row called, "Do it again!"
+
+Leila looked at the rabbit. She looked at the audience. She picked up the rabbit, bowed, and said, "For my next trick, I will make a rabbit fall out of my sleeve!" She dropped it again on purpose.
+
+This time, the laughing was different. It was the kind that came with clapping.
+
+@q L-01 2 | What was hidden in Leila's sleeve?
++ a toy rabbit
+- a wand ~D
+- a top hat ~D
+- a real rabbit ~O
+= "A toy rabbit hidden in her sleeve."
+@q L-02 3 | What happened when Leila reached into the hat?
++ There was nothing there.
+- She pulled out the rabbit. ~O
+- The hat fell off. ~N
+- She found a wand. ~N
+= "Nothing. The rabbit had slipped down to her elbow."
+@q I-01 3 | Why did Leila's eyes fill with tears?
++ Her trick went wrong and everyone laughed.
+- She hurt her arm. ~N
+- She lost the rabbit. ~O
+- The show was over. ~N
+= She was embarrassed.
+@q I-02 4 | How did Leila turn her mistake around?
++ She made the mistake into a funny trick on purpose.
+- She ran off the stage. ~O
+- She did a different trick. ~N
+- She asked the audience to stop. ~N
+= She dropped the rabbit on purpose as a joke.
+@q W-02 4 | What does "the laughing was different" mean?
++ This time people were laughing with her, not at her.
+- The laughing was louder. ~G
+- Different people were laughing. ~L
+- Nobody laughed. ~O
+= The laughter came with clapping, so it was friendly.
+@q I-03 4 | What is the main message of the story?
++ You can turn a mistake into something good.
+- Magic tricks are easy. ~O
+- Never go on stage. ~O
+- Rabbits make good pets. ~N
+= Leila used her mistake to win the audience over.
+
+@passage 70 | Why We Have Day and Night | Explanation | D5
+Every day, the sun seems to rise in the east, move across the sky and set in the west. But the sun is not really moving around us. It is the Earth that is moving.
+
+The Earth spins like a top. It turns all the way around once every 24 hours. As it turns, one half of the Earth faces the sun, and it is daytime there. The other half faces away from the sun, into space, and it is night-time there.
+
+This means that when it is daytime in Australia, it is night-time on the other side of the world, in countries such as England. When children in Sydney are eating lunch, children in London are fast asleep.
+
+The Earth spins from west to east. That is why the sun always seems to rise in the east.
+
+@q L-01 3 | How long does it take the Earth to spin around once?
++ 24 hours
+- 12 hours ~N
+- one week ~N
+- one year ~O
+= "Once every 24 hours."
+@q I-02 3 | Why is it night-time on one half of the Earth?
++ That half faces away from the sun.
+- The sun turns off. ~O
+- Clouds cover that half. ~N
+- The moon blocks the sun. ~N
+= "The other half faces away from the sun."
+@q W-02 4 | "The Earth spins like a top" means
++ the Earth turns around and around
+- the Earth is a toy ~L
+- the Earth is at the top ~L
+- the Earth stays still ~O
+= A top is a toy that spins.
+@q I-04 4 | When children in Sydney eat lunch, what are children in London doing?
++ sleeping
+- eating lunch too ~O
+- going to school ~N
+- eating breakfast ~N
+= "Children in London are fast asleep."
+@q I-02 5 | Why does the sun seem to rise in the east?
++ The Earth spins from west to east.
+- The sun lives in the east. ~L
+- The sun moves around the Earth. ~O
+- The moon pushes it. ~N
+= The Earth's spin makes the sun appear in the east.
+@q I-03 5 | What is the main idea of this text?
++ Day and night happen because the Earth spins.
+- The sun moves around the Earth. ~O
+- London is far away. ~D
+- Children should sleep at night. ~N
+= The whole text explains this.
+
+@passage 71 | The Lost Kitten Poster | Notice | D5
+LOST: GREY KITTEN
+
+Name: Smudge
+Age: 4 months
+Last seen: Sunday afternoon, near Wattle Street Park
+
+Smudge is small and fluffy with grey fur, a white patch on his nose and one white paw. He is wearing a blue collar with a bell. He is very friendly but may be scared and hiding.
+
+Please check your sheds, garages and under your houses.
+
+If you find Smudge, please do not chase him. Call Hana on 0400 123 456 and we will come and get him.
+
+REWARD: $50
+
+Thank you for helping us bring Smudge home!
+
+@q L-01 3 | Where was Smudge last seen?
++ near Wattle Street Park
+- at the vet ~N
+- in a shed ~O
+- on Monday morning ~N
+= "Near Wattle Street Park."
+@q L-01 3 | Which detail would help you recognise Smudge?
++ a white patch on his nose and one white paw
+- a red collar ~N
+- black fur ~N
+- a long tail ~N
+= The poster describes these markings.
+@q I-02 4 | Why should people check sheds and garages?
++ Smudge may be scared and hiding.
+- Smudge likes cars. ~N
+- Hana lives in a shed. ~N
+- Kittens sleep in garages every night. ~O
+= "He may be scared and hiding."
+@q I-02 4 | Why does the poster ask people not to chase Smudge?
++ He might get scared and run further away.
+- He is dangerous. ~O
+- He is too fast. ~N
+- Hana wants to chase him herself. ~N
+= Chasing could frighten a scared kitten.
+@q T-01 4 | What is the main purpose of this poster?
++ to get help finding a lost kitten
+- to sell a kitten ~P
+- to tell a story about a cat ~P
+- to give facts about kittens ~P
+= It asks people to look for Smudge.
+@q T-02 5 | Why are some words, like LOST and REWARD, in capital letters?
++ to make the most important information stand out
+- because they are names ~N
+- because the writer was angry ~O
+- because they start sentences ~N
+= Capitals catch the reader's eye.
+
+@passage 72 | The Ant and the Grasshopper | Fable | F5
+All summer long, the ant worked hard. She carried seeds and crumbs back to her nest, one by one, and stored them away.
+
+The grasshopper laughed at her. "Why work so hard on such a sunny day?" he sang. "Come and dance with me!"
+
+"I am getting ready for winter," said the ant. "You should too."
+
+But the grasshopper just kept singing.
+
+When winter came, the ground was covered in frost. There was no food anywhere. The grasshopper was cold and hungry. He knocked on the ant's door.
+
+"Please," he said, "could you spare a little food?"
+
+The ant looked at him for a long moment. Then she opened the door wider. "Come in," she said. "But next summer, you will help me carry the seeds."
+
+It is wise to prepare today for what you will need tomorrow.
+
+@q I-02 4 | Why did the ant work hard all summer?
++ She was getting ready for winter.
+- She liked carrying seeds. ~G
+- The grasshopper told her to. ~O
+- She was building a new nest. ~N
+= "I am getting ready for winter."
+@q I-01 4 | What does the grasshopper's singing show about him?
++ He only thinks about having fun now.
+- He is very hardworking. ~O
+- He is worried about winter. ~O
+- He is a good friend. ~N
+= He "just kept singing" instead of preparing.
+@q I-02 4 | Why was the grasshopper hungry in winter?
++ He had not stored any food.
+- The ant ate his food. ~O
+- He was sick. ~N
+- He forgot where he lived. ~N
+= "There was no food anywhere."
+@q I-01 5 | What does the ant's answer at the end show?
++ She is kind but wants the grasshopper to learn a lesson.
+- She is mean and greedy. ~O
+- She does not care about winter. ~O
+- She is scared of the grasshopper. ~N
+= She lets him in but asks him to help next summer.
+@q I-03 5 | What does the last line mean?
++ Get ready now for what you will need later.
+- Always work in winter. ~G
+- Never dance in summer. ~O
+- Share all your food. ~N
+= The moral is about preparing ahead.
+@q T-01 5 | How is the ending of this fable different from a story where the grasshopper is left hungry?
++ The ant shows kindness as well as teaching a lesson.
+- The grasshopper wins. ~O
+- The ant goes hungry. ~O
+- There is no lesson. ~O
+= The ant helps him but expects him to change.
+
+@passage 73 | Should Every Class Plant a Tree? | Persuasive | F5
+I think every class in our school should plant a tree each year.
+
+Trees make our school a better place. They give shade on hot days, so we can play outside without getting sunburnt. They also make the air cleaner.
+
+Trees are homes for birds, insects and possums. If every class planted one tree, in ten years our school would have lots of new trees and lots of new animal friends.
+
+Planting a tree also teaches us to care for living things. Each class could water and look after its own tree, and see it grow taller every year.
+
+Some people might say there is not enough space. But there is room along the back fence and around the oval.
+
+Planting trees is easy, cheap and good for everyone. Let's start this year!
+
+@q I-04 4 | Which TWO reasons does the writer give for planting trees?
++ shade on hot days and homes for animals
+- they are cheap and colourful ~N
+- they are fun to climb and grow fruit ~N
+- they block the wind and make noise ~N
+= Paragraphs 2 and 3 give these reasons.
+@q I-02 4 | Why does the writer say "in ten years" the school would have lots of trees?
++ Each class would plant one every year.
+- Trees take ten years to plant. ~N
+- The school will be ten years old. ~N
+- Ten classes will plant all the trees at once. ~O
+= Planting every year adds up over time.
+@q T-03 5 | Why does the writer mention that some people might say there is not enough space?
++ to answer an argument against the idea
+- to agree that it is a bad idea ~O
+- to start a new topic ~N
+- to describe the oval ~D
+= The writer shows where the trees could go.
+@q W-02 5 | What does the writer mean by "new animal friends"?
++ animals that would come to live in the trees
+- pets brought to school ~L
+- new students ~L
+- toy animals ~L
+= Birds, insects and possums would live in the trees.
+@q T-02 5 | What does the last paragraph do?
++ sums up the argument and calls readers to act
+- gives a new reason ~D
+- tells a story ~P
+- argues against trees ~O
+= "Let's start this year!"
+@q T-01 4 | What kind of text is this?
++ a persuasive text
+- an information report ~P
+- a procedure ~P
+- a narrative ~P
+= The writer gives an opinion and reasons.
+
+# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+
+@passage 74 | The Big Box | Narrative | C6
+Dad got a new fridge. It came in a very big box.
+
+"Can I have the box?" asked Omar.
+
+Dad said yes. Omar cut a door in the side. He cut a window too. He drew flowers on the outside.
+
+"It is a house," said Omar.
+
+His sister Nadia came to look. She drew wings on the box. "No," she said. "It is a rocket."
+
+They played in the box all afternoon. First it was a house. Then it was a rocket. Then it was a boat on the sea.
+
+At bedtime, Omar said, "That was the best box ever!"
+
+@q L-01 1 | What came in the big box?
++ a fridge
+- a bed ~N
+- a rocket ~D
+- a television ~N
+= "Dad got a new fridge. It came in a very big box."
+@q L-01 1 | What did Omar draw on the outside?
++ flowers
+- wings ~D
+- stars ~N
+- fish ~N
+= "He drew flowers on the outside."
+@q L-02 1 | What did Nadia draw on the box?
++ wings
+- flowers ~D
+- a door ~D
+- a window ~D
+= "She drew wings on the box."
+@q I-02 2 | Why did Nadia say it was a rocket?
++ She drew wings on it and imagined it could fly.
+- It had a motor. ~N
+- Dad said so. ~N
+- It was very tall. ~N
+= She added wings to change the game.
+@q I-01 2 | How did Omar feel at bedtime?
++ happy
+- angry ~O
+- bored ~O
+- sad ~O
+= "That was the best box ever!"
+@q I-03 2 | What is this story mostly about?
++ two children using their imagination to play
+- how to buy a fridge ~D
+- how to build a real rocket ~L
+- a family going to sea ~L
+= The box became many things in their game.
+
+@passage 75 | Brushing Your Teeth | Procedure | C6
+Brushing your teeth keeps them clean and strong. Brush them twice a day, in the morning and before bed.
+
+You will need:
+- a toothbrush
+- toothpaste
+- a cup of water
+
+What to do:
+1. Put a small blob of toothpaste on your toothbrush. It should be about the size of a pea.
+2. Brush the front of your teeth with small circles.
+3. Brush the back of your teeth and the tops.
+4. Brush for two minutes. You can sing a song in your head to help.
+5. Spit out the toothpaste and rinse your brush.
+
+@q L-01 1 | How many times a day should you brush your teeth?
++ twice
+- once ~N
+- three times ~N
+- after every meal ~O
+= "Brush them twice a day."
+@q L-01 1 | How much toothpaste should you use?
++ a blob the size of a pea
+- a whole tube ~N
+- a cup full ~N
+- none ~O
+= "About the size of a pea."
+@q L-02 1 | What do you do after brushing for two minutes?
++ spit out the toothpaste and rinse your brush
+- put toothpaste on the brush ~S
+- brush the front of your teeth ~S
+- sing a song ~S
+= Step 5 comes last.
+@q I-02 2 | Why might singing a song in your head help?
++ It helps you brush for long enough.
+- It makes the toothpaste taste better. ~N
+- It cleans your teeth. ~N
+- It wakes you up. ~N
+= A song helps you keep brushing for two minutes.
+@q W-01 2 | In the text, "rinse" means
++ wash with water
+- throw away ~N
+- dry ~O
+- break ~N
+= You rinse your brush in water.
+@q T-01 2 | What is the purpose of this text?
++ to tell you how to brush your teeth
+- to tell a story about a dentist ~P
+- to sell toothbrushes ~P
+- to give facts about sharks' teeth ~N
+= It gives steps to follow.
+
+@passage 76 | Granny's New Phone | Narrative | B6
+Granny got a new phone for her birthday. It had a big shiny screen and no buttons.
+
+"How do I call someone?" she asked.
+
+Ali showed her. "Tap the green circle," he said. "Then tap my name."
+
+Granny tapped. The phone took a photo of her nose.
+
+Ali laughed. Granny laughed too. "Let me try again," she said.
+
+This time she tapped the green circle. Then she tapped Ali's name. Ali's phone rang in his pocket.
+
+"Hello, Granny!" he said, even though she was sitting right next to him.
+
+"Hello, Ali!" said Granny. "I did it!"
+
+After that, Granny called Ali every day after school, just to say hello.
+
+@q L-01 1 | What did Granny get for her birthday?
++ a new phone
+- a camera ~D
+- a computer ~N
+- a watch ~N
+= "Granny got a new phone for her birthday."
+@q L-01 2 | What did Ali tell Granny to tap first?
++ the green circle
+- the red circle ~N
+- his name ~S
+- the camera ~D
+= "Tap the green circle."
+@q I-02 2 | What happened the first time Granny tried?
++ The phone took a photo of her nose.
+- The phone rang. ~S
+- The phone broke. ~N
+- She called the wrong person. ~N
+= "The phone took a photo of her nose."
+@q I-01 2 | How did Granny react to her mistake?
++ She laughed and tried again.
+- She got cross and gave up. ~O
+- She cried. ~O
+- She threw the phone. ~N
+= "Granny laughed too. 'Let me try again.'"
+@q W-02 3 | Why is it funny that Ali says "Hello, Granny!" on the phone?
++ She is sitting right next to him.
+- She is far away. ~O
+- He does not know who is calling. ~N
+- He is not at home. ~N
+= They could just talk without a phone.
+@q I-03 3 | What is the story mainly about?
++ Granny learning to use her new phone with Ali's help
+- Ali getting a new phone ~D
+- taking good photos ~D
+- a birthday party ~D
+= Ali helps Granny learn.
+
+@passage 77 | Echidnas | Information report | B6
+The echidna is a small Australian animal covered in sharp spines. It is sometimes called a spiny anteater.
+
+Echidnas have a long, thin snout and a very long, sticky tongue. They use their tongue to catch ants and termites. Echidnas have no teeth. They squash their food between their tongue and the roof of their mouth.
+
+When an echidna is scared, it curls into a spiky ball or digs quickly into the soil until only its spines show.
+
+The echidna is very unusual because it is a mammal that lays eggs. The mother keeps her egg in a pouch. When the baby hatches, it is called a puggle.
+
+@q L-01 1 | What is an echidna covered in?
++ sharp spines
+- soft fur ~O
+- feathers ~N
+- scales ~N
+= "Covered in sharp spines."
+@q L-01 2 | What does an echidna eat?
++ ants and termites
+- leaves ~N
+- fish ~N
+- seeds ~N
+= "They use their tongue to catch ants and termites."
+@q I-02 2 | How does an echidna eat without teeth?
++ It squashes food between its tongue and the roof of its mouth.
+- It swallows rocks. ~N
+- It only drinks. ~N
+- It uses its spines. ~N
+= The text explains this.
+@q W-01 2 | What is a "puggle"?
++ a baby echidna
+- an echidna's egg ~D
+- an echidna's pouch ~D
+- a type of ant ~N
+= "When the baby hatches, it is called a puggle."
+@q I-02 3 | Why does an echidna dig into the soil when scared?
++ so only its spines show and it is protected
+- to find food ~O
+- to lay an egg ~N
+- to sleep ~N
+= Its spines protect it.
+@q I-04 3 | What makes the echidna very unusual?
++ It is a mammal that lays eggs.
+- It has spines. ~D
+- It eats ants. ~D
+- It lives in Australia. ~D
+= Most mammals do not lay eggs.
+
+@passage 78 | The Class Election | Narrative | A6
+Our class was choosing a class captain. Ben and Chloe both wanted the job.
+
+Ben made a big poster with stars and glitter. It said: VOTE BEN. HE IS THE BEST. He gave everyone a lolly.
+
+Chloe did not make a poster. Instead, she asked each person in the class one question: "What would make our class better?" She wrote down every answer in a little notebook.
+
+Then she stood up and read out the ideas. More time for reading. A buddy for new kids. Fixing the broken tap. "If I am class captain," she said, "I will ask Ms Park about all of these."
+
+When the votes were counted, Chloe had won.
+
+Ben looked sad. Chloe went over to him. "Will you help me with the buddy idea?" she asked. Ben smiled. "Okay," he said.
+
+@q L-01 1 | What was on Ben's poster?
++ stars and glitter
+- a list of ideas ~D
+- photos of the class ~N
+- a picture of Chloe ~N
+= "Ben made a big poster with stars and glitter."
+@q L-01 2 | What did Chloe write in her notebook?
++ everyone's ideas to make the class better
+- her own speech ~N
+- the votes ~N
+- a story ~N
+= She wrote down every answer.
+@q I-02 3 | Why did Chloe win?
++ She listened to the class and promised to act on their ideas.
+- She gave everyone a lolly. ~D
+- She had the best poster. ~O
+- Ms Park chose her. ~N
+= The class liked that she listened.
+@q I-04 3 | Which idea did a classmate suggest?
++ a buddy for new kids
+- a longer lunch ~N
+- more homework ~N
+- a new class pet ~N
+= "A buddy for new kids."
+@q I-01 4 | What does Chloe asking Ben to help show about her?
++ She is kind and includes others.
+- She wants to show off. ~O
+- She does not like Ben. ~O
+- She cannot do it alone. ~G
+= She helps Ben feel better.
+@q T-03 4 | Why does the writer describe Ben's poster and Chloe's notebook?
++ to compare two different ways of trying to win
+- to show that posters are bad ~O
+- to teach how to make a poster ~P
+- to show that Ben likes glitter ~G
+= Comparing them shows why Chloe won.
+
+@passage 79 | Fire Safety at Home | Information report | A6
+Fires can start quickly at home, but there are many ways to stay safe.
+
+Every home should have smoke alarms. A smoke alarm makes a loud beeping noise when it senses smoke. This warns people to get out quickly, even if they are asleep. The batteries should be checked every year.
+
+Every family should have a fire escape plan. This means knowing two ways out of every room and choosing a safe meeting place outside, such as the letterbox.
+
+If there is smoke, get down low and crawl to the door. Smoke rises, so the air near the floor is cleaner.
+
+Once you are out, stay out. Never go back inside for toys or pets. Call Triple Zero (000) and wait for the firefighters.
+
+@q L-01 1 | What does a smoke alarm do?
++ makes a loud beeping noise when it senses smoke
+- puts out the fire ~O
+- calls the firefighters ~N
+- opens the windows ~N
+= The text explains this.
+@q L-01 2 | What number should you call in an emergency?
++ 000
+- 111 ~N
+- 911 ~N
+- 123 ~N
+= "Call Triple Zero (000)."
+@q I-02 3 | Why should you crawl low if there is smoke?
++ The air near the floor is cleaner.
+- It is faster. ~N
+- You can find your toys. ~N
+- The floor is cooler. ~N
+= "Smoke rises, so the air near the floor is cleaner."
+@q W-01 3 | In the text, "escape plan" means
++ a plan for how to get out safely
+- a plan for a holiday ~N
+- a map of the city ~N
+- a game ~N
+= It tells you the ways out and where to meet.
+@q I-02 3 | Why should you never go back inside for toys or pets?
++ It is too dangerous.
+- Firefighters will be angry. ~N
+- The toys will be fine. ~N
+- Pets can open doors. ~L
+= Going back into a fire could hurt you.
+@q T-02 4 | Why does the writer put the information into short paragraphs?
++ so each safety idea is easy to find and remember
+- to make the text longer ~N
+- to tell a story in order ~P
+- because there are no more ideas ~N
+= Each paragraph covers one safety tip.
+
+@passage 80 | Rain Song | Poem | E6
+Pitter, patter, on the roof,
+the rain is tapping out a tune.
+Drip, drop, on the window glass,
+it plays all afternoon.
+
+The garden drinks, the gutters gush,
+the frogs begin to sing.
+The dusty path turns dark and wet,
+the puddles grow and spring.
+
+And when the clouds have rolled away
+and every drop is done,
+the leaves hold little silver beads
+that sparkle in the sun.
+
+@q L-01 2 | Where is the rain tapping in the first line?
++ on the roof
+- on the window ~D
+- on the path ~D
+- on the leaves ~D
+= "Pitter, patter, on the roof."
+@q W-02 3 | Why does the poet use words like "pitter, patter" and "drip, drop"?
++ to help us hear the sound of the rain
+- because they are names of frogs ~N
+- to show the rain has stopped ~O
+- to count the raindrops ~N
+= They are sound words.
+@q W-02 3 | "The garden drinks" means
++ the plants soak up the rain
+- the garden has a cup ~L
+- the garden is thirsty for juice ~L
+- the garden dries up ~O
+= The plants take in the water.
+@q I-02 4 | What are the "little silver beads" on the leaves?
++ raindrops
+- jewellery ~L
+- frogs' eggs ~N
+- seeds ~N
+= Drops left after the rain sparkle like beads.
+@q T-02 4 | How does the poem change in the last verse?
++ The rain stops and the sun comes out.
+- The rain gets heavier. ~O
+- It becomes night. ~N
+- The frogs go to sleep. ~N
+= "The clouds have rolled away."
+@q I-03 4 | What is the poem mostly about?
++ the sounds and sights of a rainy afternoon
+- frogs singing at night ~G
+- a garden that dies ~O
+- a storm that breaks windows ~O
+= The poem describes the rain and what happens.
+
+@passage 81 | The New Puppy | Narrative | E6
+When Mum brought home a puppy, Jake was so excited he could not sit still. The puppy was brown with floppy ears. They named her Biscuit.
+
+But Biscuit was naughty. She chewed Jake's shoes. She dug holes in the garden. She barked at the postman every morning.
+
+"Maybe we should give her back," said Dad.
+
+Jake felt his heart sink. "No! I'll train her," he said.
+
+Every afternoon, Jake practised with Biscuit. "Sit," he said, holding a treat. At first she jumped and licked his face. But after a week, she sat. After two weeks, she came when he called her name.
+
+She still barked at the postman. But now, when Dad came home, Biscuit sat by the door and waited, wagging her tail.
+
+"Well," said Dad, patting her head, "maybe she can stay."
+
+@q L-01 2 | What colour was Biscuit?
++ brown
+- black ~N
+- white ~N
+- grey ~N
+= "The puppy was brown with floppy ears."
+@q I-04 3 | Which was one naughty thing Biscuit did?
++ chewed Jake's shoes
+- sat by the door ~O
+- came when called ~O
+- waited for Dad ~O
+= "She chewed Jake's shoes."
+@q W-02 3 | "Jake felt his heart sink" means he felt
++ upset and worried
+- very happy ~O
+- sick ~L
+- sleepy ~N
+= He was upset about giving Biscuit back.
+@q I-02 3 | Why did Jake train Biscuit?
++ so his family would let her stay
+- to win a dog show ~N
+- because Biscuit asked him ~L
+- because the postman told him ~N
+= Dad talked about giving her back.
+@q I-01 4 | What changed Dad's mind?
++ Biscuit learned to behave well.
+- Biscuit stopped barking at the postman. ~O
+- Jake cried. ~N
+- Mum told him to. ~N
+= She sat and waited by the door for him.
+@q I-03 4 | What does the story show?
++ Patience and practice can solve a problem.
+- Puppies are always naughty. ~O
+- Postmen do not like dogs. ~N
+- Dads never change their minds. ~O
+= Jake's training worked.
+
+@passage 82 | How a Seed Travels | Explanation | D6
+Plants cannot walk, but their seeds can travel a long way. Seeds need to move away from the parent plant so they have space, water and sunlight to grow.
+
+Some seeds travel by wind. Dandelion seeds have fluffy parachutes. Wattle and gum tree seeds are tiny and light, so the wind blows them far away.
+
+Some seeds travel by water. Coconuts can float across the ocean for months before landing on a new beach.
+
+Some seeds travel inside animals. Birds eat berries, and the seeds come out in their droppings somewhere else.
+
+Some seeds hitch a ride. Prickly seeds stick to animals' fur, or to your socks, and drop off later.
+
+Each plant has its own clever way of spreading its seeds.
+
+@q L-01 3 | How do coconuts travel?
++ They float across the ocean.
+- The wind blows them. ~D
+- Birds eat them. ~D
+- They stick to fur. ~D
+= "Coconuts can float across the ocean."
+@q I-02 3 | Why do seeds need to move away from the parent plant?
++ to have space, water and sunlight to grow
+- because the parent plant is angry ~L
+- so animals can eat them ~O
+- to keep warm ~N
+= The first paragraph explains this.
+@q W-02 4 | What does "hitch a ride" mean in this text?
++ get carried along by something else
+- ride a bike ~L
+- drive a car ~L
+- stay still ~O
+= Prickly seeds are carried by animals.
+@q T-02 4 | How is most of the text organised?
++ Each paragraph describes a different way seeds travel.
+- as a story about one seed ~P
+- in time order over a year ~P
+- as arguments for and against ~P
+= Wind, water, animals, hitching a ride.
+@q I-04 5 | How do berry seeds get to new places?
++ Birds eat them and drop the seeds somewhere else.
+- They float on water. ~D
+- They have parachutes. ~D
+- They roll down hills. ~N
+= Seeds come out in the birds' droppings.
+@q I-03 5 | What is the main idea of this text?
++ Plants have different ways of spreading their seeds.
+- Coconuts are the best seeds. ~D
+- Seeds cannot travel. ~O
+- Birds eat berries. ~D
+= The last sentence sums it up.
+
+@passage 83 | A Thank-You Letter | Letter | D6
+Dear Mrs Watson,
+
+Thank you for coming to our school to talk about being a vet. Our whole class loved it.
+
+My favourite part was when you showed us the X-ray of the dog who swallowed a sock. I did not know a dog could eat a whole sock! It was funny, but I am glad you could help him.
+
+I also learned that vets have to study for a long time, and that they look after farm animals as well as pets. I did not know that before.
+
+When I grow up, I want to be a vet like you. I have started practising by looking after my guinea pig, Pickles, really carefully. I brush him every day.
+
+Thank you again for visiting. I hope you can come back next year and bring the sock dog!
+
+From,
+Lucas (Year 3)
+
+@q L-01 3 | Why is Lucas writing to Mrs Watson?
++ to thank her for talking about being a vet
+- to ask for a job ~N
+- to complain about his guinea pig ~N
+- to invite her to a party ~N
+= "Thank you for coming to our school."
+@q L-01 3 | What was Lucas's favourite part of the talk?
++ the X-ray of the dog who swallowed a sock
+- learning about farm animals ~D
+- seeing a guinea pig ~N
+- hearing how long vets study ~D
+= "My favourite part was ... the X-ray."
+@q I-04 4 | What did Lucas learn that he did not know before?
++ Vets look after farm animals as well as pets.
+- Dogs like socks. ~O
+- Guinea pigs need brushing. ~N
+- Vets work in schools. ~N
+= He says "I did not know that before."
+@q I-01 4 | Why does Lucas tell Mrs Watson about Pickles?
++ to show he is already practising to be a vet
+- because Pickles is sick ~N
+- because Mrs Watson asked about him ~N
+- to sell his guinea pig ~N
+= He is "practising by looking after my guinea pig".
+@q W-02 5 | Why does Lucas call it "the sock dog"?
++ as a friendly, funny name for the dog that ate a sock
+- because the dog is made of socks ~L
+- because that is the dog's real name ~O
+- because the dog wears socks ~L
+= It is a playful nickname.
+@q T-01 5 | How can you tell this is a letter?
++ It starts with "Dear" and ends with "From" and a name.
+- It has numbered steps. ~P
+- It rhymes. ~N
+- It has a title and facts about vets. ~P
+= Letters have a greeting and sign-off.
+
+@passage 84 | The Wind and the Sun | Fable | F6
+The Wind and the Sun were arguing about who was stronger.
+
+"I can blow down trees," boasted the Wind.
+
+"Let's have a test," said the Sun. "Do you see that man walking down the road in his coat? Whoever can make him take off his coat is the stronger."
+
+The Wind went first. He blew and blew. He blew so hard that leaves flew off the trees. But the harder he blew, the tighter the man wrapped his coat around himself. At last the Wind gave up.
+
+Then the Sun came out from behind a cloud. She shone gently and warmly on the man. Soon he began to feel hot. He unbuttoned his coat. Then he took it off and sat down in the shade.
+
+The Wind was surprised. The Sun just smiled.
+
+Gentleness can achieve what force cannot.
+
+@q I-02 4 | What was the test?
++ to make a man take off his coat
+- to blow down a tree ~D
+- to make it rain ~N
+- to race down the road ~N
+= "Whoever can make him take off his coat is the stronger."
+@q I-02 4 | Why did the man wrap his coat tighter?
++ The wind made him feel cold.
+- He was scared of the Sun. ~N
+- He wanted to win. ~N
+- His coat was too big. ~N
+= The harder the wind blew, the tighter he held his coat.
+@q W-01 4 | In the story, "boasted" means
++ talked proudly about himself
+- whispered ~N
+- cried ~N
+- blew ~D
+= The Wind was showing off.
+@q I-01 5 | Why did the Sun "just smile" at the end?
++ She had proved her point without needing to say anything.
+- She did not understand. ~N
+- She was sad. ~O
+- She wanted to play again. ~N
+= Her quiet win showed her strength.
+@q I-03 5 | What does the last line mean?
++ Being gentle can work better than being forceful.
+- The Sun is always stronger than the Wind. ~G
+- Never wear a coat. ~L
+- Wind is dangerous. ~N
+= The man took off his coat because of gentle warmth.
+@q T-03 5 | Why does the writer make the Wind and the Sun talk like people?
++ to teach a lesson through a simple story
+- because wind and sun can really talk ~L
+- to give facts about weather ~P
+- to make the story scary ~N
+= Fables use characters to teach a moral.
+
+@passage 85 | Why Our School Needs a Vegetable Garden | Persuasive | F6
+Our school should have a vegetable garden. I have three good reasons.
+
+First, a garden would teach us where food comes from. Many children think vegetables just come from the supermarket. If we grew our own carrots, beans and lettuce, we would learn how plants grow from tiny seeds.
+
+Second, children who grow vegetables are more likely to eat them. When you have looked after a tomato plant for weeks, you really want to taste the tomatoes!
+
+Third, gardening is a great way to be outside and active. Digging, watering and weeding are good exercise, and they are fun to do with friends.
+
+Some people might worry that a garden is a lot of work. But each class could take turns to look after it, so no one has to do it all.
+
+A vegetable garden would make our school healthier and happier. Please, let's start one this spring!
+
+@q I-04 4 | Which is one of the writer's reasons?
++ Children who grow vegetables are more likely to eat them.
+- Gardens are cheaper than supermarkets. ~N
+- Vegetables taste better from shops. ~O
+- Children should not go outside. ~O
+= The second reason says this.
+@q I-02 4 | Why might children want to taste tomatoes they have grown?
++ They have looked after the plant for weeks.
+- Tomatoes are their favourite food. ~G
+- The teacher tells them to. ~N
+- They are hungry. ~N
+= Caring for the plant makes them want to try the fruit.
+@q T-02 5 | Why does the writer use "First", "Second" and "Third"?
++ to make each reason clear and easy to follow
+- to show the order of planting ~P
+- to count the vegetables ~L
+- to tell a story ~P
+= These words introduce each reason.
+@q T-03 5 | How does the writer answer the worry that a garden is a lot of work?
++ by suggesting classes take turns
+- by saying it is no work at all ~O
+- by agreeing it is too much work ~O
+- by ignoring it ~O
+= "Each class could take turns."
+@q W-01 4 | In the text, "weeding" means
++ pulling out plants that are not wanted
+- planting seeds ~O
+- watering ~D
+- picking vegetables ~N
+= Weeds are unwanted plants.
+@q T-01 5 | What is the writer's main purpose?
++ to persuade readers to start a school vegetable garden
+- to explain how to grow carrots ~P
+- to tell a story about a garden ~P
+- to describe a supermarket ~D
+= The writer gives reasons and asks to start one.

@@ -1,0 +1,2928 @@
+# Year 9 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
+# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+
+@passage 24 | The Last Shift at Kellerman's | Narrative | P
+Kellerman's Hardware had stood on the corner of Murray Street for sixty-one years, and for the last four of them Dev had worked there every Saturday. Tomorrow a bulldozer would arrive. The block had been sold to a developer, and in eighteen months there would be apartments with a gelato bar underneath.
+
+Mr Kellerman had spent the morning giving things away. A box of hinges to the man who restored old doors. A ladder to the scout hall. A tin of assorted screws, sorted by size over decades, to a girl who said she was building a robot.
+
+By four o'clock the shelves were bare except for a single brass bell, the kind that hung above the door and rang whenever a customer came in.
+
+"That's yours," Mr Kellerman said.
+
+Dev laughed. "What am I going to do with a shop bell?"
+
+The old man shrugged. He was looking around the empty room as if trying to memorise it. "Hang it somewhere you'll walk past every day. Then you'll hear it and remember that people used to come in here to fix things instead of throwing them away."
+
+Dev wanted to say something that mattered. Instead he took the bell and said, "Thanks, Mr K."
+
+At the door he looked back. The old man was sweeping the bare floor, carefully, into every corner, as though someone important were coming tomorrow.
+
+@q I-02 3 | Why was Kellerman's closing?
++ The land had been sold for an apartment development.
+- Mr Kellerman had gone broke. ~N
+- Dev had decided to leave. ~N
+- The building was unsafe. ~N
+= "The block had been sold to a developer."
+@q I-04 4 | What do the items Mr Kellerman gives away have in common?
++ Each goes to someone who will use it to make or mend something.
+- They are all expensive. ~N
+- They all go to his family. ~N
+- They are broken. ~O
+= The door restorer, the scouts and the robot-builder will all put them to use.
+@q W-02 5 | What does the bell come to represent?
++ a way of life based on repairing things and community
+- the noise of the bulldozer ~N
+- Dev's future job ~N
+- the gelato bar ~D
+= Mr Kellerman wants it to remind Dev that people once fixed things.
+@q I-01 4 | Why does Mr Kellerman look around "as if trying to memorise it"?
++ He is saying goodbye to a place that has been part of his life.
+- He is checking for stolen goods. ~N
+- He has forgotten where things are. ~N
+- He is planning to reopen. ~O
+= He knows he will never see the shop again.
+@q I-01 5 | Dev "wanted to say something that mattered" but only says "Thanks, Mr K." This suggests
++ he is moved but cannot find words for his feelings
+- he does not care about the shop ~O
+- he is rude ~N
+- he is in a hurry to leave ~N
+= The gap between what he wants to say and what he says shows strong emotion.
+@q T-03 5 | Why does the story end with Mr Kellerman sweeping "as though someone important were coming tomorrow"?
++ It shows his pride and care for the shop, even at the end.
+- It shows the shop is reopening. ~O
+- It shows he has a visitor coming. ~L
+- It shows he is a cleaner. ~L
+= He treats the shop with respect even though it will be demolished.
+@q T-03 4 | What attitude toward the new development does the story suggest?
++ a sense of loss for something valuable being replaced
+- excitement about the gelato bar ~O
+- anger at Dev ~N
+- no opinion at all ~N
+= The tone mourns the passing of the old shop and its values.
+@q I-03 5 | Which sentence best states a theme of the story?
++ Progress can erase places that held a community's values.
+- Hardware stores are always profitable. ~N
+- Teenagers should get Saturday jobs. ~D
+- Bells are useful in shops. ~L
+= The shop's closure stands for losing a way of life.
+
+@passage 25 | The Problem with Perfect Lawns | Feature article | P
+Drive through almost any Australian suburb and you will see them: rectangles of short, green, weed-free grass. The perfect lawn is so familiar that most of us never question it. Perhaps we should.
+
+Lawns are surprisingly thirsty. In some cities, watering gardens accounts for up to a third of household water use in summer, and much of that goes on grass. Mowers and leaf blowers burn fuel and produce noise. Fertilisers and weed-killers can wash into creeks after rain, feeding algal blooms that starve waterways of oxygen.
+
+And for wildlife, a lawn is close to a desert. Short exotic grass offers almost nothing to native bees, birds or lizards.
+
+There is an alternative. Across the country, gardeners are replacing parts of their lawns with native grasses, groundcovers and flowering shrubs. These need far less water once established, rarely need fertiliser, and attract a remarkable variety of insects and birds. Some councils now offer rebates for "verge gardens" planted with natives.
+
+None of this means every lawn must go. A patch of grass is still the best place to kick a footy. But perhaps the question for the next generation of homeowners is not "How do I keep my lawn perfect?" but "How much lawn do I actually need?"
+
+@q T-01 3 | What is the writer's main purpose?
++ to encourage readers to rethink having large, perfect lawns
+- to explain how to mow a lawn ~P
+- to sell native plants ~P
+- to describe the history of suburbs ~P
+= The writer questions lawns and suggests alternatives.
+@q W-02 4 | The writer says a lawn is "close to a desert" for wildlife. This means
++ it provides very little food or shelter for native animals
+- it is very hot and sandy ~L
+- it has cactus plants ~L
+- it is home to camels ~L
+= Like a desert, a lawn offers wildlife little to survive on.
+@q I-02 4 | How can fertilisers harm creeks, according to the article?
++ They wash in after rain and feed algal blooms that remove oxygen.
+- They make the water too cold. ~N
+- They kill native bees directly. ~N
+- They block the creek with grass. ~N
+= Fertilisers feed algal blooms that "starve waterways of oxygen".
+@q T-03 5 | Why does the writer say "None of this means every lawn must go"?
++ to acknowledge a reasonable objection and seem balanced
+- to change their mind completely ~O
+- to argue that lawns are perfect ~O
+- to introduce a new topic about football ~D
+= Conceding a point makes the argument more persuasive.
+@q T-02 4 | How is the article structured?
++ problem, then evidence of harm, then an alternative, then a closing question
+- a story in time order ~P
+- a list of instructions ~P
+- arguments for lawns only ~P
+= It moves from the problem to solutions and a final reflection.
+@q I-04 5 | Which TWO benefits of native gardens does the writer mention?
++ They need less water and attract wildlife.
+- They are cheaper to buy and grow faster. ~N
+- They are better for football and need mowing. ~O
+- They stop algal blooms and produce fruit. ~N
+= Native plants "need far less water" and "attract a remarkable variety of insects and birds".
+@q T-03 5 | How does the final sentence try to influence the reader?
++ It reframes the issue as a question for readers to consider.
+- It gives a direct order. ~P
+- It summarises the statistics. ~P
+- It tells a personal story. ~P
+= Changing the question invites readers to reflect on their own choices.
+@q W-01 4 | In the article, "rebates" are
++ money given back to people who do something
+- fines for breaking rules ~O
+- new types of plants ~N
+- garden tools ~N
+= Councils offer rebates, money back, for planting native verge gardens.
+
+@passage 26 | Message in a Spreadsheet | Narrative | P
+The email from Head Office had a spreadsheet attached and no explanation. Ms Adeyemi, who taught Year 9 Digital Technologies and had been asked to "have a look at it", forwarded it to her class with a single line: "Someone tell me what this means."
+
+Most of them didn't open it. Lucas did, mainly because it was raining and the alternative was a history essay.
+
+The spreadsheet listed every school bus route in the district: times, stops, passenger numbers. Column G was labelled Cost per student. Column H was labelled Recommendation, and in almost every row it said Continue. Seven rows said Cut.
+
+Lucas sorted by column H. The seven routes marked Cut all ended in the same three places: the caravan park, the Aboriginal community at Wattle Creek and the farms beyond the river.
+
+He sat back. Then he sorted by column D, Passengers, and checked again. Two of the routes marked Continue carried fewer students than the ones being cut.
+
+The next morning he put the screen in front of Ms Adeyemi without a word. She read it, frowned, and read it again.
+
+"Where did you learn to do that?" she asked.
+
+"Here," said Lucas. "Week three. Sorting and filtering."
+
+She smiled, but it was a smile with an edge. "Right," she said, reaching for her phone. "Let's find out who made this spreadsheet."
+
+@q L-01 3 | What did Column H show?
++ a recommendation to continue or cut each route
+- the number of passengers ~D
+- the cost per student ~D
+- the bus times ~D
+= Column H was labelled Recommendation.
+@q I-02 3 | Why did Lucas open the spreadsheet?
++ He preferred it to writing his history essay.
+- Ms Adeyemi asked only him. ~N
+- He catches one of the buses. ~N
+- He wanted to cut bus routes. ~N
+= "Mainly because it was raining and the alternative was a history essay."
+@q I-04 5 | What did Lucas discover by sorting the data?
++ The cuts affected particular communities, and some kept routes had fewer students.
+- All routes were being cut. ~O
+- The buses were always late. ~N
+- The cost per student was the same everywhere. ~N
+= Sorting by H showed who was affected; sorting by D showed the cuts were not just about numbers.
+@q I-02 5 | What does Lucas's discovery suggest about the recommendations?
++ They may be unfair rather than based only on passenger numbers.
+- They are completely fair. ~O
+- They were made by students. ~N
+- They will save the most money. ~N
+= Smaller routes were kept while larger ones to certain communities were cut.
+@q I-01 4 | Why does Lucas put the screen in front of Ms Adeyemi "without a word"?
++ The data speaks for itself and he wants her to see it.
+- He is angry with her. ~N
+- He has lost his voice. ~L
+- He doesn't understand it. ~O
+= He trusts the evidence to make the point.
+@q W-02 5 | Ms Adeyemi's smile is "a smile with an edge". This suggests she is
++ pleased with Lucas but angry about what he has found
+- only amused ~G
+- scared of Head Office ~N
+- disappointed in Lucas ~O
+= She is proud of Lucas but determined to challenge the unfair plan.
+@q T-03 5 | What point is the writer making through Lucas's answer "Here ... Week three"?
++ Simple skills learned at school can be used to expose real problems.
+- Lucas has been skipping classes. ~N
+- Week three was the hardest lesson. ~N
+- Lucas learned it from his parents. ~O
+= A basic classroom skill uncovers something important.
+@q I-03 5 | Which statement best expresses a theme?
++ Careful attention to information can reveal hidden unfairness.
+- Buses are expensive to run. ~D
+- History essays are boring. ~D
+- Teachers should not forward emails. ~N
+= The story shows data analysis revealing an unjust decision.
+
+@passage 27 | Can We Bring Back the Mammoth? | Discussion | P
+In laboratories in the United States and elsewhere, scientists are trying to do something that once belonged only to science fiction: bring back animals that have died out. The best-known target is the woolly mammoth, which disappeared around 4000 years ago.
+
+Strictly speaking, a mammoth cannot be resurrected. Its DNA survives only in damaged fragments. Instead, researchers plan to edit the genes of its closest living relative, the Asian elephant, to give it mammoth-like traits: thick hair, small ears and fat that helps it survive the cold. The result would be a cold-adapted elephant, not a true mammoth.
+
+Supporters argue that herds of these animals could help restore the Arctic grasslands that mammoths once maintained, by trampling snow and knocking down trees. This might even slow the thawing of frozen ground that stores huge amounts of carbon. They also say the techniques developed could help save endangered species alive today.
+
+Critics are unconvinced. Elephants are intelligent, social animals; raising the first calves without a herd or a mother of their own kind raises serious welfare concerns. Others point out that the money, estimated in the hundreds of millions of dollars, could protect many existing species whose habitats are disappearing now. And some ask a simpler question: if humans could not protect the elephants we have, what right do we have to create new ones?
+
+@q W-01 4 | In the second paragraph, "resurrected" means
++ brought back to life
+- studied ~N
+- protected ~N
+- frozen ~N
+= A mammoth cannot be brought back exactly; only an edited elephant can be made.
+@q I-02 4 | Why can't scientists simply recreate a true mammoth?
++ Its DNA survives only in damaged fragments.
+- Elephants are too small. ~N
+- It is against the law. ~N
+- Mammoths never existed. ~O
+= The text says the DNA survives "only in damaged fragments".
+@q I-04 5 | How might the animals help slow climate change, according to supporters?
++ By changing Arctic grasslands so frozen ground thaws more slowly
+- By eating carbon ~L
+- By replacing cars ~N
+- By making more snow ~N
+= Trampling snow and knocking down trees might slow thawing of carbon-rich ground.
+@q T-01 4 | What kind of text is this?
++ a discussion presenting different views
+- a narrative ~P
+- a procedure ~P
+- a biography of a scientist ~P
+= It sets out supporters' and critics' arguments.
+@q T-03 5 | Which argument raises an ethical question about the project itself?
++ "If humans could not protect the elephants we have, what right do we have to create new ones?"
+- Elephants have small ears. ~D
+- Mammoths died out 4000 years ago. ~D
+- The techniques could help endangered species. ~O
+= This asks whether it is morally right to create new animals.
+@q I-01 5 | Why are critics worried about the first calves?
++ They would grow up without a mother or herd of their own kind.
+- They would be too cold. ~N
+- They would be too expensive to feed. ~G
+- They might escape the laboratory. ~N
+= Elephants are social, so lacking a herd raises welfare concerns.
+@q W-02 4 | The writer says the idea "once belonged only to science fiction". This suggests
++ the project used to seem impossible
+- the scientists write novels ~L
+- the project is a film ~L
+- the idea is old-fashioned ~N
+= It was imagined in stories but not considered real.
+@q I-03 5 | What is the main issue the text explores?
++ whether creating mammoth-like elephants is worthwhile and right
+- how elephants live in Asia ~G
+- when mammoths died out ~D
+- how much DNA costs ~N
+= Every paragraph contributes to the debate about the project.
+
+@passage 28 | Breathing Room | Poem | P
+My grandmother breathes in the kitchen
+the way other people pray:
+steam from the rice pot,
+cardamom, onion, the radio low.
+
+She came here with a single bag
+and a language nobody spoke,
+and built, out of flour and patience,
+a country the size of this room.
+
+When I bring friends home
+they stop in the doorway, sniffing,
+and their faces open
+like windows in spring.
+
+I used to want a different kitchen,
+white and silent as a magazine.
+Now I stand in hers on Sundays
+and learn to breathe.
+
+@q W-02 4 | "My grandmother breathes in the kitchen / the way other people pray" suggests the kitchen is
++ a place of comfort and deep meaning for her
+- a place where she is unwell ~L
+- a church ~L
+- a place she dislikes ~O
+= Comparing cooking to prayer shows how important it is to her.
+@q W-02 5 | What does "a country the size of this room" mean?
++ She created a sense of her homeland and culture within her kitchen.
+- Her kitchen is very large. ~L
+- She owns a small country. ~L
+- She wants to go back home. ~N
+= Through cooking, she recreated the feeling of home in a new place.
+@q I-01 4 | How do the speaker's friends react to the kitchen?
++ They are delighted and welcomed by it.
+- They are disgusted by the smells. ~O
+- They want to leave. ~O
+- They ignore it. ~N
+= Their "faces open / like windows in spring", a happy, welcoming image.
+@q I-04 5 | How has the speaker's attitude changed across the poem?
++ They once wanted a plain modern kitchen but now value their grandmother's.
+- They always loved the kitchen. ~O
+- They now want to leave home. ~N
+- They have stopped visiting. ~O
+= The last stanza contrasts "I used to want" with "Now I stand in hers".
+@q W-02 5 | Why is the wished-for kitchen described as "white and silent as a magazine"?
++ to show it would be neat but lifeless compared with the grandmother's
+- because magazines are white ~L
+- to show the speaker reads a lot ~N
+- because the speaker likes quiet ~G
+= The simile suggests a picture-perfect but empty space.
+@q I-03 5 | What is the central idea of the poem?
++ A grandmother's kitchen keeps her culture alive and teaches the speaker its value.
+- Cooking rice is difficult. ~D
+- Migrants should learn English. ~N
+- Modern kitchens are best. ~O
+= The poem links the kitchen with culture, memory and belonging.
+@q T-01 4 | The final line "and learn to breathe" most likely means the speaker
++ is learning to feel at home in their family's culture
+- has asthma ~L
+- is learning to cook rice ~G
+- is learning to swim ~N
+= It echoes the first line; the speaker now shares the grandmother's way of being.
+
+@passage 29 | Plain Packaging, Ten Years On | Information report | P
+In 2012, Australia became the first country in the world to require cigarettes to be sold in plain packaging. Brand colours, logos and designs were banned. Every packet had to be the same drab olive-brown, with large graphic health warnings covering most of the surface. The brand name could appear only in a standard font and size.
+
+The tobacco industry fought the law fiercely, arguing in court that it took away its trademarks without compensation. It lost in Australia's High Court and in international trade disputes.
+
+## Did it work?
+Measuring the effect of a single policy is difficult, because smoking rates in Australia were already falling. Taxes were also rising sharply at the same time. However, government reviews estimated that plain packaging alone led to about 108 000 fewer smokers in its first three years. Surveys found that plain packs made smoking seem less appealing, especially to young people, and made health warnings more noticeable.
+
+## A global model
+Since 2012, more than 20 countries, including France, the United Kingdom, Canada and New Zealand, have introduced similar laws. Researchers now study the Australian example when designing rules for other harmful products, such as junk food and alcohol.
+
+@q L-01 3 | What colour did all packets have to be?
++ olive-brown
+- white ~N
+- black ~N
+- the brand's own colour ~O
+= "Every packet had to be the same drab olive-brown."
+@q W-01 4 | In the first paragraph, "drab" means
++ dull and unattractive
+- bright and colourful ~O
+- expensive ~N
+- small ~N
+= The colour was chosen to be unappealing.
+@q I-02 5 | Why is it difficult to measure the effect of plain packaging?
++ Smoking rates were already falling and taxes rose at the same time.
+- Nobody kept records. ~N
+- Smokers refused surveys. ~N
+- The law only lasted a year. ~N
+= Other factors were changing at the same time.
+@q I-04 5 | What evidence suggests the policy influenced other countries?
++ More than 20 countries introduced similar laws.
+- The tobacco industry lost in court. ~D
+- About 108 000 fewer people smoked. ~D
+- Taxes were rising sharply. ~D
+= The spread of similar laws shows Australia became a model.
+@q T-02 4 | Why does the writer use the subheading "Did it work?"
++ to signal a section evaluating the policy's effects
+- to give the reader a quiz ~P
+- to argue that it failed ~O
+- to describe the packet design ~D
+= The section discusses evidence of effectiveness.
+@q T-03 5 | How would you describe the writer's tone?
++ mostly factual and measured
+- angry and emotional ~O
+- humorous ~N
+- uncertain and confused ~N
+= It reports facts, acknowledges difficulties and avoids emotional language.
+@q I-03 4 | What is the main idea of the text?
++ Australia's plain packaging law reduced smoking's appeal and became a model for other countries.
+- Tobacco companies won in court. ~O
+- Junk food should be banned. ~N
+- Cigarettes are expensive. ~D
+= The text covers the law, its effects and its global influence.
+@q I-02 4 | What argument did the tobacco industry use against the law?
++ It took away their trademarks without compensation.
+- It would increase smoking. ~N
+- It was too expensive for the government. ~N
+- The packets were too small. ~N
+= The industry argued it "took away its trademarks without compensation".
+
+# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# C3 reuses the Year 7 F3 passages (link items).
+
+@link R7-P44 | C3
+
+@link R7-P45 | C3
+
+@passage 30 | The Substitute | Narrative | B3
+The new relief teacher arrived on a Monday, carrying a cardboard box and an umbrella, although it was not raining.
+
+"I'm Mr Farrow," he said, writing it on the board in large, looping letters. "Mrs Grant is unwell. I'll be with you for two weeks."
+
+Year 9 exchanged looks. Two weeks with a relief teacher usually meant worksheets, videos and very little learning. Liam, at the back, put his feet on the empty chair beside him.
+
+Mr Farrow opened the box. It was full of old radios, a toaster, and a tangle of wires. "Mrs Grant tells me you're studying electricity," he said. "I've never been much good at explaining things. So you're going to explain them to me."
+
+He handed the toaster to Liam. "Find out why this doesn't work. You have until Friday."
+
+By Wednesday, Liam's group had found a broken element and a burnt wire. By Friday, the toaster worked. Liam made toast for the whole class, and Mr Farrow ate two pieces.
+
+"I'm not sure I followed all of that," Mr Farrow said, brushing crumbs off his tie. "You'd better explain it to me again."
+
+Liam realised, halfway through his second explanation, that he understood it perfectly.
+
+@q L-01 1 | Why was Mr Farrow teaching the class?
++ Mrs Grant was unwell.
+- Mrs Grant had retired. ~N
+- He was the new principal. ~N
+- The class had asked for him. ~N
+= "Mrs Grant is unwell."
+@q I-01 2 | What did the class expect from a relief teacher?
++ worksheets, videos and very little learning
+- hands-on experiments ~O
+- strict discipline ~N
+- a lot of homework ~N
+= The text tells us this is what a relief teacher "usually meant".
+@q I-01 2 | What does Liam putting his feet on a chair suggest?
++ He did not expect to work hard.
+- He was injured. ~N
+- He was very interested. ~O
+- He was tired from sport. ~N
+= It shows a relaxed, uninterested attitude.
+@q L-01 2 | What was wrong with the toaster?
++ a broken element and a burnt wire
+- it had no plug ~N
+- it was too old ~N
+- the bread was stale ~N
+= Liam's group "found a broken element and a burnt wire".
+@q I-02 3 | Why does Mr Farrow claim he is "never been much good at explaining things"?
++ to get students to work things out and explain them themselves
+- because he really cannot teach ~O
+- because he is not a science teacher ~N
+- because he is shy ~N
+= His approach makes students do the thinking.
+@q I-02 3 | Why does Mr Farrow ask Liam to explain it again?
++ so Liam would deepen and realise his own understanding
+- because he was not listening ~O
+- because Liam's first explanation was wrong ~N
+- to waste time until the bell ~N
+= Explaining it again showed Liam he truly understood.
+@q T-03 3 | Why might the writer include the umbrella "although it was not raining"?
++ to suggest Mr Farrow is unusual from the start
+- to show it was about to rain ~N
+- to show he was forgetful ~G
+- to describe the weather ~N
+= It is a quirky detail that hints at his unusual style.
+@q I-03 3 | What is a theme of the story?
++ People often learn best by explaining things to others.
+- Relief teachers are lazy. ~O
+- Toasters are dangerous. ~N
+- Electricity is hard to understand. ~N
+= Liam learns by teaching Mr Farrow.
+
+@passage 31 | The Science of Sleep | Explanation | B3
+Teenagers are often accused of being lazy for sleeping late. But research suggests their bodies are working against an early start.
+
+Sleep is controlled partly by a hormone called melatonin, which makes us feel drowsy. In most adults, melatonin levels rise in the evening, around 9 or 10 p.m. During adolescence, this timing shifts later, often by one to two hours. As a result, many teenagers do not feel sleepy until 11 p.m. or later, even if they go to bed earlier.
+
+At the same time, teenagers need more sleep than adults: around 8 to 10 hours a night. When school starts early, many simply cannot get enough. Surveys in Australia suggest that a large proportion of secondary students regularly sleep less than the recommended amount.
+
+Lack of sleep affects concentration, memory and mood. It can also slow reaction times, which is a concern for teenagers learning to drive.
+
+Some schools overseas have trialled later start times, with promising results in attendance and alertness. Meanwhile, experts suggest teenagers can help themselves by keeping regular sleep times, avoiding screens before bed and getting morning sunlight, which helps reset the body clock.
+
+@q L-01 1 | What hormone helps control sleep?
++ melatonin
+- adrenaline ~N
+- insulin ~N
+- caffeine ~N
+= "A hormone called melatonin."
+@q L-01 2 | How much sleep do teenagers need each night?
++ around 8 to 10 hours
+- around 5 to 6 hours ~N
+- around 12 hours ~N
+- the same as adults ~O
+= "Around 8 to 10 hours a night."
+@q I-02 2 | Why do many teenagers not feel sleepy until late?
++ Their melatonin rises later than adults'.
+- They drink too much coffee. ~N
+- They are lazy. ~O
+- They sleep during the day. ~N
+= The timing "shifts later, often by one to two hours".
+@q W-01 2 | In the text, "adolescence" means
++ the teenage years
+- old age ~O
+- early childhood ~N
+- a type of hormone ~N
+= Adolescence is the period between childhood and adulthood.
+@q I-04 2 | Why is lack of sleep a concern for teenagers learning to drive?
++ It can slow reaction times.
+- It makes them drive too slowly. ~N
+- They might fall asleep in class. ~D
+- It affects their eyesight permanently. ~N
+= Slower reactions can be dangerous on the road.
+@q T-01 2 | What is the main purpose of this text?
++ to explain why teenagers struggle with early starts
+- to tell teenagers off for being lazy ~O
+- to sell sleeping tablets ~P
+- to tell a story about a student ~P
+= It explains biological reasons using research.
+@q T-03 3 | Why does the writer begin with the accusation that teenagers are "lazy"?
++ to set up a common belief that the text then challenges
+- to agree that teenagers are lazy ~O
+- to insult the reader ~N
+- to describe a scientific fact ~N
+= The rest of the text explains another cause.
+@q I-03 3 | Which statement best sums up the text?
++ Teenagers' body clocks make early starts hard, but some changes can help.
+- Teenagers should sleep less. ~O
+- Schools must start at 11 a.m. ~O
+- Screens cause melatonin. ~N
+= It explains the problem and possible solutions.
+
+@passage 32 | Pass It On | Narrative | A3
+The library had a shelf by the door marked Pass It On. You could leave a book you'd finished and take one you hadn't read. Nobody checked. Nobody recorded anything.
+
+Hannah took a battered copy of a novel she had never heard of. Inside the cover, in faded blue ink, someone had written: "Read this in hospital, 1987. It got me through. Pass it on. – M."
+
+Below that, in pencil: "Read on a train across the Nullarbor, 1995. Pass it on. – Kiri."
+
+Below that, eleven more names, places and years. A night shift in a Darwin hospital. A first year at university. A long winter after a divorce. One note just said: "For Dad."
+
+Hannah read the book in two days. It was not, honestly, a very good book. The plot was slow and the ending was too neat. But she kept looking back at the inside cover, at the list of strangers who had held it before her, each at some turning point in their lives.
+
+On the third day she wrote, carefully, at the bottom of the list: "Read the week before my exams, 2026. It helped more than I expected. Pass it on. – H."
+
+Then she put it back on the shelf.
+
+@q L-01 1 | Where was the Pass It On shelf?
++ by the library door
+- in a hospital ~D
+- on a train ~D
+- in Hannah's room ~N
+= "The library had a shelf by the door."
+@q L-02 2 | Who wrote the first note in the book?
++ M, in 1987
+- Kiri ~S
+- Hannah ~S
+- a librarian ~N
+= The first note is signed "M." and dated 1987.
+@q W-01 2 | In the story, "battered" means
++ worn and damaged from use
+- covered in food ~L
+- new ~O
+- stolen ~N
+= The book was old and well used.
+@q I-01 3 | What did Hannah think of the novel itself?
++ It was not very good.
+- It was the best book she had read. ~O
+- It was too short. ~N
+- It was too difficult. ~N
+= "It was not, honestly, a very good book."
+@q I-02 3 | Why did Hannah keep looking at the inside cover?
++ She was moved by the strangers who had read it at important moments.
+- She was looking for the price. ~N
+- She wanted to find M's address. ~N
+- The cover was torn. ~N
+= The list of readers at "turning points" interested her more than the plot.
+@q T-03 4 | Why does the writer list details such as "A long winter after a divorce" and "For Dad"?
++ to show the book has been part of many people's difficult times
+- to describe the book's plot ~D
+- to show the book has travelled to many cities ~G
+- to criticise the readers ~N
+= These details suggest the book comforted people.
+@q I-03 3 | What does the story suggest gives the book its value?
++ the connection between the people who have read it
+- its exciting plot ~O
+- its age and price ~N
+- its famous author ~N
+= Hannah values the notes, not the story.
+@q T-02 2 | Why does the story end with Hannah putting the book back?
++ to show she is continuing the chain of readers
+- to show she did not like it ~O
+- because it was overdue ~N
+- because she lost interest ~O
+= She adds her note and passes it on.
+
+@passage 33 | The Rise of Electric Bikes | Feature article | A3
+Ten years ago, electric bikes were a rare sight on Australian roads. Today they are everywhere: carrying commuters to work, parents doing school drop-offs and delivery riders weaving through city traffic.
+
+An e-bike is a bicycle with a small battery-powered motor that helps the rider pedal. Most models sold in Australia are limited to 25 kilometres per hour of assistance, after which the rider must pedal unaided. This makes hills and longer trips much easier, and many riders who had given up cycling have returned.
+
+Supporters point to clear benefits. E-bikes produce no exhaust, cost a fraction of a car to run and take up far less space. They can also get people exercising who might otherwise drive: studies suggest e-bike riders often ride further and more often than people on standard bikes.
+
+But the boom has created problems. Some cheap e-bikes, especially those modified to go faster, have been involved in crashes. Lithium batteries that are damaged or poorly made can overheat and catch fire, and fire services have warned owners to use approved chargers and never charge batteries near exits.
+
+Many cities are now debating how to make room for e-bikes safely, with separated bike lanes, clearer rules and stronger safety standards for batteries.
+
+@q L-01 1 | What is the usual speed limit for motor assistance on e-bikes in Australia?
++ 25 kilometres per hour
+- 50 kilometres per hour ~N
+- 10 kilometres per hour ~N
+- there is no limit ~O
+= "Limited to 25 kilometres per hour of assistance."
+@q W-01 2 | In the text, "unaided" means
++ without help
+- very fast ~N
+- with a friend ~O
+- on a hill ~N
+= After 25 km/h, the rider pedals without the motor.
+@q I-02 2 | Why have many people returned to cycling?
++ E-bikes make hills and longer trips easier.
+- Cars have been banned. ~N
+- E-bikes are free. ~N
+- Bike lanes are everywhere. ~O
+= The motor helps with hills and distance.
+@q I-04 3 | Which is a safety concern about e-bikes mentioned in the text?
++ Damaged or poorly made batteries can catch fire.
+- E-bikes produce exhaust fumes. ~O
+- E-bikes are too slow. ~N
+- E-bikes are too heavy to ride. ~N
+= Fire services have warned about batteries.
+@q T-02 2 | What does the third paragraph mainly do?
++ outline the benefits of e-bikes
+- describe the problems with e-bikes ~D
+- explain how an e-bike works ~D
+- give advice on charging ~D
+= It begins "Supporters point to clear benefits."
+@q T-03 3 | Why does the writer use the word "boom"?
++ to stress how quickly e-bikes have become popular
+- to describe an explosion ~L
+- to criticise e-bike riders ~O
+- because e-bikes are loud ~L
+= A boom is a sudden rise in popularity.
+@q T-01 3 | Which best describes the writer's approach?
++ balanced: presenting benefits and problems
+- strongly against e-bikes ~O
+- trying to sell e-bikes ~P
+- telling a personal story ~P
+= The article covers both sides.
+@q I-03 3 | What is the main idea of the article?
++ E-bikes are increasingly popular and useful, but bring safety challenges that need managing.
+- E-bikes should be banned. ~O
+- E-bikes are only for delivery riders. ~N
+- Batteries are always dangerous. ~O
+= The article covers growth, benefits, problems and responses.
+
+@passage 34 | The Weight of Water | Poem | E3
+My grandfather carried water
+two kilometres each way,
+a bucket in each hand,
+the sun at his neck like a debt.
+
+He did it before school,
+before he knew the word for drought,
+before the dam, the pipe, the tap,
+the shining silver ease of this.
+
+I turn the handle.
+Water rushes, cold and endless,
+and I think of him
+counting every step.
+
+He is old now. He leaves taps running,
+stands at the sink and watches,
+as if he cannot quite believe
+that something once so heavy
+could pour like this, like nothing,
+into his open hands.
+
+@q L-01 2 | How far did the grandfather carry water each way?
++ two kilometres
+- two hundred metres ~N
+- ten kilometres ~N
+- one kilometre ~N
+= "Two kilometres each way."
+@q W-02 3 | The sun is "at his neck like a debt". This suggests the sun was
++ a constant, heavy burden he could not escape
+- something he owed money for ~L
+- pleasant and warm ~O
+- behind clouds ~N
+= A debt hangs over you, as the harsh sun did.
+@q I-02 3 | Why does the speaker "think of him counting every step"?
++ Turning a tap reminds the speaker how hard water once was to get.
+- The speaker wants to go for a walk. ~N
+- The grandfather taught maths. ~L
+- The speaker is counting the water. ~L
+= The easy tap contrasts with the grandfather's hard work.
+@q W-01 3 | In the poem, "drought" means
++ a long period without rain
+- a type of bucket ~N
+- a cold wind ~N
+- a flood ~O
+= He carried water before he knew the word for a dry period.
+@q I-01 4 | Why does the grandfather now leave taps running and watch?
++ He is still amazed that water flows so easily.
+- He is forgetful. ~G
+- The taps are broken. ~N
+- He is wasteful on purpose. ~O
+= He "cannot quite believe" it.
+@q T-02 3 | How is the poem structured?
++ It moves from the grandfather's past to the speaker's present to the grandfather now.
+- It describes one day in time order. ~O
+- It lists different types of water. ~N
+- It is a conversation. ~P
+= Stanzas move through time and between people.
+@q W-02 4 | What is the effect of "pour like this, like nothing"?
++ It contrasts the ease of water now with how "heavy" it once was.
+- It shows the water is invisible. ~L
+- It shows the water is dirty. ~N
+- It describes a waterfall. ~G
+= "Heavy" and "nothing" form a strong contrast.
+@q I-03 4 | What is the poem mainly about?
++ appreciating something we take for granted through a grandfather's memories
+- the dangers of drought ~G
+- how dams are built ~D
+- a walk to school ~D
+= The poem contrasts hardship with easy access.
+
+@passage 35 | Lab-Grown Meat | Discussion | E3
+In 2013, a hamburger patty was cooked and eaten in front of journalists in London. It looked and tasted much like beef. But no cow had been killed to make it. The meat had been grown from a small number of animal cells in a laboratory, and it cost about 400 000 Australian dollars.
+
+Since then, "cultivated" meat has become far cheaper, though it is still more expensive than ordinary meat. A few countries have approved it for sale, and many companies are racing to bring it to supermarkets.
+
+Supporters argue that it could transform how we eat. Raising livestock uses large amounts of land and water and produces a significant share of the world's greenhouse gases. Growing meat from cells could greatly reduce these impacts. It could also end the need to kill billions of animals each year, which matters to many people.
+
+Others are cautious. Producing cultivated meat on a large scale uses a lot of energy, and its environmental benefits depend on where that energy comes from. Some consumers say they are uneasy about eating food grown in a laboratory and would prefer more plant-based meals instead. Farmers worry about their livelihoods, particularly in countries like Australia where livestock farming is a major industry.
+
+Whether cultivated meat becomes common may depend less on science than on price, regulation and whether people are willing to try it.
+
+@q L-01 2 | How much did the first lab-grown burger cost?
++ about 400 000 Australian dollars
+- about 40 dollars ~N
+- about 4000 dollars ~N
+- it was free ~N
+= "It cost about 400 000 Australian dollars."
+@q W-01 3 | In the text, "livelihoods" means
++ ways of earning a living
+- farm animals ~N
+- lifestyles ~O
+- health ~N
+= Farmers worry about losing income.
+@q I-04 3 | Which is a benefit of cultivated meat mentioned by supporters?
++ It could reduce land and water use and greenhouse gases.
+- It is cheaper than ordinary meat. ~O
+- It uses very little energy. ~O
+- It helps farmers sell more cattle. ~O
+= Supporters cite environmental benefits.
+@q I-02 4 | Why do the environmental benefits "depend on where that energy comes from"?
++ If the energy comes from fossil fuels, emissions may still be high.
+- Labs need sunlight to grow meat. ~N
+- Energy makes the meat taste better. ~N
+- The energy comes from cows. ~L
+= Large-scale production uses lots of energy.
+@q T-02 3 | What is the purpose of the opening paragraph?
++ to engage readers with a striking real event
+- to give the writer's opinion ~D
+- to list arguments against lab meat ~D
+- to explain the science in detail ~N
+= The story of the expensive burger grabs attention.
+@q I-01 4 | Why might Australian farmers be especially worried?
++ Livestock farming is a major industry in Australia.
+- Australia has no labs. ~N
+- Australians do not eat meat. ~O
+- The government banned farming. ~N
+= The text says livestock is "a major industry".
+@q T-03 4 | What does the final sentence suggest?
++ Social and economic factors may matter more than the science.
+- Science has failed. ~O
+- Cultivated meat will definitely replace beef. ~O
+- People hate trying new foods. ~O
+= Price, rules and acceptance will decide.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a recipe ~P
+- a narrative ~P
+- a scientific report of an experiment ~P
+= It presents different viewpoints.
+
+@passage 36 | The Lighthouse Keeper's Log | Narrative | D3
+15 June 1899. Wind from the south-west, rising. Lamp lit at 4.52 p.m. All in order.
+
+Eliza Brand had kept the log for three years, ever since her husband drowned trying to reach a fishing boat in a storm much like this one. The Board of Lighthouses had wanted to send a replacement keeper. She had written them a letter, careful and polite, pointing out that she had trimmed the wick, polished the lens and wound the clockwork for seven years while Thomas did the paperwork. They had let her stay, "for the time being".
+
+At 9 p.m. she saw a light where no light should be, low on the water to the east, near the reef.
+
+She could not leave the lamp. If it went out, every ship on this coast would be blind. But the light on the water flickered, dipped and rose again. Someone was out there.
+
+Eliza did what she could. She rang the fog bell in long, hard strokes, three and then three again, the signal for danger. She swung the spare lantern from the gallery rail, back and forth, toward the safe channel.
+
+At dawn a battered fishing boat limped into the bay. Four men stood on the deck, waving.
+
+15 June 1899, she wrote later. Vessel in difficulty near reef, 9 p.m. Signalled. Vessel safe. Lamp burned all night. All in order.
+
+@q L-01 3 | How long had Eliza done the lighthouse work while Thomas did paperwork?
++ seven years
+- three years ~D
+- one year ~N
+- ten years ~N
+= "She had trimmed the wick, polished the lens and wound the clockwork for seven years."
+@q I-02 3 | Why couldn't Eliza leave to help the boat directly?
++ If the lamp went out, every ship on the coast would be in danger.
+- She was too old to row. ~N
+- The Board had forbidden it. ~N
+- She was afraid of the sea. ~O
+= "If it went out, every ship on this coast would be blind."
+@q W-02 4 | The phrase "for the time being" suggests the Board
++ did not fully trust a woman to keep the job permanently
+- gave her the job forever ~O
+- were pleased with her ~O
+- wanted her to work part-time ~N
+= It implies the arrangement was temporary.
+@q I-01 4 | What does Eliza's letter to the Board show about her?
++ She was capable and calmly stood up for herself.
+- She was angry and rude. ~O
+- She wanted to leave. ~O
+- She could not write well. ~N
+= Her letter was "careful and polite" but made a strong case.
+@q I-01 4 | Why might this storm be especially emotional for Eliza?
++ Her husband drowned in a similar storm.
+- She had never seen a storm. ~O
+- The lighthouse was damaged. ~N
+- She was alone for the first time. ~N
+= The storm was "much like" the one where Thomas died.
+@q T-03 5 | Why does the writer repeat "All in order" at the end of the final log entry?
++ to show her calm, understated way of recording a remarkable rescue
+- because nothing happened that night ~O
+- because she was copying the first entry by mistake ~N
+- to show the Board's rules ~N
+= The plain phrase contrasts with the dramatic night.
+@q T-02 4 | Why does the story begin and end with log entries?
++ to frame the dramatic events within her matter-of-fact record
+- to show the dates of two different storms ~N
+- to explain how logs are written ~N
+- to show she kept no records ~O
+= The entries bookend the story.
+@q I-03 5 | What theme does the story explore?
++ quiet competence and courage that others may underestimate
+- the danger of fishing ~G
+- how lighthouses work ~D
+- the importance of paperwork ~L
+= Eliza proves her ability despite doubts.
+
+@passage 37 | Should Voting Age Be Lowered to 16? | Persuasive | D3
+In Australia, you can work, pay tax, drive a car on L-plates and leave school at sixteen or seventeen. Yet you cannot vote until you are eighteen. It is time to lower the voting age to sixteen.
+
+The decisions governments make today will shape the future that young people inherit. Climate policy, housing affordability, education funding and the national debt will affect sixteen-year-olds for decades longer than they affect today's older voters. Those who will live longest with the consequences deserve a say.
+
+Critics argue that sixteen-year-olds are not mature enough to vote. But maturity is not tested at eighteen either. We do not ask adults to pass a quiz before casting a ballot. Research from countries that have lowered the voting age, such as Austria, suggests that sixteen- and seventeen-year-olds vote as thoughtfully as older first-time voters.
+
+There is another benefit. Voting is a habit. People who vote in their first eligible election are more likely to keep voting. At sixteen, most young people are still at school, where they can learn about the system and be encouraged to enrol. By eighteen, many have moved out or started work, and enrolment drops.
+
+Democracy is strongest when it includes those it affects. Lowering the voting age to sixteen would give young Australians a voice in decisions about their own future and build a generation of lifelong voters.
+
+@q I-04 3 | Which example does the writer give of things sixteen-year-olds can already do?
++ work and pay tax
+- vote in local elections ~O
+- buy alcohol ~N
+- join the army without permission ~N
+= "You can work, pay tax, drive a car on L-plates and leave school."
+@q I-02 4 | Why does the writer argue young people should have a say on climate and housing?
++ They will live with the consequences for the longest time.
+- They know more about these issues than adults. ~O
+- They pay the most tax. ~N
+- They are the largest group of voters. ~N
+= "Those who will live longest with the consequences deserve a say."
+@q T-03 4 | How does the writer respond to the claim that sixteen-year-olds are not mature enough?
++ by pointing out that maturity is not tested at eighteen either and citing research
+- by agreeing and changing the argument ~O
+- by ignoring it ~O
+- by attacking the critics personally ~N
+= The writer rebuts the counter-argument.
+@q I-02 4 | Why does the writer say voting at sixteen could build lifelong voters?
++ Voting is a habit, and school helps young people start it.
+- Sixteen-year-olds have more free time. ~N
+- Older people stop voting. ~O
+- Voting will become compulsory at sixteen. ~N
+= The fourth paragraph explains the habit argument.
+@q W-01 4 | In the text, "inherit" means
++ receive from those who came before
+- vote for ~N
+- buy ~N
+- reject ~O
+= Young people will receive the future shaped by today's decisions.
+@q T-02 4 | What is the job of the first paragraph?
++ to point out an inconsistency and state the writer's position
+- to give research evidence ~D
+- to answer critics ~D
+- to summarise the argument ~D
+= It contrasts what sixteen-year-olds can do and states the thesis.
+@q T-03 5 | Which persuasive technique is used in "Democracy is strongest when it includes those it affects"?
++ an appeal to a shared value
+- a statistic ~P
+- a personal anecdote ~P
+- a rhetorical question ~P
+= It appeals to the reader's belief in fair democracy.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers to support lowering the voting age
+- to explain how voting works ~P
+- to present both sides equally ~O
+- to describe Austria's history ~D
+= The text argues one side.
+
+@passage 38 | The Cartographer of Small Things | Narrative | F3
+My sister maps everything. Not countries or coastlines, but the small, overlooked geography of our lives: the cracks in the kitchen ceiling, which she named after rivers; the route our cat takes from the window to the warmest square of carpet; the places in the house where you can stand and hear the neighbours' piano.
+
+She is fifteen and has not left the house in eight months.
+
+The doctors have a name for it, a long one that my parents say carefully, as though it might break. I have a shorter name, which I don't say at all. Mostly I just call her Bea.
+
+On Saturday, while Mum and Dad were out, Bea showed me her newest map. It was of the front garden, seen from her bedroom window: the letterbox, the lemon tree, the gate with the broken latch. In the corner was a tiny figure, drawn in pencil, standing on the path.
+
+"Who's that?" I asked.
+
+She didn't answer for a long time. Then she said, "Me. One day."
+
+I didn't know what to say. So I went downstairs, out the front door, and fixed the latch on the gate. It took an hour, and I got grease on my good jeans.
+
+When I came back in, there was a new mark on the map. Next to the gate, in tiny careful letters, she had written: Fixed. Safe to pass.
+
+@q I-02 4 | What does Bea map?
++ small, everyday details of the house and garden
+- countries and coastlines ~O
+- the neighbourhood streets ~N
+- the stars ~N
+= "The small, overlooked geography of our lives."
+@q I-01 5 | What can we infer about Bea's situation?
++ She has a condition that makes leaving the house very difficult.
+- She is grounded for misbehaving. ~O
+- She is too busy drawing to go out. ~O
+- She has a broken leg. ~N
+= She "has not left the house in eight months" and the doctors have a name for it.
+@q W-02 5 | Parents say the name "as though it might break". This suggests they
++ are being very careful and worried about Bea
+- think the doctors are wrong ~N
+- cannot pronounce it ~N
+- are angry ~O
+= They handle the subject delicately.
+@q I-01 5 | Why does the narrator fix the gate?
++ to make a small step toward Bea's hope of going outside
+- because Mum asked them to ~N
+- because the gate was dangerous for the cat ~N
+- to avoid talking to Bea ~O
+= It responds to Bea's drawing of herself on the path.
+@q I-02 5 | What does "Fixed. Safe to pass." suggest?
++ Bea sees the repaired gate as making it a little easier to imagine going out.
+- The gate was dangerous before. ~G
+- Bea is now going out immediately. ~O
+- Bea is annoyed about the gate. ~O
+= The note shows her noticing the gesture and feeling a step closer.
+@q T-03 5 | Why does the narrator mention getting grease on "my good jeans"?
++ to show, in an understated way, that helping Bea mattered more
+- to complain about the job ~O
+- to describe what they were wearing ~G
+- to show they are careless ~N
+= A small sacrifice made willingly.
+@q T-01 4 | Why is the title "The Cartographer of Small Things" fitting?
++ A cartographer makes maps, and Bea maps small details of her world.
+- The narrator is a famous mapmaker. ~N
+- The story is about a small country. ~L
+- Bea collects small toys. ~N
+= The title describes Bea.
+@q I-03 5 | What is a central idea of the story?
++ Small acts of love and understanding can support someone through a hard time.
+- Maps are the best way to learn geography. ~D
+- Fixing gates is difficult. ~D
+- Siblings never understand each other. ~O
+= The narrator's quiet action supports Bea.
+
+@passage 39 | Space Junk | Information report | F3
+Since the launch of Sputnik in 1957, humans have sent thousands of objects into orbit around Earth. Many of them are still there, long after they stopped working. Today, space agencies track more than 30 000 pieces of debris larger than a softball, and estimate there are millions of smaller fragments.
+
+This "space junk" includes dead satellites, spent rocket stages, lost tools and fragments from explosions and collisions. Because objects in low orbit travel at around 28 000 kilometres per hour, even a fleck of paint can strike with enough force to damage a spacecraft. The International Space Station has had to move many times to avoid debris, and its windows have been chipped by tiny particles.
+
+Scientists are particularly concerned about a scenario called the Kessler syndrome, first described in 1978. If enough debris builds up in a particular orbit, a single collision could create thousands of new fragments, which then cause further collisions, in a chain reaction. In the worst case, some orbits could become unusable for generations, threatening the satellites we rely on for communication, navigation and weather forecasting.
+
+Several solutions are being tested. Some new satellites are designed to fall back into the atmosphere and burn up at the end of their lives. Experimental missions have tested nets, harpoons and magnets to capture debris. International guidelines now ask operators to remove satellites from busy orbits within 25 years, though critics say this is too long and not always followed.
+
+As the number of satellites launched each year rises sharply, the problem is becoming harder to ignore.
+
+@q L-01 4 | How fast do objects in low orbit travel?
++ around 28 000 kilometres per hour
+- around 2800 kilometres per hour ~N
+- around 280 kilometres per hour ~N
+- around 30 000 kilometres per hour ~D
+= "Around 28 000 kilometres per hour."
+@q I-02 4 | Why can a fleck of paint damage a spacecraft?
++ It travels at extremely high speed.
+- It is made of metal. ~N
+- It is very large. ~O
+- It is hot. ~N
+= Speed gives tiny objects great force.
+@q W-01 5 | In the text, "a chain reaction" means
++ a series of events where each one causes the next
+- a metal chain in space ~L
+- a quick reaction from scientists ~N
+- a single large explosion ~O
+= Each collision creates debris that causes more collisions.
+@q I-04 5 | Why does the Kessler syndrome threaten daily life on Earth?
++ It could make orbits unusable for satellites used for communication, navigation and weather.
+- Debris could fall on cities. ~N
+- It would stop rockets being built. ~N
+- It would change Earth's weather. ~L
+= We rely on satellites in those orbits.
+@q I-04 5 | Which solution is designed to stop new satellites becoming junk?
++ designing them to fall back and burn up at the end of their lives
+- using nets and harpoons ~D
+- moving the space station ~D
+- launching more satellites ~O
+= This prevents future debris rather than removing existing debris.
+@q T-03 5 | What does the word "though" in the fourth paragraph signal?
++ a criticism of the international guidelines
+- agreement with the guidelines ~O
+- a new topic ~N
+- an example of debris ~N
+= "Though critics say this is too long" introduces a limitation.
+@q T-02 4 | How is the text organised?
++ problem, cause and risks, then solutions
+- a story in time order ~P
+- arguments for and against ~P
+- a list of instructions ~P
+= It explains what space junk is, the dangers, then responses.
+@q I-03 5 | What is the main idea of the final sentence?
++ The problem is growing more urgent as launches increase.
+- The problem has been solved. ~O
+- Fewer satellites are being launched. ~O
+- Space junk is not important. ~O
+= Rising launches make the problem "harder to ignore".
+
+# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+
+@link R7-P56 | C4
+
+@link R7-P57 | C4
+
+@passage 40 | The Group Assignment | Narrative | B4
+There were four people in Kai's group for the science assignment, and by week two it was obvious that only one of them was working.
+
+Josh had "forgotten" his laptop three times. Ella said she was too busy with netball. Marcus had simply stopped replying to messages. Kai had written the introduction, the method and half the results, and the deadline was Friday.
+
+On Wednesday night, Kai sat staring at the half-finished document. He could finish it alone. It would mean staying up late, but he could do it. Then everyone would get the same mark, and nobody would ever know.
+
+Instead, he wrote a message to the group. "I've done sections 1 to 3. I'm not doing 4 to 6. If they're not done by Thursday night, I'm telling Ms Hyland who did what."
+
+The replies came within minutes. Josh: "Sorry, on it." Ella: "Doing the discussion now." Marcus sent a thumbs up, and then, an hour later, a perfectly formatted results table.
+
+They handed it in on Friday. It wasn't brilliant, but it was finished, and every section had a different name at the top.
+
+Walking out, Ella said, a little awkwardly, "Thanks for not just doing it all."
+
+Kai shrugged. "I nearly did."
+
+@q L-01 1 | When was the assignment due?
++ Friday
+- Wednesday ~D
+- Thursday ~D
+- Monday ~N
+= "The deadline was Friday."
+@q L-01 1 | What reason did Ella give for not helping?
++ She was busy with netball.
+- She forgot her laptop. ~D
+- She stopped replying. ~D
+- She was sick. ~N
+= "Ella said she was too busy with netball."
+@q I-01 2 | Why is "forgotten" in inverted commas?
++ to suggest Josh did not really forget
+- because it is a quote from the teacher ~N
+- because it is a science word ~N
+- because Josh said it loudly ~N
+= The commas show doubt about Josh's excuse.
+@q I-02 2 | Why did Kai decide not to finish it alone?
++ He wanted the others to do their fair share.
+- He did not know how to finish it. ~O
+- His laptop was broken. ~N
+- Ms Hyland told him not to. ~N
+= He told the group he would not do sections 4 to 6.
+@q I-02 2 | Why did the group respond so quickly to Kai's message?
++ They did not want Ms Hyland to know they hadn't worked.
+- They had already finished. ~O
+- They were bored. ~N
+- They liked Kai's writing. ~N
+= He threatened to tell the teacher who did what.
+@q W-01 2 | In the story, "awkwardly" means
++ in an uncomfortable, embarrassed way
+- quickly ~N
+- angrily ~O
+- loudly ~N
+= Ella feels uncomfortable thanking Kai.
+@q I-01 3 | What does Kai's reply "I nearly did" reveal?
++ He was tempted to do it all himself and it was a hard decision.
+- He did all the work anyway. ~O
+- He is angry with Ella. ~N
+- He does not care about marks. ~N
+= He admits it was close.
+@q I-03 3 | What is a theme of the story?
++ Standing up for fairness can be hard but worthwhile.
+- Group work is always easy. ~O
+- Science is boring. ~N
+- Netball is more important than school. ~N
+= Kai's choice made everyone contribute.
+
+@passage 41 | How Vaccines Work | Explanation | B4
+Your immune system is your body's defence against germs such as viruses and bacteria. When a new germ enters the body, the immune system has to learn to recognise it. This takes time, and in the meantime, the germ can make you sick.
+
+Once the immune system has defeated a germ, it remembers it. Special "memory cells" stay in the body, sometimes for years. If the same germ returns, the immune system can recognise it and respond quickly, often before you feel unwell.
+
+Vaccines use this memory. A vaccine introduces something that looks like a germ to the immune system, but cannot cause the disease. It might contain a weakened or inactivated germ, a harmless piece of it, or instructions that help the body make one of its proteins. The immune system learns to recognise it and forms memory cells, without the person having to get sick first.
+
+When enough people in a community are vaccinated, it becomes hard for a disease to spread. This protects people who cannot be vaccinated, such as very young babies or people with certain medical conditions. This is called community or "herd" immunity.
+
+Vaccines have helped eliminate smallpox worldwide and greatly reduced diseases such as polio and measles.
+
+@q L-01 1 | What is the immune system?
++ the body's defence against germs
+- a type of germ ~O
+- a vaccine ~D
+- a part of the brain ~N
+= "Your body's defence against germs."
+@q L-01 2 | What are "memory cells"?
++ cells that help the body remember germs it has defeated
+- cells in the brain that store memories ~L
+- germs that stay in the body ~O
+- parts of a vaccine ~D
+= They stay in the body and recognise returning germs.
+@q I-02 2 | Why can a vaccine not cause the disease?
++ It contains a weakened, inactivated or harmless part of the germ.
+- It is taken by mouth. ~N
+- It is very small. ~N
+- It kills the immune system. ~O
+= The third paragraph explains what vaccines contain.
+@q I-02 2 | How does herd immunity protect babies?
++ If most people are vaccinated, disease cannot spread easily to them.
+- Babies are vaccinated before birth. ~N
+- Babies have stronger immune systems. ~O
+- Babies stay at home. ~N
+= It makes it hard for the disease to spread.
+@q W-01 2 | In the text, "eliminate" means
++ get rid of completely
+- spread ~O
+- study ~N
+- reduce slightly ~O
+= Smallpox has been eliminated worldwide.
+@q T-02 2 | How is the explanation organised?
++ how immunity works, how vaccines use it, then community benefits
+- as a story ~P
+- as arguments for and against ~P
+- in alphabetical order ~N
+= It builds from the immune system to vaccines to communities.
+@q T-01 3 | What is the main purpose of the text?
++ to explain how vaccines help the body fight disease
+- to persuade people to become doctors ~P
+- to tell the history of smallpox ~D
+- to describe a hospital ~N
+= It explains the science of vaccines.
+@q I-03 3 | Which statement sums up the text?
++ Vaccines train the immune system to recognise germs without causing illness.
+- Vaccines make people sick so they get stronger. ~O
+- Germs are always harmless. ~O
+- Memory cells last forever in everyone. ~O
+= This is the central idea.
+
+@passage 42 | The Inheritance | Narrative | A4
+When Great-Aunt Vera died, she left the family her house, her savings, and to Isla, who was fourteen, a cardboard box tied with string.
+
+Her cousins got cash. Isla got a box. At the funeral, her uncle said, "Vera always did have a strange sense of humour," and everyone laughed politely.
+
+Inside the box was a camera: old, heavy, black metal, with a leather strap that had cracked with age. There was also a notebook. On the first page, in Vera's spiky handwriting: "For Isla. Who notices things."
+
+The notebook was full of photographs, small black-and-white prints glued onto the pages, each with a note. A woman laughing on a tram, 1962. Rain on a shop window, 1971. A boy holding a kitten inside his jacket, 1984. Hundreds of them. Nobody in the family had known Vera took photographs at all.
+
+The last page was blank except for one line: "Your turn."
+
+Isla spent the weekend learning how the camera worked. There was still film in it. On Monday she walked to school the long way, past the markets, and stopped when she saw an old man feeding pigeons from a paper bag, the birds landing on his arms and hat.
+
+She lifted the camera. Click.
+
+@q L-01 1 | What did Isla's cousins inherit?
++ cash
+- a camera ~D
+- the house ~D
+- a notebook ~D
+= "Her cousins got cash."
+@q L-01 2 | What was written on the first page of the notebook?
++ "For Isla. Who notices things."
+- "Your turn." ~D
+- "Vera's photographs" ~N
+- "For the family" ~N
+= The first page had this note.
+@q I-01 2 | Why did the family laugh "politely" at the funeral?
++ They thought the gift to Isla was odd but did not want to be rude.
+- They found the funeral funny. ~O
+- They were happy Vera had died. ~O
+- Isla told a joke. ~N
+= The uncle's comment made the gift seem strange.
+@q I-02 3 | What surprised the family about Vera?
++ Nobody had known she took photographs.
+- She was very rich. ~N
+- She had a strange sense of humour. ~O
+- She lived in a big house. ~N
+= "Nobody in the family had known Vera took photographs at all."
+@q I-01 3 | Why did Vera choose Isla to receive the camera?
++ Isla noticed things, as Vera did.
+- Isla was the oldest cousin. ~N
+- Isla asked for it. ~N
+- Nobody else wanted it. ~O
+= "For Isla. Who notices things."
+@q W-02 3 | What does "Your turn" on the last page mean?
++ Vera wants Isla to continue taking photographs.
+- It is Isla's turn to write a will. ~L
+- Isla must return the camera. ~O
+- It is a game instruction. ~L
+= Vera passes on her hobby.
+@q T-03 4 | Why does the story end with "Click"?
++ to show Isla has begun to continue Vera's work
+- to show the camera is broken ~O
+- to show Isla is taking a selfie ~N
+- to describe the sound of the pigeons ~L
+= The single word shows her first photograph.
+@q I-03 3 | Which statement best expresses a theme of the story?
++ The most meaningful gifts may not have money value.
+- Cash is better than gifts. ~O
+- Photography is expensive. ~N
+- Funerals should be sad. ~N
+= Isla's box turns out to be the most precious inheritance.
+
+@passage 43 | Fast Fashion | Feature article | A4
+A T-shirt for five dollars. A dress worn once for a party and thrown away. Over the past twenty years, clothing has become cheaper, faster and more disposable than ever before. This is known as "fast fashion".
+
+Fast fashion brands produce new styles every few weeks, copying catwalk designs and selling them quickly at low prices. Shoppers can update their wardrobes constantly, and many do. Australians are among the world's biggest buyers of new clothing, and each year hundreds of thousands of tonnes of textiles end up in landfill.
+
+The environmental costs are high. Growing cotton uses large amounts of water. Many cheap clothes are made from polyester, a plastic that sheds microfibres when washed and takes centuries to break down. Dyeing fabric can pollute rivers near factories.
+
+There are human costs too. Much fast fashion is made in countries where wages are low and working conditions can be unsafe. In 2013, more than 1100 garment workers died when the Rana Plaza factory building collapsed in Bangladesh.
+
+The alternatives are not complicated. Buying fewer, better-made clothes, shopping second-hand, swapping with friends and repairing what you already own all reduce waste. Some brands now offer repair services or take back old clothes for recycling.
+
+Fashion doesn't have to cost the earth. But it may mean thinking twice before clicking "buy".
+
+@q L-01 1 | How often do fast fashion brands produce new styles?
++ every few weeks
+- every year ~N
+- every few months ~N
+- every day ~O
+= "New styles every few weeks."
+@q W-01 2 | In the text, "disposable" means
++ made to be thrown away after a short time
+- expensive ~O
+- very fashionable ~N
+- recycled ~O
+= Clothes worn once and thrown away.
+@q I-02 2 | Why is polyester an environmental problem?
++ It sheds microfibres and takes centuries to break down.
+- It uses too much water to grow. ~D
+- It is too expensive. ~N
+- It fades quickly. ~N
+= The third paragraph explains this.
+@q I-04 2 | Why does the writer mention Rana Plaza?
++ to show the human cost of cheap clothing
+- to show how clothes are recycled ~N
+- to describe a famous shop ~N
+- to show Bangladesh makes good clothes ~O
+= It shows unsafe working conditions.
+@q T-02 3 | What does the fifth paragraph offer?
++ practical alternatives to fast fashion
+- the history of fashion ~N
+- more problems ~D
+- statistics about landfill ~D
+= It suggests buying less, second-hand, swapping and repairing.
+@q W-02 3 | What is the double meaning of "Fashion doesn't have to cost the earth"?
++ It doesn't have to be expensive or harm the planet.
+- Fashion is free. ~L
+- Fashion is about planets. ~L
+- Clothes are made of soil. ~L
+= "Cost the earth" means very expensive, and also refers to the environment.
+@q T-03 3 | Why does the article open with short examples like "A T-shirt for five dollars"?
++ to quickly grab attention with familiar, striking images
+- to advertise cheap shirts ~O
+- to list prices ~G
+- to tell a story ~P
+= Short fragments hook the reader.
+@q I-03 3 | What is the writer's main message?
++ Fast fashion harms people and the planet, so shoppers should buy more thoughtfully.
+- Clothes should be expensive. ~O
+- Polyester should be banned. ~G
+- Australia makes too many clothes. ~O
+= The article explains costs and suggests change.
+
+@passage 44 | Before the Storm | Poem | E4
+The air goes thick and yellow,
+the birds fall out of song,
+and somewhere past the ridge-line
+the sky's been bruised too long.
+
+My mother pulls the washing in,
+my father checks the shed,
+the dog lies flat beneath the house
+with his paws across his head.
+
+And I stand on the verandah
+where the first fat raindrops fall,
+and feel the whole world holding breath,
+and love it, love it all.
+
+@q L-01 2 | Where does the dog lie?
++ beneath the house
+- in the shed ~D
+- on the verandah ~D
+- in the kitchen ~N
+= "The dog lies flat beneath the house."
+@q W-02 3 | "The sky's been bruised too long" suggests the sky is
++ dark and discoloured with storm clouds
+- injured ~L
+- blue and clear ~O
+- bright yellow ~D
+= Bruises are dark purple and grey, like storm clouds.
+@q I-02 3 | Why do the birds "fall out of song"?
++ They sense the storm and go quiet.
+- They fall from the trees. ~L
+- They are singing loudly. ~O
+- They have flown away for winter. ~N
+= Animals often go quiet before storms.
+@q I-01 3 | How do the parents react to the coming storm?
++ They make practical preparations.
+- They panic. ~O
+- They ignore it. ~O
+- They go for a walk. ~N
+= Pulling in washing and checking the shed.
+@q I-01 4 | How does the speaker's reaction differ from the dog's?
++ The speaker feels excited and thrilled, while the dog is afraid.
+- Both are afraid. ~O
+- Both are bored. ~N
+- The dog is excited and the speaker is scared. ~O
+= The dog hides; the speaker "loves it all".
+@q W-02 4 | What does "the whole world holding breath" suggest?
++ everything is still and tense, waiting for the storm
+- the speaker cannot breathe ~L
+- the air is polluted ~N
+- the world is under water ~L
+= It personifies the stillness before a storm.
+@q T-02 4 | How is the poem organised?
++ from the signs of the storm, to the family's reactions, to the speaker's feelings
+- from the storm to the clear-up afterwards ~O
+- as a list of weather facts ~P
+- as a conversation ~P
+= Each stanza has a different focus.
+@q I-03 4 | What is the main feeling expressed in the final stanza?
++ excitement and wonder at the coming storm
+- fear of the storm ~O
+- boredom ~O
+- sadness that summer is over ~N
+= "And love it, love it all."
+
+@passage 45 | Should Zoos Exist? | Discussion | E4
+Zoos have changed enormously. A century ago, animals were often kept in small, bare cages for visitors to stare at. Today, many modern zoos have large, natural-looking enclosures and describe themselves as centres for conservation and education. But should zoos exist at all?
+
+Supporters argue that zoos play a vital role in saving species. Breeding programs have helped animals such as the Tasmanian devil, the corroboree frog and the Arabian oryx, which once disappeared from the wild. Zoos also fund field research and habitat protection. And for many people, especially children in cities, seeing a living animal creates a connection that no documentary can match, which may inspire them to care about wildlife.
+
+Critics are not convinced. They argue that even the best enclosure is tiny compared with an animal's natural range. Some species, such as elephants and orcas, may suffer stress in captivity, showing repetitive behaviours like pacing or swaying. Critics also point out that most animals in zoos are not endangered at all, and that money could be spent protecting habitats directly.
+
+Some people propose a middle ground: zoos that focus only on endangered species and rescue animals, or sanctuaries where animals live in large spaces with little public contact.
+
+The debate raises a deeper question: do we keep animals for their benefit, or for ours?
+
+@q L-01 2 | Which animal is given as an example of a species helped by breeding programs?
++ the Tasmanian devil
+- the elephant ~O
+- the orca ~O
+- the koala ~N
+= The second paragraph lists it.
+@q W-01 3 | In the text, "captivity" means
++ being kept in an enclosure rather than living freely
+- being very happy ~N
+- living in the wild ~O
+- being trained ~N
+= Animals in zoos are in captivity.
+@q I-04 3 | What evidence do critics give that some animals suffer in zoos?
++ They show repetitive behaviours like pacing or swaying.
+- They have babies. ~O
+- They eat too much. ~N
+- They are visited by children. ~N
+= These behaviours suggest stress.
+@q I-02 4 | Why do critics say money could be better spent elsewhere?
++ Most zoo animals are not endangered, and habitats could be protected directly.
+- Zoos are too cheap. ~N
+- Children do not visit zoos. ~O
+- Documentaries are better. ~D
+= The third paragraph explains this.
+@q T-02 3 | What is the role of the first paragraph?
++ to show how zoos have changed and introduce the question
+- to argue that zoos should be closed ~O
+- to describe a single zoo ~N
+- to give the writer's conclusion ~D
+= It gives background and asks "should zoos exist at all?"
+@q I-02 4 | Why might seeing a real animal inspire people to care about wildlife?
++ It creates a stronger connection than a documentary.
+- It shows them animals are dangerous. ~O
+- It is cheaper than a holiday. ~N
+- They can touch every animal. ~N
+= Supporters say this connection "no documentary can match".
+@q T-03 4 | What is the effect of ending with a question?
++ It leaves readers to reflect on the purpose of zoos themselves.
+- It tells readers what to think. ~O
+- It summarises the statistics. ~N
+- It introduces a new topic. ~N
+= It prompts readers to consider whose benefit zoos serve.
+@q T-01 3 | What kind of text is this?
++ a discussion presenting different views
+- a narrative ~P
+- an advertisement for a zoo ~P
+- a set of instructions ~P
+= It sets out arguments for and against zoos.
+
+@passage 46 | The Bridge at Midnight | Narrative | D4
+The bridge was closed for repairs, but that had never stopped anyone. At midnight on the last day of Year 10, a dozen of them climbed the barrier and walked out to the middle, where the river ran black and fast thirty metres below.
+
+It was Callum's idea to climb onto the railing. He was always the one with the ideas. He stood up there, arms out, laughing, and someone filmed it on their phone.
+
+"Come on, Sam," he called. "Your turn."
+
+Sam looked at the railing. He looked at the water. Everyone was watching. He could feel the old, familiar pull: to say yes, to be the kind of person people filmed.
+
+"No," he said.
+
+There was a pause. Someone laughed. Callum jumped down, grinning. "Fair enough. More legend for me."
+
+They walked back, and the night moved on. Nobody mentioned it again.
+
+But three weeks later, Callum fell from a wall at another party and broke his back in two places. He would walk again, the doctors said, eventually.
+
+Sam visited him in hospital. They watched football with the sound off. Neither of them mentioned the bridge. As Sam got up to leave, Callum said, without looking at him, "You were right, you know. That night."
+
+Sam didn't know what to say. So he just nodded, and promised to come back on Thursday.
+
+@q L-01 3 | How far below the bridge was the river?
++ thirty metres
+- three metres ~N
+- thirteen metres ~N
+- three hundred metres ~N
+= "Thirty metres below."
+@q I-01 3 | Why does Sam feel "the old, familiar pull"?
++ He has often felt pressure to do risky things to impress others.
+- He is afraid of water. ~O
+- He is pulled by the wind. ~L
+- He wants to go home. ~N
+= He wants to be "the kind of person people filmed".
+@q I-01 4 | Why might saying "No" be hard for Sam?
++ Everyone was watching and he might be laughed at.
+- He did not hear Callum. ~N
+- He was tired. ~N
+- The railing was broken. ~N
+= Peer pressure makes refusing difficult.
+@q W-02 4 | What does Callum's comment "More legend for me" suggest about him?
++ He enjoys reputation and attention from risk-taking.
+- He is angry with Sam. ~O
+- He is scared. ~O
+- He is a famous historian. ~L
+= He sees the stunt as building his reputation.
+@q I-02 4 | Why does the writer include Callum's later accident?
++ to show the real danger of the risks he took
+- to show Sam pushed him ~N
+- to show the bridge collapsed ~N
+- to change the subject ~N
+= It shows consequences of risk-taking.
+@q I-01 5 | Why does Callum speak "without looking at him"?
++ It is difficult for him to admit he was wrong.
+- He is watching the football. ~G
+- He is angry at Sam. ~O
+- He cannot move his head. ~L
+= Admitting fault is uncomfortable.
+@q T-03 5 | Why does the story end with Sam promising to come back?
++ to show their friendship continues with understanding
+- to show Sam feels guilty ~N
+- to show Callum will recover by Thursday ~O
+- to show Sam is a doctor ~L
+= Sam's quiet support matters more than words.
+@q I-03 5 | Which theme does the story explore?
++ having the courage to resist peer pressure
+- the importance of bridges ~D
+- how to film on a phone ~D
+- football rivalries ~N
+= Sam's refusal is the key moment.
+
+@passage 47 | The Case for Rewilding | Persuasive | D4
+Across the world, people have spent centuries taming the land: draining wetlands, clearing forests, fencing paddocks, removing predators. Now a growing movement argues that some of that work should be undone. It is called rewilding, and Australia needs more of it.
+
+Rewilding means restoring natural processes and allowing ecosystems to largely run themselves. Instead of managing every detail, rewilding brings back missing species and lets nature do the work. In Australia, that might mean returning native animals to areas where they once lived, such as bettongs and quolls inside fenced sanctuaries, or letting rivers flood their natural plains again.
+
+The benefits can be remarkable. Small digging animals like bettongs turn over tonnes of soil each year, helping water soak in and seeds grow. Predators such as quolls keep other species in balance. Healthy wetlands filter water, store carbon and reduce flooding downstream.
+
+Critics worry that rewilding could harm farmers or bring back animals that cause problems. These concerns deserve to be taken seriously. But rewilding does not mean abandoning farms or letting land run wild everywhere. It means choosing suitable places, working with landholders and Traditional Owners, and building fences or corridors where needed. Many Australian projects already do this successfully.
+
+We have spent two hundred years learning how to change this continent. It is time to spend the next two hundred learning how to let parts of it heal.
+
+@q W-01 3 | In the text, "rewilding" means
++ restoring natural processes and bringing back missing species
+- building new cities ~O
+- farming more land ~O
+- keeping animals in zoos ~N
+= The second paragraph defines it.
+@q I-02 4 | How do bettongs help the land?
++ By digging, they turn over soil so water soaks in and seeds grow.
+- They eat pests. ~N
+- They plant trees. ~N
+- They clean rivers. ~N
+= "Small digging animals like bettongs turn over tonnes of soil."
+@q I-04 4 | Which benefit of healthy wetlands is mentioned?
++ They filter water, store carbon and reduce flooding.
+- They provide land for farming. ~O
+- They attract tourists. ~N
+- They keep predators away. ~N
+= The third paragraph lists these.
+@q T-03 4 | How does the writer deal with critics' concerns?
++ by acknowledging them and then explaining how rewilding can be done carefully
+- by ignoring them ~O
+- by agreeing that rewilding is a bad idea ~O
+- by attacking farmers ~N
+= "These concerns deserve to be taken seriously. But ..."
+@q T-02 4 | What is the purpose of the first paragraph?
++ to give background and state the writer's position
+- to give scientific evidence ~D
+- to answer critics ~D
+- to describe bettongs ~D
+= It ends with "Australia needs more of it."
+@q W-02 5 | What does the contrast in the final paragraph emphasise?
++ a shift from changing the land to helping it recover
+- that two hundred years is a long time ~G
+- that farming is wrong ~O
+- that people should leave Australia ~N
+= "Change" vs "heal" shows a new approach.
+@q T-01 4 | What is the writer's main purpose?
++ to persuade readers that Australia should support rewilding
+- to describe Australian farms ~P
+- to present both sides equally ~O
+- to explain how to build fences ~D
+= The text argues for rewilding.
+@q I-03 5 | Which statement best sums up the writer's argument?
++ Carefully planned rewilding can restore Australian ecosystems and benefit everyone.
+- All farms should be abandoned. ~O
+- Predators should be removed. ~O
+- Wetlands cause floods. ~O
+= The writer argues for careful, planned rewilding.
+
+@passage 48 | The Interpreter of Silence | Narrative | F4
+My brother Tomasz has not spoken since he was four. He is fifteen now. The doctors have tried words like selective and anxiety and spectrum, and my parents have tried patience and bribery and, once, shouting, which they regret.
+
+I am the one who understands him. Not because he talks to me, he doesn't, but because I learned to read the rest of him. The particular stillness of his hands when he is happy. The way he lines up his pencils when he is frightened. The small sideways glance that means yes, and the longer one, held, that means I know you're lying.
+
+At school, teachers address their questions about Tomasz to me, as if I were his ambassador. I translate. It is a strange job. Sometimes I am not sure if I am telling them what he means or what I want him to mean.
+
+Last week, a new counsellor came. She didn't ask me anything. She sat with Tomasz in silence for forty minutes, and then she slid a notebook across the table.
+
+He looked at it for a long time. Then he picked up the pen.
+
+I watched from the doorway as he wrote, and wrote, filling page after page in his small neat hand. I wanted to know what he was saying. I wanted, desperately, to be the one he was saying it to.
+
+When I asked the counsellor later what he had written, she smiled and said, "That's his to share."
+
+I walked home alone. For the first time, I was not sure that I had ever understood him at all.
+
+@q I-02 4 | How does the narrator understand Tomasz?
++ by reading his body language and small actions
+- by reading his letters ~O
+- because he talks to the narrator ~O
+- by asking the doctors ~N
+= "I learned to read the rest of him."
+@q W-02 5 | Why does the narrator describe themselves as an "ambassador"?
++ Teachers treat the narrator as Tomasz's official go-between.
+- The narrator works for the government. ~L
+- The narrator travels overseas. ~L
+- The narrator speaks many languages. ~N
+= Ambassadors speak on behalf of others.
+@q I-01 5 | What doubt does the narrator express about their role?
++ They may be telling people what they want Tomasz to mean.
+- They doubt Tomasz can hear. ~N
+- They doubt the teachers care. ~N
+- They want to stop helping. ~O
+= "Not sure if I am telling them what he means or what I want him to mean."
+@q I-02 5 | Why might the counsellor's approach have worked?
++ She gave Tomasz time and a way to communicate directly, without the narrator.
+- She shouted at him. ~O
+- She asked the narrator for help. ~O
+- She gave him a reward. ~N
+= She sat in silence and then offered a notebook.
+@q I-01 5 | Why does the narrator want "desperately, to be the one he was saying it to"?
++ They feel left out and want to remain Tomasz's closest connection.
+- They want to read his diary to tease him. ~N
+- They need the information for school. ~N
+- They are angry with the counsellor. ~O
+= The narrator's identity is tied to understanding him.
+@q T-03 5 | What does the counsellor's reply "That's his to share" suggest?
++ Tomasz has the right to decide who knows his thoughts.
+- The counsellor did not read it. ~O
+- The writing was a secret plan. ~N
+- The counsellor is being unkind. ~O
+= It respects Tomasz's privacy and voice.
+@q I-03 5 | What realisation does the narrator have at the end?
++ They may have understood Tomasz less than they believed.
+- Tomasz will never communicate. ~O
+- The counsellor is a fraud. ~O
+- They want to become a counsellor. ~N
+= "I was not sure that I had ever understood him at all."
+@q T-01 4 | What is the effect of telling the story in first person?
++ We experience the narrator's feelings and uncertainty directly.
+- We learn exactly what Tomasz wrote. ~O
+- We see the counsellor's thoughts. ~O
+- It makes the story a factual report. ~P
+= First person shows the narrator's inner conflict.
+
+@passage 49 | The Price of a Free App | Feature article | F4
+Most of the apps on your phone cost nothing to download. Games, social media, photo editors, weather forecasts: all free. But as the saying goes, if you are not paying for the product, you are the product.
+
+Free apps make money in several ways. Many show advertisements, which earn more when they are carefully targeted. To target them, apps collect data: your age, location, interests, what you click on, how long you look at certain posts, even which other apps you use. This information can be combined to build a detailed profile, which may be shared with or sold to other companies.
+
+Some apps also use design techniques intended to keep you scrolling. Infinite feeds have no natural stopping point. Notifications arrive at unpredictable times, which psychologists say makes them harder to ignore. "Streaks" reward you for opening an app every single day. None of this is accidental; the longer you stay, the more ads you see and the more data is gathered.
+
+Defenders of the model say it makes useful services available to everyone, regardless of income. Without advertising, many apps would need to charge fees that some people could not afford. And many users say they do not mind seeing ads that match their interests.
+
+Privacy regulators in Australia and overseas are paying closer attention, and some laws now give users more control over how their data is used. But much still depends on users themselves: reading privacy settings, turning off unnecessary permissions, and asking a simple question before downloading anything free: what am I really paying with?
+
+@q W-02 4 | What does "if you are not paying for the product, you are the product" mean?
++ Free services make money from users' data and attention.
+- Users are sold in shops. ~L
+- Apps are always expensive. ~O
+- Users must make their own apps. ~L
+= Your information is what the company profits from.
+@q I-02 4 | Why do apps collect detailed data about users?
++ to target advertisements more effectively
+- to fix bugs in the app ~N
+- to help users find friends ~N
+- to make the app faster ~N
+= Targeted ads earn more.
+@q I-04 5 | Why are unpredictable notifications effective at keeping users engaged?
++ Psychologists say unpredictability makes them harder to ignore.
+- They are very loud. ~N
+- They only come at night. ~N
+- They are about the weather. ~N
+= The third paragraph explains this.
+@q W-01 5 | In the text, "None of this is accidental" means
++ these features are deliberately designed
+- the features happen by chance ~O
+- there are no accidents with apps ~L
+- the apps are broken ~N
+= The designs are intentional to increase use.
+@q T-02 4 | What is the role of the fourth paragraph?
++ to present the arguments of those who defend free apps
+- to explain how ads are targeted ~D
+- to give advice to users ~D
+- to describe new laws ~D
+= It begins "Defenders of the model say ..."
+@q T-03 5 | Why does the writer end with the question "what am I really paying with?"
++ to encourage readers to think critically about the hidden costs of free apps
+- to ask for donations ~N
+- to suggest apps should be banned ~O
+- to test the reader's maths ~L
+= The question challenges readers to consider data and attention as costs.
+@q I-03 5 | What is the writer's overall view?
++ Free apps have hidden costs, and users should be aware and careful.
+- All apps should cost money. ~O
+- Advertising is always harmful. ~O
+- Privacy laws have solved the problem. ~O
+= The writer acknowledges benefits but urges caution.
+@q T-01 4 | What is the main purpose of this text?
++ to inform readers about how free apps make money and encourage caution
+- to advertise a new app ~P
+- to tell a story about a gamer ~P
+- to teach readers to code ~N
+= It explains the business model and gives advice.
+
+# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+
+@link R7-P68 | C5
+
+@link R7-P69 | C5
+
+@passage 50 | The Debate Team | Narrative | B5
+Priya had been told her whole life that she was "too quiet". Teachers wrote it on reports. Relatives said it at dinner. So when Mr Hollis asked her to join the debate team, she assumed he had mixed her up with someone else.
+
+"You listen," he said. "That's rarer than talking."
+
+The first practice was a disaster. When it was her turn, Priya's mind went blank. She read her notes word for word in a voice so soft that the timekeeper asked her to start again.
+
+But Mr Hollis gave her a different job. "Don't prepare a speech," he said. "Just listen to the other team. Write down every weak point. Then answer them."
+
+At the regional final, the opposing team's first speaker was confident and loud. He made a clever joke that had the audience laughing. Priya wrote one line on her card.
+
+When it was her turn, she stood, waited for silence, and said calmly: "My opponent's joke was very funny. It was also the only evidence he gave."
+
+The room went quiet, then erupted. They won by two points.
+
+On the bus home, Priya realised she had not been too quiet. She had just been waiting for the right moment.
+
+@q L-01 1 | Why did Mr Hollis want Priya on the team?
++ She listens well.
+- She is loud. ~O
+- She is good at jokes. ~N
+- She had debated before. ~N
+= "You listen. That's rarer than talking."
+@q L-01 2 | What happened at the first practice?
++ Her mind went blank and she spoke too softly.
+- She won the debate. ~O
+- She made a joke. ~D
+- She did not attend. ~N
+= "The first practice was a disaster."
+@q I-02 2 | What new job did Mr Hollis give her?
++ to listen for weak points and answer them
+- to write the opening speech ~O
+- to keep time ~N
+- to tell jokes ~N
+= The text explains this.
+@q W-02 2 | What does "the room went quiet, then erupted" suggest?
++ The audience was stunned, then burst into applause.
+- A volcano erupted. ~L
+- The room was empty. ~N
+- People left angrily. ~O
+= The reaction shows her point hit home.
+@q I-01 2 | Why was Priya's line effective?
++ It exposed that the opponent had no real evidence.
+- It was very loud. ~O
+- It was a better joke. ~O
+- It was very long. ~N
+= She showed his joke replaced evidence.
+@q I-02 3 | What does Priya realise on the bus?
++ Her quietness was a strength when used at the right time.
+- She should talk more often. ~O
+- She does not like debating. ~O
+- She is too loud. ~O
+= "She had just been waiting for the right moment."
+@q T-03 3 | Why does the writer mention that teachers and relatives called her "too quiet"?
++ to set up a belief that the story challenges
+- to show she was rude ~N
+- to describe her family ~N
+- to explain debating rules ~N
+= The ending overturns the label.
+@q I-03 3 | What is a theme of the story?
++ Qualities others see as weaknesses can be strengths.
+- Loud people always win. ~O
+- Debating is boring. ~O
+- Jokes are never useful. ~G
+= Priya's listening won the debate.
+
+@passage 51 | The Problem with Daylight | Explanation | B5
+Most living things, including humans, have an internal body clock, known as a circadian rhythm. It runs on a cycle of roughly 24 hours and controls when we feel sleepy, when we feel alert and even when we feel hungry.
+
+The body clock is set mainly by light. When light enters the eyes, special cells send signals to a small region of the brain. In the morning, bright light tells the brain it is daytime, and the body reduces production of melatonin, the hormone that makes us sleepy. In the evening, as light fades, melatonin levels rise.
+
+Modern life confuses this system. Artificial lighting, and especially the blue light from phone and computer screens, can trick the brain into thinking it is still daytime. This can delay sleep. Shift workers, whose hours change, and travellers crossing time zones can also have disrupted body clocks. The result is often called "jet lag".
+
+To keep the body clock steady, sleep experts suggest getting natural light in the morning, keeping regular sleep and wake times, and dimming screens in the hour before bed.
+
+@q L-01 1 | What is another name for the body clock?
++ circadian rhythm
+- melatonin ~D
+- jet lag ~D
+- blue light ~D
+= The first paragraph gives this term.
+@q L-01 2 | What mainly sets the body clock?
++ light
+- food ~N
+- exercise ~N
+- noise ~N
+= "The body clock is set mainly by light."
+@q I-02 2 | Why might screens delay sleep?
++ Blue light can trick the brain into thinking it is daytime.
+- Screens are noisy. ~N
+- Screens make people hungry. ~N
+- Screens produce melatonin. ~O
+= The third paragraph explains this.
+@q W-01 2 | In the text, "disrupted" means
++ disturbed or interrupted
+- improved ~O
+- stopped forever ~O
+- measured ~N
+= Shift work and travel upset the body clock.
+@q I-04 2 | What happens to melatonin in the morning?
++ The body produces less of it.
+- The body produces more of it. ~O
+- It disappears completely. ~O
+- It turns into light. ~L
+= Bright light reduces melatonin.
+@q T-02 2 | What is the purpose of the final paragraph?
++ to give advice for keeping the body clock steady
+- to explain what melatonin is ~D
+- to describe jet lag ~D
+- to define circadian rhythm ~D
+= Sleep experts' suggestions.
+@q T-01 2 | What kind of text is this?
++ an explanation
+- a narrative ~P
+- a persuasive letter ~P
+- a poem ~P
+= It explains how the body clock works.
+@q I-03 3 | Which statement sums up the text?
++ Light controls our body clocks, and modern habits can disrupt them.
+- Melatonin is dangerous. ~O
+- Travel is always bad. ~O
+- Screens should be banned. ~O
+= The text covers both ideas.
+
+@passage 52 | The Bakery on Fifth Street | Narrative | A5
+For thirty years, the Rossi family bakery had opened at five every morning. The smell of fresh bread drifted down Fifth Street before the sun came up.
+
+When a big supermarket chain opened across the road, with a bakery section selling loaves at half the price, everyone said the Rossis were finished.
+
+Sixteen-year-old Gianna, who worked weekends, watched the customers dwindle. Her grandfather said nothing. He just kept baking.
+
+Then Gianna had an idea. She began posting short videos online: her grandfather's hands shaping dough at four in the morning, the oven door opening in a burst of steam, the old man smiling as he broke open a crusty loaf. No music, no captions, just the sound of the bakery.
+
+The videos spread. People started coming from other suburbs, then other cities. They didn't just want bread. They wanted to meet the man in the videos.
+
+A year later, the queue on Saturday mornings stretched around the corner. Her grandfather still said very little. But one morning, Gianna found a new sign above the counter, hand-painted: "Rossi & Granddaughter."
+
+@q L-01 1 | What time did the bakery open?
++ five every morning
+- four in the morning ~D
+- seven in the morning ~N
+- at noon ~N
+= "Opened at five every morning."
+@q W-01 2 | In the story, "dwindle" means
++ become fewer
+- increase ~O
+- stay the same ~O
+- argue ~N
+= Customers left for the supermarket.
+@q I-02 2 | Why did people think the Rossis were finished?
++ A supermarket opened nearby selling cheaper bread.
+- The bakery burned down. ~N
+- The grandfather retired. ~N
+- The bread was bad. ~N
+= The supermarket sold loaves at half the price.
+@q I-02 3 | Why might Gianna's videos have attracted so many people?
++ They showed the care and tradition behind the bread.
+- They were very funny. ~N
+- They had loud music. ~O
+- They advertised cheap prices. ~O
+= People wanted the experience and the man behind it.
+@q I-01 3 | What does her grandfather's silence suggest about him?
++ He lets his work speak for him.
+- He is angry with Gianna. ~O
+- He cannot speak English. ~N
+- He does not care about the bakery. ~O
+= He "just kept baking".
+@q W-02 3 | What does the new sign "Rossi & Granddaughter" show?
++ The grandfather recognises Gianna's contribution.
+- Gianna has bought the bakery. ~O
+- The bakery has a new owner. ~N
+- It is a joke. ~O
+= Adding her to the name honours her.
+@q T-03 3 | Why does the writer describe the videos as having "no music, no captions"?
++ to show their honest, simple appeal
+- to show Gianna was lazy ~O
+- to show the videos were broken ~N
+- because music is banned ~N
+= Simplicity made them authentic.
+@q I-03 3 | What is a theme of the story?
++ Authenticity and tradition can compete with cheaper alternatives.
+- Supermarkets are always better. ~O
+- Videos are a waste of time. ~O
+- Bread should be cheap. ~D
+= The bakery succeeds through its genuine character.
+
+@passage 53 | Microbes: Our Invisible Partners | Information report | A5
+For most of history, people thought of germs only as causes of disease. Today, scientists know that most microbes, including bacteria, fungi and viruses, are harmless, and many are essential to life.
+
+The human body is home to trillions of microbes, most of them living in the gut. Together, they are known as the microbiome. These microbes help digest food, produce some vitamins and train the immune system to recognise threats. Research suggests the microbiome may even influence mood and sleep, although scientists are still studying how.
+
+Each person's microbiome is unique, shaped by their birth, diet, environment and medicines. Antibiotics, which kill harmful bacteria, can also kill helpful ones, which is one reason doctors prescribe them carefully.
+
+Microbes are vital outside the body too. In soil, they break down dead plants and animals, recycling nutrients. In the ocean, tiny microbes called phytoplankton produce a large share of the oxygen in the atmosphere.
+
+Scientists believe we have identified only a small fraction of Earth's microbes. Many more remain to be discovered, and some may hold answers to problems in medicine and the environment.
+
+@q L-01 1 | Where do most of the body's microbes live?
++ in the gut
+- on the skin ~D
+- in the lungs ~N
+- in the blood ~N
+= "Most of them living in the gut."
+@q W-01 2 | In the text, "microbiome" means
++ the community of microbes living in the body
+- a type of medicine ~N
+- a disease ~O
+- a microscope ~N
+= The text defines it.
+@q I-04 2 | Which is a job microbes do in the body?
++ help digest food
+- pump blood ~N
+- cause all diseases ~O
+- make bones grow ~N
+= The second paragraph lists this.
+@q I-02 3 | Why do doctors prescribe antibiotics carefully?
++ They can kill helpful bacteria as well as harmful ones.
+- They are too expensive. ~N
+- They create new microbes. ~O
+- They only work on viruses. ~N
+= The third paragraph explains this.
+@q I-04 3 | Why are phytoplankton important?
++ They produce a large share of the atmosphere's oxygen.
+- They break down dead plants in soil. ~D
+- They live in the human gut. ~D
+- They cause disease in fish. ~N
+= The fourth paragraph explains this.
+@q T-03 3 | Why does the writer begin with how people used to think about germs?
++ to contrast an old belief with current understanding
+- to argue all germs are harmful ~O
+- to tell a history of medicine ~G
+- to describe diseases ~N
+= It sets up the text's main point.
+@q T-02 3 | How is the text organised?
++ from microbes in the body to microbes in the environment to future discoveries
+- as a story ~P
+- as arguments for and against ~P
+- in alphabetical order ~N
+= The focus moves outward.
+@q I-03 3 | What is the main idea?
++ Most microbes are harmless or helpful and essential to life.
+- Microbes should be destroyed. ~O
+- The microbiome is fully understood. ~O
+- Antibiotics are always bad. ~O
+= The text shows microbes' positive roles.
+
+@passage 54 | Elegy for a Creek | Poem | E5
+When I was small this creek was wide,
+a brown slow road between the gums.
+We swung on ropes and dropped inside
+the cool, and swam till dusk and drums
+
+of frogs began. My father showed
+me where the yabbies hid in mud.
+The kingfishers like jewels glowed.
+The water tasted green, like blood
+
+tastes red. And now I bring my son.
+The ropes are gone. The banks are bare.
+A trickle, warm beneath the sun,
+lies thin as breath. The frogs aren't there.
+
+He asks me, "Was it always so?"
+I tell him no. I tell him no.
+
+@q L-01 2 | What did the speaker's father show them?
++ where yabbies hid in mud
+- how to swing on ropes ~D
+- where kingfishers nested ~D
+- how to fish ~N
+= "My father showed / me where the yabbies hid."
+@q W-02 3 | The creek is called "a brown slow road". This suggests
++ it was wide and gently flowing
+- it was a dirt road ~L
+- it was polluted ~O
+- cars drove on it ~L
+= A slow road is calm and wide.
+@q W-02 3 | Kingfishers "like jewels glowed" suggests they were
++ brightly coloured and precious
+- made of stones ~L
+- very large ~N
+- dull ~O
+= Jewels are colourful and valuable.
+@q I-04 3 | What has changed about the creek now?
++ It is a thin trickle and the frogs are gone.
+- It is wider. ~O
+- It has more birds. ~O
+- It is cold. ~O
+= "A trickle ... The frogs aren't there."
+@q W-02 4 | "Thin as breath" emphasises that the creek is
++ fragile and barely there
+- full of life ~O
+- noisy ~N
+- polluted ~G
+= Breath is faint and slight.
+@q I-01 4 | Why does the speaker repeat "I tell him no"?
++ to stress grief and insistence that it was once much better
+- because the son did not hear ~L
+- to refuse to answer ~O
+- because the speaker is angry with the son ~O
+= Repetition adds emotional weight.
+@q T-01 4 | An elegy is a poem of mourning. Why is the title fitting?
++ The poem mourns the loss of the creek as it was.
+- The creek has died and been buried. ~L
+- It is about a funeral. ~L
+- It praises the new creek. ~O
+= The speaker grieves the creek's decline.
+@q I-03 4 | What is the main idea of the poem?
++ A loved natural place has been lost over one generation.
+- Children should swim in creeks. ~D
+- Fathers are good teachers. ~D
+- Frogs are noisy. ~D
+= The contrast between past and present shows loss.
+
+@passage 55 | Should Social Media Have an Age Limit? | Discussion | E5
+In late 2024, the Australian Parliament passed a law setting a minimum age of 16 for many social media platforms. The law, which began to take effect in late 2025, requires companies to take reasonable steps to stop younger users from having accounts. It was one of the strictest laws of its kind in the world and sparked intense debate.
+
+Supporters argued that social media can harm young people's mental health. They pointed to concerns about cyberbullying, harmful content, addictive design and pressure around body image. Many parents said the law gave them backing to say "no" when children asked for accounts.
+
+Critics raised several concerns. Some young people use social media to connect with friends, find support and explore interests, especially those who feel isolated, such as young people in remote areas. Others questioned how age could be checked without collecting sensitive personal information. Some argued that a ban would push teenagers to less safe corners of the internet, and that education about safe use would be more effective.
+
+Others suggested that the responsibility should lie with technology companies, which could make their platforms safer for everyone, rather than relying only on age limits.
+
+How well the law works, and whether other countries follow, is still being watched closely.
+
+@q L-01 2 | What minimum age did the law set?
++ 16
+- 13 ~N
+- 18 ~N
+- 14 ~N
+= "A minimum age of 16."
+@q I-04 3 | Which concern did supporters raise?
++ social media can harm young people's mental health
+- age checks could collect personal information ~O
+- remote young people would be isolated ~O
+- teenagers would move to unsafe sites ~O
+= Supporters pointed to mental health.
+@q I-02 3 | Why might the law particularly affect young people in remote areas?
++ They may use social media to connect when they feel isolated.
+- They do not have internet. ~N
+- They are older. ~N
+- They prefer television. ~N
+= Critics made this point.
+@q W-01 3 | In the text, "addictive design" means
++ features made to keep people using an app
+- attractive colours ~N
+- a type of computer ~N
+- safe settings ~O
+= Design that makes it hard to stop.
+@q I-02 4 | Why might age checks be a privacy concern?
++ They may require collecting sensitive personal information.
+- They are too easy. ~N
+- They take too long. ~G
+- They are done by parents. ~N
+= Critics questioned how age could be checked safely.
+@q T-02 3 | What is the role of the fourth paragraph?
++ to suggest a different approach focused on technology companies
+- to support the age limit ~O
+- to describe the law ~D
+- to conclude the debate ~D
+= It shifts responsibility to companies.
+@q T-03 4 | Why does the writer end by saying the law is "still being watched closely"?
++ to show its effects are not yet known
+- to say the law has failed ~O
+- to argue for the law ~O
+- to say the law was cancelled ~N
+= It leaves the outcome open.
+@q T-01 3 | What is the writer's approach?
++ to present different views on the law
+- to persuade readers to delete social media ~O
+- to tell a personal story ~P
+- to explain how to make an account ~P
+= It is a discussion.
+
+@passage 56 | The Last Light | Narrative | D5
+The power had been out for three days when Grandad decided to tell the story.
+
+We were sitting around the kerosene lamp in the kitchen, Mum, my brother Kai and me, listening to the wind throw rain against the windows. The flood had cut the road in both directions. The phone towers were down. For the first time in my life, nobody could reach us and we could reach nobody.
+
+"In 1974," Grandad began, "the river came up higher than this."
+
+He told us about the night he and his brothers had rowed a tin boat down the main street, collecting neighbours from rooftops. About Mrs Pickering, who refused to leave without her piano, and how they had floated it on two doors tied together. About the dog that swam into the boat and refused to leave and lived with them for twelve years.
+
+We had heard none of this before. Grandad was not a talker.
+
+When the lamp flickered, Kai turned on his phone torch out of habit, then switched it off again. It seemed wrong somehow.
+
+The next morning, the water began to drop. By the end of the week, the power was back and the phones were buzzing. But Kai and I kept asking Grandad for stories, and for the first time, he kept telling them.
+
+@q L-01 3 | How long had the power been out?
++ three days
+- three hours ~N
+- a week ~D
+- one night ~N
+= "The power had been out for three days."
+@q I-02 3 | Why could nobody reach the family?
++ The flood had cut the roads and the phone towers were down.
+- They had turned off their phones. ~O
+- They had moved away. ~N
+- Grandad hid the phones. ~N
+= The second paragraph explains this.
+@q I-01 4 | Why might Grandad choose this moment to tell his story?
++ The flood reminded him of 1974 and there were no distractions.
+- He was asked by the police. ~N
+- He wanted to scare them. ~O
+- He had just remembered it. ~N
+= The situation echoed his past.
+@q I-04 4 | Which detail shows the 1974 rescuers' creativity?
++ floating a piano on two doors tied together
+- rowing a tin boat ~D
+- collecting neighbours from rooftops ~D
+- a dog swimming into the boat ~D
+= Using doors as a raft was an inventive solution.
+@q I-01 4 | Why did Kai switch his phone torch off again?
++ Using the phone felt like it would break the special atmosphere.
+- The battery was flat. ~O
+- Grandad told him to. ~N
+- The torch was broken. ~N
+= "It seemed wrong somehow."
+@q W-02 4 | What does "Grandad was not a talker" add to the story?
++ It shows how unusual and special the storytelling was.
+- It shows Grandad was rude. ~O
+- It shows Grandad could not speak. ~L
+- It shows Grandad was bored. ~N
+= His usual silence makes the moment significant.
+@q T-03 5 | Why does the writer contrast the dark kitchen with the phones "buzzing" later?
++ to show how disconnection allowed a deeper family connection
+- to show phones are dangerous ~O
+- to describe the flood damage ~N
+- to explain how power works ~N
+= Losing technology led to sharing stories.
+@q I-03 5 | What is a theme of the story?
++ Hardship can create unexpected moments of connection.
+- Floods are always fun. ~O
+- Phones should be banned. ~O
+- Pianos are heavy. ~D
+= The flood brought the family together.
+
+@passage 57 | Antibiotic Resistance | Information report | D5
+When penicillin became widely available in the 1940s, it transformed medicine. Infections that had once killed people, such as pneumonia and infected wounds, could suddenly be cured. Antibiotics became one of the most important medical tools in history.
+
+But almost from the start, scientists noticed a problem. Bacteria reproduce very quickly, and random changes in their genes sometimes make a few of them resistant to an antibiotic. When the antibiotic kills the other bacteria, the resistant ones survive and multiply. Over time, the antibiotic stops working against that type of bacteria.
+
+Overuse speeds up this process. Antibiotics are sometimes prescribed for illnesses they cannot treat, such as colds and flu, which are caused by viruses. People sometimes stop taking antibiotics early, or use leftover tablets. In many countries, large amounts of antibiotics are given to farm animals to help them grow.
+
+The World Health Organization describes antimicrobial resistance as one of the top global public health threats. Without action, it warns, common infections and minor injuries could once again become deadly.
+
+Solutions include using antibiotics only when needed, finishing prescribed courses as directed by a doctor, improving hygiene to prevent infections, and developing new antibiotics, a process that is slow and expensive.
+
+@q L-01 3 | When did penicillin become widely available?
++ the 1940s
+- the 1840s ~N
+- the 1990s ~N
+- the 1740s ~N
+= "In the 1940s."
+@q I-02 3 | How do bacteria become resistant?
++ Random gene changes let a few survive and multiply.
+- They learn from doctors. ~L
+- They eat the antibiotics. ~N
+- They hide in viruses. ~N
+= The second paragraph explains this.
+@q I-02 4 | Why don't antibiotics help with colds and flu?
++ Colds and flu are caused by viruses.
+- They are too mild. ~N
+- They are caused by bacteria. ~O
+- Antibiotics only work on adults. ~N
+= Antibiotics work against bacteria, not viruses.
+@q I-04 4 | Which practice can speed up resistance?
++ stopping antibiotics early or using leftovers
+- improving hygiene ~O
+- finishing prescribed courses ~O
+- developing new antibiotics ~O
+= The third paragraph lists this.
+@q W-01 4 | In the text, "transformed" means
++ changed greatly
+- slowed down ~O
+- harmed ~O
+- copied ~N
+= Penicillin greatly changed medicine.
+@q T-02 4 | How is the report organised?
++ history, cause, contributing factors, threat, solutions
+- a story told in first person ~P
+- arguments for and against ~P
+- a list of medicines ~N
+= Each paragraph has a clear role.
+@q T-03 5 | Why does the writer quote the World Health Organization?
++ to add authority and show the seriousness of the issue
+- to criticise the WHO ~O
+- to give a definition of penicillin ~D
+- to tell a story ~P
+= A respected source strengthens the point.
+@q I-03 5 | What is the main idea?
++ Antibiotic resistance is a serious, growing threat that requires careful action.
+- Antibiotics no longer work at all. ~O
+- Penicillin should be banned. ~O
+- Farm animals are healthy. ~N
+= The text explains the threat and solutions.
+
+@passage 58 | The Cartographer's Error | Narrative | F5
+In 1862, a surveyor named Elias Grant was sent to map an unexplored stretch of coastline in the colony. He returned after four months with a chart of exquisite detail: every cove, reef and headland drawn in fine black ink. The colonial office praised it. Ships began to use it.
+
+Only Grant knew about the island.
+
+On his twelfth day out, in fog, he had sighted it: a low green shape, perhaps two miles offshore. When the fog lifted, it was gone. He searched for three days and found nothing. His instruments said there was only deep water.
+
+He could have left it off. Instead, he drew it faintly, in pencil, with a question mark beside it.
+
+The office was furious. "A chart is a statement of fact," wrote his superior. "Not a confession of doubt." Grant was told to erase it. He refused, and was quietly dismissed.
+
+Twenty years later, a navy ship carrying a new kind of depth-sounding equipment passed the same stretch of water. The crew found a shallow reef, just below the surface at low tide, at exactly the spot Grant had marked. The fog, the light and the tide had made it look, for a moment, like land.
+
+Grant had died two years earlier. His chart, with its pencil island and question mark, now hangs in a maritime museum under a small brass plaque: "He drew what he saw."
+
+Note: This is a fictional story set in colonial Australia.
+
+@q I-02 4 | Why did Grant search for three days?
++ He wanted to confirm the island he had glimpsed in the fog.
+- He was lost. ~N
+- He was ordered to. ~N
+- He wanted to land there. ~O
+= He saw it once, then it vanished.
+@q I-01 4 | Why did Grant draw the island in pencil with a question mark?
++ He was honest about what he had seen while showing he was unsure.
+- He ran out of ink. ~L
+- He wanted to trick the office. ~O
+- He was certain it was there. ~O
+= The pencil and question mark show doubt.
+@q W-02 5 | What does the superior mean by "Not a confession of doubt"?
++ Charts should only show certainties, not uncertain observations.
+- Grant confessed to a crime. ~L
+- Charts should be written as stories. ~N
+- The superior doubted Grant's skill. ~G
+= The office saw uncertainty as unacceptable.
+@q I-01 5 | What does Grant's refusal to erase the island reveal about him?
++ He valued honesty over his own career.
+- He was stubborn without reason. ~O
+- He wanted to be famous. ~O
+- He did not understand the order. ~N
+= He was dismissed rather than remove it.
+@q I-02 5 | Why might the reef have looked like an island?
++ Fog, light and tide made it appear like land for a moment.
+- It was a real island that sank. ~O
+- It was covered in trees. ~N
+- Grant's instruments were broken. ~N
+= The text explains this.
+@q T-03 5 | Why is the plaque "He drew what he saw" significant?
++ It honours Grant's honesty, the quality that got him dismissed.
+- It criticises Grant for drawing badly. ~O
+- It describes his drawing style. ~G
+- It is the museum's motto. ~N
+= It reverses the office's judgement.
+@q T-02 4 | Why does the writer reveal the reef only near the end?
++ to create suspense and vindicate Grant
+- because the reef was unimportant ~O
+- to explain how charts are drawn ~N
+- to introduce a new character ~N
+= Delaying the discovery builds impact.
+@q I-03 5 | What is a central theme?
++ Honest uncertainty can be more valuable than false certainty.
+- Fog is dangerous. ~G
+- Maps are always correct. ~O
+- Surveyors should obey orders. ~O
+= Grant's honest mark proved important.
+
+@passage 59 | In Defence of Boredom | Persuasive | F5
+We live in an age that treats boredom as a problem to be solved. Waiting for a bus? Check your phone. A pause in conversation? Scroll. A long car trip? Screens for everyone. We have almost eliminated the empty moment. I want to argue that we should bring it back.
+
+Boredom is uncomfortable, and that is precisely its value. When the mind has nothing to occupy it, it begins to wander, and research suggests that mind-wandering is closely linked to creativity. In one well-known study, participants who first completed a dull task, copying numbers from a phone book, came up with more creative ideas afterwards than those who had not.
+
+Boredom also pushes us to act. It is a signal that our current situation is not satisfying, nudging us to seek new goals, hobbies or challenges. Many people can trace a lifelong interest back to a long, empty afternoon in childhood when there was "nothing to do".
+
+When we fill every gap with a screen, we deny ourselves these benefits. We also lose the ability to tolerate discomfort, an important skill in a world that is not always entertaining.
+
+Of course, not all boredom is useful. Chronic boredom, at school or work, can be a sign that something needs to change. But the brief, ordinary boredom of waiting is different.
+
+So next time you are bored, resist the urge to reach for your phone. Look out the window. Let your thoughts drift. You might be surprised where they take you.
+
+@q I-02 4 | What does the writer suggest is the main value of boredom?
++ It allows the mind to wander, which can lead to creativity.
+- It helps people sleep. ~N
+- It makes time go faster. ~O
+- It improves eyesight. ~N
+= The second paragraph explains this.
+@q I-04 4 | What did the study described in the text suggest?
++ People who did a dull task first were more creative afterwards.
+- Phone books are interesting. ~L
+- Boredom reduces creativity. ~O
+- Copying numbers is useful work. ~N
+= The study supports the writer's argument.
+@q W-02 5 | What does "We have almost eliminated the empty moment" mean?
++ We fill nearly every spare moment with activity, especially screens.
+- We have no time at all. ~O
+- Moments are disappearing. ~L
+- Rooms are always full. ~L
+= Phones fill gaps that used to be empty.
+@q T-03 5 | Why does the writer open with a series of short questions and answers?
++ to show quickly and vividly how we avoid boredom
+- to quiz the reader ~P
+- to argue for screens ~O
+- to describe a bus trip ~G
+= The rapid examples reflect constant screen use.
+@q T-03 5 | Why does the writer distinguish chronic boredom from ordinary boredom?
++ to show a balanced view and limit the argument to ordinary boredom
+- to argue that all boredom is good ~O
+- to argue that all boredom is bad ~O
+- to change topic ~N
+= The concession strengthens credibility.
+@q I-02 5 | Why does the writer think tolerating discomfort is important?
++ The world is not always entertaining.
+- Discomfort is always good. ~O
+- Screens are uncomfortable. ~N
+- It helps people sleep. ~N
+= The fourth paragraph explains this.
+@q T-02 4 | What is the role of the final paragraph?
++ to give readers a direct suggestion to act on
+- to introduce new research ~D
+- to give a counter-argument ~D
+- to define boredom ~D
+= It urges readers to resist their phones.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers that some boredom is valuable
+- to explain how phones work ~P
+- to describe a study in detail ~D
+- to complain about school ~N
+= The text argues for boredom.
+
+# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+
+@link R7-P80 | C6
+
+@link R7-P81 | C6
+
+@passage 60 | The Part-Time Job | Narrative | B6
+Jordan got his first job at fifteen, stacking shelves at the local supermarket on Thursday nights and Saturday mornings. He thought it would be easy money.
+
+On his first night, the supervisor, Deb, handed him a price gun and a trolley piled high with tinned tomatoes. "Front-face everything," she said. "Labels out, cans lined up. Customers notice."
+
+Jordan didn't see why it mattered. But by ten o'clock, his aisle looked like a photograph. He stood back and felt something he hadn't expected: pride.
+
+There were bad nights too. A customer shouted at him because the bread had sold out. A carton of eggs slipped and smashed across the floor. One Saturday, he had to work through his friend's birthday party.
+
+But he learned things. How to talk to a stranger who was upset. How to fix a mistake without making excuses. How long eight hours actually is.
+
+At the end of his first year, Deb gave him a new name badge. Under his name it said "Team Leader".
+
+"Don't let it go to your head," she said. "You still have to front-face the tomatoes."
+
+@q L-01 1 | When did Jordan work?
++ Thursday nights and Saturday mornings
+- every afternoon ~N
+- Sundays only ~N
+- school holidays ~N
+= The first paragraph gives this.
+@q W-01 2 | In the story, "front-face" means
++ arrange products neatly with labels facing out
+- greet customers ~N
+- clean the floor ~N
+- check prices ~D
+= Deb explains: "Labels out, cans lined up."
+@q I-01 2 | Why did Jordan feel pride at the end of his first night?
++ He saw how good his neat aisle looked.
+- Deb gave him a raise. ~N
+- Customers thanked him. ~N
+- He finished early. ~N
+= "His aisle looked like a photograph."
+@q I-04 2 | Which was one of the "bad nights"?
++ A customer shouted about the bread.
+- He was made team leader. ~O
+- He front-faced the tomatoes. ~O
+- He learned to talk to strangers. ~O
+= The fourth paragraph lists bad nights.
+@q I-02 2 | What skills did Jordan learn from the job?
++ dealing with upset people and owning his mistakes
+- how to bake bread ~N
+- how to drive a forklift ~N
+- how to price items online ~N
+= The fifth paragraph lists them.
+@q W-02 3 | What does "Don't let it go to your head" mean?
++ Don't become arrogant because of the promotion.
+- Don't wear the badge on your head. ~L
+- Don't forget your training. ~G
+- Don't get a headache. ~L
+= It is a warning against pride.
+@q T-03 3 | Why does the story end with Deb mentioning the tomatoes again?
++ to link back to the beginning and add humour
+- to show Jordan failed ~O
+- to show tomatoes are important food ~N
+- to introduce a new task ~N
+= It echoes the first night.
+@q I-03 3 | What is a theme of the story?
++ Ordinary work can build skills and self-respect.
+- Jobs are always easy. ~O
+- Supermarkets are boring. ~O
+- Teenagers should not work. ~O
+= Jordan grows through his job.
+
+@passage 61 | Why Do We Yawn? | Explanation | B6
+Everyone yawns. Babies yawn even before they are born. Many animals yawn too, including dogs, cats and fish. Yet scientists still debate exactly why we do it.
+
+One older idea was that yawning brings extra oxygen into the body when levels are low. However, experiments in which people breathed air with extra oxygen found they yawned just as often, so this explanation is now considered unlikely.
+
+A more popular theory today is that yawning helps cool the brain. When we yawn, we take in a large breath of air and stretch the jaw, increasing blood flow to the head. Some studies have found that people yawn less when they hold a cold pack to their forehead, and more often when the air is warm but not hot.
+
+Yawning is also famously contagious. Seeing, hearing or even reading about yawning can make people yawn. Some researchers believe this may be linked to empathy, our ability to share others' feelings, because people are more likely to catch a yawn from friends and family than from strangers.
+
+Have you yawned yet while reading this?
+
+@q L-01 1 | Which animals are mentioned as yawning?
++ dogs, cats and fish
+- birds and snakes ~N
+- horses and cows ~N
+- only humans ~O
+= The first paragraph lists them.
+@q I-02 2 | Why is the oxygen theory now considered unlikely?
++ People with extra oxygen yawned just as often.
+- Animals don't need oxygen. ~N
+- Babies don't breathe. ~N
+- It was never tested. ~O
+= Experiments disproved it.
+@q I-04 2 | What evidence supports the brain-cooling theory?
++ People yawn less with a cold pack on their forehead.
+- People yawn more with extra oxygen. ~O
+- Fish yawn underwater. ~D
+- People yawn when reading. ~D
+= The third paragraph gives this evidence.
+@q W-01 2 | In the text, "contagious" means
++ easily passed from one person to another
+- dangerous ~O
+- very loud ~N
+- rare ~O
+= Seeing a yawn can cause a yawn.
+@q I-02 2 | Why do some researchers link yawning to empathy?
++ People catch yawns more from those they are close to.
+- Yawning makes people kind. ~O
+- Strangers yawn more. ~O
+- Empathy cools the brain. ~N
+= Friends and family pass on yawns more.
+@q T-03 3 | Why does the writer end with "Have you yawned yet while reading this?"
++ to engage the reader with a playful example of contagious yawning
+- to test the reader's knowledge ~P
+- to criticise the reader ~N
+- to introduce a new theory ~N
+= Reading about yawning can trigger one.
+@q T-02 2 | How does the text present the different theories?
++ It explains an older theory, then why a newer one is favoured.
+- It argues strongly for one only. ~O
+- It tells a story. ~P
+- It lists animals. ~D
+= It compares ideas using evidence.
+@q I-03 3 | What is the main idea?
++ Scientists have several theories about yawning but are still not certain why it happens.
+- Yawning brings in oxygen. ~O
+- Only humans yawn. ~O
+- Yawning is dangerous. ~N
+= The opening says scientists still debate it.
+
+@passage 62 | The Tutor | Narrative | A6
+Aisha was the top maths student in Year 9, so when Mrs Lam asked her to tutor Connor on Tuesday afternoons, she agreed without thinking.
+
+Connor was not grateful. He arrived late, slouched in his chair and said, "I'm just dumb at maths. Everyone knows."
+
+The first three sessions went nowhere. Aisha explained fractions three different ways. Connor stared at the table.
+
+In the fourth session, frustrated, Aisha pushed the worksheet away. "What do you actually like doing?"
+
+Connor shrugged. "Building stuff. My uncle and I are making a cubby for my sister."
+
+"Show me the plans."
+
+He pulled a crumpled piece of paper from his pocket. It was covered in measurements, angles and calculations. Aisha checked them. They were all right.
+
+"Connor," she said slowly, "you just did about six things we've been studying all term."
+
+He looked at the page as if he had never seen it before.
+
+From then on, every Tuesday, they worked on the cubby. Lengths, areas, angles, costs. By the end of term, the cubby was finished, and Connor's test score had gone up by thirty marks.
+
+@q L-01 1 | Who asked Aisha to tutor Connor?
++ Mrs Lam
+- Connor's uncle ~N
+- Connor ~N
+- Aisha's parents ~N
+= "Mrs Lam asked her to tutor Connor."
+@q L-01 2 | What was Connor building with his uncle?
++ a cubby for his sister
+- a bookshelf ~N
+- a car ~N
+- a fence ~N
+= "Making a cubby for my sister."
+@q I-01 2 | What does Connor's statement "I'm just dumb at maths" show?
++ He has a low opinion of his own ability.
+- He is very confident. ~O
+- He is joking. ~O
+- He likes maths. ~O
+= He has given up on himself.
+@q I-02 3 | Why did Aisha ask what Connor liked doing?
++ She was frustrated and wanted a new way to reach him.
+- She wanted to end the session. ~O
+- She was making conversation. ~G
+- Mrs Lam told her to. ~N
+= The usual explanations were not working.
+@q I-02 3 | Why was Aisha surprised by Connor's plans?
++ They showed he could already do the maths he thought he couldn't.
+- They were very messy. ~G
+- They were wrong. ~O
+- They were drawn by his uncle. ~N
+= His calculations were all correct.
+@q W-02 3 | Connor "looked at the page as if he had never seen it before". This suggests
++ he was seeing his own work in a new way
+- he had forgotten his plans ~L
+- he could not read ~N
+- he was angry ~N
+= He realises it is maths.
+@q T-03 3 | Why does the writer give the exact improvement of thirty marks?
++ to show clear evidence that the new approach worked
+- to show Connor cheated ~N
+- to show Aisha's marks ~D
+- to describe the cubby ~N
+= A specific number makes the result concrete.
+@q I-03 3 | What is a theme of the story?
++ People learn best when learning connects to their interests.
+- Some people can never learn maths. ~O
+- Tutoring is a waste of time. ~O
+- Cubbies are easy to build. ~D
+= Connor learned through his project.
+
+@passage 63 | The Great Pacific Garbage Patch | Information report | A6
+Somewhere between Hawaii and California lies one of the largest accumulations of rubbish on Earth. It is known as the Great Pacific Garbage Patch.
+
+Despite its name, the patch is not a solid island of rubbish you could walk on. Most of it consists of small pieces of plastic, many smaller than a grain of rice, spread through the water like flakes in a snow globe. Larger items, such as fishing nets, crates and bottles, are also present. Scientists estimate the patch covers an area about twice the size of Texas.
+
+It forms because of ocean currents. Large systems of rotating currents, called gyres, sweep floating debris from around the Pacific into a central area, where it collects.
+
+The plastic harms wildlife. Turtles mistake plastic bags for jellyfish. Seabirds feed plastic fragments to their chicks. Abandoned fishing nets, sometimes called "ghost nets", continue to trap and drown animals.
+
+Cleaning up the patch is extremely difficult because of its size and the tiny size of most pieces. Projects have tested floating barriers to collect larger debris, but most scientists agree the most important step is stopping more plastic from entering the ocean.
+
+@q L-01 1 | Where is the Great Pacific Garbage Patch?
++ between Hawaii and California
+- near Australia ~N
+- in the Atlantic ~N
+- near Japan only ~N
+= The first sentence gives this.
+@q I-04 2 | What is most of the patch made of?
++ small pieces of plastic
+- a solid island of rubbish ~O
+- seaweed ~N
+- dead fish ~N
+= Most consists of small plastic pieces.
+@q W-01 2 | In the text, "gyres" are
++ large systems of rotating ocean currents
+- types of fish ~N
+- floating barriers ~D
+- fishing nets ~D
+= The text defines them.
+@q W-02 2 | Why does the writer compare the plastic to "flakes in a snow globe"?
++ to show the pieces are tiny and spread through the water
+- to show the water is cold ~L
+- to show the patch is beautiful ~O
+- to show it is a toy ~L
+= The simile shows how the particles are scattered.
+@q I-02 3 | Why are abandoned fishing nets called "ghost nets"?
++ They keep trapping animals with no one using them.
+- They are white. ~L
+- They are invisible. ~L
+- They were used long ago. ~G
+= They continue to catch animals.
+@q I-02 3 | Why is the patch hard to clean up?
++ It is huge and most pieces are tiny.
+- It is too deep. ~N
+- It is guarded. ~N
+- It moves every day to a new ocean. ~O
+= The last paragraph explains this.
+@q T-03 3 | Why does the writer say "Despite its name"?
++ to correct a common misunderstanding about the patch
+- to argue the name is perfect ~O
+- to change the topic ~N
+- to explain where the name came from ~G
+= People imagine a solid island.
+@q I-03 3 | What do most scientists agree is the most important step?
++ stopping more plastic from entering the ocean
+- building floating barriers ~D
+- moving the patch ~N
+- saving the turtles ~G
+= The final sentence says this.
+
+@passage 64 | The Old House | Poem | E6
+The house remembers everything:
+the scuffs where children ran,
+the marks upon the kitchen door
+where height was measured, and began
+
+to climb year after year
+in pencil, then in pen,
+then stopped. The names are faint now.
+The children grown, gone, then
+
+the slow returning: weekends, Christmas,
+a grandchild on a hip,
+the kettle on, the creaking stair,
+the screen door's broken clip.
+
+They've sold it now. The new folks paint
+the kitchen door bright white.
+The house says nothing. Houses don't.
+But something dims its light.
+
+@q L-01 2 | Where were the children's heights marked?
++ on the kitchen door
+- on the stair ~D
+- on the screen door ~D
+- on the wall outside ~N
+= "The marks upon the kitchen door."
+@q I-02 3 | What does the change from "pencil, then in pen, then stopped" show?
++ the children grew up and stopped being measured
+- they ran out of pencils ~L
+- the door was replaced ~N
+- the parents forgot ~G
+= The marks show growth over the years.
+@q W-02 3 | "The house remembers everything" is an example of
++ giving a house human qualities
+- a fact about houses ~L
+- a rhyme ~N
+- a question ~N
+= Houses cannot literally remember.
+@q I-01 4 | What does the third stanza suggest about the family?
++ The grown children kept coming back, bringing their own children.
+- They never visited. ~O
+- They moved overseas. ~N
+- They sold the house early. ~O
+= Weekends, Christmas and a grandchild.
+@q I-02 4 | Why is painting the door "bright white" significant?
++ It erases the height marks and the family's history.
+- It makes the kitchen brighter. ~G
+- The new owners are artists. ~N
+- The door was dirty. ~N
+= The marks would be covered over.
+@q T-03 4 | What is the effect of "The house says nothing. Houses don't."?
++ It admits houses cannot feel, while still suggesting loss.
+- It shows the speaker is angry with the house. ~O
+- It ends the poem happily. ~O
+- It shows the house is empty. ~G
+= The next line suggests the house is changed anyway.
+@q T-02 4 | How is the poem organised?
++ It moves through time from childhood to the house being sold.
+- It describes one day. ~O
+- It lists the rooms of a house. ~N
+- It is a conversation. ~P
+= The stanzas move forward through the years.
+@q I-03 4 | What is the poem mainly about?
++ the memories a family home holds and the sadness of leaving them
+- how to measure children ~D
+- painting a kitchen ~D
+- fixing a screen door ~D
+= The poem traces a family's history in a house.
+
+@passage 65 | Should Cities Ban Cars from Their Centres? | Discussion | E6
+Several European cities, including Oslo and parts of Paris and Barcelona, have dramatically reduced car access to their central areas. Streets once filled with traffic now have cycle lanes, outdoor cafes, trees and play spaces. Should Australian cities follow?
+
+Supporters say car-free centres are healthier, quieter and safer. Fewer cars mean less air pollution and fewer road injuries. People walk and cycle more, which improves fitness. Some businesses report that pedestrians spend more time and money in shops when streets are pleasant to walk along.
+
+Opponents argue that Australian cities are very different from European ones. Our cities are spread out, and many people live far from public transport. For them, driving into the city may be the only realistic option. Some retailers fear losing customers who cannot easily reach them. People with disabilities, older residents and tradespeople carrying tools may also find car-free areas difficult.
+
+Many experts suggest a gradual approach: improving public transport and bike paths first, creating car-free zones on certain streets or days, and ensuring access for those who need it, such as delivery and emergency vehicles.
+
+The debate is ultimately about what city centres are for, and who they should serve.
+
+@q L-01 2 | Which city is named as having reduced car access?
++ Oslo
+- Sydney ~N
+- Melbourne ~N
+- Tokyo ~N
+= Oslo is listed.
+@q I-04 3 | Which is a benefit given by supporters?
++ less air pollution and fewer road injuries
+- easier parking ~O
+- more cars in the city ~O
+- fewer bike lanes ~O
+= The second paragraph lists this.
+@q I-02 3 | Why might Australian cities be different from European ones?
++ They are more spread out, with many people far from public transport.
+- They have more trains. ~O
+- They have no cars. ~N
+- They are older. ~N
+= Opponents make this point.
+@q W-01 3 | In the text, "pedestrians" are
++ people walking
+- people driving ~O
+- cyclists ~D
+- shop owners ~N
+= Pedestrians walk along streets.
+@q I-02 4 | Why might tradespeople find car-free areas difficult?
++ They need to carry tools.
+- They dislike walking. ~N
+- They work at night. ~N
+- They drive bikes. ~N
+= The third paragraph mentions this.
+@q T-02 3 | What is the purpose of the fourth paragraph?
++ to describe a gradual, compromise approach
+- to support an immediate ban ~O
+- to reject the idea completely ~O
+- to describe European cities ~D
+= It suggests steps over time.
+@q T-03 4 | What deeper question does the conclusion raise?
++ what city centres are for and who they serve
+- how to build cars ~N
+- which city is best ~N
+- how much parking costs ~D
+= The final sentence states this.
+@q T-01 3 | What kind of text is this?
++ a discussion
+- a narrative ~P
+- a procedure ~P
+- an advertisement ~P
+= It presents different viewpoints.
+
+@passage 66 | The Visitor's Book | Narrative | D6
+The hut sat high on the ridge, a tin shed with four bunks, a water tank and a visitor's book chained to the table. Lena and her father reached it at dusk, soaked and exhausted after nine hours of walking.
+
+While her father lit the stove, Lena opened the book. It went back fifteen years. Most entries were brief: names, dates, the weather. "Cold!" "Saw a wombat." "Knees destroyed."
+
+But one entry stood out, written in shaky blue handwriting from six years earlier. "Third time up here. First time alone. Mum always said this was her favourite place in the world. I scattered her ashes over the eastern edge this morning. I think she would have liked the view. — Sophie."
+
+Below it, other walkers had added notes. "Thinking of you, Sophie." "We looked out from the eastern edge too." "Your mum had great taste." Dozens of them, from people who had never met her.
+
+Lena showed her father. He read it slowly, then sat quiet for a while. Lena's mother had left when she was small, and they rarely talked about her.
+
+The next morning, before they set off, Lena wrote her own entry: "Dad and me. Wet, then sunny. Sophie, we stood at the eastern edge too." Then, after a moment, she added: "Maybe I'll bring Mum one day, if she wants to come."
+
+Her father read it over her shoulder. He didn't say anything. But he squeezed her shoulder before they shut the door.
+
+@q L-01 3 | How long had Lena and her father walked?
++ nine hours
+- six hours ~D
+- fifteen hours ~D
+- four hours ~D
+= "After nine hours of walking."
+@q I-02 3 | Why was Sophie's entry different from most others?
++ It was personal and emotional, about her mother's ashes.
+- It was the longest. ~G
+- It was written in red. ~N
+- It was the first entry. ~N
+= Most entries were brief notes about weather.
+@q I-01 4 | Why might strangers have added notes under Sophie's entry?
++ They were moved by her loss and wanted to show support.
+- They knew her mother. ~O
+- They were told to. ~N
+- They wanted to correct her spelling. ~N
+= People who never met her responded with kindness.
+@q I-01 4 | Why did Lena's father "sit quiet for a while"?
++ The entry made him think about Lena's absent mother.
+- He was too tired to speak. ~G
+- He did not like the book. ~O
+- He was angry with Lena. ~O
+= They rarely talked about her mother.
+@q I-02 4 | What does Lena's last line suggest?
++ She is open to reconnecting with her mother someday.
+- Her mother is coming on the walk. ~O
+- She wants to scatter ashes. ~O
+- She is angry with her mother. ~O
+= "If she wants to come."
+@q W-02 4 | What does the father squeezing Lena's shoulder show?
++ silent support for what she wrote
+- he wants her to hurry ~N
+- he is angry ~O
+- he is cold ~L
+= A gentle gesture without words.
+@q T-03 5 | Why is the visitor's book an effective device in the story?
++ It connects strangers' experiences and prompts Lena's reflection.
+- It describes the hut's history. ~G
+- It explains how to walk safely. ~P
+- It lists animals seen. ~D
+= The book links Sophie's story to Lena's.
+@q I-03 5 | What is a theme of the story?
++ Shared experiences can connect people and open up difficult feelings.
+- Walking is exhausting. ~D
+- Huts should not have visitors' books. ~O
+- Wombats live on ridges. ~D
+= Strangers' words help Lena express something personal.
+
+@passage 67 | The Science of Lying | Explanation | D6
+Lying is common. Studies suggest most people tell at least one or two lies a day, many of them small "white lies" told to be polite, such as praising a gift we do not like.
+
+Children begin lying around the age of two or three. Psychologists see this as a developmental milestone, because to lie successfully a child must understand that other people have different thoughts and knowledge from their own. This ability is called theory of mind.
+
+Many people believe they can spot a liar by signs such as avoiding eye contact or fidgeting. Research suggests this is largely a myth. In experiments, people correctly identify lies only slightly more often than they would by chance, about 54 per cent of the time. Nervous honest people often show the same signs as liars.
+
+Lie detector machines, or polygraphs, measure changes in heart rate, breathing and sweating. But these reactions reflect stress, not dishonesty. For this reason, polygraph results are not accepted as reliable evidence in Australian courts.
+
+Some researchers believe a better approach is to ask people to tell their story in reverse order or to give unexpected details. Lying takes mental effort, and extra demands can make lies harder to keep consistent.
+
+@q L-01 3 | At what age do children typically begin lying?
++ around two or three
+- around ten ~N
+- around six ~N
+- as teenagers ~N
+= The second paragraph gives this.
+@q W-01 4 | In the text, "theory of mind" means
++ understanding that others have different thoughts and knowledge
+- a scientific theory about the brain's size ~N
+- the ability to lie ~O
+- a type of memory ~N
+= The text defines it.
+@q I-02 4 | Why is avoiding eye contact not a reliable sign of lying?
++ Nervous honest people often show the same signs.
+- Liars always look you in the eye. ~O
+- Eye contact is rude. ~N
+- Everyone avoids eye contact. ~G
+= The third paragraph explains this.
+@q I-04 4 | How accurate are people at detecting lies?
++ about 54 per cent of the time, only slightly better than chance
+- almost always correct ~O
+- never correct ~O
+- about 90 per cent of the time ~N
+= The research figure is given.
+@q I-02 5 | Why are polygraph results not accepted in Australian courts?
++ They measure stress, not dishonesty.
+- The machines are too expensive. ~N
+- They are always wrong. ~O
+- They only work on children. ~N
+= Physical reactions reflect stress.
+@q I-02 4 | Why might telling a story in reverse order expose a liar?
++ Lying takes mental effort, and extra demands make it harder to stay consistent.
+- Liars cannot speak backwards. ~L
+- It makes them nervous. ~G
+- It confuses honest people. ~O
+= The last paragraph explains this.
+@q T-02 4 | How is the text structured?
++ how common lying is, its development, myths about detection, then better methods
+- a story about a liar ~P
+- arguments for and against lying ~P
+- a list of famous lies ~N
+= Each paragraph covers a different aspect.
+@q I-03 5 | What is the main idea?
++ Lying is common and hard to detect, despite popular beliefs.
+- Lie detectors always work. ~O
+- Children never lie. ~O
+- Eye contact proves honesty. ~O
+= The text challenges myths about detection.
+
+@passage 68 | The Translator's Daughter | Narrative | F6
+My father translated novels from Vietnamese into English for thirty years. He worked at the kitchen table, surrounded by dictionaries, muttering, crossing out, rewriting a single sentence twenty times.
+
+"Why does it take so long?" I asked once, when I was nine. "Can't you just swap the words?"
+
+He laughed and pointed at a line. "This word means 'homesick'," he said. "But in Vietnamese it is also the smell of rice cooking in your grandmother's house, and the sound of rain on a tin roof, and a feeling in your chest that has no English name. If I just write 'homesick', I have told the truth and told a lie at the same time."
+
+I didn't understand. I thought he was being dramatic.
+
+After he died, I found his last unfinished translation on the table. Beside it was a notebook filled with alternatives for a single word, page after page, crossed out and rewritten. At the bottom of the last page, he had written in English: "Maybe some things cannot be carried across. Maybe they can only be pointed at."
+
+I am thirty-four now. I don't speak Vietnamese well; I never studied it properly. Last month, I enrolled in a class. The teacher asked why.
+
+"There's a word I need to understand," I said. "My father spent his whole life trying to translate it for me."
+
+@q I-02 4 | Why did the father rewrite sentences so many times?
++ He was trying to capture meanings that do not translate simply.
+- He made many spelling mistakes. ~O
+- He was paid by the word. ~N
+- He did not like the novels. ~N
+= He explains the problem with "homesick".
+@q W-02 5 | What does he mean by "told the truth and told a lie at the same time"?
++ The English word is accurate but leaves out much of the meaning.
+- He would be lying about the book. ~L
+- The word is completely wrong. ~O
+- The author lied. ~N
+= "Homesick" captures only part of the Vietnamese word.
+@q I-01 4 | How did the narrator view their father's explanation as a child?
++ as dramatic and hard to understand
+- as wise and obvious ~O
+- as boring ~G
+- as funny ~N
+= "I thought he was being dramatic."
+@q W-02 5 | What does "Maybe some things cannot be carried across. Maybe they can only be pointed at." suggest?
++ Some meanings cannot be fully translated, only hinted at.
+- Some books are too heavy to carry. ~L
+- Translators should point at words. ~L
+- He wanted to stop translating. ~O
+= He reflects on the limits of translation.
+@q I-01 5 | Why does the narrator enrol in a Vietnamese class?
++ to understand directly what their father could not fully translate
+- to become a translator for money ~N
+- because a teacher asked them ~N
+- to finish the novel ~G
+= "There's a word I need to understand."
+@q T-03 5 | What is the effect of the narrator admitting "I never studied it properly"?
++ It suggests regret and a lost connection with their heritage.
+- It shows the narrator is lazy. ~O
+- It explains why they are a translator. ~N
+- It shows the language is easy. ~O
+= The admission highlights what they missed.
+@q T-03 5 | Why does the story focus on a single word?
++ It shows how much meaning, culture and feeling one word can hold.
+- Because the father knew only one word. ~L
+- To explain how dictionaries work. ~P
+- Because the story is about spelling. ~N
+= One word represents the father's whole culture.
+@q I-03 5 | What is a central theme of the story?
++ Language holds culture and connection that can be lost between generations.
+- Translation is easy. ~O
+- Fathers work too hard. ~G
+- Dictionaries are useful. ~D
+= The narrator seeks to reconnect with their heritage.
+
+@passage 69 | The Case for a Universal School Breakfast | Persuasive | F6
+Every school morning, thousands of Australian children arrive at class hungry. Some have parents who leave for work before dawn. Some come from families struggling with the cost of living. Some simply were not hungry at seven and are starving by ten. Whatever the reason, the result is the same: it is very hard to learn on an empty stomach.
+
+Research is clear that breakfast matters. Students who eat breakfast tend to concentrate better, behave better and achieve higher results, particularly in maths and reading. Hunger, by contrast, is linked to tiredness, irritability and absence.
+
+Many Australian schools already run breakfast programs, often relying on volunteers, charities and donations. These programs do wonderful work, but they are patchy. Some schools have them; many do not. Some run every day; others only once a week.
+
+I believe Australia should fund free breakfast for every student who wants it, in every public school. Making it universal, rather than only for students in need, removes any stigma. No child should feel embarrassed about lining up for toast.
+
+Critics will say this is too expensive, or that feeding children is the job of families, not schools. But the cost of a simple breakfast is small compared with the cost of lost learning, and many countries, such as Finland and parts of the United Kingdom, already provide free school meals. Families are not failing; many are simply stretched.
+
+A full stomach is not a luxury. It is the foundation of learning. Let's make sure every child starts the day ready.
+
+@q I-04 4 | Which reason for children arriving hungry is NOT given in the text?
++ Children do not like breakfast foods.
+- Parents leave for work before dawn. ~D
+- Families struggle with the cost of living. ~D
+- Children are not hungry early in the morning. ~D
+= The first paragraph lists the other three.
+@q I-02 4 | Why does the writer describe current programs as "patchy"?
++ They are not available everywhere or every day.
+- They serve poor-quality food. ~N
+- They are run by schools. ~O
+- They are too large. ~N
+= Some schools have them; many do not.
+@q W-01 5 | In the text, "stigma" means
++ shame or a sense of being judged
+- a type of food ~N
+- a school rule ~N
+- a cost ~N
+= Universal breakfast avoids embarrassment.
+@q T-03 5 | Why does the writer argue for "universal" breakfast rather than only for students in need?
++ to avoid singling out and embarrassing needy students
+- because all students are poor ~O
+- because it is cheaper ~N
+- because Finland requires it ~N
+= "No child should feel embarrassed about lining up for toast."
+@q T-03 5 | How does the writer answer the argument that feeding children is the job of families?
++ by saying families are not failing but are stretched, and that lost learning costs more
+- by agreeing completely ~O
+- by blaming parents ~O
+- by ignoring it ~O
+= The fifth paragraph responds.
+@q I-04 4 | What evidence does the writer give that breakfast matters?
++ Students who eat breakfast concentrate better and achieve higher results.
+- Finland has free meals. ~D
+- Volunteers run programs. ~D
+- Toast is cheap. ~N
+= The second paragraph gives research findings.
+@q W-02 5 | What does "A full stomach is not a luxury. It is the foundation of learning." emphasise?
++ Food is a basic need that learning depends on.
+- Food is expensive. ~O
+- Buildings need foundations. ~L
+- Students should eat more at lunch. ~N
+= The metaphor of a foundation stresses importance.
+@q T-01 4 | What is the writer's purpose?
++ to persuade readers that Australia should fund free school breakfasts
+- to describe a school canteen ~P
+- to explain how Finland's schools work ~D
+- to give breakfast recipes ~P
+= The text argues for a policy.

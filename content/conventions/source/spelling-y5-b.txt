@@ -1,0 +1,226 @@
+# Year 5 spelling words, batch 2 (original list, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# word | difficulty 1-5 | skill | common misspelling | sentence (_ marks the word)
+# S-01 vowel patterns, S-02 suffixes and changes, S-03 prefixes, S-04 silent letters, S-05 plurals,
+# S-06 homophones and confused words, S-07 longer words (-tion, -ture, -le, -ous)
+# --- difficulty 1
+coin|1|S-01|coyn|I found a gold _ under the couch.
+loud|1|S-01|lowd|The music at the party was very _.
+beak|1|S-01|beek|The parrot cracked the seed with its _.
+claw|1|S-01|clor|The crab waved one big _ at us.
+boil|1|S-01|boyl|Wait for the water to _ before you add the pasta.
+stair|1|S-01|stare|Grandpa tripped on the bottom _.
+sooner|1|S-02|soonner|If we leave _, we will get there early.
+hopeful|1|S-02|hopefull|We are _ that the rain will stop.
+quickly|1|S-02|quickley|The cat _ climbed the tree.
+darkness|1|S-02|darknes|The torch lit up the _ of the cave.
+redo|1|S-03|re-doo|I had to _ my drawing after I spilt water on it.
+unfair|1|S-03|unfare|It is _ if only one team gets a turn.
+untie|1|S-03|untye|Please _ the boat from the jetty.
+knot|1|S-04|not|The rope had a tight _ in it.
+comb|1|S-04|com|I _ my hair every morning.
+write|1|S-04|rite|Please _ your name at the top of the page.
+cups|1|S-05|cupps|Put the _ on the table.
+benches|1|S-05|benchs|We sat on the wooden _ in the park.
+glasses|1|S-05|glases|Nana cannot read without her _.
+toys|1|S-05|toyes|Put your _ back in the box.
+sea|1|S-06|see|The _ was calm and blue.
+blew|1|S-06|blue|The wind _ my hat off.
+meet|1|S-06|meat|Let's _ at the front gate.
+our|1|S-06|are|This is _ new house.
+table|1|S-07|tabel|Set the _ for dinner.
+little|1|S-07|littel|The _ puppy fell asleep in my lap.
+nation|1|S-07|nashun|The whole _ watched the final.
+moisture|1|S-07|moischer|The _ in the air made the windows foggy.
+noise|1|S-01|noyse|What is that strange _?
+soap|1|S-01|sope|Wash your hands with _ and water.
+farm|1|S-01|farme|We stayed on a sheep _ in the holidays.
+seal|1|S-01|seel|A _ lay on the rocks in the sun.
+kneel|1|S-04|neel|We had to _ to see under the bed.
+sleeping|1|S-02|sleepping|The koala was _ in the fork of the tree.
+# --- difficulty 2
+frown|2|S-01|froun|Dad gave a _ when he saw the mess.
+moist|2|S-01|moyst|Keep the soil _ so the seeds grow.
+squawk|2|S-01|squork|The cockatoo let out a loud _.
+scream|2|S-01|screem|We heard a _ from the haunted house ride.
+mountain|2|S-01|mountin|We climbed to the top of the _.
+taught|2|S-01|tort|My aunt _ me how to swim.
+lovely|2|S-02|lovley|We had a _ time at the beach.
+using|2|S-02|useing|Are you _ the scissors?
+shiny|2|S-02|shiney|The car looked _ after we washed it.
+saddest|2|S-02|sadest|It was the _ part of the film.
+stopping|2|S-02|stoping|The bus is _ at every corner.
+emptied|2|S-02|emptyed|Mia _ her bag onto the table.
+dislike|2|S-03|dislik|I _ the taste of olives.
+rewrite|2|S-03|rewright|You need to _ this sentence neatly.
+misread|2|S-03|missread|I _ the time and missed the bus.
+preview|2|S-03|previeu|We watched a _ of the new film.
+unlucky|2|S-03|unluckey|Our team was _ to lose in the last minute.
+wreck|2|S-04|reck|Divers explored the old ship _.
+thumbs|2|S-04|thums|Give it two _ up!
+listen|2|S-04|lisen|_ carefully to the instructions.
+ghost|2|S-04|gost|Ava dressed up as a _ for the party.
+wrapping|2|S-04|rapping|We used bright paper for _ the present.
+churches|2|S-05|churchs|The town has two old _.
+cherries|2|S-05|cherrys|We picked _ from the tree.
+geese|2|S-05|gooses|The _ honked as they flew over the lake.
+monkeys|2|S-05|monkies|The _ swung from branch to branch.
+foxes|2|S-05|foxs|Two _ ran across the paddock.
+tomatoes|2|S-05|tomatos|We grew _ in our vegie patch.
+which|2|S-06|witch|_ book would you like to borrow?
+weak|2|S-06|week|I felt _ after being sick.
+hear|2|S-06|here|Can you _ the birds singing?
+too|2|S-06|to|This soup is _ hot to eat.
+creature|2|S-07|creacher|A strange _ crawled out of the lake.
+puddle|2|S-07|puddel|Max jumped straight into the _.
+action|2|S-07|acshun|The film was full of _.
+furniture|2|S-07|furnicher|We moved all the _ into the new house.
+nervous|2|S-07|nervus|I felt _ before my swimming race.
+circle|2|S-07|circel|Sit in a _ on the mat.
+eagle|2|S-07|eagel|The _ soared high above the cliffs.
+float|2|S-01|flote|Will this toy boat _?
+bought|2|S-01|bort|Dad _ a new tent for the trip.
+slippery|2|S-02|slipery|The rocks were _ after the rain.
+gnaw|2|S-04|naw|Dogs like to _ on bones.
+dishonest|2|S-03|disonest|It is _ to copy someone else's work.
+# --- difficulty 3
+destroy|3|S-01|distroy|The storm could _ the old shed.
+thousand|3|S-01|thousend|There were over a _ people at the concert.
+appear|3|S-01|apear|Stars begin to _ when the sun sets.
+straw|3|S-01|stror|I drank my juice through a _.
+fountain|3|S-01|fountin|We threw a coin into the _.
+annoyed|3|S-02|anoyed|Mum was _ when we were late.
+loveliest|3|S-02|loveliyest|That is the _ garden in the street.
+argued|3|S-02|argueed|The twins _ about whose turn it was.
+movement|3|S-02|movment|I saw a _ in the long grass.
+hoping|3|S-02|hopeing|We are _ for a sunny day.
+admitted|3|S-02|admited|Sam _ that he ate the last biscuit.
+supplies|3|S-02|supplys|We packed _ for the camping trip.
+disappoint|3|S-03|dissapoint|I don't want to _ my coach.
+impatient|3|S-03|unpatient|The _ driver honked the horn.
+recycle|3|S-03|recycel|We _ our bottles and cans.
+misbehaved|3|S-03|missbehaved|The puppy _ at the dog park.
+prehistoric|3|S-03|prehistorick|We saw _ fossils at the museum.
+castle|3|S-04|casle|The _ had four tall towers.
+doubt|3|S-04|dout|I _ we will finish in time.
+answer|3|S-04|anser|Write your _ in the box.
+island|3|S-04|iland|We took a ferry to the _.
+knuckle|3|S-04|nuckle|He bumped his _ on the door.
+wrinkle|3|S-04|rinkle|There was not a single _ in her shirt.
+patches|3|S-05|patchs|Mum sewed _ on my old jeans.
+scarves|3|S-05|scarfs|We wore warm _ to the footy.
+berries|3|S-05|berrys|We picked _ along the track.
+halves|3|S-05|halfs|Cut the oranges into _.
+buses|3|S-05|busses|Three _ took us on the excursion.
+echoes|3|S-05|echos|Our voices made _ in the cave.
+there|3|S-06|their|Put the box over _.
+their|3|S-06|there|The children packed _ lunch boxes.
+where|3|S-06|wear|_ did you leave your shoes?
+wear|3|S-06|where|You should _ a hat in the sun.
+threw|3|S-06|through|Tim _ the ball to his sister.
+capture|3|S-07|capcher|The rangers tried to _ the snake safely.
+ankle|3|S-07|ankel|I twisted my _ playing soccer.
+invention|3|S-07|invension|The light bulb was an amazing _.
+famous|3|S-07|famus|She wants to be a _ singer.
+fracture|3|S-07|fraccher|The X-ray showed a small _ in her wrist.
+wrestle|3|S-04|restle|The puppies like to _ on the grass.
+guard|3|S-04|gard|A _ stood at the gate.
+sentence|3|S-07|sentance|Start each _ with a capital letter.
+history|3|S-07|histery|We are learning about local _.
+factory|3|S-07|factery|The old _ makes chocolate.
+# --- difficulty 4
+ceiling|4|S-01|cieling|A spider hung from the _.
+receipt|4|S-04|reciept|Keep the _ in case it breaks.
+sausage|4|S-01|sosage|I had a _ in bread at the fair.
+laughter|4|S-01|lafter|We heard _ coming from the classroom.
+received|4|S-02|recieved|Lily _ a letter from her pen pal.
+beautiful|4|S-02|beautyful|The sunset was _.
+noticeable|4|S-02|noticable|There was a _ change in the weather.
+truly|4|S-02|truely|I am _ sorry for the mistake.
+forgetting|4|S-02|forgeting|Stop _ your hat at school!
+equipment|4|S-02|equiptment|The sports _ is in the shed.
+irregular|4|S-03|iregular|The shape has _ sides.
+impossible|4|S-03|unpossible|It is _ to lick your own elbow.
+dissolve|4|S-03|disolve|Sugar will _ in hot water.
+misunderstand|4|S-03|missunderstand|Please don't _ me.
+illegal|4|S-03|ilegal|It is _ to park in front of the gate.
+column|4|S-04|colum|Write the totals in the last _.
+scissors|4|S-04|sissors|Pass me the _, please.
+honour|4|S-04|onour|It was an _ to meet the captain.
+rhythm|4|S-04|rythm|Clap your hands to the _.
+knelt|4|S-04|nelt|The knight _ before the king.
+salmon|4|S-04|samon|We had _ for dinner.
+photos|4|S-05|photoes|We took lots of _ on holiday.
+loaves|4|S-05|loafs|The baker sold fifty _ of bread.
+mosquitoes|4|S-05|mosquitos|The _ were biting at dusk.
+communities|4|S-05|communitys|Many _ helped after the floods.
+women|4|S-05|womans|The _ in the team trained every morning.
+whose|4|S-06|who's|_ jacket is this?
+affect|4|S-06|effect|The rain did not _ the game.
+quite|4|S-06|quiet|The test was _ easy.
+lose|4|S-06|loose|Don't _ your library card.
+passed|4|S-06|past|We _ the school on our way home.
+adventurer|4|S-07|adventcherer|The _ sailed around the world.
+generous|4|S-07|generus|It was _ of you to share your lunch.
+education|4|S-07|educasion|Everyone has the right to an _.
+miracle|4|S-07|miracel|It was a _ that nobody was hurt.
+treasure|4|S-07|treshure|The pirates buried their _.
+signature|4|S-07|signiture|Write your _ at the bottom.
+vehicle|4|S-07|vehical|A large _ blocked the road.
+calendar|4|S-07|calender|Write the date on the _.
+interrupt|4|S-03|interupt|Please do not _ while I am speaking.
+# --- difficulty 5
+mischief|5|S-01|mischeif|The puppy was always getting into _.
+cough|5|S-01|coff|I had a bad _ all week.
+foreign|5|S-01|forein|We tasted food from many _ countries.
+disappearance|5|S-02|dissapearance|The _ of the cake was a mystery.
+courageous|5|S-02|couragous|The _ dog saved the boy.
+occurred|5|S-02|occured|The accident _ near the school.
+achievement|5|S-02|acheivement|Finishing the marathon was a great _.
+irresponsible|5|S-03|iresponsible|It is _ to leave the gate open.
+unbelievable|5|S-03|unbeleivable|The view from the top was _.
+reconsider|5|S-03|reconsidder|Please _ your answer.
+yacht|5|S-04|yot|The _ sailed across the harbour.
+solemn|5|S-04|solem|It was a _ ceremony.
+muscle|5|S-04|mussle|I pulled a _ in my leg.
+plateaus|5|S-05|plateauxes|The explorers crossed several high _.
+cacti|5|S-05|cactuses|Many _ grow in the desert garden.
+stationery|5|S-06|stationary|We bought new _ for school.
+principal|5|S-06|principle|The _ spoke at assembly.
+desert|5|S-06|dessert|Camels can walk for days across the _.
+accept|5|S-06|except|Please _ this small gift.
+adventurous|5|S-07|adventurus|My _ cousin wants to climb Everest.
+ambitious|5|S-07|ambishus|The _ plan was to plant a thousand trees.
+pollution|5|S-07|polution|_ is harming the river.
+miniature|5|S-07|minature|We visited a _ railway.
+conscience|5|S-07|consience|My _ told me to tell the truth.
+parliament|5|S-04|parlament|The new law was passed by _.
+tongue|5|S-04|tung|The lizard flicked its blue _.
+Wednesday|5|S-04|Wensday|We have art every _.
+# --- extra difficulty 3 and 4
+pleasure|3|S-07|plesure|It was a _ to meet your family.
+gentleman|3|S-07|gentelman|The _ held the door open for us.
+measles|3|S-07|measels|The doctor said she had _.
+needle|3|S-07|needel|Grandma threaded the _ with red cotton.
+pointed|3|S-02|pointted|The guide _ to a koala in the tree.
+denied|3|S-02|denyed|The goalie _ touching the ball.
+quarrel|3|S-01|quarell|The twins had a _ over the remote.
+encourage|3|S-01|encurage|Our coach likes to _ every player.
+wriggle|3|S-04|riggle|Worms _ when you pick them up.
+unhappily|3|S-03|unhappyly|The puppy looked _ at the empty bowl.
+resend|3|S-03|ressend|Please _ the message because I lost it.
+batteries|3|S-05|batterys|The torch needs new _.
+weigh|3|S-06|way|Can you _ the flour for me?
+flower|3|S-06|flour|A yellow _ grew by the fence.
+mixer|3|S-02|mixxer|Dad used the electric _ to beat the eggs.
+juicier|4|S-02|juicyer|This orange is _ than that one.
+usually|4|S-02|usualy|We _ eat dinner at six.
+memorable|4|S-02|memorible|The trip was very _.
+disagreement|4|S-03|disagreemant|The two teams had a _ about the score.
+overreact|4|S-03|overeact|Try not to _ if you lose.
+listening|4|S-04|lisening|Are you _ to me?
+plumber|4|S-04|plumer|The _ fixed the leaking tap.
+buffaloes|4|S-05|buffalos|A herd of _ crossed the river.
+cliffs|4|S-05|clives|The waves crashed against the _.
+brake|4|S-06|break|Press the _ to stop the bike.
+allowed|4|S-06|aloud|We are not _ to run near the pool.
+mixture|4|S-07|mixcher|Pour the _ into the cake tin.

@@ -30,9 +30,11 @@ describe.each([
     expect(DOMAINS.find((d) => d.id === name)?.ready).toBe(true);
     expect(bank.domain).toBe(name);
   });
-  it('every year present has sets A1..F2 of the right size, from the test pool', () => {
+  it('every year present has sets A1..F2 (or more versions) of the right size, from the test pool', () => {
     for (const [y, sets] of Object.entries(bank.sets)) {
       for (const n of 'ABCDEF') for (const v of [1, 2]) expect(sets[`${n}${v}`], `Y${y} ${n}${v}`).toHaveLength(SIZE[y]);
+      for (const [sid, ids] of Object.entries(sets)) expect(ids, `Y${y} ${sid}`).toHaveLength(SIZE[y]);
+      if (name === 'conventions') expect(Object.keys(sets), `Y${y}`).toHaveLength(36);
       for (const ids of Object.values(sets)) for (const id of ids) expect(byId[id]?.pool, id).toBe('test');
     }
   });
@@ -143,5 +145,23 @@ describe('tests in different areas', () => {
       expect(q.pool).toBe('practice');
       p.items.push({ id });
     }
+  });
+  it('reading practice stays on one passage while it has questions on the skills being practised', () => {
+    const s = fresh();
+    const y3 = { ...child, id: 'r3', year: 3 } as Child;
+    s.children.push(y3);
+    const p = newPractice(s, read, y3);
+    let switches = 0;
+    let last: string | undefined;
+    for (let i = 0; i < 10; i++) {
+      const id = nextPracticeQ(s, read, p, seeded(i));
+      const q = read.questions.find((x) => x.id === id)!;
+      expect(q.pool).toBe('practice');
+      if (last && q.p !== last) switches++;
+      last = q.p;
+      p.items.push({ id });
+    }
+    // 10 questions from passages of 6-8 questions: only a few changes of text, not one per question
+    expect(switches).toBeLessThanOrEqual(3);
   });
 });

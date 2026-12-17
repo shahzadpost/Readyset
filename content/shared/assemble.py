@@ -22,8 +22,12 @@ NODES = {
 ORDER = "FDCABE"  # fill the sets that need rare difficulty levels first
 
 
-def assemble(items, y, size, versions, R, prefix, split):
-    """items: dicts with d, sk and _kind. Returns (test, practice, sets)."""
+def assemble(items, y, size, versions, R, prefix, split, v0=1, n0=0, q0=0):
+    """items: dicts with d, sk and _kind. Returns (test, practice, sets).
+
+    v0: number of the first version to make (versions v0 .. v0+versions-1); n0 / q0: last test /
+    practice id number already used. A second batch of questions uses these to add new versions
+    without changing the ids of the first batch."""
     nodes = NODES[size]
     need = size * 6 * versions
     if len(items) < need:
@@ -46,7 +50,7 @@ def assemble(items, y, size, versions, R, prefix, split):
     sets = {}
     used = set()
     for node in ORDER:
-        for v in range(1, versions + 1):
+        for v in range(v0, v0 + versions):
             comp = nodes[node]
             levels = [L for L, c in enumerate(comp, 1) for _ in range(c)]
             want = {k: round(size * s) for k, s in split.items()}
@@ -65,10 +69,10 @@ def assemble(items, y, size, versions, R, prefix, split):
             groups = list(dict.fromkeys(k[0] for k in split))
             chosen.sort(key=lambda q: (groups.index(q["_kind"][0]), q["d"], R.random()))
             sets[f"{node}{v}"] = chosen
-    test, n = [], 0
+    test, n = [], n0
     out_sets = {}
     for node in "ABCDEF":
-        for v in range(1, versions + 1):
+        for v in range(v0, v0 + versions):
             sid = f"{node}{v}"
             ids = []
             for q in sets[sid]:
@@ -80,7 +84,7 @@ def assemble(items, y, size, versions, R, prefix, split):
             out_sets[sid] = ids
     practice = [q for q in pool if id(q) not in used]
     practice.sort(key=lambda q: (q["sk"], q["d"]))
-    for i, q in enumerate(practice, 1):
+    for i, q in enumerate(practice, q0 + 1):
         q["id"] = f"{prefix}-Q-{i:04d}"
         q["pool"] = "practice"
     return test, practice, out_sets

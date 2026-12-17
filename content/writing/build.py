@@ -238,6 +238,69 @@ add('W79-P-06', 'persuasive', 'Game on',
     {'Some people say': ['games build problem-solving and teamwork', 'games are a way to relax and connect with friends'],
      'Other people say': ['games take time away from exercise and sleep', 'some games are designed to be hard to stop playing']})
 
+# ---------------- Second batch (16 Dec 2026): 3 more of each kind per band ----------------
+add('W35-N-07', 'narrative', 'The map in the attic',
+    ['Under a pile of old blankets in the attic, a character finds a hand-drawn map. A red cross marks a spot not far from home.'],
+    'Write a story about a character who follows a mysterious map.',
+    {'Characters': ['two cousins', 'a brave little sister', 'a grumpy old dog', 'a kid who is scared of the dark'],
+     'What could be at the cross': ['a buried tin box', 'a secret garden', 'an old friend', 'nothing at all, or is there?']})
+add('W35-N-08', 'narrative', 'The day the colours went missing',
+    ['One morning, everything is grey. The sky, the grass, even the strawberries. Only one character notices.'],
+    'Write a story about a world where something important suddenly disappears.',
+    {'What could disappear': ['all the colours', 'every sound', 'gravity', 'all the clocks'],
+     'Ideas': ['who took it?', 'how can it be brought back?', 'who helps the character?']})
+add('W35-N-09', 'narrative', 'The class pet',
+    ['It was your turn to take the class pet home for the weekend. Everything was going well, until Saturday morning.'],
+    'Write a story about looking after something that belongs to someone else.',
+    {'Class pets': ['a guinea pig', 'a stick insect', 'a goldfish', 'a very clever parrot'],
+     'Problems': ['it escapes', 'it starts talking', 'the little brother feeds it something strange', 'it gets sick']})
+add('W35-P-07', 'persuasive', 'Screen-free weekends',
+    ['Some families have a rule: no phones, tablets or TV on weekends. Other families think screens are fine in moderation.'],
+    'Should families have screen-free weekends? Write to convince a reader of your opinion.',
+    {'Some people say': ['families talk and play together more', 'children spend more time outside'],
+     'Other people say': ['screens can be used for learning and calling family', 'it is a fun way to relax']})
+add('W35-P-08', 'persuasive', 'Children should choose the school uniform',
+    ['At many schools, adults decide what the uniform looks like. Some students think they should have a say.'],
+    'Should students help choose their school uniform? Write to convince a reader of your opinion.',
+    {'Some people say': ['students know what is comfortable', 'it makes students proud of their school'],
+     'Other people say': ['adults know what lasts and what costs too much', 'students might not agree with each other']})
+add('W35-P-09', 'persuasive', 'Everyone should learn to swim',
+    ['Australia has many beaches, rivers and pools. Some people think swimming lessons should be part of every school year.'],
+    'Should every child have swimming lessons at school? Write to convince a reader of your opinion.',
+    {'Some people say': ['swimming keeps you safe near water', 'it is good exercise and fun'],
+     'Other people say': ['lessons take time away from other learning', 'pools are far away for some schools']})
+
+add('W79-N-07', 'narrative', 'The last one',
+    ['Somewhere, there is a last one of something: the last bookshop in a town, the last tree on a street, the last tram of the night, the last person who remembers.'],
+    'Write a narrative about something that is the last of its kind.',
+    {'Ideas': ['the last letter carrier', 'the last summer before a move', 'the last speaker of a family language', 'the last day of an old school building'],
+     'Moods': ['hopeful', 'bittersweet', 'tense', 'funny']})
+add('W79-N-08', 'narrative', 'Wrong number',
+    ['The message was not meant for them. But once they had read it, they could not pretend they had not.'],
+    'Write a narrative about a character who receives information that was meant for someone else.',
+    {'What the message might be': ['a warning', 'an invitation', 'a confession', 'directions to somewhere'],
+     'Things to think about': ['what the character decides to do', 'who the message was really for', 'what it costs them']})
+add('W79-N-09', 'narrative', 'Against the current',
+    ['Everyone else is going one way. One character turns around.'],
+    'Write a narrative about a character who goes against what everyone else is doing.',
+    {'Situations': ['a crowd leaving a flood zone', 'a team that wants to cheat', 'a family tradition', 'a trend at school'],
+     'Settings': ['a river town', 'a crowded festival', 'a training camp', 'a city in the future']})
+add('W79-P-07', 'persuasive', 'Phones in class',
+    ['Many Australian schools now ban mobile phones during the school day. Some students and parents think the rule goes too far.'],
+    'Should mobile phones be banned at school? Write to persuade a reader of your point of view.',
+    {'Some people say': ['students concentrate better without phones', 'there is less online bullying during school'],
+     'Other people say': ['phones are useful for learning and safety', 'students need to learn to manage phones themselves']})
+add('W79-P-08', 'persuasive', 'Paying for plastic',
+    ['Every year, millions of plastic bottles end up in landfill and oceans. Some people want a much bigger charge on single-use plastics.'],
+    'Should single-use plastic items cost much more, to make people use less? Write to persuade a reader of your point of view.',
+    {'Some people say': ['a higher price changes behaviour quickly', 'it protects wildlife and oceans'],
+     'Other people say': ['it is unfair on families with less money', 'companies, not shoppers, should fix the problem']})
+add('W79-P-09', 'persuasive', 'Community service',
+    ['Some schools ask every student to do volunteer work before they finish school, such as helping at an animal shelter, coaching juniors or cleaning up a beach.'],
+    'Should every high school student have to do community service? Write to persuade a reader of your point of view.',
+    {'Some people say': ['it builds skills and confidence', 'communities benefit from young people\'s help'],
+     'Other people say': ['volunteering should be a free choice', 'students already have too much to do']})
+
 
 def main(out_json, out_xlsx=None):
     ids = [p['id'] for p in P]

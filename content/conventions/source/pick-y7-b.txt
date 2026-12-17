@@ -1,0 +1,11 @@
+# Year 7 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+P-01|3|Which word needs an apostrophe?|The +players were +proud of their *teams +performance.|The performance belongs to the team: "team's".
+P-02|3|Where should the missing comma go?|Although~ the wind was strong^ the~ ferry left~ on time.|A comma goes after the opening clause "Although the wind was strong".
+P-02|4|Where should the missing comma go?|My~ sister^ who lives in Cairns, is~ visiting next~ week.|"Who lives in Cairns" is extra information, so it needs a comma on each side.
+P-02|5|Where should the missing comma go?|To~ be honest^ I~ did not enjoy~ the film.|A comma goes after the opening phrase "To be honest".
+P-03|4|Where should the colon go?|You~ will need the~ following^ a torch, a~ map and a whistle.|A colon after a complete clause introduces the list.
+P-03|5|Where should the semicolon go?|The~ track was muddy^ the~ runners slipped~ often.|A semicolon joins the two closely linked sentences.
+P-04|3|Where should the missing speech mark go?|"Have~ you finished?^ asked~ the coach, checking~ her watch.|The coach's words end at "finished?".
+P-04|5|Where should the missing speech mark go?|"I~ know," said Priya,^ that~ the answer is~ seven."|Priya's second set of words starts at "that".
+P-05|3|Which word needs a capital letter?|Our +class read a +novel set in *vietnam during the +war.|"Vietnam" is a country.
+P-05|4|Where should the missing bracket go?|The~ koala (a marsupial^ sleeps~ up to twenty~ hours a day.|The extra information "a marsupial" is closed with a bracket after it.

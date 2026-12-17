@@ -73,7 +73,7 @@ export interface QuestionBank {
   questions: Question[];
   /** Reading texts by id */
   passages?: Record<string, Passage>;
-  /** sets[year][setId] = ordered question ids, setId like "A1".."F3" */
+  /** sets[year][setId] = ordered question ids, setId like "A1".."F6" */
   sets: Record<string, Record<string, string[]>>;
 }
 

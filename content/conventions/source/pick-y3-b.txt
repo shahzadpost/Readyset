@@ -1,0 +1,14 @@
+# Year 3 "tap the place" questions, batch 2 (original, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# skill | difficulty | question | sentence | explanation   (word^ right gap, word~ wrong gap, *word right word, +word wrong word)
+P-01|1|Which word needs a capital letter?|My +friend *lucy has a +red +bike.|"Lucy" is a person's name, so it needs a capital letter.
+P-01|2|Which word needs a capital letter?|We +swam at the +beach in *january last +year.|Months, like "January", need a capital letter.
+P-01|3|Which word needs a capital letter?|Last +week *i went to the +zoo with my +cousins.|"I" on its own is always a capital letter.
+P-02|1|Where should the missing full stop go?|The dog~ barked all~ night^ we did~ not sleep.|"The dog barked all night" is a complete sentence, so the full stop goes after "night".
+P-02|2|Where should the missing question mark go?|What~ is your~ name^ asked~ the teacher.|The teacher's question is "What is your name", so the question mark goes after "name".
+P-02|4|Where should the missing full stop go?|We~ packed the car^ soon we~ were on~ our way.|"We packed the car" is complete. "Soon" starts the next sentence.
+P-03|2|Where should the missing comma go?|I~ saw ducks^ swans and~ geese at~ the lake.|A comma goes between the first two items in the list: ducks, swans and geese.
+P-03|4|One comma is missing. Where should it go?|We~ need paint, brushes^ paper and~ glue~ for art.|The list is paint, brushes, paper and glue, so a comma goes after "brushes".
+P-04|2|Where should the missing speech mark go?|"Look~ at me!^ called~ Leo from~ the tree.|Leo's words are "Look at me!", so the closing speech mark goes after them.
+P-04|4|Where should the missing speech mark go?|Nana~ said,^ Dinner is~ ready." We~ ran inside.|Nana's words start at "Dinner", so the opening speech mark goes before it.
+P-05|2|Which word needs an apostrophe?|I +think *its +going to +rain today.|"Its" here means "it is", so it needs an apostrophe: it's.
+P-05|4|Which word needs an apostrophe?|We +were so +tired that we *couldnt +walk any further.|"Couldnt" should be "couldn't", short for "could not".
