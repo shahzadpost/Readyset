@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { DOMAINS, domainInfo, LEVELS, NOT_OFFICIAL, SET_SIZE, STATUS_LABEL, STRANDS, testMinutes } from '@/lib/config';
+import { DOMAINS, domainInfo, LEVELS, NOT_OFFICIAL, RESULTS_AI_ON, SET_SIZE, STATUS_LABEL, STRANDS, testMinutes } from '@/lib/config';
 import { order } from '@/lib/engine/adaptive';
 import { levelOf, progressScore } from '@/lib/engine/scoring';
 import { skillMap, topMistake, type SkillEstimate } from '@/lib/engine/skills';
@@ -211,7 +211,7 @@ export function Dashboard({ attemptId }: { attemptId?: string }) {
             {scoreCard}
             {startCard}
           </div>
-          <AiFeedback a={last} />
+          {RESULTS_AI_ON && <AiFeedback a={last} />}
         </>
       );
   }
