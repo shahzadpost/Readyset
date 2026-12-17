@@ -1,5 +1,5 @@
 # Year 5 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
-# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+# Reviewed by teacher (17 Dec 2026). P = practice pool, weighted to the skills children find hardest.
 
 @passage 24 | The Bridge Builders | Narrative | P
 The creek behind Nia's house was only knee-deep, but it was wide, and the stepping stones had washed away in the last flood. Every morning, Nia and her little brother Jai had to walk twenty minutes around by the road to reach the school bus.
@@ -461,7 +461,7 @@ In the afternoon the wind dropped and the big kites drifted down like tired bird
 - sunburnt and happy ~D
 = These time phrases move the recount through the day.
 
-# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# ---- Test version 3 (sets A3..F3), Reviewed by teacher (17 Dec 2026) ----
 # C3 reuses the Year 3 F3 passages (link items), each with one extra Year 5 question.
 
 @link R3-P48 | C3
@@ -1038,7 +1038,7 @@ One of the most famous examples, in Sydney's inner city, has more than 30 000 pl
 - Green walls are cheap and easy. ~O
 = The text describes both benefits and challenges.
 
-# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+# ---- Test version 4 (sets A4..F4), Reviewed by teacher (17 Dec 2026) ----
 
 @link R3-P60 | C4
 @q T-02 2 | Why is the last sentence set apart from the rest of the story?
@@ -1627,7 +1627,7 @@ Any change would affect families, teachers and communities. Before deciding, sch
 - how to find childcare ~D
 = The opening question states the issue.
 
-# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+# ---- Test version 5 (sets A5..F5), Reviewed by teacher (17 Dec 2026) ----
 
 @link R3-P72 | C5
 @q W-01 2 | In the fable, "spare" means
@@ -2225,7 +2225,7 @@ It is time to make public transport work for everyone, including our four-legged
 - to tell a story about a dog ~P
 = The writer argues one side.
 
-# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+# ---- Test version 6 (sets A6..F6), Reviewed by teacher (17 Dec 2026) ----
 
 @link R3-P84 | C6
 @q T-02 2 | Why is the last line, "Gentleness can achieve what force cannot.", on its own?

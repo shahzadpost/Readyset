@@ -1,5 +1,5 @@
 # Year 9 reading, batch 2 (original passages and questions written for ReadySet, 16 Dec 2026).
-# Draft: awaiting teacher review. P = practice pool, weighted to the skills children find hardest.
+# Reviewed by teacher (17 Dec 2026). P = practice pool, weighted to the skills children find hardest.
 
 @passage 24 | The Last Shift at Kellerman's | Narrative | P
 Kellerman's Hardware had stood on the corner of Murray Street for sixty-one years, and for the last four of them Dev had worked there every Saturday. Tomorrow a bulldozer would arrive. The block had been sold to a developer, and in eighteen months there would be apartments with a gelato bar underneath.
@@ -377,7 +377,7 @@ Since 2012, more than 20 countries, including France, the United Kingdom, Canada
 - The packets were too small. ~N
 = The industry argued it "took away its trademarks without compensation".
 
-# ---- Test version 3 (sets A3..F3), Draft: awaiting teacher review ----
+# ---- Test version 3 (sets A3..F3), Reviewed by teacher (17 Dec 2026) ----
 # C3 reuses the Year 7 F3 passages (link items).
 
 @link R7-P44 | C3
@@ -1016,7 +1016,7 @@ As the number of satellites launched each year rises sharply, the problem is bec
 - Space junk is not important. ~O
 = Rising launches make the problem "harder to ignore".
 
-# ---- Test version 4 (sets A4..F4), Draft: awaiting teacher review ----
+# ---- Test version 4 (sets A4..F4), Reviewed by teacher (17 Dec 2026) ----
 
 @link R7-P56 | C4
 
@@ -1655,7 +1655,7 @@ Privacy regulators in Australia and overseas are paying closer attention, and so
 - to teach readers to code ~N
 = It explains the business model and gives advice.
 
-# ---- Test version 5 (sets A5..F5), Draft: awaiting teacher review ----
+# ---- Test version 5 (sets A5..F5), Reviewed by teacher (17 Dec 2026) ----
 
 @link R7-P68 | C5
 
@@ -2287,7 +2287,7 @@ So next time you are bored, resist the urge to reach for your phone. Look out th
 - to complain about school ~N
 = The text argues for boredom.
 
-# ---- Test version 6 (sets A6..F6), Draft: awaiting teacher review ----
+# ---- Test version 6 (sets A6..F6), Reviewed by teacher (17 Dec 2026) ----
 
 @link R7-P80 | C6
 

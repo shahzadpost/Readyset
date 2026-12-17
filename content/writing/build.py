@@ -7,7 +7,7 @@ privately only to match the format: one prompt, a short stimulus, "Think about" 
 "Remember to" lists. No topic or wording is copied.
 
 Like NAPLAN, Years 3 and 5 share prompts and Years 7 and 9 share prompts. Each prompt
-is a narrative (a story) or persuasive writing. Everything is "Draft: awaiting teacher review".
+is a narrative (a story) or persuasive writing. Everything is "Reviewed by teacher (17 Dec 2026)".
 
 Prompt fields:
   id     W35-N-01 (band 3/5, Narrative, number) or W79-P-03 (band 7/9, Persuasive)
@@ -22,7 +22,7 @@ Prompt fields:
 import json
 import sys
 
-STATUS = 'Draft: awaiting teacher review'
+STATUS = 'Reviewed by teacher (17 Dec 2026)'
 
 THINK = {
     'narrative': [

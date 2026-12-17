@@ -1,4 +1,4 @@
-# Year 7 grammar and punctuation, batch 2 (original items, written for ReadySet, 16 Dec 2026). Draft: awaiting teacher review.
+# Year 7 grammar and punctuation, batch 2 (original items, written for ReadySet, 16 Dec 2026). Reviewed by teacher (17 Dec 2026).
 # skill | difficulty | question | sentence shown (** = highlighted, ___ = gap) | correct | wrong 1 | wrong 2 | wrong 3 | explanation
 G-01|1|Which is a complete sentence?||The ferry left the wharf at noon.|Left the wharf at noon.|The ferry at noon.|Because the ferry left.~chose a dependent clause on its own|It has a subject (the ferry) and a verb (left) and makes sense on its own.
 G-01|1|Which is a complete sentence?||Our class planted twenty trees.|Planting twenty trees.|Twenty trees in the park.|When our class planted trees.~chose a dependent clause on its own|"Our class planted twenty trees" has a subject and a verb and makes sense alone.

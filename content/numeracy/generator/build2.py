@@ -99,7 +99,7 @@ for y in "35":
         opts = q["options"] + [("", "")]*(4-len(q["options"]))
         row = [q["id"], int(y), q["set"], q["pos"], q["skill"], codes.get(q["skill"], ""), q["diff"], SN[strand_of(q["skill"])], q["thinking"], q["fmt"], q["steps"], fix(q["text"]), q.get("diagram", "")]
         for v, l in opts: row += [v, l]
-        row += [q["answer"], q.get("typed_wrong", ""), fix(q["expl"]), q.get("hint", ""), "Yes, from " + q["shared_from"] if q.get("shared_from") else "", "Test only (not used in practice)", "Draft: needs teacher review"]
+        row += [q["answer"], q.get("typed_wrong", ""), fix(q["expl"]), q.get("hint", ""), "Yes, from " + q["shared_from"] if q.get("shared_from") else "", "Test only (not used in practice)", "Reviewed by teacher (17 Dec 2026)"]
         ws.append(row)
 for c in ws[1]: c.font = Font(bold=True, color="FFFFFF"); c.fill = PatternFill("solid", fgColor="1F4E79"); c.alignment = Alignment(wrap_text=True, vertical="top")
 widths = [12, 6, 8, 8, 10, 18, 9, 18, 14, 14, 11, 60, 26] + [14, 26]*4 + [14, 30, 50, 24, 18, 18, 18]
